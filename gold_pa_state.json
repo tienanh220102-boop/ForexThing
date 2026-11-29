@@ -2833,9 +2833,9 @@
   },
   "data_health": {
     "ok": true,
-    "ts": 1795979739.293754,
+    "ts": 1795980646.9429197,
     "source": "twelvedata:XAU/USD",
-    "latest_bar_t": 1795979640
+    "latest_bar_t": 1795980540
   },
   "monitor": {
     "n": 5,
@@ -2992,7 +2992,7 @@
   ],
   "forward_review": {
     "study_id": "2026-10-06-controls-v1:911ec8637bcc:1792124131",
-    "days": 44.63,
+    "days": 44.64,
     "plan": {
       "min_calendar_days": 60,
       "min_resolved": 100,
@@ -3048,7 +3048,7 @@
     "signals": 6,
     "unknown": 0,
     "pending_at_cutoff": 0,
-    "cutoff": 1795979739.305109,
+    "cutoff": 1795980646.994552,
     "ends_at": 1797308131.791522,
     "readiness": "COLLECTING",
     "issues": [
@@ -3185,15 +3185,14 @@
       },
       "MONITOR_REVIEW": {
         "candidates": 124,
-        "shadow_resolved": 88,
-        "shadow_net_r": 29.525710779052663,
+        "shadow_resolved": 89,
+        "shadow_net_r": 28.311320530348304,
         "shadow_wins": 47,
         "evaluations": {
-          "SL": 41,
+          "SL": 42,
           "TP1": 47,
           "NOT_EVALUABLE": 34,
-          "DATA_GAP": 1,
-          "OPEN": 1
+          "DATA_GAP": 1
         },
         "later_accepted": 0
       },
@@ -3215,7 +3214,7 @@
   "calendar_snapshot": {
     "status": "VERIFIED",
     "source": "https://nfs.faireconomy.media/ff_calendar_thisweek.json",
-    "fetched_at": 1795978845.420942,
+    "fetched_at": 1795980646.945933,
     "coverage_start": 1795928400.0,
     "coverage_end": 1796533200.0,
     "coverage_basis": "thisweek export contract; America/New_York week, not event min/max",
@@ -3862,7 +3861,7 @@
   "calendar_health": {
     "status": "PASS",
     "reason": "verified_no_blocking_event",
-    "checked_at": 1795979739.296952,
+    "checked_at": 1795980646.986502,
     "source": "https://nfs.faireconomy.media/ff_calendar_thisweek.json"
   },
   "portfolio": {
@@ -147101,7 +147100,7 @@
         "source": "twelvedata:XAU/USD",
         "entry_type": "market",
         "entry_ref": 3659.62225,
-        "status": "OPEN",
+        "status": "CLOSED",
         "policy": "tp1_full",
         "cost_price": 0.4,
         "not_before": 1795975920,
@@ -147112,8 +147111,8 @@
           "slippage": 0,
           "delay_seconds": 0
         },
-        "remaining": 1.0,
-        "realized_r": 0.0,
+        "remaining": 0.0,
+        "realized_r": -1.0,
         "mfe_r": 1.025337443697328,
         "mae_r": 0.5085497491952894,
         "events": [
@@ -147121,16 +147120,27 @@
             "type": "FILL",
             "ts": 1795975920,
             "price": 3659.64965
+          },
+          {
+            "type": "SL",
+            "ts": 1795979820,
+            "price": 3657.7838935002646,
+            "fraction": 1.0
           }
         ],
         "purpose": "counterfactual from first_seen; baseline 6h limit; ignores admission filters; never sent",
-        "last_bar_t": 1795979640,
+        "last_bar_t": 1795979760,
         "initial_risk": 1.8657564997351983,
         "active_sl": 3657.7838935002646,
         "filled_ts": 1795975920,
-        "timeout_at": 1796407920
+        "timeout_at": 1796407920,
+        "outcome": "SL",
+        "closed_ts": 1795979820,
+        "net_r": -1.2143902487043572,
+        "correct": false,
+        "pips": -22.6576
       },
-      "evaluation": "OPEN"
+      "evaluation": "SL"
     }
   ],
   "momentum": {
@@ -147542,11 +147552,11 @@
     ]
   },
   "pa_report": {
-    "generated_at": 1795979739.305109,
+    "generated_at": 1795980646.994552,
     "week": {
       "label": "Tuần 28/11 - 30/11/2026",
       "start": 1795824000.0,
-      "end": 1795979739.305109,
+      "end": 1795980646.994552,
       "stats": {
         "issued": 0,
         "filled": 0,
@@ -147643,7 +147653,7 @@
     "month": {
       "label": "Tháng 11/2026",
       "start": 1793466000.0,
-      "end": 1795979739.305109,
+      "end": 1795980646.994552,
       "stats": {
         "issued": 0,
         "filled": 0,
@@ -147740,7 +147750,7 @@
     "all": {
       "label": "Từ khi bắt đầu sổ lệnh v2",
       "start": 0,
-      "end": 1795979739.305109,
+      "end": 1795980646.994552,
       "stats": {
         "issued": 9,
         "filled": 5,
