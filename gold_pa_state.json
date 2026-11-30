@@ -2833,9 +2833,9 @@
   },
   "data_health": {
     "ok": true,
-    "ts": 1796060738.5861452,
+    "ts": 1796061648.8737803,
     "source": "twelvedata:XAU/USD",
-    "latest_bar_t": 1796060640
+    "latest_bar_t": 1796061540
   },
   "monitor": {
     "n": 5,
@@ -2992,7 +2992,7 @@
   ],
   "forward_review": {
     "study_id": "2026-10-06-controls-v1:911ec8637bcc:1792124131",
-    "days": 45.56,
+    "days": 45.57,
     "plan": {
       "min_calendar_days": 60,
       "min_resolved": 100,
@@ -3048,7 +3048,7 @@
     "signals": 6,
     "unknown": 0,
     "pending_at_cutoff": 0,
-    "cutoff": 1796060738.596369,
+    "cutoff": 1796061648.925871,
     "ends_at": 1797308131.791522,
     "readiness": "COLLECTING",
     "issues": [
@@ -3214,11 +3214,11 @@
   "calendar_snapshot": {
     "status": "VERIFIED",
     "source": "https://nfs.faireconomy.media/ff_calendar_thisweek.json",
-    "fetched_at": 1796059846.6251,
+    "fetched_at": 1796061648.875635,
     "coverage_start": 1795928400.0,
     "coverage_end": 1796533200.0,
     "coverage_basis": "thisweek export contract; America/New_York week, not event min/max",
-    "sha256": "b6fc3c89d4ac03ef8e10e955354ddef70937549d8b98aefc6df5ce7d9e13d864",
+    "sha256": "d10c6e4f4c91f5e7d450a9673c8f7cdf707601e27b955a5d4d1081b5040091e3",
     "events": [
       {
         "title": "OPEC-JMMC Meetings",
@@ -3833,6 +3833,12 @@
         "impact": "high"
       },
       {
+        "title": "German Buba President Nagel Speaks",
+        "currency": "EUR",
+        "ts": 1796394600.0,
+        "impact": "low"
+      },
+      {
         "title": "Ivey PMI",
         "currency": "CAD",
         "ts": 1796396400.0,
@@ -3849,19 +3855,13 @@
         "currency": "USD",
         "ts": 1796396400.0,
         "impact": "medium"
-      },
-      {
-        "title": "German Buba President Nagel Speaks",
-        "currency": "EUR",
-        "ts": 1796398200.0,
-        "impact": "low"
       }
     ]
   },
   "calendar_health": {
     "status": "PASS",
     "reason": "verified_no_blocking_event",
-    "checked_at": 1796060738.588133,
+    "checked_at": 1796061648.917511,
     "source": "https://nfs.faireconomy.media/ff_calendar_thisweek.json"
   },
   "portfolio": {
@@ -150536,15 +150536,19 @@
       [
         1796060738.395254,
         0
+      ],
+      [
+        1796061648.767862,
+        0
       ]
     ]
   },
   "pa_report": {
-    "generated_at": 1796060738.596369,
+    "generated_at": 1796061648.925871,
     "week": {
       "label": "Tuần 28/11 - 01/12/2026",
       "start": 1795824000.0,
-      "end": 1796060738.596369,
+      "end": 1796061648.925871,
       "stats": {
         "issued": 0,
         "filled": 0,
@@ -150641,7 +150645,7 @@
     "month": {
       "label": "Tháng 12/2026",
       "start": 1796058000.0,
-      "end": 1796060738.596369,
+      "end": 1796061648.925871,
       "stats": {
         "issued": 0,
         "filled": 0,
@@ -150738,7 +150742,7 @@
     "all": {
       "label": "Từ khi bắt đầu sổ lệnh v2",
       "start": 0,
-      "end": 1796060738.596369,
+      "end": 1796061648.925871,
       "stats": {
         "issued": 9,
         "filled": 5,
