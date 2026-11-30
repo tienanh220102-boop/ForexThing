@@ -10133,7 +10133,7 @@
      "why": [
       "không có tin mạnh — dễ là phá giả"
      ],
-     "status": "WAITING",
+     "status": "NOT_TRIGGERED",
      "id": "US-20261130-3",
      "hist": {
       "n": 102,
@@ -10167,12 +10167,14 @@
      "closed_at": 1796042700
     }
    ],
-   "status": "OPEN",
+   "status": "CLOSED",
    "pick": "BUY",
    "pick_basis": "history",
    "message_id": 995,
-   "last_bar_t": 1796069700,
-   "last_price": 3628.36875
+   "last_bar_t": 1796071500,
+   "last_price": 3628.02848,
+   "actual_dir": "SELL",
+   "result_sent": true
   }
  ],
  "prior": {
@@ -10311,7 +10313,7 @@
    "basis": "hyp35, nghieng theo ky vong lich su TRAIN 60%"
   }
  },
- "last_fetch": 1796070644.561372,
+ "last_fetch": 1796072450.4722445,
  "stats": {
   "by_type": [
    {
@@ -10353,14 +10355,14 @@
    {
     "type": "pha_that",
     "regime": "TREND",
-    "n": 18,
-    "triggered": 4,
-    "hit": 4,
+    "n": 20,
+    "triggered": 5,
+    "hit": 5,
     "failed": 0,
     "open": 0,
-    "n_r": 4,
-    "sum_r": 1.0523,
-    "avg_r": 0.2631
+    "n_r": 5,
+    "sum_r": 1.1153,
+    "avg_r": 0.2231
    },
    {
     "type": "qml",
@@ -10377,7 +10379,7 @@
    {
     "type": "qml",
     "regime": "TREND",
-    "n": 3,
+    "n": 4,
     "triggered": 1,
     "hit": 0,
     "failed": 1,
@@ -10401,7 +10403,7 @@
    {
     "type": "quet_dao",
     "regime": "TREND",
-    "n": 15,
+    "n": 17,
     "triggered": 5,
     "hit": 0,
     "failed": 3,
@@ -10436,10 +10438,10 @@
    }
   ],
   "pick": {
-   "n": 63,
+   "n": 64,
    "right": 29,
    "flat": 8
   }
  },
- "updated_at": 1796070644.561372
+ "updated_at": 1796072450.4722445
 }
