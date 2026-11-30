@@ -10088,7 +10088,7 @@
       "hit": 64,
       "done": 74
      },
-     "run": 0,
+     "run": 1,
      "beyond": 0
     },
     {
@@ -10113,7 +10113,7 @@
       "hit": 21,
       "done": 81
      },
-     "swept": false,
+     "swept": true,
      "beyond": 0
     },
     {
@@ -10166,8 +10166,8 @@
    "pick": "BUY",
    "pick_basis": "history",
    "message_id": 995,
-   "last_bar_t": 1796042700,
-   "last_price": 3647.41286
+   "last_bar_t": 1796044500,
+   "last_price": 3637.85912
   }
  ],
  "prior": {
@@ -10306,7 +10306,7 @@
    "basis": "hyp35, nghieng theo ky vong lich su TRAIN 60%"
   }
  },
- "last_fetch": 1796043647.672106,
+ "last_fetch": 1796045443.447575,
  "stats": {
   "by_type": [
    {
@@ -10436,5 +10436,5 @@
    "flat": 8
   }
  },
- "updated_at": 1796043647.672106
+ "updated_at": 1796045443.447575
 }
