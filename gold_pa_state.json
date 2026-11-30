@@ -2833,9 +2833,9 @@
   },
   "data_health": {
     "ok": true,
-    "ts": 1796031933.5540862,
+    "ts": 1796032845.3662622,
     "source": "twelvedata:XAU/USD",
-    "latest_bar_t": 1796031780
+    "latest_bar_t": 1796032740
   },
   "monitor": {
     "n": 5,
@@ -2992,7 +2992,7 @@
   ],
   "forward_review": {
     "study_id": "2026-10-06-controls-v1:911ec8637bcc:1792124131",
-    "days": 45.23,
+    "days": 45.24,
     "plan": {
       "min_calendar_days": 60,
       "min_resolved": 100,
@@ -3048,7 +3048,7 @@
     "signals": 6,
     "unknown": 0,
     "pending_at_cutoff": 0,
-    "cutoff": 1796031933.562799,
+    "cutoff": 1796032845.412637,
     "ends_at": 1797308131.791522,
     "readiness": "COLLECTING",
     "issues": [
@@ -3215,11 +3215,11 @@
   "calendar_snapshot": {
     "status": "VERIFIED",
     "source": "https://nfs.faireconomy.media/ff_calendar_thisweek.json",
-    "fetched_at": 1796031040.200663,
+    "fetched_at": 1796032845.369844,
     "coverage_start": 1795928400.0,
     "coverage_end": 1796533200.0,
     "coverage_basis": "thisweek export contract; America/New_York week, not event min/max",
-    "sha256": "b150003cb29b891702f17f16f6fbc2aec7a4aa69032a6eec9ef7a1fd64879666",
+    "sha256": "b6fc3c89d4ac03ef8e10e955354ddef70937549d8b98aefc6df5ce7d9e13d864",
     "events": [
       {
         "title": "OPEC-JMMC Meetings",
@@ -3344,7 +3344,7 @@
       {
         "title": "Net Lending to Individuals m/m",
         "currency": "GBP",
-        "ts": 1796031000.0,
+        "ts": 1796031120.0,
         "impact": "low"
       },
       {
@@ -3862,7 +3862,7 @@
   "calendar_health": {
     "status": "PASS",
     "reason": "verified_no_blocking_event",
-    "checked_at": 1796031933.55661,
+    "checked_at": 1796032845.404626,
     "source": "https://nfs.faireconomy.media/ff_calendar_thisweek.json"
   },
   "portfolio": {
@@ -149426,7 +149426,7 @@
         },
         "remaining": 1.0,
         "realized_r": 0.0,
-        "mfe_r": 0.1982467708326545,
+        "mfe_r": 0.20123030892695923,
         "mae_r": 0.2735590692832472,
         "events": [
           {
@@ -149436,7 +149436,7 @@
           }
         ],
         "purpose": "counterfactual from first_seen; baseline 6h limit; ignores admission filters; never sent",
-        "last_bar_t": 1796031780,
+        "last_bar_t": 1796032740,
         "initial_risk": 18.26355095113513,
         "active_sl": 3636.2305490488648,
         "filled_ts": 1796030160,
@@ -149670,15 +149670,19 @@
       [
         1796031933.143585,
         0
+      ],
+      [
+        1796032845.178558,
+        0
       ]
     ]
   },
   "pa_report": {
-    "generated_at": 1796031933.562799,
+    "generated_at": 1796032845.412637,
     "week": {
       "label": "Tuần 28/11 - 30/11/2026",
       "start": 1795824000.0,
-      "end": 1796031933.562799,
+      "end": 1796032845.412637,
       "stats": {
         "issued": 0,
         "filled": 0,
@@ -149775,7 +149779,7 @@
     "month": {
       "label": "Tháng 11/2026",
       "start": 1793466000.0,
-      "end": 1796031933.562799,
+      "end": 1796032845.412637,
       "stats": {
         "issued": 0,
         "filled": 0,
@@ -149872,7 +149876,7 @@
     "all": {
       "label": "Từ khi bắt đầu sổ lệnh v2",
       "start": 0,
-      "end": 1796031933.562799,
+      "end": 1796032845.412637,
       "stats": {
         "issued": 9,
         "filled": 5,
