@@ -9896,14 +9896,17 @@
       "H1 thuận",
       "ngày có trend hợp đi theo"
      ],
-     "status": "WAITING",
+     "status": "INVALIDATED",
      "id": "EU-20261130-0",
      "hist": {
       "n": 87,
       "avg_r": 0.0992,
       "hit": 64,
       "done": 74
-     }
+     },
+     "run": 0,
+     "beyond": 2,
+     "closed_at": 1796022000
     },
     {
      "type": "pha_that",
@@ -9924,7 +9927,9 @@
       "avg_r": 0.0992,
       "hit": 64,
       "done": 74
-     }
+     },
+     "run": 0,
+     "beyond": 0
     },
     {
      "type": "quet_dao",
@@ -9947,7 +9952,9 @@
       "avg_r": -0.1344,
       "hit": 21,
       "done": 81
-     }
+     },
+     "swept": false,
+     "beyond": 0
     },
     {
      "type": "retest",
@@ -9967,9 +9974,10 @@
       "H1 thuận",
       "ngày có trend hợp đi theo"
      ],
-     "status": "WAITING",
+     "status": "INVALIDATED",
      "id": "EU-20261130-3",
-     "hist": null
+     "hist": null,
+     "closed_at": 1796021100
     },
     {
      "type": "qml",
@@ -9988,15 +9996,19 @@
       "H4 thuận (đã xác nhận)",
       "H1 thuận"
      ],
-     "status": "WAITING",
+     "status": "TRIGGERED",
      "id": "EU-20261130-4",
-     "hist": null
+     "hist": null,
+     "triggered_at": 1796021100,
+     "entry": 3656.90355
     }
    ],
    "status": "OPEN",
    "pick": "BUY",
    "pick_basis": "history",
-   "message_id": 994
+   "message_id": 994,
+   "last_bar_t": 1796021100,
+   "last_price": 3658.39741
   }
  ],
  "prior": {
@@ -10135,7 +10147,7 @@
    "basis": "hyp35, nghieng theo ky vong lich su TRAIN 60%"
   }
  },
- "last_fetch": 1796020242.2966423,
+ "last_fetch": 1796022049.0870216,
  "stats": {
   "by_type": [
    {
@@ -10265,5 +10277,5 @@
    "flat": 8
   }
  },
- "updated_at": 1796020242.2966423
+ "updated_at": 1796022049.0870216
 }
