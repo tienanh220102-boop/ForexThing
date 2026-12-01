@@ -2833,9 +2833,9 @@
   },
   "data_health": {
     "ok": true,
-    "ts": 1796157940.5855846,
+    "ts": 1796158851.0062037,
     "source": "twelvedata:XAU/USD",
-    "latest_bar_t": 1796157840
+    "latest_bar_t": 1796158740
   },
   "monitor": {
     "n": 5,
@@ -2992,7 +2992,7 @@
   ],
   "forward_review": {
     "study_id": "2026-10-06-controls-v1:911ec8637bcc:1792124131",
-    "days": 46.69,
+    "days": 46.7,
     "plan": {
       "min_calendar_days": 60,
       "min_resolved": 100,
@@ -3048,7 +3048,7 @@
     "signals": 6,
     "unknown": 0,
     "pending_at_cutoff": 0,
-    "cutoff": 1796157940.593126,
+    "cutoff": 1796158851.258935,
     "ends_at": 1797308131.791522,
     "readiness": "COLLECTING",
     "issues": [
@@ -3214,11 +3214,11 @@
   "calendar_snapshot": {
     "status": "VERIFIED",
     "source": "https://nfs.faireconomy.media/ff_calendar_thisweek.json",
-    "fetched_at": 1796157048.02993,
+    "fetched_at": 1796158851.008401,
     "coverage_start": 1795928400.0,
     "coverage_end": 1796533200.0,
     "coverage_basis": "thisweek export contract; America/New_York week, not event min/max",
-    "sha256": "f065e5d3bc1da6f6efbac7de3aa2236de6edefa8728178f7602b08cb79e4a9a1",
+    "sha256": "6d49febe90cbda006e2522c5c1ea77b8d0f0d721d5f61d2507cf1c17321026bf",
     "events": [
       {
         "title": "OPEC-JMMC Meetings",
@@ -3867,7 +3867,7 @@
   "calendar_health": {
     "status": "PASS",
     "reason": "verified_no_blocking_event",
-    "checked_at": 1796157940.587293,
+    "checked_at": 1796158851.250682,
     "source": "https://nfs.faireconomy.media/ff_calendar_thisweek.json"
   },
   "portfolio": {
@@ -151794,10 +151794,6 @@
     "alerted": false,
     "recent": [
       [
-        1796072449.192836,
-        0
-      ],
-      [
         1796073338.444138,
         0
       ],
@@ -152184,15 +152180,19 @@
       [
         1796157940.405201,
         0
+      ],
+      [
+        1796158850.874352,
+        0
       ]
     ]
   },
   "pa_report": {
-    "generated_at": 1796157940.593126,
+    "generated_at": 1796158851.258935,
     "week": {
       "label": "Tuần 28/11 - 02/12/2026",
       "start": 1795824000.0,
-      "end": 1796157940.593126,
+      "end": 1796158851.258935,
       "stats": {
         "issued": 0,
         "filled": 0,
@@ -152289,7 +152289,7 @@
     "month": {
       "label": "Tháng 12/2026",
       "start": 1796058000.0,
-      "end": 1796157940.593126,
+      "end": 1796158851.258935,
       "stats": {
         "issued": 0,
         "filled": 0,
@@ -152386,7 +152386,7 @@
     "all": {
       "label": "Từ khi bắt đầu sổ lệnh v2",
       "start": 0,
-      "end": 1796157940.593126,
+      "end": 1796158851.258935,
       "stats": {
         "issued": 9,
         "filled": 5,

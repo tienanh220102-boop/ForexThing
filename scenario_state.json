@@ -10491,12 +10491,14 @@
      "closed_at": 1796131800
     }
    ],
-   "status": "OPEN",
+   "status": "CLOSED",
    "pick": "BUY",
    "pick_basis": "history",
    "message_id": 999,
-   "last_bar_t": 1796156100,
-   "last_price": 3615.87617
+   "last_bar_t": 1796157900,
+   "last_price": 3609.36548,
+   "actual_dir": "SELL",
+   "result_sent": true
   }
  ],
  "prior": {
@@ -10635,7 +10637,7 @@
    "basis": "hyp35, nghieng theo ky vong lich su TRAIN 60%"
   }
  },
- "last_fetch": 1796157048.9067135,
+ "last_fetch": 1796158852.0658362,
  "stats": {
   "by_type": [
    {
@@ -10677,7 +10679,7 @@
    {
     "type": "pha_that",
     "regime": "TREND",
-    "n": 22,
+    "n": 24,
     "triggered": 6,
     "hit": 6,
     "failed": 0,
@@ -10725,14 +10727,14 @@
    {
     "type": "quet_dao",
     "regime": "TREND",
-    "n": 19,
-    "triggered": 6,
-    "hit": 0,
-    "failed": 4,
+    "n": 21,
+    "triggered": 8,
+    "hit": 1,
+    "failed": 5,
     "open": 2,
-    "n_r": 6,
-    "sum_r": -1.9779,
-    "avg_r": -0.3297
+    "n_r": 8,
+    "sum_r": -0.446,
+    "avg_r": -0.0558
    },
    {
     "type": "retest",
@@ -10749,7 +10751,7 @@
    {
     "type": "retest",
     "regime": "TREND",
-    "n": 8,
+    "n": 9,
     "triggered": 1,
     "hit": 0,
     "failed": 1,
@@ -10760,10 +10762,10 @@
    }
   ],
   "pick": {
-   "n": 65,
+   "n": 66,
    "right": 29,
    "flat": 8
   }
  },
- "updated_at": 1796157048.9067135
+ "updated_at": 1796158852.0658362
 }
