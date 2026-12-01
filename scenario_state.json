@@ -10329,8 +10329,8 @@
    "pick": "SELL",
    "pick_basis": "history",
    "message_id": 998,
-   "last_bar_t": 1796109300,
-   "last_price": 3639.17417
+   "last_bar_t": 1796111100,
+   "last_price": 3649.56834
   }
  ],
  "prior": {
@@ -10469,7 +10469,7 @@
    "basis": "hyp35, nghieng theo ky vong lich su TRAIN 60%"
   }
  },
- "last_fetch": 1796110240.710707,
+ "last_fetch": 1796112048.6891108,
  "stats": {
   "by_type": [
    {
@@ -10599,5 +10599,5 @@
    "flat": 8
   }
  },
- "updated_at": 1796110240.710707
+ "updated_at": 1796112048.6891108
 }
