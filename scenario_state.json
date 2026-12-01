@@ -10175,6 +10175,146 @@
    "last_price": 3628.02848,
    "actual_dir": "SELL",
    "result_sent": true
+  },
+  {
+   "name": "EU",
+   "day": 1796083200.0,
+   "created_at": 1796106654.2981663,
+   "expire": 1796128200.0,
+   "atr": 17.627617642425825,
+   "range": {
+    "hi": 3642.72184,
+    "lo": 3588.6026,
+    "mid": 3615.66222,
+    "from": 1796083200.0,
+    "label": "range phiên Á"
+   },
+   "price": 3635.64336,
+   "ctx": {
+    "h1": "DOWN",
+    "h1_ok": true,
+    "h4": "DOWN",
+    "h4_ok": false,
+    "regime": "TREND",
+    "news": [],
+    "news_ts": null
+   },
+   "scenarios": [
+    {
+     "type": "pha_that",
+     "dir": "SELL",
+     "trigger": "break_down",
+     "level": 3588.6026,
+     "target": 3570.9749823575744,
+     "stop": 3615.66222,
+     "text": "Phá thật đáy 3,588.6: 2 nến M15 đóng dưới, không quay lại → theo bán, mục tiêu 3,571.0",
+     "score": 3,
+     "why": [
+      "H4 thuận",
+      "H1 thuận",
+      "ngày có trend hợp đi theo"
+     ],
+     "status": "WAITING",
+     "id": "EU-20261201-0",
+     "hist": {
+      "n": 88,
+      "avg_r": 0.0987,
+      "hit": 65,
+      "done": 75
+     }
+    },
+    {
+     "type": "pha_that",
+     "dir": "BUY",
+     "trigger": "break_up",
+     "level": 3642.72184,
+     "target": 3660.349457642426,
+     "stop": 3615.66222,
+     "text": "Phá thật đỉnh 3,642.7: 2 nến M15 đóng trên, không quay lại → theo mua, mục tiêu 3,660.3",
+     "score": 1,
+     "why": [
+      "ngày có trend hợp đi theo"
+     ],
+     "status": "WAITING",
+     "id": "EU-20261201-1",
+     "hist": {
+      "n": 88,
+      "avg_r": 0.0987,
+      "hit": 65,
+      "done": 75
+     }
+    },
+    {
+     "type": "quet_dao",
+     "dir": "SELL",
+     "trigger": "sweep_high",
+     "level": 3642.72184,
+     "target": 3588.6026,
+     "stop": 3651.5356488212133,
+     "text": "Quét đỉnh range phiên Á 3,642.7 (râu M15 lên trên) rồi đóng M15 lại dưới → bán, mục tiêu đáy range 3,588.6",
+     "score": 3,
+     "why": [
+      "H4 thuận",
+      "H1 thuận",
+      "không có tin mạnh — dễ là phá giả"
+     ],
+     "status": "WAITING",
+     "id": "EU-20261201-2",
+     "hist": {
+      "n": 103,
+      "avg_r": -0.1428,
+      "hit": 21,
+      "done": 82
+     }
+    },
+    {
+     "type": "quet_dao",
+     "dir": "BUY",
+     "trigger": "sweep_low",
+     "level": 3588.6026,
+     "target": 3642.72184,
+     "stop": 3579.788791178787,
+     "text": "Quét đáy range phiên Á 3,588.6 (râu M15 xuống dưới) rồi đóng M15 lại trên → mua, mục tiêu đỉnh range 3,642.7",
+     "score": 1,
+     "why": [
+      "không có tin mạnh — dễ là phá giả"
+     ],
+     "status": "WAITING",
+     "id": "EU-20261201-3",
+     "hist": {
+      "n": 103,
+      "avg_r": -0.1428,
+      "hit": 21,
+      "done": 82
+     }
+    },
+    {
+     "type": "retest",
+     "dir": "SELL",
+     "trigger": "touch_hold",
+     "level": 3609.19623,
+     "zone": [
+      3607.4334682357576,
+      3610.9589917642425
+     ],
+     "target": 3588.6026,
+     "stop": 3618.010038821213,
+     "text": "Retest mốc vừa phá 3,609.2 (BOS H1) giữ được → bán theo, mục tiêu 3,588.6",
+     "score": 3,
+     "why": [
+      "H4 thuận",
+      "H1 thuận",
+      "ngày có trend hợp đi theo"
+     ],
+     "status": "WAITING",
+     "id": "EU-20261201-4",
+     "hist": null
+    }
+   ],
+   "status": "OPEN",
+   "pick": "SELL",
+   "pick_basis": "history",
+   "message_id": 998
   }
  ],
  "prior": {
@@ -10313,7 +10453,7 @@
    "basis": "hyp35, nghieng theo ky vong lich su TRAIN 60%"
   }
  },
- "last_fetch": 1796072450.4722445,
+ "last_fetch": 1796106654.2981663,
  "stats": {
   "by_type": [
    {
@@ -10443,5 +10583,5 @@
    "flat": 8
   }
  },
- "updated_at": 1796072450.4722445
+ "updated_at": 1796106654.2981663
 }
