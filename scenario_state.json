@@ -10238,7 +10238,7 @@
      "why": [
       "ngày có trend hợp đi theo"
      ],
-     "status": "TRIGGERED",
+     "status": "HIT",
      "id": "EU-20261201-1",
      "hist": {
       "n": 88,
@@ -10249,7 +10249,9 @@
      "run": 2,
      "beyond": 0,
      "triggered_at": 1796109300,
-     "entry": 3644.32205
+     "entry": 3644.32205,
+     "closed_at": 1796123700,
+     "r": 0.5592289850437244
     },
     {
      "type": "quet_dao",
@@ -10331,8 +10333,8 @@
    "pick": "SELL",
    "pick_basis": "history",
    "message_id": 998,
-   "last_bar_t": 1796121900,
-   "last_price": 3653.3303
+   "last_bar_t": 1796123700,
+   "last_price": 3663.74544
   }
  ],
  "prior": {
@@ -10471,7 +10473,7 @@
    "basis": "hyp35, nghieng theo ky vong lich su TRAIN 60%"
   }
  },
- "last_fetch": 1796122849.174849,
+ "last_fetch": 1796124647.1026564,
  "stats": {
   "by_type": [
    {
@@ -10601,5 +10603,5 @@
    "flat": 8
   }
  },
- "updated_at": 1796122849.174849
+ "updated_at": 1796124647.1026564
 }
