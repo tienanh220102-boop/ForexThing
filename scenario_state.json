@@ -10384,7 +10384,7 @@
       "done": 75
      },
      "run": 0,
-     "beyond": 0
+     "beyond": 1
     },
     {
      "type": "pha_that",
@@ -10477,18 +10477,19 @@
       "H1 thuận",
       "ngày có trend hợp đi theo"
      ],
-     "status": "WAITING",
+     "status": "INVALIDATED",
      "id": "US-20261201-4",
      "hist": null,
-     "beyond": 0
+     "beyond": 0,
+     "closed_at": 1796131800
     }
    ],
    "status": "OPEN",
    "pick": "BUY",
    "pick_basis": "history",
    "message_id": 999,
-   "last_bar_t": 1796129100,
-   "last_price": 3663.66937
+   "last_bar_t": 1796130900,
+   "last_price": 3652.62813
   }
  ],
  "prior": {
@@ -10627,7 +10628,7 @@
    "basis": "hyp35, nghieng theo ky vong lich su TRAIN 60%"
   }
  },
- "last_fetch": 1796130053.684095,
+ "last_fetch": 1796131844.059232,
  "stats": {
   "by_type": [
    {
@@ -10757,5 +10758,5 @@
    "flat": 8
   }
  },
- "updated_at": 1796130053.684095
+ "updated_at": 1796131844.059232
 }
