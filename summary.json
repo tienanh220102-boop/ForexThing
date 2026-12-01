@@ -2,15 +2,15 @@
  "source": "twelvedata:XAU/USD",
  "timezone": "UTC",
  "t": "bar open time",
- "updated_at": "2026-11-30T09:53:38+00:00",
+ "updated_at": "2026-12-01T03:53:14+00:00",
  "calls_this_run": 8,
  "stopped": null,
  "series": [
   {
    "tf": "1h",
-   "bars": 43779,
+   "bars": 43797,
    "first": "2020-01-24 02:00",
-   "last": "2026-11-30 08:00",
+   "last": "2026-12-01 02:00",
    "complete_to_start": false,
    "source_exhausted_before_start": true,
    "gaps_over_6h_not_weekend": 14,
@@ -41,13 +41,13 @@
      74.0
     ]
    ],
-   "added_this_run": 25
+   "added_this_run": 18
   },
   {
    "tf": "15min",
-   "bars": 174644,
+   "bars": 174716,
    "first": "2020-01-24 02:00",
-   "last": "2026-11-30 09:30",
+   "last": "2026-12-01 03:30",
    "complete_to_start": false,
    "source_exhausted_before_start": true,
    "gaps_over_6h_not_weekend": 14,
@@ -78,13 +78,13 @@
      73.2
     ]
    ],
-   "added_this_run": 101
+   "added_this_run": 72
   },
   {
    "tf": "5min",
-   "bars": 512692,
+   "bars": 512908,
    "first": "2020-03-16 01:10",
-   "last": "2026-11-30 09:45",
+   "last": "2026-12-01 03:45",
    "complete_to_start": false,
    "source_exhausted_before_start": true,
    "gaps_over_6h_not_weekend": 14,
@@ -115,13 +115,13 @@
      73.1
     ]
    ],
-   "added_this_run": 302
+   "added_this_run": 216
   },
   {
    "tf": "1min",
-   "bars": 2530905,
+   "bars": 2531985,
    "first": "2020-04-06 06:40",
-   "last": "2026-11-30 09:50",
+   "last": "2026-12-01 03:50",
    "complete_to_start": false,
    "source_exhausted_before_start": true,
    "gaps_over_6h_not_weekend": 12,
@@ -152,7 +152,7 @@
      73.0
     ]
    ],
-   "added_this_run": 1507
+   "added_this_run": 1080
   }
  ]
 }
