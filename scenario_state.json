@@ -10265,7 +10265,7 @@
       "H1 thuận",
       "không có tin mạnh — dễ là phá giả"
      ],
-     "status": "TRIGGERED",
+     "status": "FAILED",
      "id": "EU-20261201-2",
      "hist": {
       "n": 103,
@@ -10276,7 +10276,9 @@
      "swept": true,
      "beyond": 0,
      "triggered_at": 1796110200,
-     "entry": 3639.17417
+     "entry": 3639.17417,
+     "closed_at": 1796115600,
+     "r": -1.0
     },
     {
      "type": "quet_dao",
@@ -10329,8 +10331,8 @@
    "pick": "SELL",
    "pick_basis": "history",
    "message_id": 998,
-   "last_bar_t": 1796112900,
-   "last_price": 3645.67114
+   "last_bar_t": 1796114700,
+   "last_price": 3650.33047
   }
  ],
  "prior": {
@@ -10469,7 +10471,7 @@
    "basis": "hyp35, nghieng theo ky vong lich su TRAIN 60%"
   }
  },
- "last_fetch": 1796113838.7611213,
+ "last_fetch": 1796115655.6117918,
  "stats": {
   "by_type": [
    {
@@ -10599,5 +10601,5 @@
    "flat": 8
   }
  },
- "updated_at": 1796113838.7611213
+ "updated_at": 1796115655.6117918
 }
