@@ -2833,9 +2833,9 @@
   },
   "data_health": {
     "ok": true,
-    "ts": 1796194846.15392,
+    "ts": 1796195738.5684116,
     "source": "twelvedata:XAU/USD",
-    "latest_bar_t": 1796194740
+    "latest_bar_t": 1796195640
   },
   "monitor": {
     "n": 5,
@@ -2992,7 +2992,7 @@
   ],
   "forward_review": {
     "study_id": "2026-10-06-controls-v1:911ec8637bcc:1792124131",
-    "days": 47.11,
+    "days": 47.13,
     "plan": {
       "min_calendar_days": 60,
       "min_resolved": 100,
@@ -3048,7 +3048,7 @@
     "signals": 6,
     "unknown": 0,
     "pending_at_cutoff": 0,
-    "cutoff": 1796194846.216426,
+    "cutoff": 1796195738.579726,
     "ends_at": 1797308131.791522,
     "readiness": "COLLECTING",
     "issues": [
@@ -3868,7 +3868,7 @@
   "calendar_health": {
     "status": "PASS",
     "reason": "verified_no_blocking_event",
-    "checked_at": 1796194846.209969,
+    "checked_at": 1796195738.572022,
     "source": "https://nfs.faireconomy.media/ff_calendar_thisweek.json"
   },
   "portfolio": {
@@ -154943,7 +154943,7 @@
         },
         "remaining": 1.0,
         "realized_r": 0.0,
-        "mfe_r": 0.014682394273208043,
+        "mfe_r": 0.2080195583152948,
         "mae_r": 0.20401111330080046,
         "events": [
           {
@@ -154953,7 +154953,7 @@
           }
         ],
         "purpose": "counterfactual from first_seen; baseline 6h limit; ignores admission filters; never sent",
-        "last_bar_t": 1796194740,
+        "last_bar_t": 1796195640,
         "initial_risk": 26.234066404821988,
         "active_sl": 3635.4247353111673,
         "filled_ts": 1796193120,
@@ -155740,7 +155740,7 @@
           }
         ],
         "purpose": "counterfactual from first_seen; baseline 6h limit; ignores admission filters; never sent",
-        "last_bar_t": 1796194740,
+        "last_bar_t": 1796195640,
         "initial_risk": 25.620566404822057,
         "active_sl": 3572.115583595178,
         "filled_ts": 1796192160,
@@ -155759,14 +155759,6 @@
     "last_reason": "EXECUTION_DATA_REJECTED provider HTTP 429",
     "alerted": false,
     "recent": [
-      [
-        1796108446.341669,
-        0
-      ],
-      [
-        1796109332.710445,
-        0
-      ],
       [
         1796110239.942102,
         0
@@ -156150,15 +156142,19 @@
       [
         1796194845.761465,
         0
+      ],
+      [
+        1796195738.371446,
+        0
       ]
     ]
   },
   "pa_report": {
-    "generated_at": 1796194846.216426,
+    "generated_at": 1796195738.579726,
     "week": {
       "label": "Tuần 28/11 - 02/12/2026",
       "start": 1795824000.0,
-      "end": 1796194846.216426,
+      "end": 1796195738.579726,
       "stats": {
         "issued": 0,
         "filled": 0,
@@ -156255,7 +156251,7 @@
     "month": {
       "label": "Tháng 12/2026",
       "start": 1796058000.0,
-      "end": 1796194846.216426,
+      "end": 1796195738.579726,
       "stats": {
         "issued": 0,
         "filled": 0,
@@ -156352,7 +156348,7 @@
     "all": {
       "label": "Từ khi bắt đầu sổ lệnh v2",
       "start": 0,
-      "end": 1796194846.216426,
+      "end": 1796195738.579726,
       "stats": {
         "issued": 9,
         "filled": 5,
