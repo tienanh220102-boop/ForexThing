@@ -10720,7 +10720,7 @@
       "H1 thuận",
       "ngày có trend hợp đi theo"
      ],
-     "status": "WAITING",
+     "status": "HIT",
      "id": "US-20261202-1",
      "hist": {
       "n": 89,
@@ -10728,8 +10728,12 @@
       "hit": 66,
       "done": 76
      },
-     "run": 1,
-     "beyond": 0
+     "run": 2,
+     "beyond": 0,
+     "triggered_at": 1796219100,
+     "entry": 3672.97505,
+     "closed_at": 1796220000,
+     "r": 0.34650917877841836
     },
     {
      "type": "quet_dao",
@@ -10788,8 +10792,8 @@
    "pick": "SELL",
    "pick_basis": "history",
    "message_id": 1003,
-   "last_bar_t": 1796217300,
-   "last_price": 3648.49565
+   "last_bar_t": 1796219100,
+   "last_price": 3662.57645
   }
  ],
  "prior": {
@@ -10928,7 +10932,7 @@
    "basis": "hyp35, nghieng theo ky vong lich su TRAIN 60%"
   }
  },
- "last_fetch": 1796218245.4397433,
+ "last_fetch": 1796220055.637723,
  "stats": {
   "by_type": [
    {
@@ -11058,5 +11062,5 @@
    "flat": 8
   }
  },
- "updated_at": 1796218245.4397433
+ "updated_at": 1796220055.637723
 }
