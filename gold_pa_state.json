@@ -2833,9 +2833,9 @@
   },
   "data_health": {
     "ok": true,
-    "ts": 1796220054.9027646,
+    "ts": 1796220937.8258789,
     "source": "twelvedata:XAU/USD",
-    "latest_bar_t": 1796219940
+    "latest_bar_t": 1796220840
   },
   "monitor": {
     "n": 5,
@@ -2992,7 +2992,7 @@
   ],
   "forward_review": {
     "study_id": "2026-10-06-controls-v1:911ec8637bcc:1792124131",
-    "days": 47.41,
+    "days": 47.42,
     "plan": {
       "min_calendar_days": 60,
       "min_resolved": 100,
@@ -3048,7 +3048,7 @@
     "signals": 6,
     "unknown": 0,
     "pending_at_cutoff": 0,
-    "cutoff": 1796220055.001542,
+    "cutoff": 1796220937.835214,
     "ends_at": 1797308131.791522,
     "readiness": "COLLECTING",
     "issues": [
@@ -3071,7 +3071,7 @@
     ]
   },
   "observation_summary": {
-    "count": 205,
+    "count": 206,
     "groups": {
       "ACCEPTED": {
         "candidates": 9,
@@ -3184,7 +3184,7 @@
         "later_accepted": 0
       },
       "MONITOR_REVIEW": {
-        "candidates": 136,
+        "candidates": 137,
         "shadow_resolved": 99,
         "shadow_net_r": 23.212903225466526,
         "shadow_wins": 49,
@@ -3192,7 +3192,8 @@
           "SL": 50,
           "TP1": 49,
           "NOT_EVALUABLE": 36,
-          "DATA_GAP": 1
+          "DATA_GAP": 1,
+          "PENDING": 1
         },
         "later_accepted": 0
       },
@@ -3867,7 +3868,7 @@
   "calendar_health": {
     "status": "PASS",
     "reason": "verified_no_blocking_event",
-    "checked_at": 1796220054.994928,
+    "checked_at": 1796220937.827843,
     "source": "https://nfs.faireconomy.media/ff_calendar_thisweek.json"
   },
   "portfolio": {
@@ -156565,6 +156566,781 @@
         "pips": 300.8424
       },
       "evaluation": "TP1"
+    },
+    {
+      "id": "c92ead8827fe22e3f99b",
+      "first_seen": 1796220937.833022,
+      "first_reason": "MONITOR_REVIEW",
+      "order": {
+        "setup": "breakout",
+        "dir": "BUY",
+        "signal_bar_t": 1796216400,
+        "level": 3642.05849,
+        "structure": 3629.45364,
+        "entry": 3650.64437,
+        "sl": 3625.0666883852477,
+        "tp1": 3701.799733229505,
+        "tp2": 3727.377414844257,
+        "session": "EU_US",
+        "regime": "TREND (dailyER=0.41)",
+        "reason": "H1 đóng cửa phá đỉnh 20 nến 3,642.1 + trên EMA50 — trend tiếp diễn"
+      },
+      "context": {
+        "source": "twelvedata:XAU/USD",
+        "data_fetched_at": 1796220937.1399357,
+        "bars_sha256": "67576c7987de34d61bbc9cab6b02294129e2ce1adaf0d5b4102cd083e17461e4",
+        "rule_version": "2026-10-06-entry-v3",
+        "study_id": "2026-10-06-controls-v1:911ec8637bcc:1792124131",
+        "atr": 17.547806459010364,
+        "h1": {
+          "trend": "UP",
+          "confirmed": false,
+          "last_event": "CHOCH_UP",
+          "swing_hi": null,
+          "swing_lo": 3571.30102,
+          "hi_list": [
+            3661.59137,
+            3703.97807,
+            3665.81606,
+            3656.70823,
+            3677.28175,
+            3620.05253
+          ],
+          "lo_list": [
+            3650.70093,
+            3647.14147,
+            3609.19623,
+            3588.6026,
+            3594.98471,
+            3571.30102
+          ],
+          "note": "TĂNG CHƯA xác nhận (mới CHoCH lên — chờ BOS)"
+        },
+        "h4": {
+          "trend": "DOWN",
+          "confirmed": true,
+          "last_event": "BOS_DOWN",
+          "swing_hi": 3677.28175,
+          "swing_lo": null,
+          "hi_list": [
+            3689.084,
+            3606.46278,
+            3684.86992,
+            3654.6784,
+            3703.97807,
+            3677.28175
+          ],
+          "lo_list": [
+            3521.75025,
+            3426.47957,
+            3556.04072,
+            3617.15981,
+            3654.4552,
+            3588.6026
+          ],
+          "note": "GIẢM đã xác nhận (BOS xuống)"
+        },
+        "calendar": {
+          "status": "VERIFIED",
+          "source": "https://nfs.faireconomy.media/ff_calendar_thisweek.json",
+          "fetched_at": 1796220054.904585,
+          "coverage_start": 1795928400.0,
+          "coverage_end": 1796533200.0,
+          "coverage_basis": "thisweek export contract; America/New_York week, not event min/max",
+          "sha256": "817925c022e2cd770e73f5455ad68b9901f447b14de07eac48909d657a9dd26b",
+          "events": [
+            {
+              "title": "OPEC-JMMC Meetings",
+              "currency": "ALL",
+              "ts": 1795947300.0,
+              "impact": "medium"
+            },
+            {
+              "title": "OPEC Meetings",
+              "currency": "ALL",
+              "ts": 1795950900.0,
+              "impact": "medium"
+            },
+            {
+              "title": "Spanish Parliamentary Election",
+              "currency": "EUR",
+              "ts": 1795950900.0,
+              "impact": "medium"
+            },
+            {
+              "title": "Prelim Industrial Production m/m",
+              "currency": "JPY",
+              "ts": 1795996200.0,
+              "impact": "low"
+            },
+            {
+              "title": "Retail Sales y/y",
+              "currency": "JPY",
+              "ts": 1795996200.0,
+              "impact": "low"
+            },
+            {
+              "title": "MI Inflation Gauge m/m",
+              "currency": "AUD",
+              "ts": 1795996800.0,
+              "impact": "low"
+            },
+            {
+              "title": "ANZ Business Confidence",
+              "currency": "NZD",
+              "ts": 1795996800.0,
+              "impact": "low"
+            },
+            {
+              "title": "Company Operating Profits q/q",
+              "currency": "AUD",
+              "ts": 1795998600.0,
+              "impact": "low"
+            },
+            {
+              "title": "Household Spending m/m",
+              "currency": "AUD",
+              "ts": 1795998600.0,
+              "impact": "low"
+            },
+            {
+              "title": "Private Sector Credit m/m",
+              "currency": "AUD",
+              "ts": 1795998600.0,
+              "impact": "low"
+            },
+            {
+              "title": "BOJ Gov Ueda Speaks",
+              "currency": "JPY",
+              "ts": 1796000700.0,
+              "impact": "high"
+            },
+            {
+              "title": "Manufacturing PMI",
+              "currency": "CNY",
+              "ts": 1796002200.0,
+              "impact": "low"
+            },
+            {
+              "title": "Non-Manufacturing PMI",
+              "currency": "CNY",
+              "ts": 1796002200.0,
+              "impact": "low"
+            },
+            {
+              "title": "Housing Starts y/y",
+              "currency": "JPY",
+              "ts": 1796014800.0,
+              "impact": "low"
+            },
+            {
+              "title": "German Import Prices m/m",
+              "currency": "EUR",
+              "ts": 1796022000.0,
+              "impact": "low"
+            },
+            {
+              "title": "German Retail Sales m/m",
+              "currency": "EUR",
+              "ts": 1796022000.0,
+              "impact": "low"
+            },
+            {
+              "title": "German Prelim CPI m/m",
+              "currency": "EUR",
+              "ts": 1796023740.0,
+              "impact": "medium"
+            },
+            {
+              "title": "GDP q/q",
+              "currency": "CHF",
+              "ts": 1796025600.0,
+              "impact": "low"
+            },
+            {
+              "title": "KOF Economic Barometer",
+              "currency": "CHF",
+              "ts": 1796025600.0,
+              "impact": "low"
+            },
+            {
+              "title": "M4 Money Supply m/m",
+              "currency": "GBP",
+              "ts": 1796031000.0,
+              "impact": "low"
+            },
+            {
+              "title": "Mortgage Approvals",
+              "currency": "GBP",
+              "ts": 1796031000.0,
+              "impact": "low"
+            },
+            {
+              "title": "Net Lending to Individuals m/m",
+              "currency": "GBP",
+              "ts": 1796031120.0,
+              "impact": "low"
+            },
+            {
+              "title": "Italian Prelim CPI m/m",
+              "currency": "EUR",
+              "ts": 1796032800.0,
+              "impact": "low"
+            },
+            {
+              "title": "GDP m/m",
+              "currency": "CAD",
+              "ts": 1796045400.0,
+              "impact": "high"
+            },
+            {
+              "title": "ECB President Lagarde Speaks",
+              "currency": "EUR",
+              "ts": 1796049000.0,
+              "impact": "medium"
+            },
+            {
+              "title": "Chicago PMI",
+              "currency": "USD",
+              "ts": 1796049900.0,
+              "impact": "low"
+            },
+            {
+              "title": "ECB President Lagarde Speaks",
+              "currency": "EUR",
+              "ts": 1796056200.0,
+              "impact": "medium"
+            },
+            {
+              "title": "Unemployment Rate",
+              "currency": "JPY",
+              "ts": 1796081400.0,
+              "impact": "low"
+            },
+            {
+              "title": "Capital Spending q/y",
+              "currency": "JPY",
+              "ts": 1796082600.0,
+              "impact": "low"
+            },
+            {
+              "title": "BRC Shop Price Index y/y",
+              "currency": "GBP",
+              "ts": 1796083260.0,
+              "impact": "low"
+            },
+            {
+              "title": "Building Approvals m/m",
+              "currency": "AUD",
+              "ts": 1796085000.0,
+              "impact": "low"
+            },
+            {
+              "title": "Current Account",
+              "currency": "AUD",
+              "ts": 1796085000.0,
+              "impact": "low"
+            },
+            {
+              "title": "Final Manufacturing PMI",
+              "currency": "JPY",
+              "ts": 1796085000.0,
+              "impact": "low"
+            },
+            {
+              "title": "RatingDog Manufacturing PMI",
+              "currency": "CNY",
+              "ts": 1796089500.0,
+              "impact": "low"
+            },
+            {
+              "title": "Commodity Prices y/y",
+              "currency": "AUD",
+              "ts": 1796103000.0,
+              "impact": "low"
+            },
+            {
+              "title": "Nationwide HPI m/m",
+              "currency": "GBP",
+              "ts": 1796108400.0,
+              "impact": "low"
+            },
+            {
+              "title": "Retail Sales y/y",
+              "currency": "CHF",
+              "ts": 1796110200.0,
+              "impact": "low"
+            },
+            {
+              "title": "RBA Gov Bullock Speaks",
+              "currency": "AUD",
+              "ts": 1796112900.0,
+              "impact": "high"
+            },
+            {
+              "title": "Spanish Manufacturing PMI",
+              "currency": "EUR",
+              "ts": 1796112900.0,
+              "impact": "low"
+            },
+            {
+              "title": "Manufacturing PMI",
+              "currency": "CHF",
+              "ts": 1796113800.0,
+              "impact": "low"
+            },
+            {
+              "title": "Italian Manufacturing PMI",
+              "currency": "EUR",
+              "ts": 1796114700.0,
+              "impact": "low"
+            },
+            {
+              "title": "French Final Manufacturing PMI",
+              "currency": "EUR",
+              "ts": 1796115000.0,
+              "impact": "low"
+            },
+            {
+              "title": "German Final Manufacturing PMI",
+              "currency": "EUR",
+              "ts": 1796115300.0,
+              "impact": "low"
+            },
+            {
+              "title": "MPC Member Pill Speaks",
+              "currency": "GBP",
+              "ts": 1796115300.0,
+              "impact": "low"
+            },
+            {
+              "title": "Final Manufacturing PMI",
+              "currency": "EUR",
+              "ts": 1796115600.0,
+              "impact": "low"
+            },
+            {
+              "title": "Final Manufacturing PMI",
+              "currency": "GBP",
+              "ts": 1796117400.0,
+              "impact": "low"
+            },
+            {
+              "title": "Core CPI Flash Estimate y/y",
+              "currency": "EUR",
+              "ts": 1796119200.0,
+              "impact": "medium"
+            },
+            {
+              "title": "CPI Flash Estimate y/y",
+              "currency": "EUR",
+              "ts": 1796119200.0,
+              "impact": "medium"
+            },
+            {
+              "title": "MPC Member Breeden Speaks",
+              "currency": "GBP",
+              "ts": 1796129400.0,
+              "impact": "low"
+            },
+            {
+              "title": "GDT Price Index",
+              "currency": "NZD",
+              "ts": 1796134380.0,
+              "impact": "low"
+            },
+            {
+              "title": "Manufacturing PMI",
+              "currency": "CAD",
+              "ts": 1796135400.0,
+              "impact": "low"
+            },
+            {
+              "title": "Final Manufacturing PMI",
+              "currency": "USD",
+              "ts": 1796136300.0,
+              "impact": "low"
+            },
+            {
+              "title": "ISM Manufacturing PMI",
+              "currency": "USD",
+              "ts": 1796137200.0,
+              "impact": "medium"
+            },
+            {
+              "title": "JOLTS Job Openings",
+              "currency": "USD",
+              "ts": 1796137200.0,
+              "impact": "medium"
+            },
+            {
+              "title": "Construction Spending m/m",
+              "currency": "USD",
+              "ts": 1796137200.0,
+              "impact": "low"
+            },
+            {
+              "title": "FOMC Member Bowman Speaks",
+              "currency": "USD",
+              "ts": 1796137200.0,
+              "impact": "low"
+            },
+            {
+              "title": "ISM Manufacturing Prices",
+              "currency": "USD",
+              "ts": 1796137200.0,
+              "impact": "low"
+            },
+            {
+              "title": "RCM/TIPP Economic Optimism",
+              "currency": "USD",
+              "ts": 1796137320.0,
+              "impact": "low"
+            },
+            {
+              "title": "Omdia Total Vehicle Sales",
+              "currency": "USD",
+              "ts": 1796138100.0,
+              "impact": "low"
+            },
+            {
+              "title": "API Weekly Statistical Bulletin",
+              "currency": "USD",
+              "ts": 1796160600.0,
+              "impact": "low"
+            },
+            {
+              "title": "Building Consents m/m",
+              "currency": "NZD",
+              "ts": 1796161500.0,
+              "impact": "low"
+            },
+            {
+              "title": "Overseas Trade Index q/q",
+              "currency": "NZD",
+              "ts": 1796161500.0,
+              "impact": "low"
+            },
+            {
+              "title": "Monetary Base y/y",
+              "currency": "JPY",
+              "ts": 1796169000.0,
+              "impact": "low"
+            },
+            {
+              "title": "GDP q/q",
+              "currency": "AUD",
+              "ts": 1796171400.0,
+              "impact": "high"
+            },
+            {
+              "title": "Consumer Confidence",
+              "currency": "JPY",
+              "ts": 1796187600.0,
+              "impact": "low"
+            },
+            {
+              "title": "CPI m/m",
+              "currency": "CHF",
+              "ts": 1796196600.0,
+              "impact": "high"
+            },
+            {
+              "title": "French Gov Budget Balance",
+              "currency": "EUR",
+              "ts": 1796197500.0,
+              "impact": "low"
+            },
+            {
+              "title": "Spanish Unemployment Change",
+              "currency": "EUR",
+              "ts": 1796198400.0,
+              "impact": "low"
+            },
+            {
+              "title": "ECB President Lagarde Speaks",
+              "currency": "EUR",
+              "ts": 1796200800.0,
+              "impact": "medium"
+            },
+            {
+              "title": "Italian Monthly Unemployment Rate",
+              "currency": "EUR",
+              "ts": 1796202000.0,
+              "impact": "low"
+            },
+            {
+              "title": "Unemployment Rate",
+              "currency": "EUR",
+              "ts": 1796205600.0,
+              "impact": "low"
+            },
+            {
+              "title": "MPC Member Mann Speaks",
+              "currency": "GBP",
+              "ts": 1796205900.0,
+              "impact": "low"
+            },
+            {
+              "title": "ADP Non-Farm Employment Change",
+              "currency": "USD",
+              "ts": 1796217300.0,
+              "impact": "low"
+            },
+            {
+              "title": "Crude Oil Inventories",
+              "currency": "USD",
+              "ts": 1796225400.0,
+              "impact": "low"
+            },
+            {
+              "title": "ANZ Commodity Prices m/m",
+              "currency": "NZD",
+              "ts": 1796256000.0,
+              "impact": "low"
+            },
+            {
+              "title": "Goods Trade Balance",
+              "currency": "AUD",
+              "ts": 1796257800.0,
+              "impact": "low"
+            },
+            {
+              "title": "RatingDog Services PMI",
+              "currency": "CNY",
+              "ts": 1796262300.0,
+              "impact": "low"
+            },
+            {
+              "title": "10-y Bond Auction",
+              "currency": "JPY",
+              "ts": 1796268900.0,
+              "impact": "low"
+            },
+            {
+              "title": "Spanish Services PMI",
+              "currency": "EUR",
+              "ts": 1796285700.0,
+              "impact": "low"
+            },
+            {
+              "title": "Italian Services PMI",
+              "currency": "EUR",
+              "ts": 1796287500.0,
+              "impact": "low"
+            },
+            {
+              "title": "French Final Services PMI",
+              "currency": "EUR",
+              "ts": 1796287800.0,
+              "impact": "low"
+            },
+            {
+              "title": "German Final Services PMI",
+              "currency": "EUR",
+              "ts": 1796288100.0,
+              "impact": "low"
+            },
+            {
+              "title": "ECB President Lagarde Speaks",
+              "currency": "EUR",
+              "ts": 1796288400.0,
+              "impact": "medium"
+            },
+            {
+              "title": "Final Services PMI",
+              "currency": "EUR",
+              "ts": 1796288400.0,
+              "impact": "low"
+            },
+            {
+              "title": "Final Services PMI",
+              "currency": "GBP",
+              "ts": 1796290200.0,
+              "impact": "low"
+            },
+            {
+              "title": "PPI m/m",
+              "currency": "EUR",
+              "ts": 1796292000.0,
+              "impact": "low"
+            },
+            {
+              "title": "French 10-y Bond Auction",
+              "currency": "EUR",
+              "ts": 1796293080.0,
+              "impact": "low"
+            },
+            {
+              "title": "Challenger Job Cuts y/y",
+              "currency": "USD",
+              "ts": 1796293800.0,
+              "impact": "low"
+            },
+            {
+              "title": "Labor Productivity q/q",
+              "currency": "CAD",
+              "ts": 1796304600.0,
+              "impact": "low"
+            },
+            {
+              "title": "Unemployment Claims",
+              "currency": "USD",
+              "ts": 1796304600.0,
+              "impact": "low"
+            },
+            {
+              "title": "Final Services PMI",
+              "currency": "USD",
+              "ts": 1796309100.0,
+              "impact": "low"
+            },
+            {
+              "title": "ISM Services PMI",
+              "currency": "USD",
+              "ts": 1796310000.0,
+              "impact": "medium"
+            },
+            {
+              "title": "Factory Orders m/m",
+              "currency": "USD",
+              "ts": 1796310000.0,
+              "impact": "low"
+            },
+            {
+              "title": "Natural Gas Storage",
+              "currency": "USD",
+              "ts": 1796311800.0,
+              "impact": "low"
+            },
+            {
+              "title": "French Industrial Production m/m",
+              "currency": "EUR",
+              "ts": 1796370300.0,
+              "impact": "low"
+            },
+            {
+              "title": "Construction PMI",
+              "currency": "GBP",
+              "ts": 1796376600.0,
+              "impact": "low"
+            },
+            {
+              "title": "Italian Retail Sales m/m",
+              "currency": "EUR",
+              "ts": 1796378400.0,
+              "impact": "low"
+            },
+            {
+              "title": "Retail Sales m/m",
+              "currency": "EUR",
+              "ts": 1796378400.0,
+              "impact": "low"
+            },
+            {
+              "title": "Employment Change",
+              "currency": "CAD",
+              "ts": 1796391000.0,
+              "impact": "high"
+            },
+            {
+              "title": "Unemployment Rate",
+              "currency": "CAD",
+              "ts": 1796391000.0,
+              "impact": "high"
+            },
+            {
+              "title": "Average Hourly Earnings m/m",
+              "currency": "USD",
+              "ts": 1796391000.0,
+              "impact": "high"
+            },
+            {
+              "title": "Non-Farm Employment Change",
+              "currency": "USD",
+              "ts": 1796391000.0,
+              "impact": "high"
+            },
+            {
+              "title": "Unemployment Rate",
+              "currency": "USD",
+              "ts": 1796391000.0,
+              "impact": "high"
+            },
+            {
+              "title": "German Buba President Nagel Speaks",
+              "currency": "EUR",
+              "ts": 1796394600.0,
+              "impact": "low"
+            },
+            {
+              "title": "Ivey PMI",
+              "currency": "CAD",
+              "ts": 1796396400.0,
+              "impact": "low"
+            },
+            {
+              "title": "Prelim UoM Consumer Sentiment",
+              "currency": "USD",
+              "ts": 1796396400.0,
+              "impact": "medium"
+            },
+            {
+              "title": "Prelim UoM Inflation Expectations",
+              "currency": "USD",
+              "ts": 1796396400.0,
+              "impact": "medium"
+            }
+          ]
+        },
+        "regime": "TREND (dailyER=0.41)"
+      },
+      "decisions": [
+        {
+          "ts": 1796220937.833022,
+          "reason": "MONITOR_REVIEW"
+        }
+      ],
+      "shadow": {
+        "setup": "breakout",
+        "dir": "BUY",
+        "entry": 3650.64437,
+        "sl": 3625.0666883852477,
+        "tp1": 3701.799733229505,
+        "tp2": 3727.377414844257,
+        "stars": null,
+        "probe": null,
+        "align": null,
+        "sl_dist_atr": null,
+        "session": "EU_US",
+        "regime": null,
+        "signal_bar_t": 1796216400,
+        "ts": 1796220937.833022,
+        "date": "2026-12-02",
+        "ledger_version": 2,
+        "mode": "paper",
+        "source": "twelvedata:XAU/USD",
+        "entry_type": "market",
+        "entry_ref": 3650.64437,
+        "status": "PENDING",
+        "policy": "tp1_full",
+        "cost_price": 0.4,
+        "not_before": 1796220960,
+        "expires_at": 1796242537.833022,
+        "execution": {
+          "pricing": "source_cost_allowance",
+          "spread": 0,
+          "slippage": 0,
+          "delay_seconds": 0
+        },
+        "remaining": 1.0,
+        "realized_r": 0.0,
+        "mfe_r": 0.0,
+        "mae_r": 0.0,
+        "events": [],
+        "purpose": "counterfactual from first_seen; baseline 6h limit; ignores admission filters; never sent"
+      },
+      "evaluation": "PENDING"
     }
   ],
   "momentum": {
@@ -156577,10 +157353,6 @@
     "last_reason": "EXECUTION_DATA_REJECTED provider HTTP 429",
     "alerted": false,
     "recent": [
-      [
-        1796134534.116172,
-        0
-      ],
       [
         1796135441.256352,
         0
@@ -156964,15 +157736,19 @@
       [
         1796220054.720722,
         0
+      ],
+      [
+        1796220937.703119,
+        0
       ]
     ]
   },
   "pa_report": {
-    "generated_at": 1796220055.001542,
+    "generated_at": 1796220937.835214,
     "week": {
       "label": "Tuần 28/11 - 02/12/2026",
       "start": 1795824000.0,
-      "end": 1796220055.001542,
+      "end": 1796220937.835214,
       "stats": {
         "issued": 0,
         "filled": 0,
@@ -157069,7 +157845,7 @@
     "month": {
       "label": "Tháng 12/2026",
       "start": 1796058000.0,
-      "end": 1796220055.001542,
+      "end": 1796220937.835214,
       "stats": {
         "issued": 0,
         "filled": 0,
@@ -157166,7 +157942,7 @@
     "all": {
       "label": "Từ khi bắt đầu sổ lệnh v2",
       "start": 0,
-      "end": 1796220055.001542,
+      "end": 1796220937.835214,
       "stats": {
         "issued": 9,
         "filled": 5,
