@@ -11004,7 +11004,7 @@
       "ngày đi ngang hợp đảo chiều",
       "không có tin mạnh — dễ là phá giả"
      ],
-     "status": "WAITING",
+     "status": "NOT_TRIGGERED",
      "id": "US-20261203-0",
      "hist": {
       "n": 432,
@@ -11055,7 +11055,7 @@
       "H4 thuận",
       "H1 thuận"
      ],
-     "status": "TRIGGERED",
+     "status": "EXPIRED_OPEN",
      "id": "US-20261203-2",
      "hist": {
       "n": 301,
@@ -11066,7 +11066,9 @@
      "run": 2,
      "beyond": 0,
      "triggered_at": 1796304600,
-     "entry": 3765.87927
+     "entry": 3765.87927,
+     "r_at_expiry": -0.35226650983236685,
+     "r": -0.35226650983236685
     },
     {
      "type": "pha_that",
@@ -11091,12 +11093,14 @@
      "closed_at": 1796302800
     }
    ],
-   "status": "OPEN",
+   "status": "CLOSED",
    "pick": "BUY",
    "pick_basis": "history",
    "message_id": 1008,
-   "last_bar_t": 1796328900,
-   "last_price": 3748.93906
+   "last_bar_t": 1796330700,
+   "last_price": 3743.45115,
+   "actual_dir": "FLAT",
+   "result_sent": true
   }
  ],
  "prior": {
@@ -11235,7 +11239,7 @@
    "basis": "hyp35, nghieng theo ky vong lich su TRAIN 60%"
   }
  },
- "last_fetch": 1796329858.075211,
+ "last_fetch": 1796331659.7081769,
  "stats": {
   "by_type": [
    {
@@ -11265,14 +11269,14 @@
    {
     "type": "pha_that",
     "regime": "RANGE",
-    "n": 98,
-    "triggered": 27,
+    "n": 100,
+    "triggered": 28,
     "hit": 17,
     "failed": 7,
-    "open": 3,
-    "n_r": 27,
-    "sum_r": -1.8727,
-    "avg_r": -0.0694
+    "open": 4,
+    "n_r": 28,
+    "sum_r": -2.2249,
+    "avg_r": -0.0795
    },
    {
     "type": "pha_that",
@@ -11313,14 +11317,14 @@
    {
     "type": "quet_dao",
     "regime": "RANGE",
-    "n": 107,
-    "triggered": 37,
+    "n": 109,
+    "triggered": 38,
     "hit": 12,
-    "failed": 16,
+    "failed": 17,
     "open": 9,
-    "n_r": 37,
-    "sum_r": 11.8738,
-    "avg_r": 0.3209
+    "n_r": 38,
+    "sum_r": 10.8738,
+    "avg_r": 0.2862
    },
    {
     "type": "quet_dao",
@@ -11360,10 +11364,10 @@
    }
   ],
   "pick": {
-   "n": 69,
+   "n": 70,
    "right": 30,
-   "flat": 8
+   "flat": 9
   }
  },
- "updated_at": 1796329858.075211
+ "updated_at": 1796331659.7081769
 }
