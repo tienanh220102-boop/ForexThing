@@ -2833,9 +2833,9 @@
   },
   "data_health": {
     "ok": true,
-    "ts": 1796294733.138465,
+    "ts": 1796295650.4871407,
     "source": "twelvedata:XAU/USD",
-    "latest_bar_t": 1796294640
+    "latest_bar_t": 1796295540
   },
   "monitor": {
     "n": 5,
@@ -2992,7 +2992,7 @@
   ],
   "forward_review": {
     "study_id": "2026-10-06-controls-v1:911ec8637bcc:1792124131",
-    "days": 48.27,
+    "days": 48.28,
     "plan": {
       "min_calendar_days": 60,
       "min_resolved": 100,
@@ -3048,7 +3048,7 @@
     "signals": 6,
     "unknown": 0,
     "pending_at_cutoff": 0,
-    "cutoff": 1796294733.144111,
+    "cutoff": 1796295650.567905,
     "ends_at": 1797308131.791522,
     "readiness": "COLLECTING",
     "issues": [
@@ -3214,11 +3214,11 @@
   "calendar_snapshot": {
     "status": "VERIFIED",
     "source": "https://nfs.faireconomy.media/ff_calendar_thisweek.json",
-    "fetched_at": 1796293841.632595,
+    "fetched_at": 1796295650.489026,
     "coverage_start": 1795928400.0,
     "coverage_end": 1796533200.0,
     "coverage_basis": "thisweek export contract; America/New_York week, not event min/max",
-    "sha256": "5345d9dd42b0dd7875a025fd20a17450121e7288e50014044eca44400dace46c",
+    "sha256": "17d2733c6166893f37870dc1e985e8bf59b6f967660c32bf79d03811a399fa2b",
     "events": [
       {
         "title": "OPEC-JMMC Meetings",
@@ -3737,12 +3737,6 @@
         "impact": "low"
       },
       {
-        "title": "French 10-y Bond Auction",
-        "currency": "EUR",
-        "ts": 1796293080.0,
-        "impact": "low"
-      },
-      {
         "title": "Challenger Job Cuts y/y",
         "currency": "USD",
         "ts": 1796293800.0,
@@ -3867,7 +3861,7 @@
   "calendar_health": {
     "status": "PASS",
     "reason": "verified_no_blocking_event",
-    "checked_at": 1796294733.139584,
+    "checked_at": 1796295650.562127,
     "source": "https://nfs.faireconomy.media/ff_calendar_thisweek.json"
   },
   "portfolio": {
@@ -159704,10 +159698,6 @@
     "alerted": false,
     "recent": [
       [
-        1796208338.571176,
-        0
-      ],
-      [
         1796209250.657046,
         0
       ],
@@ -160094,15 +160084,19 @@
       [
         1796294733.016543,
         0
+      ],
+      [
+        1796295650.333204,
+        0
       ]
     ]
   },
   "pa_report": {
-    "generated_at": 1796294733.144111,
+    "generated_at": 1796295650.567905,
     "week": {
       "label": "Tuần 28/11 - 03/12/2026",
       "start": 1795824000.0,
-      "end": 1796294733.144111,
+      "end": 1796295650.567905,
       "stats": {
         "issued": 0,
         "filled": 0,
@@ -160199,7 +160193,7 @@
     "month": {
       "label": "Tháng 12/2026",
       "start": 1796058000.0,
-      "end": 1796294733.144111,
+      "end": 1796295650.567905,
       "stats": {
         "issued": 0,
         "filled": 0,
@@ -160296,7 +160290,7 @@
     "all": {
       "label": "Từ khi bắt đầu sổ lệnh v2",
       "start": 0,
-      "end": 1796294733.144111,
+      "end": 1796295650.567905,
       "stats": {
         "issued": 9,
         "filled": 5,
