@@ -10864,7 +10864,7 @@
       "ngày đi ngang hợp đảo chiều",
       "không có tin mạnh — dễ là phá giả"
      ],
-     "status": "TRIGGERED",
+     "status": "FAILED",
      "id": "EU-20261203-1",
      "hist": {
       "n": 432,
@@ -10875,7 +10875,9 @@
      "swept": true,
      "beyond": 0,
      "triggered_at": 1796282100,
-     "entry": 3667.26591
+     "entry": 3667.26591,
+     "closed_at": 1796292000,
+     "r": -1.0
     },
     {
      "type": "quet_dao",
@@ -10958,8 +10960,8 @@
    "pick": "BUY",
    "pick_basis": "history",
    "message_id": 1006,
-   "last_bar_t": 1796290200,
-   "last_price": 3670.60452
+   "last_bar_t": 1796292000,
+   "last_price": 3716.41275
   }
  ],
  "prior": {
@@ -11098,7 +11100,7 @@
    "basis": "hyp35, nghieng theo ky vong lich su TRAIN 60%"
   }
  },
- "last_fetch": 1796291138.8355756,
+ "last_fetch": 1796292934.2353415,
  "stats": {
   "by_type": [
    {
@@ -11228,5 +11230,5 @@
    "flat": 8
   }
  },
- "updated_at": 1796291138.8355756
+ "updated_at": 1796292934.2353415
 }
