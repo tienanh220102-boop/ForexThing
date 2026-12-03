@@ -2833,9 +2833,9 @@
   },
   "data_health": {
     "ok": true,
-    "ts": 1796309132.6752977,
+    "ts": 1796310052.4470434,
     "source": "twelvedata:XAU/USD",
-    "latest_bar_t": 1796309040
+    "latest_bar_t": 1796309940
   },
   "monitor": {
     "n": 5,
@@ -2992,7 +2992,7 @@
   ],
   "forward_review": {
     "study_id": "2026-10-06-controls-v1:911ec8637bcc:1792124131",
-    "days": 48.44,
+    "days": 48.45,
     "plan": {
       "min_calendar_days": 60,
       "min_resolved": 100,
@@ -3048,7 +3048,7 @@
     "signals": 6,
     "unknown": 0,
     "pending_at_cutoff": 0,
-    "cutoff": 1796309132.683014,
+    "cutoff": 1796310052.544966,
     "ends_at": 1797308131.791522,
     "readiness": "COLLECTING",
     "issues": [
@@ -3215,7 +3215,7 @@
   "calendar_snapshot": {
     "status": "VERIFIED",
     "source": "https://nfs.faireconomy.media/ff_calendar_thisweek.json",
-    "fetched_at": 1796308248.534372,
+    "fetched_at": 1796310052.449508,
     "coverage_start": 1795928400.0,
     "coverage_end": 1796533200.0,
     "coverage_basis": "thisweek export contract; America/New_York week, not event min/max",
@@ -3860,9 +3860,9 @@
     ]
   },
   "calendar_health": {
-    "status": "SOFT",
-    "reason": "ISM Services PMI",
-    "checked_at": 1796309132.677982,
+    "status": "PASS",
+    "reason": "verified_no_blocking_event",
+    "checked_at": 1796310052.539815,
     "source": "https://nfs.faireconomy.media/ff_calendar_thisweek.json"
   },
   "portfolio": {
@@ -161187,7 +161187,7 @@
           }
         ],
         "purpose": "counterfactual from first_seen; baseline 6h limit; ignores admission filters; never sent",
-        "last_bar_t": 1796309040,
+        "last_bar_t": 1796309940,
         "initial_risk": 54.382369243141056,
         "active_sl": 3718.5324207568588,
         "filled_ts": 1796303760,
@@ -161968,7 +161968,7 @@
           }
         ],
         "purpose": "counterfactual from first_seen; baseline 6h limit; ignores admission filters; never sent",
-        "last_bar_t": 1796309040,
+        "last_bar_t": 1796309940,
         "initial_risk": 35.93943328321666,
         "active_sl": 3783.5434710643353,
         "filled_ts": 1796308140,
@@ -161987,10 +161987,6 @@
     "last_reason": "EXECUTION_DATA_REJECTED provider HTTP 429",
     "alerted": false,
     "recent": [
-      [
-        1796222737.52975,
-        0
-      ],
       [
         1796223656.934636,
         0
@@ -162378,15 +162374,19 @@
       [
         1796309132.332097,
         0
+      ],
+      [
+        1796310052.066247,
+        0
       ]
     ]
   },
   "pa_report": {
-    "generated_at": 1796309132.683014,
+    "generated_at": 1796310052.544966,
     "week": {
       "label": "Tuần 28/11 - 03/12/2026",
       "start": 1795824000.0,
-      "end": 1796309132.683014,
+      "end": 1796310052.544966,
       "stats": {
         "issued": 0,
         "filled": 0,
@@ -162483,7 +162483,7 @@
     "month": {
       "label": "Tháng 12/2026",
       "start": 1796058000.0,
-      "end": 1796309132.683014,
+      "end": 1796310052.544966,
       "stats": {
         "issued": 0,
         "filled": 0,
@@ -162580,7 +162580,7 @@
     "all": {
       "label": "Từ khi bắt đầu sổ lệnh v2",
       "start": 0,
-      "end": 1796309132.683014,
+      "end": 1796310052.544966,
       "stats": {
         "issued": 9,
         "filled": 5,
