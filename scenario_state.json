@@ -10837,14 +10837,18 @@
      "why": [
       "H1 thuận"
      ],
-     "status": "WAITING",
+     "status": "HIT",
      "id": "EU-20261203-0",
      "hist": {
       "n": 105,
       "avg_r": 0.1494,
       "hit": 42,
       "done": 93
-     }
+     },
+     "triggered_at": 1796280300,
+     "entry": 3686.58516,
+     "closed_at": 1796281200,
+     "r": 0.337625764074321
     },
     {
      "type": "quet_dao",
@@ -10867,7 +10871,9 @@
       "avg_r": 0.0684,
       "hit": 79,
       "done": 300
-     }
+     },
+     "swept": true,
+     "beyond": 0
     },
     {
      "type": "quet_dao",
@@ -10890,7 +10896,9 @@
       "avg_r": 0.0684,
       "hit": 79,
       "done": 300
-     }
+     },
+     "swept": false,
+     "beyond": 0
     },
     {
      "type": "pha_that",
@@ -10904,14 +10912,17 @@
      "why": [
       "H4 thuận (đã xác nhận)"
      ],
-     "status": "WAITING",
+     "status": "INVALIDATED",
      "id": "EU-20261203-3",
      "hist": {
       "n": 301,
       "avg_r": 0.0201,
       "hit": 210,
       "done": 264
-     }
+     },
+     "run": 0,
+     "beyond": 2,
+     "closed_at": 1796281200
     },
     {
      "type": "pha_that",
@@ -10925,20 +10936,26 @@
      "why": [
       "H1 thuận"
      ],
-     "status": "WAITING",
+     "status": "TRIGGERED",
      "id": "EU-20261203-4",
      "hist": {
       "n": 301,
       "avg_r": 0.0201,
       "hit": 210,
       "done": 264
-     }
+     },
+     "run": 2,
+     "beyond": 0,
+     "triggered_at": 1796281200,
+     "entry": 3680.92937
     }
    ],
    "status": "OPEN",
    "pick": "BUY",
    "pick_basis": "history",
-   "message_id": 1006
+   "message_id": 1006,
+   "last_bar_t": 1796280300,
+   "last_price": 3680.92937
   }
  ],
  "prior": {
@@ -11077,7 +11094,7 @@
    "basis": "hyp35, nghieng theo ky vong lich su TRAIN 60%"
   }
  },
- "last_fetch": 1796279443.4946678,
+ "last_fetch": 1796281257.0300348,
  "stats": {
   "by_type": [
    {
@@ -11207,5 +11224,5 @@
    "flat": 8
   }
  },
- "updated_at": 1796279443.4946678
+ "updated_at": 1796281257.0300348
 }
