@@ -11148,7 +11148,9 @@
       "avg_r": 0.0635,
       "hit": 79,
       "done": 302
-     }
+     },
+     "swept": false,
+     "beyond": 0
     },
     {
      "type": "quet_dao",
@@ -11170,7 +11172,9 @@
       "avg_r": 0.0635,
       "hit": 79,
       "done": 302
-     }
+     },
+     "swept": false,
+     "beyond": 0
     },
     {
      "type": "pha_that",
@@ -11185,14 +11189,17 @@
       "H4 thuận",
       "H1 thuận"
      ],
-     "status": "WAITING",
+     "status": "INVALIDATED",
      "id": "EU-20261204-2",
      "hist": {
       "n": 303,
       "avg_r": 0.0155,
       "hit": 210,
       "done": 265
-     }
+     },
+     "run": 0,
+     "beyond": 2,
+     "closed_at": 1796367600
     },
     {
      "type": "pha_that",
@@ -11211,13 +11218,17 @@
       "avg_r": 0.0155,
       "hit": 210,
       "done": 265
-     }
+     },
+     "run": 0,
+     "beyond": 0
     }
    ],
    "status": "OPEN",
    "pick": "BUY",
    "pick_basis": "history",
-   "message_id": 1011
+   "message_id": 1011,
+   "last_bar_t": 1796366700,
+   "last_price": 3646.82809
   }
  ],
  "prior": {
@@ -11356,7 +11367,7 @@
    "basis": "hyp35, nghieng theo ky vong lich su TRAIN 60%"
   }
  },
- "last_fetch": 1796365844.1712863,
+ "last_fetch": 1796367647.4633653,
  "stats": {
   "by_type": [
    {
@@ -11486,5 +11497,5 @@
    "flat": 9
   }
  },
- "updated_at": 1796365844.1712863
+ "updated_at": 1796367647.4633653
 }
