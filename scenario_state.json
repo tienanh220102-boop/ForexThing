@@ -11354,7 +11354,7 @@
      "why": [
       "có tin mạnh — phá thật hay trùng tin"
      ],
-     "status": "WAITING",
+     "status": "INVALIDATED",
      "id": "US-20261204-3",
      "hist": {
       "n": 303,
@@ -11363,7 +11363,8 @@
       "done": 265
      },
      "run": 0,
-     "beyond": 0
+     "beyond": 2,
+     "closed_at": 1796391000
     },
     {
      "type": "qml",
@@ -11398,8 +11399,8 @@
    "pick": "SELL",
    "pick_basis": "history",
    "message_id": 1012,
-   "last_bar_t": 1796388300,
-   "last_price": 3649.50009
+   "last_bar_t": 1796390100,
+   "last_price": 3638.19197
   }
  ],
  "prior": {
@@ -11538,7 +11539,7 @@
    "basis": "hyp35, nghieng theo ky vong lich su TRAIN 60%"
   }
  },
- "last_fetch": 1796389252.3154736,
+ "last_fetch": 1796391041.2954504,
  "stats": {
   "by_type": [
    {
@@ -11668,5 +11669,5 @@
    "flat": 10
   }
  },
- "updated_at": 1796389252.3154736
+ "updated_at": 1796391041.2954504
 }
