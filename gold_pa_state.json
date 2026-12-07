@@ -2833,9 +2833,9 @@
   },
   "data_health": {
     "ok": true,
-    "ts": 1796629542.2867448,
+    "ts": 1796630446.8754072,
     "source": "twelvedata:XAU/USD",
-    "latest_bar_t": 1796629440
+    "latest_bar_t": 1796630340
   },
   "monitor": {
     "n": 5,
@@ -2992,7 +2992,7 @@
   ],
   "forward_review": {
     "study_id": "2026-10-06-controls-v1:911ec8637bcc:1792124131",
-    "days": 52.15,
+    "days": 52.16,
     "plan": {
       "min_calendar_days": 60,
       "min_resolved": 100,
@@ -3048,7 +3048,7 @@
     "signals": 6,
     "unknown": 0,
     "pending_at_cutoff": 0,
-    "cutoff": 1796629542.295794,
+    "cutoff": 1796630446.939562,
     "ends_at": 1797308131.791522,
     "readiness": "COLLECTING",
     "issues": [
@@ -3215,11 +3215,11 @@
   "calendar_snapshot": {
     "status": "VERIFIED",
     "source": "https://nfs.faireconomy.media/ff_calendar_thisweek.json",
-    "fetched_at": 1796628643.005396,
+    "fetched_at": 1796630446.878717,
     "coverage_start": 1796533200.0,
     "coverage_end": 1797138000.0,
     "coverage_basis": "thisweek export contract; America/New_York week, not event min/max",
-    "sha256": "9fcd881985f474234cc7bb3068312ed622e27dbc5d330718fcc8ddd02a3cd04b",
+    "sha256": "6595cb63fa58af65a72b112eaf240076f08f986d284303b07436da0e45085412",
     "events": [
       {
         "title": "ANZ Job Advertisements m/m",
@@ -3248,7 +3248,7 @@
       {
         "title": "Lloyds HPI m/m",
         "currency": "GBP",
-        "ts": 1796626800.0,
+        "ts": 1796627040.0,
         "impact": "low"
       },
       {
@@ -3844,7 +3844,7 @@
   "calendar_health": {
     "status": "PASS",
     "reason": "verified_no_blocking_event",
-    "checked_at": 1796629542.289683,
+    "checked_at": 1796630446.928256,
     "source": "https://nfs.faireconomy.media/ff_calendar_thisweek.json"
   },
   "portfolio": {
@@ -165126,7 +165126,7 @@
           }
         ],
         "purpose": "counterfactual from first_seen; baseline 6h limit; ignores admission filters; never sent",
-        "last_bar_t": 1796629440,
+        "last_bar_t": 1796630340,
         "initial_risk": 37.77458618727542,
         "active_sl": 3726.6111238127246,
         "filled_ts": 1796404560,
@@ -169872,15 +169872,19 @@
       [
         1796629542.051054,
         0
+      ],
+      [
+        1796630446.638869,
+        0
       ]
     ]
   },
   "pa_report": {
-    "generated_at": 1796629542.295794,
+    "generated_at": 1796630446.939562,
     "week": {
       "label": "Tuần 05/12 - 07/12/2026",
       "start": 1796428800.0,
-      "end": 1796629542.295794,
+      "end": 1796630446.939562,
       "stats": {
         "issued": 0,
         "filled": 0,
@@ -169977,7 +169981,7 @@
     "month": {
       "label": "Tháng 12/2026",
       "start": 1796058000.0,
-      "end": 1796629542.295794,
+      "end": 1796630446.939562,
       "stats": {
         "issued": 0,
         "filled": 0,
@@ -170074,7 +170078,7 @@
     "all": {
       "label": "Từ khi bắt đầu sổ lệnh v2",
       "start": 0,
-      "end": 1796629542.295794,
+      "end": 1796630446.939562,
       "stats": {
         "issued": 9,
         "filled": 5,
