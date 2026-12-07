@@ -11619,7 +11619,7 @@
       "H4 thuận",
       "H1 thuận"
      ],
-     "status": "WAITING",
+     "status": "NOT_TRIGGERED",
      "id": "US-20261207-0",
      "hist": {
       "n": 106,
@@ -11644,7 +11644,7 @@
       "ngày đi ngang hợp đảo chiều",
       "không có tin mạnh — dễ là phá giả"
      ],
-     "status": "WAITING",
+     "status": "NOT_TRIGGERED",
      "id": "US-20261207-1",
      "hist": {
       "n": 435,
@@ -11726,7 +11726,7 @@
       "H1 thuận",
       "ngày đi ngang hợp đảo chiều"
      ],
-     "status": "WAITING",
+     "status": "NOT_TRIGGERED",
      "id": "US-20261207-4",
      "hist": {
       "n": 37,
@@ -11737,12 +11737,14 @@
      "beyond": 0
     }
    ],
-   "status": "OPEN",
+   "status": "CLOSED",
    "pick": "SELL",
    "pick_basis": "history",
    "message_id": 1017,
-   "last_bar_t": 1796675400,
-   "last_price": 3780.19825
+   "last_bar_t": 1796676300,
+   "last_price": 3781.70468,
+   "actual_dir": "BUY",
+   "result_sent": true
   }
  ],
  "prior": {
@@ -11881,7 +11883,7 @@
    "basis": "hyp35, nghieng theo ky vong lich su TRAIN 60%"
   }
  },
- "last_fetch": 1796676340.326544,
+ "last_fetch": 1796678140.0169382,
  "stats": {
   "by_type": [
    {
@@ -11911,7 +11913,7 @@
    {
     "type": "pha_that",
     "regime": "RANGE",
-    "n": 105,
+    "n": 106,
     "triggered": 29,
     "hit": 17,
     "failed": 7,
@@ -11935,7 +11937,7 @@
    {
     "type": "qml",
     "regime": "RANGE",
-    "n": 19,
+    "n": 20,
     "triggered": 4,
     "hit": 1,
     "failed": 2,
@@ -11959,14 +11961,14 @@
    {
     "type": "quet_dao",
     "regime": "RANGE",
-    "n": 115,
-    "triggered": 39,
+    "n": 117,
+    "triggered": 40,
     "hit": 12,
-    "failed": 18,
+    "failed": 19,
     "open": 9,
-    "n_r": 39,
-    "sum_r": 9.8738,
-    "avg_r": 0.2532
+    "n_r": 40,
+    "sum_r": 8.8738,
+    "avg_r": 0.2218
    },
    {
     "type": "quet_dao",
@@ -11983,7 +11985,7 @@
    {
     "type": "retest",
     "regime": "RANGE",
-    "n": 34,
+    "n": 35,
     "triggered": 18,
     "hit": 7,
     "failed": 8,
@@ -12006,10 +12008,10 @@
    }
   ],
   "pick": {
-   "n": 73,
+   "n": 74,
    "right": 31,
    "flat": 10
   }
  },
- "updated_at": 1796676340.326544
+ "updated_at": 1796678140.0169382
 }
