@@ -11785,7 +11785,7 @@
       "ngày đi ngang hợp đảo chiều",
       "không có tin mạnh — dễ là phá giả"
      ],
-     "status": "WAITING",
+     "status": "NOT_TRIGGERED",
      "id": "EU-20261208-0",
      "hist": {
       "n": 436,
@@ -11809,7 +11809,7 @@
       "ngày đi ngang hợp đảo chiều",
       "không có tin mạnh — dễ là phá giả"
      ],
-     "status": "WAITING",
+     "status": "NOT_TRIGGERED",
      "id": "EU-20261208-1",
      "hist": {
       "n": 436,
@@ -11868,12 +11868,131 @@
      "closed_at": 1796721300
     }
    ],
-   "status": "OPEN",
+   "status": "CLOSED",
    "pick": "SELL",
    "pick_basis": "history",
    "message_id": 1020,
-   "last_bar_t": 1796730300,
-   "last_price": 3783.87664
+   "last_bar_t": 1796732100,
+   "last_price": 3773.46561,
+   "actual_dir": "SELL",
+   "result_sent": true
+  },
+  {
+   "name": "US",
+   "day": 1796688000.0,
+   "created_at": 1796733045.6359322,
+   "expire": 1796763600.0,
+   "atr": 14.842066111826849,
+   "range": {
+    "hi": 3790.75057,
+    "lo": 3769.17568,
+    "mid": 3779.963125,
+    "from": 1796713200.0,
+    "label": "range phiên Âu"
+   },
+   "price": 3773.46561,
+   "ctx": {
+    "h1": "DOWN",
+    "h1_ok": true,
+    "h4": "DOWN",
+    "h4_ok": false,
+    "regime": "RANGE",
+    "news": [],
+    "news_ts": null
+   },
+   "scenarios": [
+    {
+     "type": "quet_dao",
+     "dir": "SELL",
+     "trigger": "sweep_high",
+     "level": 3790.75057,
+     "target": 3769.17568,
+     "stop": 3798.1716030559137,
+     "text": "Quét đỉnh range phiên Âu 3,790.8 (râu M15 lên trên) rồi đóng M15 lại dưới → bán, mục tiêu đáy range 3,769.2",
+     "score": 4,
+     "why": [
+      "H4 thuận",
+      "H1 thuận",
+      "ngày đi ngang hợp đảo chiều",
+      "không có tin mạnh — dễ là phá giả"
+     ],
+     "status": "WAITING",
+     "id": "US-20261208-0",
+     "hist": {
+      "n": 436,
+      "avg_r": 0.0586,
+      "hit": 79,
+      "done": 304
+     }
+    },
+    {
+     "type": "quet_dao",
+     "dir": "BUY",
+     "trigger": "sweep_low",
+     "level": 3769.17568,
+     "target": 3790.75057,
+     "stop": 3761.7546469440863,
+     "text": "Quét đáy range phiên Âu 3,769.2 (râu M15 xuống dưới) rồi đóng M15 lại trên → mua, mục tiêu đỉnh range 3,790.8",
+     "score": 2,
+     "why": [
+      "ngày đi ngang hợp đảo chiều",
+      "không có tin mạnh — dễ là phá giả"
+     ],
+     "status": "WAITING",
+     "id": "US-20261208-1",
+     "hist": {
+      "n": 436,
+      "avg_r": 0.0586,
+      "hit": 79,
+      "done": 304
+     }
+    },
+    {
+     "type": "pha_that",
+     "dir": "SELL",
+     "trigger": "break_down",
+     "level": 3769.17568,
+     "target": 3754.333613888173,
+     "stop": 3779.963125,
+     "text": "Phá thật đáy 3,769.2: 2 nến M15 đóng dưới, không quay lại → theo bán, mục tiêu 3,754.3",
+     "score": 2,
+     "why": [
+      "H4 thuận",
+      "H1 thuận"
+     ],
+     "status": "WAITING",
+     "id": "US-20261208-2",
+     "hist": {
+      "n": 304,
+      "avg_r": 0.0147,
+      "hit": 210,
+      "done": 265
+     }
+    },
+    {
+     "type": "pha_that",
+     "dir": "BUY",
+     "trigger": "break_up",
+     "level": 3790.75057,
+     "target": 3805.592636111827,
+     "stop": 3779.963125,
+     "text": "Phá thật đỉnh 3,790.8: 2 nến M15 đóng trên, không quay lại → theo mua, mục tiêu 3,805.6",
+     "score": 0,
+     "why": [],
+     "status": "WAITING",
+     "id": "US-20261208-3",
+     "hist": {
+      "n": 304,
+      "avg_r": 0.0147,
+      "hit": 210,
+      "done": 265
+     }
+    }
+   ],
+   "status": "OPEN",
+   "pick": "SELL",
+   "pick_basis": "history",
+   "message_id": 1021
   }
  ],
  "prior": {
@@ -12012,7 +12131,7 @@
    "basis": "hyp35, nghieng theo ky vong lich su TRAIN 60%"
   }
  },
- "last_fetch": 1796731252.985676,
+ "last_fetch": 1796733045.6359322,
  "stats": {
   "by_type": [
    {
@@ -12042,7 +12161,7 @@
    {
     "type": "pha_that",
     "regime": "RANGE",
-    "n": 106,
+    "n": 108,
     "triggered": 29,
     "hit": 17,
     "failed": 7,
@@ -12090,7 +12209,7 @@
    {
     "type": "quet_dao",
     "regime": "RANGE",
-    "n": 117,
+    "n": 119,
     "triggered": 40,
     "hit": 12,
     "failed": 19,
@@ -12137,10 +12256,10 @@
    }
   ],
   "pick": {
-   "n": 74,
-   "right": 31,
+   "n": 75,
+   "right": 32,
    "flat": 10
   }
  },
- "updated_at": 1796731252.985676
+ "updated_at": 1796733045.6359322
 }
