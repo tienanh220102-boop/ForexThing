@@ -11967,7 +11967,7 @@
       "H4 thuận",
       "H1 thuận"
      ],
-     "status": "WAITING",
+     "status": "TRIGGERED",
      "id": "US-20261208-2",
      "hist": {
       "n": 304,
@@ -11975,8 +11975,10 @@
       "hit": 210,
       "done": 265
      },
-     "run": 1,
-     "beyond": 0
+     "run": 2,
+     "beyond": 0,
+     "triggered_at": 1796737500,
+     "entry": 3766.71001
     },
     {
      "type": "pha_that",
@@ -12005,8 +12007,8 @@
    "pick": "SELL",
    "pick_basis": "history",
    "message_id": 1021,
-   "last_bar_t": 1796735700,
-   "last_price": 3760.9718
+   "last_bar_t": 1796737500,
+   "last_price": 3770.95382
   }
  ],
  "prior": {
@@ -12145,7 +12147,7 @@
    "basis": "hyp35, nghieng theo ky vong lich su TRAIN 60%"
   }
  },
- "last_fetch": 1796736648.163395,
+ "last_fetch": 1796738452.9674087,
  "stats": {
   "by_type": [
    {
@@ -12275,5 +12277,5 @@
    "flat": 10
   }
  },
- "updated_at": 1796736648.163395
+ "updated_at": 1796738452.9674087
 }
