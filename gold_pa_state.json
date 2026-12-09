@@ -2833,9 +2833,9 @@
   },
   "data_health": {
     "ok": true,
-    "ts": 1796838334.0923312,
+    "ts": 1796839249.9498734,
     "source": "twelvedata:XAU/USD",
-    "latest_bar_t": 1796838240
+    "latest_bar_t": 1796839140
   },
   "monitor": {
     "n": 5,
@@ -2992,7 +2992,7 @@
   ],
   "forward_review": {
     "study_id": "2026-10-06-controls-v1:911ec8637bcc:1792124131",
-    "days": 54.56,
+    "days": 54.57,
     "plan": {
       "min_calendar_days": 60,
       "min_resolved": 100,
@@ -3048,7 +3048,7 @@
     "signals": 6,
     "unknown": 0,
     "pending_at_cutoff": 0,
-    "cutoff": 1796838334.099884,
+    "cutoff": 1796839250.034876,
     "ends_at": 1797308131.791522,
     "readiness": "COLLECTING",
     "issues": [
@@ -3217,7 +3217,7 @@
   "calendar_snapshot": {
     "status": "VERIFIED",
     "source": "https://nfs.faireconomy.media/ff_calendar_thisweek.json",
-    "fetched_at": 1796837442.590948,
+    "fetched_at": 1796839249.953723,
     "coverage_start": 1796533200.0,
     "coverage_end": 1797138000.0,
     "coverage_basis": "thisweek export contract; America/New_York week, not event min/max",
@@ -3856,9 +3856,9 @@
     ]
   },
   "calendar_health": {
-    "status": "PASS",
-    "reason": "verified_no_blocking_event",
-    "checked_at": 1796838334.09514,
+    "status": "HARD",
+    "reason": "Federal Funds Rate; FOMC Economic Projections; FOMC Statement",
+    "checked_at": 1796839250.0267,
     "source": "https://nfs.faireconomy.media/ff_calendar_thisweek.json"
   },
   "portfolio": {
@@ -174326,7 +174326,7 @@
           }
         ],
         "purpose": "counterfactual from first_seen; baseline 6h limit; ignores admission filters; never sent",
-        "last_bar_t": 1796838240,
+        "last_bar_t": 1796839140,
         "initial_risk": 24.07763865438892,
         "active_sl": 3763.293961345611,
         "filled_ts": 1796832960,
@@ -175095,7 +175095,7 @@
         "mae_r": 0.0,
         "events": [],
         "purpose": "counterfactual from first_seen; baseline 6h limit; ignores admission filters; never sent",
-        "last_bar_t": 1796838240
+        "last_bar_t": 1796839140
       },
       "evaluation": "PENDING"
     },
@@ -175865,7 +175865,7 @@
           }
         ],
         "purpose": "counterfactual from first_seen; baseline 6h limit; ignores admission filters; never sent",
-        "last_bar_t": 1796838240,
+        "last_bar_t": 1796839140,
         "initial_risk": 15.881559102926076,
         "active_sl": 3771.490040897074,
         "filled_ts": 1796832960,
@@ -175884,10 +175884,6 @@
     "last_reason": "EXECUTION_DATA_REJECTED provider HTTP 429",
     "alerted": false,
     "recent": [
-      [
-        1796751938.005592,
-        0
-      ],
       [
         1796752856.959763,
         0
@@ -176275,15 +176271,19 @@
       [
         1796838333.800672,
         0
+      ],
+      [
+        1796839249.379341,
+        0
       ]
     ]
   },
   "pa_report": {
-    "generated_at": 1796838334.099884,
+    "generated_at": 1796839250.034876,
     "week": {
       "label": "Tuần 05/12 - 10/12/2026",
       "start": 1796428800.0,
-      "end": 1796838334.099884,
+      "end": 1796839250.034876,
       "stats": {
         "issued": 0,
         "filled": 0,
@@ -176380,7 +176380,7 @@
     "month": {
       "label": "Tháng 12/2026",
       "start": 1796058000.0,
-      "end": 1796838334.099884,
+      "end": 1796839250.034876,
       "stats": {
         "issued": 0,
         "filled": 0,
@@ -176477,7 +176477,7 @@
     "all": {
       "label": "Từ khi bắt đầu sổ lệnh v2",
       "start": 0,
-      "end": 1796838334.099884,
+      "end": 1796839250.034876,
       "stats": {
         "issued": 9,
         "filled": 5,
