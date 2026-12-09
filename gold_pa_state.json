@@ -2833,9 +2833,9 @@
   },
   "data_health": {
     "ok": true,
-    "ts": 1796842848.2712848,
+    "ts": 1796843748.2945647,
     "source": "twelvedata:XAU/USD",
-    "latest_bar_t": 1796842740
+    "latest_bar_t": 1796843640
   },
   "monitor": {
     "n": 5,
@@ -2992,7 +2992,7 @@
   ],
   "forward_review": {
     "study_id": "2026-10-06-controls-v1:911ec8637bcc:1792124131",
-    "days": 54.61,
+    "days": 54.63,
     "plan": {
       "min_calendar_days": 60,
       "min_resolved": 100,
@@ -3048,7 +3048,7 @@
     "signals": 6,
     "unknown": 0,
     "pending_at_cutoff": 0,
-    "cutoff": 1796842848.357157,
+    "cutoff": 1796843748.383887,
     "ends_at": 1797308131.791522,
     "readiness": "COLLECTING",
     "issues": [
@@ -3185,16 +3185,15 @@
       },
       "MONITOR_REVIEW": {
         "candidates": 161,
-        "shadow_resolved": 116,
-        "shadow_net_r": 22.574918426975408,
+        "shadow_resolved": 118,
+        "shadow_net_r": 20.53311905812467,
         "shadow_wins": 57,
         "evaluations": {
-          "SL": 59,
+          "SL": 61,
           "TP1": 56,
           "NOT_EVALUABLE": 41,
           "DATA_GAP": 1,
           "TIMEOUT": 1,
-          "OPEN": 2,
           "PENDING": 1
         },
         "later_accepted": 0
@@ -3217,7 +3216,7 @@
   "calendar_snapshot": {
     "status": "VERIFIED",
     "source": "https://nfs.faireconomy.media/ff_calendar_thisweek.json",
-    "fetched_at": 1796842848.274579,
+    "fetched_at": 1796843748.297629,
     "coverage_start": 1796533200.0,
     "coverage_end": 1797138000.0,
     "coverage_basis": "thisweek export contract; America/New_York week, not event min/max",
@@ -3857,8 +3856,8 @@
   },
   "calendar_health": {
     "status": "HARD",
-    "reason": "Federal Funds Rate; FOMC Economic Projections; FOMC Statement; FOMC Press Conference",
-    "checked_at": 1796842848.350726,
+    "reason": "FOMC Press Conference",
+    "checked_at": 1796843748.3783,
     "source": "https://nfs.faireconomy.media/ff_calendar_thisweek.json"
   },
   "portfolio": {
@@ -174303,7 +174302,7 @@
         "source": "twelvedata:XAU/USD",
         "entry_type": "market",
         "entry_ref": 3787.8822,
-        "status": "OPEN",
+        "status": "CLOSED",
         "policy": "tp1_full",
         "cost_price": 0.4,
         "not_before": 1796832960,
@@ -174314,25 +174313,36 @@
           "slippage": 0,
           "delay_seconds": 0
         },
-        "remaining": 1.0,
-        "realized_r": 0.0,
+        "remaining": 0.0,
+        "realized_r": -1.0,
         "mfe_r": 0.23782190945689266,
-        "mae_r": 0.5305956361992021,
+        "mae_r": 0.8561636917930197,
         "events": [
           {
             "type": "FILL",
             "ts": 1796832960,
             "price": 3787.3716
+          },
+          {
+            "type": "SL",
+            "ts": 1796842920,
+            "price": 3763.293961345611,
+            "fraction": 1.0
           }
         ],
         "purpose": "counterfactual from first_seen; baseline 6h limit; ignores admission filters; never sent",
-        "last_bar_t": 1796842740,
+        "last_bar_t": 1796842860,
         "initial_risk": 24.07763865438892,
         "active_sl": 3763.293961345611,
         "filled_ts": 1796832960,
-        "timeout_at": 1797264960
+        "timeout_at": 1797264960,
+        "outcome": "SL",
+        "closed_ts": 1796842920,
+        "net_r": -1.0166129247864215,
+        "correct": false,
+        "pips": -244.7764
       },
-      "evaluation": "OPEN"
+      "evaluation": "SL"
     },
     {
       "id": "392877d955038978ca6b",
@@ -175095,7 +175105,7 @@
         "mae_r": 0.0,
         "events": [],
         "purpose": "counterfactual from first_seen; baseline 6h limit; ignores admission filters; never sent",
-        "last_bar_t": 1796842740
+        "last_bar_t": 1796843640
       },
       "evaluation": "PENDING"
     },
@@ -175842,7 +175852,7 @@
         "source": "twelvedata:XAU/USD",
         "entry_type": "market",
         "entry_ref": 3787.8822,
-        "status": "OPEN",
+        "status": "CLOSED",
         "policy": "tp1_full",
         "cost_price": 0.4,
         "not_before": 1796832960,
@@ -175853,8 +175863,8 @@
           "slippage": 0,
           "delay_seconds": 0
         },
-        "remaining": 1.0,
-        "realized_r": 0.0,
+        "remaining": 0.0,
+        "realized_r": -1.0,
         "mfe_r": 0.36055591034162676,
         "mae_r": 0.8044229106981183,
         "events": [
@@ -175862,16 +175872,27 @@
             "type": "FILL",
             "ts": 1796832960,
             "price": 3787.3716
+          },
+          {
+            "type": "SL",
+            "ts": 1796842860,
+            "price": 3771.490040897074,
+            "fraction": 1.0
           }
         ],
         "purpose": "counterfactual from first_seen; baseline 6h limit; ignores admission filters; never sent",
-        "last_bar_t": 1796842740,
+        "last_bar_t": 1796842800,
         "initial_risk": 15.881559102926076,
         "active_sl": 3771.490040897074,
         "filled_ts": 1796832960,
-        "timeout_at": 1797264960
+        "timeout_at": 1797264960,
+        "outcome": "SL",
+        "closed_ts": 1796842860,
+        "net_r": -1.0251864440643175,
+        "correct": false,
+        "pips": -162.8156
       },
-      "evaluation": "OPEN"
+      "evaluation": "SL"
     }
   ],
   "momentum": {
@@ -175884,10 +175905,6 @@
     "last_reason": "EXECUTION_DATA_REJECTED provider HTTP 429",
     "alerted": false,
     "recent": [
-      [
-        1796757337.41755,
-        0
-      ],
       [
         1796758244.277743,
         0
@@ -176271,15 +176288,19 @@
       [
         1796842848.03999,
         0
+      ],
+      [
+        1796843747.80752,
+        0
       ]
     ]
   },
   "pa_report": {
-    "generated_at": 1796842848.357157,
+    "generated_at": 1796843748.383887,
     "week": {
       "label": "Tuần 05/12 - 10/12/2026",
       "start": 1796428800.0,
-      "end": 1796842848.357157,
+      "end": 1796843748.383887,
       "stats": {
         "issued": 0,
         "filled": 0,
@@ -176376,7 +176397,7 @@
     "month": {
       "label": "Tháng 12/2026",
       "start": 1796058000.0,
-      "end": 1796842848.357157,
+      "end": 1796843748.383887,
       "stats": {
         "issued": 0,
         "filled": 0,
@@ -176473,7 +176494,7 @@
     "all": {
       "label": "Từ khi bắt đầu sổ lệnh v2",
       "start": 0,
-      "end": 1796842848.357157,
+      "end": 1796843748.383887,
       "stats": {
         "issued": 9,
         "filled": 5,
