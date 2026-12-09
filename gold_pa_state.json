@@ -2833,9 +2833,9 @@
   },
   "data_health": {
     "ok": true,
-    "ts": 1796843748.2945647,
+    "ts": 1796844639.3083322,
     "source": "twelvedata:XAU/USD",
-    "latest_bar_t": 1796843640
+    "latest_bar_t": 1796844540
   },
   "monitor": {
     "n": 5,
@@ -2992,7 +2992,7 @@
   ],
   "forward_review": {
     "study_id": "2026-10-06-controls-v1:911ec8637bcc:1792124131",
-    "days": 54.63,
+    "days": 54.64,
     "plan": {
       "min_calendar_days": 60,
       "min_resolved": 100,
@@ -3048,7 +3048,7 @@
     "signals": 6,
     "unknown": 0,
     "pending_at_cutoff": 0,
-    "cutoff": 1796843748.383887,
+    "cutoff": 1796844639.314989,
     "ends_at": 1797308131.791522,
     "readiness": "COLLECTING",
     "issues": [
@@ -3857,7 +3857,7 @@
   "calendar_health": {
     "status": "HARD",
     "reason": "FOMC Press Conference",
-    "checked_at": 1796843748.3783,
+    "checked_at": 1796844639.310568,
     "source": "https://nfs.faireconomy.media/ff_calendar_thisweek.json"
   },
   "portfolio": {
@@ -175105,7 +175105,7 @@
         "mae_r": 0.0,
         "events": [],
         "purpose": "counterfactual from first_seen; baseline 6h limit; ignores admission filters; never sent",
-        "last_bar_t": 1796843640
+        "last_bar_t": 1796844540
       },
       "evaluation": "PENDING"
     },
@@ -176292,15 +176292,19 @@
       [
         1796843747.80752,
         0
+      ],
+      [
+        1796844639.029532,
+        0
       ]
     ]
   },
   "pa_report": {
-    "generated_at": 1796843748.383887,
+    "generated_at": 1796844639.314989,
     "week": {
       "label": "Tuần 05/12 - 10/12/2026",
       "start": 1796428800.0,
-      "end": 1796843748.383887,
+      "end": 1796844639.314989,
       "stats": {
         "issued": 0,
         "filled": 0,
@@ -176397,7 +176401,7 @@
     "month": {
       "label": "Tháng 12/2026",
       "start": 1796058000.0,
-      "end": 1796843748.383887,
+      "end": 1796844639.314989,
       "stats": {
         "issued": 0,
         "filled": 0,
@@ -176494,7 +176498,7 @@
     "all": {
       "label": "Từ khi bắt đầu sổ lệnh v2",
       "start": 0,
-      "end": 1796843748.383887,
+      "end": 1796844639.314989,
       "stats": {
         "issued": 9,
         "filled": 5,
