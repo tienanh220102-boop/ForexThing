@@ -12564,14 +12564,15 @@
      "text": "Retest mốc vừa phá 3,769.4 (BOS H1) giữ được → bán theo, mục tiêu 3,754.9",
      "score": 0,
      "why": [],
-     "status": "WAITING",
+     "status": "INVALIDATED",
      "id": "US-20261210-0",
      "hist": {
       "n": 107,
       "avg_r": 0.1404,
       "hit": 43,
       "done": 95
-     }
+     },
+     "closed_at": 1796907600
     },
     {
      "type": "quet_dao",
@@ -12594,7 +12595,9 @@
       "avg_r": 0.057,
       "hit": 80,
       "done": 307
-     }
+     },
+     "swept": false,
+     "beyond": 0
     },
     {
      "type": "quet_dao",
@@ -12615,7 +12618,9 @@
       "avg_r": 0.057,
       "hit": 80,
       "done": 307
-     }
+     },
+     "swept": false,
+     "beyond": 0
     },
     {
      "type": "pha_that",
@@ -12638,7 +12643,9 @@
       "avg_r": 0.0119,
       "hit": 211,
       "done": 267
-     }
+     },
+     "run": 0,
+     "beyond": 0
     },
     {
      "type": "pha_that",
@@ -12652,20 +12659,25 @@
      "why": [
       "có tin mạnh — phá thật hay trùng tin"
      ],
-     "status": "WAITING",
+     "status": "INVALIDATED",
      "id": "US-20261210-4",
      "hist": {
       "n": 306,
       "avg_r": 0.0119,
       "hit": 211,
       "done": 267
-     }
+     },
+     "run": 0,
+     "beyond": 2,
+     "closed_at": 1796908500
     }
    ],
    "status": "OPEN",
    "pick": "SELL",
    "pick_basis": "history",
-   "message_id": 1030
+   "message_id": 1030,
+   "last_bar_t": 1796907600,
+   "last_price": 3787.34275
   }
  ],
  "prior": {
@@ -12804,7 +12816,7 @@
    "basis": "hyp35, nghieng theo ky vong lich su TRAIN 60%"
   }
  },
- "last_fetch": 1796906737.9487112,
+ "last_fetch": 1796908558.1526237,
  "stats": {
   "by_type": [
    {
@@ -12934,5 +12946,5 @@
    "flat": 10
   }
  },
- "updated_at": 1796906737.9487112
+ "updated_at": 1796908558.1526237
 }
