@@ -12407,7 +12407,9 @@
       "avg_r": 0.057,
       "hit": 80,
       "done": 307
-     }
+     },
+     "swept": false,
+     "beyond": 0
     },
     {
      "type": "quet_dao",
@@ -12429,7 +12431,9 @@
       "avg_r": 0.057,
       "hit": 80,
       "done": 307
-     }
+     },
+     "swept": false,
+     "beyond": 0
     },
     {
      "type": "pha_that",
@@ -12444,14 +12448,17 @@
       "H4 thuận",
       "H1 thuận"
      ],
-     "status": "WAITING",
+     "status": "INVALIDATED",
      "id": "EU-20261210-2",
      "hist": {
       "n": 306,
       "avg_r": 0.0119,
       "hit": 211,
       "done": 267
-     }
+     },
+     "run": 0,
+     "beyond": 2,
+     "closed_at": 1796886000
     },
     {
      "type": "pha_that",
@@ -12470,7 +12477,9 @@
       "avg_r": 0.0119,
       "hit": 211,
       "done": 267
-     }
+     },
+     "run": 0,
+     "beyond": 0
     },
     {
      "type": "qml",
@@ -12490,20 +12499,24 @@
       "H1 thuận",
       "ngày đi ngang hợp đảo chiều"
      ],
-     "status": "WAITING",
+     "status": "TRIGGERED",
      "id": "EU-20261210-4",
      "hist": {
       "n": 38,
       "avg_r": -0.0496,
       "hit": 6,
       "done": 20
-     }
+     },
+     "triggered_at": 1796885100,
+     "entry": 3777.08099
     }
    ],
    "status": "OPEN",
    "pick": "BUY",
    "pick_basis": "history",
-   "message_id": 1028
+   "message_id": 1028,
+   "last_bar_t": 1796885100,
+   "last_price": 3785.16231
   }
  ],
  "prior": {
@@ -12642,7 +12655,7 @@
    "basis": "hyp35, nghieng theo ky vong lich su TRAIN 60%"
   }
  },
- "last_fetch": 1796884240.11106,
+ "last_fetch": 1796886045.8321033,
  "stats": {
   "by_type": [
    {
@@ -12772,5 +12785,5 @@
    "flat": 10
   }
  },
- "updated_at": 1796884240.11106
+ "updated_at": 1796886045.8321033
 }
