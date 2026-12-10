@@ -12588,7 +12588,7 @@
       "H1 thuận",
       "ngày đi ngang hợp đảo chiều"
      ],
-     "status": "TRIGGERED",
+     "status": "FAILED",
      "id": "US-20261210-1",
      "hist": {
       "n": 440,
@@ -12599,7 +12599,9 @@
      "swept": true,
      "beyond": 0,
      "triggered_at": 1796915700,
-     "entry": 3759.92315
+     "entry": 3759.92315,
+     "closed_at": 1796917500,
+     "r": -1.0
     },
     {
      "type": "quet_dao",
@@ -12683,8 +12685,8 @@
    "pick": "SELL",
    "pick_basis": "history",
    "message_id": 1030,
-   "last_bar_t": 1796914800,
-   "last_price": 3759.92315
+   "last_bar_t": 1796916600,
+   "last_price": 3746.25905
   }
  ],
  "prior": {
@@ -12823,7 +12825,7 @@
    "basis": "hyp35, nghieng theo ky vong lich su TRAIN 60%"
   }
  },
- "last_fetch": 1796915742.9234169,
+ "last_fetch": 1796917541.8155093,
  "stats": {
   "by_type": [
    {
@@ -12953,5 +12955,5 @@
    "flat": 10
   }
  },
- "updated_at": 1796915742.9234169
+ "updated_at": 1796917541.8155093
 }
