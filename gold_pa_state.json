@@ -2833,9 +2833,9 @@
   },
   "data_health": {
     "ok": true,
-    "ts": 1796931053.177223,
+    "ts": 1796931963.6870716,
     "source": "twelvedata:XAU/USD",
-    "latest_bar_t": 1796930940
+    "latest_bar_t": 1796931840
   },
   "monitor": {
     "n": 5,
@@ -2992,7 +2992,7 @@
   ],
   "forward_review": {
     "study_id": "2026-10-06-controls-v1:911ec8637bcc:1792124131",
-    "days": 55.64,
+    "days": 55.65,
     "plan": {
       "min_calendar_days": 60,
       "min_resolved": 100,
@@ -3048,7 +3048,7 @@
     "signals": 6,
     "unknown": 0,
     "pending_at_cutoff": 0,
-    "cutoff": 1796931053.273089,
+    "cutoff": 1796931963.773939,
     "ends_at": 1797308131.791522,
     "readiness": "COLLECTING",
     "issues": [
@@ -3218,11 +3218,11 @@
   "calendar_snapshot": {
     "status": "VERIFIED",
     "source": "https://nfs.faireconomy.media/ff_calendar_thisweek.json",
-    "fetched_at": 1796931053.179505,
+    "fetched_at": 1796931963.690342,
     "coverage_start": 1796533200.0,
     "coverage_end": 1797138000.0,
     "coverage_basis": "thisweek export contract; America/New_York week, not event min/max",
-    "sha256": "ae77bfea4e08fb6ec6ec5d305790beda1621e1df47d162b62bb4a44f03d927f2",
+    "sha256": "3fcf8e0099a475c3f105760392a4f4526236f3f6a1103fe7acd9696a885bf967",
     "events": [
       {
         "title": "ANZ Job Advertisements m/m",
@@ -3725,7 +3725,7 @@
       {
         "title": "Federal Budget Balance",
         "currency": "USD",
-        "ts": 1796929200.0,
+        "ts": 1796929080.0,
         "impact": "low"
       },
       {
@@ -3859,7 +3859,7 @@
   "calendar_health": {
     "status": "PASS",
     "reason": "verified_no_blocking_event",
-    "checked_at": 1796931053.268018,
+    "checked_at": 1796931963.768048,
     "source": "https://nfs.faireconomy.media/ff_calendar_thisweek.json"
   },
   "portfolio": {
@@ -179745,7 +179745,7 @@
         "mae_r": 0.0,
         "events": [],
         "purpose": "counterfactual from first_seen; baseline 6h limit; ignores admission filters; never sent",
-        "last_bar_t": 1796930940
+        "last_bar_t": 1796931840
       },
       "evaluation": "PENDING"
     },
@@ -180505,7 +180505,7 @@
         },
         "remaining": 1.0,
         "realized_r": 0.0,
-        "mfe_r": 0.7430559121066243,
+        "mfe_r": 1.0595778037305228,
         "mae_r": 0.2020363847476413,
         "events": [
           {
@@ -180515,7 +180515,7 @@
           }
         ],
         "purpose": "counterfactual from first_seen; baseline 6h limit; ignores admission filters; never sent",
-        "last_bar_t": 1796930940,
+        "last_bar_t": 1796931840,
         "initial_risk": 26.811952741910318,
         "active_sl": 3750.7128027419103,
         "filled_ts": 1796926560,
@@ -180534,10 +180534,6 @@
     "last_reason": "H1_FETCH_FAILED",
     "alerted": false,
     "recent": [
-      [
-        1796845535.771941,
-        0
-      ],
       [
         1796846445.697844,
         0
@@ -180925,15 +180921,19 @@
       [
         1796931052.709237,
         0
+      ],
+      [
+        1796931963.126216,
+        0
       ]
     ]
   },
   "pa_report": {
-    "generated_at": 1796931053.273089,
+    "generated_at": 1796931963.773939,
     "week": {
       "label": "Tuần 05/12 - 11/12/2026",
       "start": 1796428800.0,
-      "end": 1796931053.273089,
+      "end": 1796931963.773939,
       "stats": {
         "issued": 0,
         "filled": 0,
@@ -181030,7 +181030,7 @@
     "month": {
       "label": "Tháng 12/2026",
       "start": 1796058000.0,
-      "end": 1796931053.273089,
+      "end": 1796931963.773939,
       "stats": {
         "issued": 0,
         "filled": 0,
@@ -181127,7 +181127,7 @@
     "all": {
       "label": "Từ khi bắt đầu sổ lệnh v2",
       "start": 0,
-      "end": 1796931053.273089,
+      "end": 1796931963.773939,
       "stats": {
         "issued": 9,
         "filled": 5,
