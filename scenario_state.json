@@ -12756,7 +12756,7 @@
       "ngày đi ngang hợp đảo chiều",
       "không có tin mạnh — dễ là phá giả"
      ],
-     "status": "WAITING",
+     "status": "INVALIDATED",
      "id": "EU-20261211-1",
      "hist": {
       "n": 442,
@@ -12765,7 +12765,8 @@
       "done": 309
      },
      "swept": true,
-     "beyond": 1
+     "beyond": 2,
+     "closed_at": 1796976900
     },
     {
      "type": "quet_dao",
@@ -12826,7 +12827,7 @@
      "text": "Phá thật đỉnh 3,683.0: 2 nến M15 đóng trên, không quay lại → theo mua, mục tiêu 3,704.0",
      "score": 0,
      "why": [],
-     "status": "TRIGGERED",
+     "status": "HIT",
      "id": "EU-20261211-4",
      "hist": {
       "n": 306,
@@ -12837,15 +12838,17 @@
      "run": 2,
      "beyond": 0,
      "triggered_at": 1796976000,
-     "entry": 3699.2268
+     "entry": 3699.2268,
+     "closed_at": 1796976900,
+     "r": 0.12998338148084923
     }
    ],
    "status": "OPEN",
    "pick": "SELL",
    "pick_basis": "history",
    "message_id": 1033,
-   "last_bar_t": 1796975100,
-   "last_price": 3699.2268
+   "last_bar_t": 1796976900,
+   "last_price": 3708.67722
   }
  ],
  "prior": {
@@ -12984,7 +12987,7 @@
    "basis": "hyp35, nghieng theo ky vong lich su TRAIN 60%"
   }
  },
- "last_fetch": 1796976044.4026182,
+ "last_fetch": 1796977840.927315,
  "stats": {
   "by_type": [
    {
@@ -13114,5 +13117,5 @@
    "flat": 10
   }
  },
- "updated_at": 1796976044.4026182
+ "updated_at": 1796977840.927315
 }
