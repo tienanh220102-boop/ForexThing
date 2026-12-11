@@ -2833,9 +2833,9 @@
   },
   "data_health": {
     "ok": true,
-    "ts": 1796982336.8347778,
+    "ts": 1796983246.997482,
     "source": "twelvedata:XAU/USD",
-    "latest_bar_t": 1796982240
+    "latest_bar_t": 1796983140
   },
   "monitor": {
     "n": 5,
@@ -2992,7 +2992,7 @@
   ],
   "forward_review": {
     "study_id": "2026-10-06-controls-v1:911ec8637bcc:1792124131",
-    "days": 56.23,
+    "days": 56.24,
     "plan": {
       "min_calendar_days": 60,
       "min_resolved": 100,
@@ -3048,7 +3048,7 @@
     "signals": 6,
     "unknown": 0,
     "pending_at_cutoff": 0,
-    "cutoff": 1796982336.844994,
+    "cutoff": 1796983247.045979,
     "ends_at": 1797308131.791522,
     "readiness": "COLLECTING",
     "issues": [
@@ -3216,11 +3216,11 @@
   "calendar_snapshot": {
     "status": "VERIFIED",
     "source": "https://nfs.faireconomy.media/ff_calendar_thisweek.json",
-    "fetched_at": 1796981438.825022,
+    "fetched_at": 1796983246.999635,
     "coverage_start": 1796533200.0,
     "coverage_end": 1797138000.0,
     "coverage_basis": "thisweek export contract; America/New_York week, not event min/max",
-    "sha256": "70aadf69b4d8a5d5fe55b3a94593fc8f178738d1fddbaae3ac230659efccca17",
+    "sha256": "28f09a59010263a7d008269a9877aac9d0c953fe25795358c94578f0f7296825",
     "events": [
       {
         "title": "ANZ Job Advertisements m/m",
@@ -3787,18 +3787,6 @@
         "impact": "low"
       },
       {
-        "title": "M2 Money Supply y/y",
-        "currency": "CNY",
-        "ts": 1796979780.0,
-        "impact": "low"
-      },
-      {
-        "title": "New Loans",
-        "currency": "CNY",
-        "ts": 1796979780.0,
-        "impact": "low"
-      },
-      {
         "title": "Consumer Inflation Expectations",
         "currency": "GBP",
         "ts": 1796981400.0,
@@ -3857,7 +3845,7 @@
   "calendar_health": {
     "status": "PASS",
     "reason": "verified_no_blocking_event",
-    "checked_at": 1796982336.836586,
+    "checked_at": 1796983247.037567,
     "source": "https://nfs.faireconomy.media/ff_calendar_thisweek.json"
   },
   "portfolio": {
@@ -184477,10 +184465,6 @@
     "alerted": false,
     "recent": [
       [
-        1796895937.524835,
-        0
-      ],
-      [
         1796896850.307862,
         0
       ],
@@ -184871,15 +184855,19 @@
       [
         1796982336.730858,
         0
+      ],
+      [
+        1796983246.790682,
+        0
       ]
     ]
   },
   "pa_report": {
-    "generated_at": 1796982336.844994,
+    "generated_at": 1796983247.045979,
     "week": {
       "label": "Tuần 05/12 - 11/12/2026",
       "start": 1796428800.0,
-      "end": 1796982336.844994,
+      "end": 1796983247.045979,
       "stats": {
         "issued": 0,
         "filled": 0,
@@ -184976,7 +184964,7 @@
     "month": {
       "label": "Tháng 12/2026",
       "start": 1796058000.0,
-      "end": 1796982336.844994,
+      "end": 1796983247.045979,
       "stats": {
         "issued": 0,
         "filled": 0,
@@ -185073,7 +185061,7 @@
     "all": {
       "label": "Từ khi bắt đầu sổ lệnh v2",
       "start": 0,
-      "end": 1796982336.844994,
+      "end": 1796983247.045979,
       "stats": {
         "issued": 9,
         "filled": 5,
