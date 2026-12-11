@@ -2833,9 +2833,9 @@
   },
   "data_health": {
     "ok": true,
-    "ts": 1796955332.672758,
+    "ts": 1796956244.6197977,
     "source": "twelvedata:XAU/USD",
-    "latest_bar_t": 1796955240
+    "latest_bar_t": 1796956140
   },
   "monitor": {
     "n": 5,
@@ -2992,7 +2992,7 @@
   ],
   "forward_review": {
     "study_id": "2026-10-06-controls-v1:911ec8637bcc:1792124131",
-    "days": 55.92,
+    "days": 55.93,
     "plan": {
       "min_calendar_days": 60,
       "min_resolved": 100,
@@ -3048,7 +3048,7 @@
     "signals": 6,
     "unknown": 0,
     "pending_at_cutoff": 0,
-    "cutoff": 1796955332.679613,
+    "cutoff": 1796956245.04234,
     "ends_at": 1797308131.791522,
     "readiness": "COLLECTING",
     "issues": [
@@ -3217,7 +3217,7 @@
   "calendar_snapshot": {
     "status": "VERIFIED",
     "source": "https://nfs.faireconomy.media/ff_calendar_thisweek.json",
-    "fetched_at": 1796954446.99036,
+    "fetched_at": 1796956244.624077,
     "coverage_start": 1796533200.0,
     "coverage_end": 1797138000.0,
     "coverage_basis": "thisweek export contract; America/New_York week, not event min/max",
@@ -3858,7 +3858,7 @@
   "calendar_health": {
     "status": "PASS",
     "reason": "verified_no_blocking_event",
-    "checked_at": 1796955332.675058,
+    "checked_at": 1796956245.03381,
     "source": "https://nfs.faireconomy.media/ff_calendar_thisweek.json"
   },
   "portfolio": {
@@ -182092,7 +182092,7 @@
           }
         ],
         "purpose": "counterfactual from first_seen; baseline 6h limit; ignores admission filters; never sent",
-        "last_bar_t": 1796955240,
+        "last_bar_t": 1796956140,
         "initial_risk": 26.83672057725107,
         "active_sl": 3718.2963905772513,
         "filled_ts": 1796937360,
@@ -182866,7 +182866,7 @@
           }
         ],
         "purpose": "counterfactual from first_seen; baseline 6h limit; ignores admission filters; never sent",
-        "last_bar_t": 1796955240,
+        "last_bar_t": 1796956140,
         "initial_risk": 24.060484107447337,
         "active_sl": 3707.5816541074473,
         "filled_ts": 1796940960,
@@ -183640,7 +183640,7 @@
           }
         ],
         "purpose": "counterfactual from first_seen; baseline 6h limit; ignores admission filters; never sent",
-        "last_bar_t": 1796955240,
+        "last_bar_t": 1796956140,
         "initial_risk": 30.575433602243265,
         "active_sl": 3695.437043602243,
         "filled_ts": 1796948160,
@@ -183659,14 +183659,6 @@
     "last_reason": "H1_FETCH_FAILED",
     "alerted": false,
     "recent": [
-      [
-        1796868943.280158,
-        0
-      ],
-      [
-        1796869841.879632,
-        0
-      ],
       [
         1796870735.032164,
         0
@@ -184050,15 +184042,19 @@
       [
         1796955332.365798,
         0
+      ],
+      [
+        1796956243.925735,
+        0
       ]
     ]
   },
   "pa_report": {
-    "generated_at": 1796955332.679613,
+    "generated_at": 1796956245.04234,
     "week": {
       "label": "Tuần 05/12 - 11/12/2026",
       "start": 1796428800.0,
-      "end": 1796955332.679613,
+      "end": 1796956245.04234,
       "stats": {
         "issued": 0,
         "filled": 0,
@@ -184155,7 +184151,7 @@
     "month": {
       "label": "Tháng 12/2026",
       "start": 1796058000.0,
-      "end": 1796955332.679613,
+      "end": 1796956245.04234,
       "stats": {
         "issued": 0,
         "filled": 0,
@@ -184252,7 +184248,7 @@
     "all": {
       "label": "Từ khi bắt đầu sổ lệnh v2",
       "start": 0,
-      "end": 1796955332.679613,
+      "end": 1796956245.04234,
       "stats": {
         "issued": 9,
         "filled": 5,
