@@ -13330,7 +13330,7 @@
       "H1 thuận",
       "ngày đi ngang hợp đảo chiều"
      ],
-     "status": "WAITING",
+     "status": "NOT_TRIGGERED",
      "id": "US-20261214-4",
      "hist": {
       "n": 39,
@@ -13341,12 +13341,14 @@
      "beyond": 0
     }
    ],
-   "status": "OPEN",
+   "status": "CLOSED",
    "pick": "SELL",
    "pick_basis": "history",
    "message_id": 1039,
-   "last_bar_t": 1797279300,
-   "last_price": 3665.45003
+   "last_bar_t": 1797281100,
+   "last_price": 3662.01907,
+   "actual_dir": "SELL",
+   "result_sent": true
   }
  ],
  "prior": {
@@ -13485,7 +13487,7 @@
    "basis": "hyp35, nghieng theo ky vong lich su TRAIN 60%"
   }
  },
- "last_fetch": 1797280241.318014,
+ "last_fetch": 1797282051.0316904,
  "stats": {
   "by_type": [
    {
@@ -13515,7 +13517,7 @@
    {
     "type": "pha_that",
     "regime": "RANGE",
-    "n": 122,
+    "n": 123,
     "triggered": 33,
     "hit": 20,
     "failed": 8,
@@ -13539,7 +13541,7 @@
    {
     "type": "qml",
     "regime": "RANGE",
-    "n": 24,
+    "n": 25,
     "triggered": 5,
     "hit": 1,
     "failed": 2,
@@ -13563,14 +13565,14 @@
    {
     "type": "quet_dao",
     "regime": "RANGE",
-    "n": 135,
-    "triggered": 46,
-    "hit": 14,
-    "failed": 22,
+    "n": 137,
+    "triggered": 48,
+    "hit": 15,
+    "failed": 23,
     "open": 10,
-    "n_r": 46,
-    "sum_r": 9.2292,
-    "avg_r": 0.2006
+    "n_r": 48,
+    "sum_r": 12.965,
+    "avg_r": 0.2701
    },
    {
     "type": "quet_dao",
@@ -13587,7 +13589,7 @@
    {
     "type": "retest",
     "regime": "RANGE",
-    "n": 39,
+    "n": 40,
     "triggered": 18,
     "hit": 7,
     "failed": 8,
@@ -13610,10 +13612,10 @@
    }
   ],
   "pick": {
-   "n": 83,
-   "right": 37,
+   "n": 84,
+   "right": 38,
    "flat": 10
   }
  },
- "updated_at": 1797280241.318014
+ "updated_at": 1797282051.0316904
 }
