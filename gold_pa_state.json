@@ -2833,9 +2833,9 @@
   },
   "data_health": {
     "ok": true,
-    "ts": 1797240638.6040566,
+    "ts": 1797241540.425399,
     "source": "twelvedata:XAU/USD",
-    "latest_bar_t": 1797240540
+    "latest_bar_t": 1797241440
   },
   "monitor": {
     "n": 5,
@@ -2992,7 +2992,7 @@
   ],
   "forward_review": {
     "study_id": "2026-10-06-controls-v1:911ec8637bcc:1792124131",
-    "days": 59.22,
+    "days": 59.23,
     "plan": {
       "min_calendar_days": 60,
       "min_resolved": 100,
@@ -3048,7 +3048,7 @@
     "signals": 6,
     "unknown": 0,
     "pending_at_cutoff": 0,
-    "cutoff": 1797240638.67349,
+    "cutoff": 1797241540.556928,
     "ends_at": 1797308131.791522,
     "readiness": "COLLECTING",
     "issues": [
@@ -3217,11 +3217,11 @@
   "calendar_snapshot": {
     "status": "VERIFIED",
     "source": "https://nfs.faireconomy.media/ff_calendar_thisweek.json",
-    "fetched_at": 1797240638.606939,
+    "fetched_at": 1797241540.429381,
     "coverage_start": 1797138000.0,
     "coverage_end": 1797742800.0,
     "coverage_basis": "thisweek export contract; America/New_York week, not event min/max",
-    "sha256": "69ca08ebae87cf1ef5cc38b6f74e6f14fd33ae34bcabeb03fa43b51156e9de10",
+    "sha256": "011394946a558f7bbc77b6d6154a79bfae4dfc3b168aea37b37b52fd3f8c0a6c",
     "events": [
       {
         "title": "BusinessNZ Services Index",
@@ -3262,13 +3262,13 @@
       {
         "title": "M2 Money Supply y/y",
         "currency": "CNY",
-        "ts": 1797238980.0,
+        "ts": 1797238920.0,
         "impact": "low"
       },
       {
         "title": "New Loans",
         "currency": "CNY",
-        "ts": 1797238980.0,
+        "ts": 1797238920.0,
         "impact": "low"
       },
       {
@@ -4020,7 +4020,7 @@
   "calendar_health": {
     "status": "PASS",
     "reason": "verified_no_blocking_event",
-    "checked_at": 1797240638.666967,
+    "checked_at": 1797241540.548438,
     "source": "https://nfs.faireconomy.media/ff_calendar_thisweek.json"
   },
   "portfolio": {
@@ -190866,8 +190866,8 @@
         },
         "remaining": 1.0,
         "realized_r": 0.0,
-        "mfe_r": 0.00803863513581478,
-        "mae_r": 0.20020026157361268,
+        "mfe_r": 0.021789003970897527,
+        "mae_r": 0.38355831903090354,
         "events": [
           {
             "type": "FILL",
@@ -190876,7 +190876,7 @@
           }
         ],
         "purpose": "counterfactual from first_seen; baseline 6h limit; ignores admission filters; never sent",
-        "last_bar_t": 1797240540,
+        "last_bar_t": 1797241440,
         "initial_risk": 14.641789061410236,
         "active_sl": 3706.7036690614104,
         "filled_ts": 1797239760,
@@ -191102,15 +191102,19 @@
       [
         1797240638.301149,
         0
+      ],
+      [
+        1797241540.07526,
+        0
       ]
     ]
   },
   "pa_report": {
-    "generated_at": 1797240638.67349,
+    "generated_at": 1797241540.556928,
     "week": {
       "label": "Tuần 12/12 - 14/12/2026",
       "start": 1797033600.0,
-      "end": 1797240638.67349,
+      "end": 1797241540.556928,
       "stats": {
         "issued": 0,
         "filled": 0,
@@ -191207,7 +191211,7 @@
     "month": {
       "label": "Tháng 12/2026",
       "start": 1796058000.0,
-      "end": 1797240638.67349,
+      "end": 1797241540.556928,
       "stats": {
         "issued": 0,
         "filled": 0,
@@ -191304,7 +191308,7 @@
     "all": {
       "label": "Từ khi bắt đầu sổ lệnh v2",
       "start": 0,
-      "end": 1797240638.67349,
+      "end": 1797241540.556928,
       "stats": {
         "issued": 9,
         "filled": 5,
