@@ -13219,14 +13219,15 @@
       "H4 thuận",
       "H1 thuận"
      ],
-     "status": "WAITING",
+     "status": "INVALIDATED",
      "id": "US-20261214-0",
      "hist": {
       "n": 107,
       "avg_r": 0.1404,
       "hit": 43,
       "done": 95
-     }
+     },
+     "closed_at": 1797252300
     },
     {
      "type": "quet_dao",
@@ -13243,14 +13244,18 @@
       "ngày đi ngang hợp đảo chiều",
       "không có tin mạnh — dễ là phá giả"
      ],
-     "status": "WAITING",
+     "status": "TRIGGERED",
      "id": "US-20261214-1",
      "hist": {
       "n": 442,
       "avg_r": 0.0586,
       "hit": 81,
       "done": 309
-     }
+     },
+     "swept": true,
+     "beyond": 0,
+     "triggered_at": 1797253200,
+     "entry": 3713.77641
     },
     {
      "type": "quet_dao",
@@ -13272,7 +13277,9 @@
       "avg_r": 0.0586,
       "hit": 81,
       "done": 309
-     }
+     },
+     "swept": false,
+     "beyond": 0
     },
     {
      "type": "pha_that",
@@ -13287,14 +13294,17 @@
       "H4 thuận",
       "H1 thuận"
      ],
-     "status": "WAITING",
+     "status": "INVALIDATED",
      "id": "US-20261214-3",
      "hist": {
       "n": 307,
       "avg_r": 0.0122,
       "hit": 212,
       "done": 268
-     }
+     },
+     "run": 0,
+     "beyond": 2,
+     "closed_at": 1797253200
     },
     {
      "type": "qml",
@@ -13321,13 +13331,16 @@
       "avg_r": -0.0428,
       "hit": 6,
       "done": 20
-     }
+     },
+     "beyond": 0
     }
    ],
    "status": "OPEN",
    "pick": "SELL",
    "pick_basis": "history",
-   "message_id": 1039
+   "message_id": 1039,
+   "last_bar_t": 1797252300,
+   "last_price": 3713.77641
   }
  ],
  "prior": {
@@ -13466,7 +13479,7 @@
    "basis": "hyp35, nghieng theo ky vong lich su TRAIN 60%"
   }
  },
- "last_fetch": 1797251486.5926335,
+ "last_fetch": 1797253250.509374,
  "stats": {
   "by_type": [
    {
@@ -13596,5 +13609,5 @@
    "flat": 10
   }
  },
- "updated_at": 1797251486.5926335
+ "updated_at": 1797253250.509374
 }
