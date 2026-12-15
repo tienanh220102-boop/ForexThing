@@ -13553,7 +13553,7 @@
       "H1 thuận",
       "ngày đi ngang hợp đảo chiều"
      ],
-     "status": "WAITING",
+     "status": "EXPIRED_OPEN",
      "id": "US-20261215-0",
      "hist": {
       "n": 444,
@@ -13562,7 +13562,11 @@
       "done": 311
      },
      "swept": true,
-     "beyond": 0
+     "beyond": 0,
+     "triggered_at": 1797367500,
+     "entry": 3709.98346,
+     "r_at_expiry": 0.7659593559644555,
+     "r": 0.7659593559644555
     },
     {
      "type": "quet_dao",
@@ -13671,12 +13675,14 @@
      "r": -1.0
     }
    ],
-   "status": "OPEN",
+   "status": "CLOSED",
    "pick": "SELL",
    "pick_basis": "history",
    "message_id": 1043,
-   "last_bar_t": 1797365700,
-   "last_price": 3712.03727
+   "last_bar_t": 1797367500,
+   "last_price": 3703.66572,
+   "actual_dir": "FLAT",
+   "result_sent": true
   }
  ],
  "prior": {
@@ -13815,7 +13821,7 @@
    "basis": "hyp35, nghieng theo ky vong lich su TRAIN 60%"
   }
  },
- "last_fetch": 1797366642.5485501,
+ "last_fetch": 1797368453.284686,
  "stats": {
   "by_type": [
    {
@@ -13845,7 +13851,7 @@
    {
     "type": "pha_that",
     "regime": "RANGE",
-    "n": 125,
+    "n": 127,
     "triggered": 33,
     "hit": 20,
     "failed": 8,
@@ -13869,14 +13875,14 @@
    {
     "type": "qml",
     "regime": "RANGE",
-    "n": 26,
-    "triggered": 5,
+    "n": 27,
+    "triggered": 6,
     "hit": 1,
-    "failed": 2,
+    "failed": 3,
     "open": 2,
-    "n_r": 5,
-    "sum_r": -0.2552,
-    "avg_r": -0.051
+    "n_r": 6,
+    "sum_r": -1.2552,
+    "avg_r": -0.2092
    },
    {
     "type": "qml",
@@ -13893,14 +13899,14 @@
    {
     "type": "quet_dao",
     "regime": "RANGE",
-    "n": 139,
-    "triggered": 49,
+    "n": 141,
+    "triggered": 50,
     "hit": 15,
     "failed": 23,
-    "open": 11,
-    "n_r": 49,
-    "sum_r": 13.6268,
-    "avg_r": 0.2781
+    "open": 12,
+    "n_r": 50,
+    "sum_r": 14.3928,
+    "avg_r": 0.2879
    },
    {
     "type": "quet_dao",
@@ -13940,10 +13946,10 @@
    }
   ],
   "pick": {
-   "n": 85,
+   "n": 86,
    "right": 38,
-   "flat": 10
+   "flat": 11
   }
  },
- "updated_at": 1797366642.5485501
+ "updated_at": 1797368453.284686
 }
