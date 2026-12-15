@@ -2833,9 +2833,9 @@
   },
   "data_health": {
     "ok": true,
-    "ts": 1797345938.060831,
+    "ts": 1797346845.0869317,
     "source": "twelvedata:XAU/USD",
-    "latest_bar_t": 1797345840
+    "latest_bar_t": 1797346740
   },
   "monitor": {
     "n": 5,
@@ -3215,11 +3215,11 @@
   "calendar_snapshot": {
     "status": "VERIFIED",
     "source": "https://nfs.faireconomy.media/ff_calendar_thisweek.json",
-    "fetched_at": 1797345046.745924,
+    "fetched_at": 1797346845.088632,
     "coverage_start": 1797138000.0,
     "coverage_end": 1797742800.0,
     "coverage_basis": "thisweek export contract; America/New_York week, not event min/max",
-    "sha256": "83fafd8c6b223ecbb4502b9e709d2845e018380d05431182eba89f7caed25e50",
+    "sha256": "a0f832b18bcdd5e016872d8e10a474ba68c28c749cab5f0420593b87d0408260",
     "events": [
       {
         "title": "BusinessNZ Services Index",
@@ -3462,15 +3462,15 @@
         "impact": "low"
       },
       {
-        "title": "FOMC Member Bowman Speaks",
-        "currency": "USD",
-        "ts": 1797346800.0,
+        "title": "GDT Price Index",
+        "currency": "NZD",
+        "ts": 1797343980.0,
         "impact": "low"
       },
       {
-        "title": "GDT Price Index",
-        "currency": "NZD",
-        "ts": 1797349800.0,
+        "title": "FOMC Member Bowman Speaks",
+        "currency": "USD",
+        "ts": 1797346800.0,
         "impact": "low"
       },
       {
@@ -4012,7 +4012,7 @@
   "calendar_health": {
     "status": "PASS",
     "reason": "verified_no_blocking_event",
-    "checked_at": 1797345938.062617,
+    "checked_at": 1797346845.204292,
     "source": "https://nfs.faireconomy.media/ff_calendar_thisweek.json"
   },
   "portfolio": {
@@ -196940,15 +196940,19 @@
       [
         1797345937.868404,
         0
+      ],
+      [
+        1797346844.933444,
+        0
       ]
     ]
   },
   "pa_report": {
-    "generated_at": 1797345938.070663,
+    "generated_at": 1797346845.209226,
     "week": {
       "label": "Tuần 12/12 - 15/12/2026",
       "start": 1797033600.0,
-      "end": 1797345938.070663,
+      "end": 1797346845.209226,
       "stats": {
         "issued": 0,
         "filled": 0,
@@ -197045,7 +197049,7 @@
     "month": {
       "label": "Tháng 12/2026",
       "start": 1796058000.0,
-      "end": 1797345938.070663,
+      "end": 1797346845.209226,
       "stats": {
         "issued": 0,
         "filled": 0,
@@ -197142,7 +197146,7 @@
     "all": {
       "label": "Từ khi bắt đầu sổ lệnh v2",
       "start": 0,
-      "end": 1797345938.070663,
+      "end": 1797346845.209226,
       "stats": {
         "issued": 9,
         "filled": 5,
