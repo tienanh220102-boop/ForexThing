@@ -2833,9 +2833,9 @@
   },
   "data_health": {
     "ok": true,
-    "ts": 1797348643.65083,
+    "ts": 1797349544.4725227,
     "source": "twelvedata:XAU/USD",
-    "latest_bar_t": 1797348540
+    "latest_bar_t": 1797349440
   },
   "monitor": {
     "n": 5,
@@ -3215,11 +3215,11 @@
   "calendar_snapshot": {
     "status": "VERIFIED",
     "source": "https://nfs.faireconomy.media/ff_calendar_thisweek.json",
-    "fetched_at": 1797348643.652961,
+    "fetched_at": 1797349544.473899,
     "coverage_start": 1797138000.0,
     "coverage_end": 1797742800.0,
     "coverage_basis": "thisweek export contract; America/New_York week, not event min/max",
-    "sha256": "a0f832b18bcdd5e016872d8e10a474ba68c28c749cab5f0420593b87d0408260",
+    "sha256": "93b5714d25acebfab5b9b55f05c699a25c9d3232551ba30ee0048c77b6d106f2",
     "events": [
       {
         "title": "BusinessNZ Services Index",
@@ -4012,7 +4012,7 @@
   "calendar_health": {
     "status": "PASS",
     "reason": "verified_no_blocking_event",
-    "checked_at": 1797348643.716668,
+    "checked_at": 1797349544.503921,
     "source": "https://nfs.faireconomy.media/ff_calendar_thisweek.json"
   },
   "portfolio": {
@@ -196554,10 +196554,6 @@
     "alerted": false,
     "recent": [
       [
-        1797263133.512741,
-        0
-      ],
-      [
         1797264046.212779,
         0
       ],
@@ -196940,15 +196936,19 @@
       [
         1797348643.515877,
         0
+      ],
+      [
+        1797349544.369414,
+        0
       ]
     ]
   },
   "pa_report": {
-    "generated_at": 1797348643.723486,
+    "generated_at": 1797349544.509773,
     "week": {
       "label": "Tuần 12/12 - 15/12/2026",
       "start": 1797033600.0,
-      "end": 1797348643.723486,
+      "end": 1797349544.509773,
       "stats": {
         "issued": 0,
         "filled": 0,
@@ -197045,7 +197045,7 @@
     "month": {
       "label": "Tháng 12/2026",
       "start": 1796058000.0,
-      "end": 1797348643.723486,
+      "end": 1797349544.509773,
       "stats": {
         "issued": 0,
         "filled": 0,
@@ -197142,7 +197142,7 @@
     "all": {
       "label": "Từ khi bắt đầu sổ lệnh v2",
       "start": 0,
-      "end": 1797348643.723486,
+      "end": 1797349544.509773,
       "stats": {
         "issued": 9,
         "filled": 5,
