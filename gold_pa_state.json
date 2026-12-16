@@ -2833,9 +2833,9 @@
   },
   "data_health": {
     "ok": true,
-    "ts": 1797378334.452984,
+    "ts": 1797379249.6660151,
     "source": "twelvedata:XAU/USD",
-    "latest_bar_t": 1797378240
+    "latest_bar_t": 1797379140
   },
   "monitor": {
     "n": 5,
@@ -3215,11 +3215,11 @@
   "calendar_snapshot": {
     "status": "VERIFIED",
     "source": "https://nfs.faireconomy.media/ff_calendar_thisweek.json",
-    "fetched_at": 1797377440.447141,
+    "fetched_at": 1797379249.667803,
     "coverage_start": 1797138000.0,
     "coverage_end": 1797742800.0,
     "coverage_basis": "thisweek export contract; America/New_York week, not event min/max",
-    "sha256": "e4527d8f03631e92e0a03b45a65599ba74975bef36ada0120f0c449bcaf379f3",
+    "sha256": "60f4c46b4988991c21e7075c2c7aae3502fafd501bbb5acb88bcef7c2bffca68",
     "events": [
       {
         "title": "BusinessNZ Services Index",
@@ -3530,7 +3530,7 @@
       {
         "title": "MI Leading Index m/m",
         "currency": "AUD",
-        "ts": 1797377400.0,
+        "ts": 1797378300.0,
         "impact": "low"
       },
       {
@@ -4018,7 +4018,7 @@
   "calendar_health": {
     "status": "PASS",
     "reason": "verified_no_blocking_event",
-    "checked_at": 1797378334.454874,
+    "checked_at": 1797379249.733288,
     "source": "https://nfs.faireconomy.media/ff_calendar_thisweek.json"
   },
   "portfolio": {
@@ -198442,14 +198442,6 @@
     "alerted": false,
     "recent": [
       [
-        1797291937.774805,
-        0
-      ],
-      [
-        1797292849.077013,
-        0
-      ],
-      [
         1797293735.342554,
         0
       ],
@@ -198836,15 +198828,19 @@
       [
         1797378334.29604,
         0
+      ],
+      [
+        1797379249.476989,
+        0
       ]
     ]
   },
   "pa_report": {
-    "generated_at": 1797378334.461306,
+    "generated_at": 1797379249.739213,
     "week": {
       "label": "Tuần 12/12 - 16/12/2026",
       "start": 1797033600.0,
-      "end": 1797378334.461306,
+      "end": 1797379249.739213,
       "stats": {
         "issued": 0,
         "filled": 0,
@@ -198941,7 +198937,7 @@
     "month": {
       "label": "Tháng 12/2026",
       "start": 1796058000.0,
-      "end": 1797378334.461306,
+      "end": 1797379249.739213,
       "stats": {
         "issued": 0,
         "filled": 0,
@@ -199038,7 +199034,7 @@
     "all": {
       "label": "Từ khi bắt đầu sổ lệnh v2",
       "start": 0,
-      "end": 1797378334.461306,
+      "end": 1797379249.739213,
       "stats": {
         "issued": 9,
         "filled": 5,
