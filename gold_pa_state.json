@@ -2833,9 +2833,9 @@
   },
   "data_health": {
     "ok": true,
-    "ts": 1797381938.5726254,
+    "ts": 1797382847.9727323,
     "source": "twelvedata:XAU/USD",
-    "latest_bar_t": 1797381840
+    "latest_bar_t": 1797382740
   },
   "monitor": {
     "n": 5,
@@ -3216,11 +3216,11 @@
   "calendar_snapshot": {
     "status": "VERIFIED",
     "source": "https://nfs.faireconomy.media/ff_calendar_thisweek.json",
-    "fetched_at": 1797381040.957867,
+    "fetched_at": 1797382847.975569,
     "coverage_start": 1797138000.0,
     "coverage_end": 1797742800.0,
     "coverage_basis": "thisweek export contract; America/New_York week, not event min/max",
-    "sha256": "60f4c46b4988991c21e7075c2c7aae3502fafd501bbb5acb88bcef7c2bffca68",
+    "sha256": "ebd2ad59e8a1a7490baca9ebd66126327a0f95150481074b0d442cfb16c77cb3",
     "events": [
       {
         "title": "BusinessNZ Services Index",
@@ -3529,12 +3529,6 @@
         "impact": "low"
       },
       {
-        "title": "MI Leading Index m/m",
-        "currency": "AUD",
-        "ts": 1797378300.0,
-        "impact": "low"
-      },
-      {
         "title": "Core Machinery Orders m/m",
         "currency": "JPY",
         "ts": 1797378600.0,
@@ -3544,6 +3538,12 @@
         "title": "Trade Balance",
         "currency": "JPY",
         "ts": 1797378600.0,
+        "impact": "low"
+      },
+      {
+        "title": "MI Leading Index m/m",
+        "currency": "AUD",
+        "ts": 1797379320.0,
         "impact": "low"
       },
       {
@@ -4019,7 +4019,7 @@
   "calendar_health": {
     "status": "PASS",
     "reason": "verified_no_blocking_event",
-    "checked_at": 1797381938.575573,
+    "checked_at": 1797382848.055032,
     "source": "https://nfs.faireconomy.media/ff_calendar_thisweek.json"
   },
   "portfolio": {
@@ -199350,8 +199350,8 @@
         },
         "remaining": 1.0,
         "realized_r": 0.0,
-        "mfe_r": 0.059979338577468136,
-        "mae_r": 0.13083152706229684,
+        "mfe_r": 0.3472283717043758,
+        "mae_r": 0.17733527618744546,
         "events": [
           {
             "type": "FILL",
@@ -199360,7 +199360,7 @@
           }
         ],
         "purpose": "counterfactual from first_seen; baseline 6h limit; ignores admission filters; never sent",
-        "last_bar_t": 1797381840,
+        "last_bar_t": 1797382740,
         "initial_risk": 21.50600798461437,
         "active_sl": 3720.0722741189734,
         "filled_ts": 1797381660,
@@ -199770,15 +199770,19 @@
       [
         1797381938.131747,
         0
+      ],
+      [
+        1797382847.383595,
+        0
       ]
     ]
   },
   "pa_report": {
-    "generated_at": 1797381938.581476,
+    "generated_at": 1797382848.067508,
     "week": {
       "label": "Tuần 12/12 - 16/12/2026",
       "start": 1797033600.0,
-      "end": 1797381938.581476,
+      "end": 1797382848.067508,
       "stats": {
         "issued": 0,
         "filled": 0,
@@ -199875,7 +199879,7 @@
     "month": {
       "label": "Tháng 12/2026",
       "start": 1796058000.0,
-      "end": 1797381938.581476,
+      "end": 1797382848.067508,
       "stats": {
         "issued": 0,
         "filled": 0,
@@ -199972,7 +199976,7 @@
     "all": {
       "label": "Từ khi bắt đầu sổ lệnh v2",
       "start": 0,
-      "end": 1797381938.581476,
+      "end": 1797382848.067508,
       "stats": {
         "issued": 9,
         "filled": 5,
