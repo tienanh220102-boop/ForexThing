@@ -2833,9 +2833,9 @@
   },
   "data_health": {
     "ok": true,
-    "ts": 1797433245.5522544,
+    "ts": 1797434136.908666,
     "source": "twelvedata:XAU/USD",
-    "latest_bar_t": 1797433140
+    "latest_bar_t": 1797434040
   },
   "monitor": {
     "n": 5,
@@ -4019,7 +4019,7 @@
   "calendar_health": {
     "status": "PASS",
     "reason": "verified_no_blocking_event",
-    "checked_at": 1797433245.699502,
+    "checked_at": 1797434136.912384,
     "source": "https://nfs.faireconomy.media/ff_calendar_thisweek.json"
   },
   "portfolio": {
@@ -201255,7 +201255,7 @@
           }
         ],
         "purpose": "counterfactual from first_seen; baseline 6h limit; ignores admission filters; never sent",
-        "last_bar_t": 1797433140,
+        "last_bar_t": 1797434040,
         "initial_risk": 19.35698059902552,
         "active_sl": 3680.9469805990257,
         "filled_ts": 1797412560,
@@ -203128,7 +203128,7 @@
         },
         "remaining": 1.0,
         "realized_r": 0.0,
-        "mfe_r": 0.07263187918330741,
+        "mfe_r": 0.26073037093709034,
         "mae_r": 0.40917750528256713,
         "events": [
           {
@@ -203138,7 +203138,7 @@
           }
         ],
         "purpose": "counterfactual from first_seen; baseline 6h limit; ignores admission filters; never sent",
-        "last_bar_t": 1797433140,
+        "last_bar_t": 1797434040,
         "initial_risk": 29.46557385082542,
         "active_sl": 3667.0439638508255,
         "filled_ts": 1797430560,
@@ -203157,10 +203157,6 @@
     "last_reason": "EXECUTION_DATA_REJECTED provider transport failure",
     "alerted": false,
     "recent": [
-      [
-        1797347734.681631,
-        0
-      ],
       [
         1797348643.515877,
         0
@@ -203548,15 +203544,19 @@
       [
         1797433245.179586,
         0
+      ],
+      [
+        1797434135.90144,
+        0
       ]
     ]
   },
   "pa_report": {
-    "generated_at": 1797433245.70598,
+    "generated_at": 1797434136.920158,
     "week": {
       "label": "Tuần 12/12 - 16/12/2026",
       "start": 1797033600.0,
-      "end": 1797433245.70598,
+      "end": 1797434136.920158,
       "stats": {
         "issued": 0,
         "filled": 0,
@@ -203653,7 +203653,7 @@
     "month": {
       "label": "Tháng 12/2026",
       "start": 1796058000.0,
-      "end": 1797433245.70598,
+      "end": 1797434136.920158,
       "stats": {
         "issued": 0,
         "filled": 0,
@@ -203750,7 +203750,7 @@
     "all": {
       "label": "Từ khi bắt đầu sổ lệnh v2",
       "start": 0,
-      "end": 1797433245.70598,
+      "end": 1797434136.920158,
       "stats": {
         "issued": 9,
         "filled": 5,
