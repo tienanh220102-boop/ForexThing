@@ -2833,9 +2833,9 @@
   },
   "data_health": {
     "ok": true,
-    "ts": 1797386444.9706333,
+    "ts": 1797387340.5110493,
     "source": "twelvedata:XAU/USD",
-    "latest_bar_t": 1797386340
+    "latest_bar_t": 1797387240
   },
   "monitor": {
     "n": 5,
@@ -3184,17 +3184,16 @@
       },
       "MONITOR_REVIEW": {
         "candidates": 189,
-        "shadow_resolved": 139,
-        "shadow_net_r": 15.544435608797817,
-        "shadow_wins": 64,
+        "shadow_resolved": 141,
+        "shadow_net_r": 17.47681652528985,
+        "shadow_wins": 66,
         "evaluations": {
           "SL": 75,
-          "TP1": 63,
+          "TP1": 65,
           "NOT_EVALUABLE": 45,
           "DATA_GAP": 1,
           "TIMEOUT": 1,
-          "NOFILL": 2,
-          "OPEN": 2
+          "NOFILL": 2
         },
         "later_accepted": 0
       },
@@ -4019,7 +4018,7 @@
   "calendar_health": {
     "status": "PASS",
     "reason": "verified_no_blocking_event",
-    "checked_at": 1797386445.178857,
+    "checked_at": 1797387340.514231,
     "source": "https://nfs.faireconomy.media/ff_calendar_thisweek.json"
   },
   "portfolio": {
@@ -199337,7 +199336,7 @@
         "source": "twelvedata:XAU/USD",
         "entry_type": "limit",
         "entry_ref": 3698.566266134359,
-        "status": "OPEN",
+        "status": "CLOSED",
         "policy": "tp1_full",
         "cost_price": 0.4,
         "not_before": 1797380160,
@@ -199348,25 +199347,36 @@
           "slippage": 0,
           "delay_seconds": 0
         },
-        "remaining": 1.0,
-        "realized_r": 0.0,
-        "mfe_r": 0.9645461002897096,
+        "remaining": 0.0,
+        "realized_r": 1.0,
+        "mfe_r": 1.0164060270970385,
         "mae_r": 0.17733527618744546,
         "events": [
           {
             "type": "FILL",
             "ts": 1797381660,
             "price": 3698.566266134359
+          },
+          {
+            "type": "TP1",
+            "ts": 1797387000,
+            "price": 3677.0602581497446,
+            "fraction": 1.0
           }
         ],
         "purpose": "counterfactual from first_seen; baseline 6h limit; ignores admission filters; never sent",
-        "last_bar_t": 1797386340,
+        "last_bar_t": 1797386940,
         "initial_risk": 21.50600798461437,
         "active_sl": 3720.0722741189734,
         "filled_ts": 1797381660,
-        "timeout_at": 1797813660
+        "timeout_at": 1797813660,
+        "outcome": "TP1",
+        "closed_ts": 1797387000,
+        "net_r": 0.9814005462898477,
+        "correct": true,
+        "pips": 211.0601
       },
-      "evaluation": "OPEN"
+      "evaluation": "TP1"
     },
     {
       "id": "95b05b24d1ec836dcb8f",
@@ -200274,7 +200284,7 @@
         "source": "twelvedata:XAU/USD",
         "entry_type": "market",
         "entry_ref": 3694.35122,
-        "status": "OPEN",
+        "status": "CLOSED",
         "policy": "tp1_full",
         "cost_price": 0.4,
         "not_before": 1797383760,
@@ -200285,25 +200295,36 @@
           "slippage": 0,
           "delay_seconds": 0
         },
-        "remaining": 1.0,
-        "realized_r": 0.0,
-        "mfe_r": 0.7344768633157404,
+        "remaining": 0.0,
+        "realized_r": 0.9691287309499801,
+        "mfe_r": 1.0040703085151852,
         "mae_r": 0.0803205612885604,
         "events": [
           {
             "type": "FILL",
             "ts": 1797383760,
             "price": 3694.01101
+          },
+          {
+            "type": "TP1",
+            "ts": 1797387180,
+            "price": 3672.65087187143,
+            "fraction": 1.0
           }
         ],
         "purpose": "counterfactual from first_seen; baseline 6h limit; ignores admission filters; never sent",
-        "last_bar_t": 1797386340,
+        "last_bar_t": 1797387120,
         "initial_risk": 22.040558128569955,
         "active_sl": 3716.05156812857,
         "filled_ts": 1797383760,
-        "timeout_at": 1797815760
+        "timeout_at": 1797815760,
+        "outcome": "TP1",
+        "closed_ts": 1797387180,
+        "net_r": 0.9509803702021866,
+        "correct": true,
+        "pips": 209.6014
       },
-      "evaluation": "OPEN"
+      "evaluation": "TP1"
     }
   ],
   "momentum": {
@@ -200316,14 +200337,6 @@
     "last_reason": "EXECUTION_DATA_REJECTED provider transport failure",
     "alerted": false,
     "recent": [
-      [
-        1797300045.583822,
-        0
-      ],
-      [
-        1797300935.835367,
-        0
-      ],
       [
         1797301842.148282,
         0
@@ -200711,15 +200724,19 @@
       [
         1797386444.567627,
         0
+      ],
+      [
+        1797387340.064394,
+        0
       ]
     ]
   },
   "pa_report": {
-    "generated_at": 1797386445.185307,
+    "generated_at": 1797387340.520631,
     "week": {
       "label": "Tuần 12/12 - 16/12/2026",
       "start": 1797033600.0,
-      "end": 1797386445.185307,
+      "end": 1797387340.520631,
       "stats": {
         "issued": 0,
         "filled": 0,
@@ -200816,7 +200833,7 @@
     "month": {
       "label": "Tháng 12/2026",
       "start": 1796058000.0,
-      "end": 1797386445.185307,
+      "end": 1797387340.520631,
       "stats": {
         "issued": 0,
         "filled": 0,
@@ -200913,7 +200930,7 @@
     "all": {
       "label": "Từ khi bắt đầu sổ lệnh v2",
       "start": 0,
-      "end": 1797386445.185307,
+      "end": 1797387340.520631,
       "stats": {
         "issued": 9,
         "filled": 5,
