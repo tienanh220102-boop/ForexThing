@@ -2833,9 +2833,9 @@
   },
   "data_health": {
     "ok": true,
-    "ts": 1797522343.8884945,
+    "ts": 1797523253.4641016,
     "source": "twelvedata:XAU/USD",
-    "latest_bar_t": 1797522240
+    "latest_bar_t": 1797523140
   },
   "monitor": {
     "n": 5,
@@ -3215,7 +3215,7 @@
   "calendar_snapshot": {
     "status": "VERIFIED",
     "source": "https://nfs.faireconomy.media/ff_calendar_thisweek.json",
-    "fetched_at": 1797522343.890408,
+    "fetched_at": 1797523253.465837,
     "coverage_start": 1797138000.0,
     "coverage_end": 1797742800.0,
     "coverage_basis": "thisweek export contract; America/New_York week, not event min/max",
@@ -4012,7 +4012,7 @@
   "calendar_health": {
     "status": "PASS",
     "reason": "verified_no_blocking_event",
-    "checked_at": 1797522344.026017,
+    "checked_at": 1797523253.541037,
     "source": "https://nfs.faireconomy.media/ff_calendar_thisweek.json"
   },
   "portfolio": {
@@ -205067,10 +205067,6 @@
     "alerted": false,
     "recent": [
       [
-        1797436848.684689,
-        0
-      ],
-      [
         1797437744.770234,
         0
       ],
@@ -205465,15 +205461,19 @@
       [
         1797522343.682418,
         0
+      ],
+      [
+        1797523253.2653,
+        0
       ]
     ]
   },
   "pa_report": {
-    "generated_at": 1797522344.032084,
+    "generated_at": 1797523253.546942,
     "week": {
       "label": "Tuần 12/12 - 17/12/2026",
       "start": 1797033600.0,
-      "end": 1797522344.032084,
+      "end": 1797523253.546942,
       "stats": {
         "issued": 0,
         "filled": 0,
@@ -205570,7 +205570,7 @@
     "month": {
       "label": "Tháng 12/2026",
       "start": 1796058000.0,
-      "end": 1797522344.032084,
+      "end": 1797523253.546942,
       "stats": {
         "issued": 0,
         "filled": 0,
@@ -205667,7 +205667,7 @@
     "all": {
       "label": "Từ khi bắt đầu sổ lệnh v2",
       "start": 0,
-      "end": 1797522344.032084,
+      "end": 1797523253.546942,
       "stats": {
         "issued": 9,
         "filled": 5,
