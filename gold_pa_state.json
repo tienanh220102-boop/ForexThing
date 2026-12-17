@@ -2833,9 +2833,9 @@
   },
   "data_health": {
     "ok": true,
-    "ts": 1797542138.1209266,
+    "ts": 1797543040.935131,
     "source": "twelvedata:XAU/USD",
-    "latest_bar_t": 1797542040
+    "latest_bar_t": 1797542940
   },
   "monitor": {
     "n": 5,
@@ -3215,7 +3215,7 @@
   "calendar_snapshot": {
     "status": "VERIFIED",
     "source": "https://nfs.faireconomy.media/ff_calendar_thisweek.json",
-    "fetched_at": 1797541253.200096,
+    "fetched_at": 1797543040.937276,
     "coverage_start": 1797138000.0,
     "coverage_end": 1797742800.0,
     "coverage_basis": "thisweek export contract; America/New_York week, not event min/max",
@@ -4012,7 +4012,7 @@
   "calendar_health": {
     "status": "PASS",
     "reason": "verified_no_blocking_event",
-    "checked_at": 1797542138.122336,
+    "checked_at": 1797543041.097936,
     "source": "https://nfs.faireconomy.media/ff_calendar_thisweek.json"
   },
   "portfolio": {
@@ -205945,10 +205945,6 @@
     "alerted": false,
     "recent": [
       [
-        1797456637.947171,
-        0
-      ],
-      [
         1797457539.038643,
         0
       ],
@@ -206343,15 +206339,19 @@
       [
         1797542137.894712,
         0
+      ],
+      [
+        1797543040.772974,
+        0
       ]
     ]
   },
   "pa_report": {
-    "generated_at": 1797542138.128475,
+    "generated_at": 1797543041.106873,
     "week": {
       "label": "Tuần 12/12 - 18/12/2026",
       "start": 1797033600.0,
-      "end": 1797542138.128475,
+      "end": 1797543041.106873,
       "stats": {
         "issued": 0,
         "filled": 0,
@@ -206448,7 +206448,7 @@
     "month": {
       "label": "Tháng 12/2026",
       "start": 1796058000.0,
-      "end": 1797542138.128475,
+      "end": 1797543041.106873,
       "stats": {
         "issued": 0,
         "filled": 0,
@@ -206545,7 +206545,7 @@
     "all": {
       "label": "Từ khi bắt đầu sổ lệnh v2",
       "start": 0,
-      "end": 1797542138.128475,
+      "end": 1797543041.106873,
       "stats": {
         "issued": 9,
         "filled": 5,
