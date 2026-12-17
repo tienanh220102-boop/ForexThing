@@ -2833,9 +2833,9 @@
   },
   "data_health": {
     "ok": true,
-    "ts": 1797470129.0627973,
+    "ts": 1797470332.521795,
     "source": "twelvedata:XAU/USD",
-    "latest_bar_t": 1797470040
+    "latest_bar_t": 1797470220
   },
   "monitor": {
     "n": 5,
@@ -3215,7 +3215,7 @@
   "calendar_snapshot": {
     "status": "VERIFIED",
     "source": "https://nfs.faireconomy.media/ff_calendar_thisweek.json",
-    "fetched_at": 1797469244.497093,
+    "fetched_at": 1797470332.523728,
     "coverage_start": 1797138000.0,
     "coverage_end": 1797742800.0,
     "coverage_basis": "thisweek export contract; America/New_York week, not event min/max",
@@ -4018,7 +4018,7 @@
   "calendar_health": {
     "status": "PASS",
     "reason": "verified_no_blocking_event",
-    "checked_at": 1797470129.064273,
+    "checked_at": 1797470332.608866,
     "source": "https://nfs.faireconomy.media/ff_calendar_thisweek.json"
   },
   "portfolio": {
@@ -204126,10 +204126,6 @@
     "alerted": false,
     "recent": [
       [
-        1797383743.35546,
-        0
-      ],
-      [
         1797384634.70982,
         0
       ],
@@ -204520,15 +204516,19 @@
       [
         1797470128.928279,
         0
+      ],
+      [
+        1797470332.323407,
+        0
       ]
     ]
   },
   "pa_report": {
-    "generated_at": 1797470129.069145,
+    "generated_at": 1797470332.614959,
     "week": {
       "label": "Tuần 12/12 - 17/12/2026",
       "start": 1797033600.0,
-      "end": 1797470129.069145,
+      "end": 1797470332.614959,
       "stats": {
         "issued": 0,
         "filled": 0,
@@ -204625,7 +204625,7 @@
     "month": {
       "label": "Tháng 12/2026",
       "start": 1796058000.0,
-      "end": 1797470129.069145,
+      "end": 1797470332.614959,
       "stats": {
         "issued": 0,
         "filled": 0,
@@ -204722,7 +204722,7 @@
     "all": {
       "label": "Từ khi bắt đầu sổ lệnh v2",
       "start": 0,
-      "end": 1797470129.069145,
+      "end": 1797470332.614959,
       "stats": {
         "issued": 9,
         "filled": 5,
