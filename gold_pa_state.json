@@ -2833,9 +2833,9 @@
   },
   "data_health": {
     "ok": true,
-    "ts": 1797518737.5102315,
+    "ts": 1797519649.1895885,
     "source": "twelvedata:XAU/USD",
-    "latest_bar_t": 1797518640
+    "latest_bar_t": 1797519540
   },
   "monitor": {
     "n": 5,
@@ -3215,11 +3215,11 @@
   "calendar_snapshot": {
     "status": "VERIFIED",
     "source": "https://nfs.faireconomy.media/ff_calendar_thisweek.json",
-    "fetched_at": 1797517841.812472,
+    "fetched_at": 1797519649.19161,
     "coverage_start": 1797138000.0,
     "coverage_end": 1797742800.0,
     "coverage_basis": "thisweek export contract; America/New_York week, not event min/max",
-    "sha256": "6a0f72f9afb3c458bc9e58b4e2d48751d4c54bfc5c4b065fc3b616d140c49130",
+    "sha256": "eb53b71d57057b78c8164bf34f0031146c49ab8eb6cd76aab86c4587a721eb55",
     "events": [
       {
         "title": "BusinessNZ Services Index",
@@ -3864,12 +3864,6 @@
         "impact": "high"
       },
       {
-        "title": "NHPI m/m",
-        "currency": "CAD",
-        "ts": 1797518100.0,
-        "impact": "low"
-      },
-      {
         "title": "Pending Home Sales m/m",
         "currency": "USD",
         "ts": 1797519600.0,
@@ -4018,7 +4012,7 @@
   "calendar_health": {
     "status": "PASS",
     "reason": "verified_no_blocking_event",
-    "checked_at": 1797518737.512874,
+    "checked_at": 1797519649.515148,
     "source": "https://nfs.faireconomy.media/ff_calendar_thisweek.json"
   },
   "portfolio": {
@@ -205073,14 +205067,6 @@
     "alerted": false,
     "recent": [
       [
-        1797432343.371029,
-        0
-      ],
-      [
-        1797433245.179586,
-        0
-      ],
-      [
         1797434135.90144,
         0
       ],
@@ -205475,15 +205461,19 @@
       [
         1797518737.287986,
         0
+      ],
+      [
+        1797519649.051444,
+        0
       ]
     ]
   },
   "pa_report": {
-    "generated_at": 1797518737.521508,
+    "generated_at": 1797519649.521956,
     "week": {
       "label": "Tuần 12/12 - 17/12/2026",
       "start": 1797033600.0,
-      "end": 1797518737.521508,
+      "end": 1797519649.521956,
       "stats": {
         "issued": 0,
         "filled": 0,
@@ -205580,7 +205570,7 @@
     "month": {
       "label": "Tháng 12/2026",
       "start": 1796058000.0,
-      "end": 1797518737.521508,
+      "end": 1797519649.521956,
       "stats": {
         "issued": 0,
         "filled": 0,
@@ -205677,7 +205667,7 @@
     "all": {
       "label": "Từ khi bắt đầu sổ lệnh v2",
       "start": 0,
-      "end": 1797518737.521508,
+      "end": 1797519649.521956,
       "stats": {
         "issued": 9,
         "filled": 5,
