@@ -2833,9 +2833,9 @@
   },
   "data_health": {
     "ok": true,
-    "ts": 1797515135.2097075,
+    "ts": 1797516050.0444076,
     "source": "twelvedata:XAU/USD",
-    "latest_bar_t": 1797515040
+    "latest_bar_t": 1797515940
   },
   "monitor": {
     "n": 5,
@@ -3184,17 +3184,16 @@
       },
       "MONITOR_REVIEW": {
         "candidates": 194,
-        "shadow_resolved": 145,
-        "shadow_net_r": 19.37339210165761,
+        "shadow_resolved": 146,
+        "shadow_net_r": 18.348253055250154,
         "shadow_wins": 68,
         "evaluations": {
-          "SL": 77,
+          "SL": 78,
           "TP1": 67,
           "NOT_EVALUABLE": 45,
           "DATA_GAP": 1,
           "TIMEOUT": 1,
-          "NOFILL": 2,
-          "OPEN": 1
+          "NOFILL": 2
         },
         "later_accepted": 0
       },
@@ -3216,11 +3215,11 @@
   "calendar_snapshot": {
     "status": "VERIFIED",
     "source": "https://nfs.faireconomy.media/ff_calendar_thisweek.json",
-    "fetched_at": 1797514237.671949,
+    "fetched_at": 1797516050.048204,
     "coverage_start": 1797138000.0,
     "coverage_end": 1797742800.0,
     "coverage_basis": "thisweek export contract; America/New_York week, not event min/max",
-    "sha256": "0b3e9cc93ccae82002dc12f1aa5b5538b4966b00037df2ef87f98ffca2c61e0d",
+    "sha256": "6a0f72f9afb3c458bc9e58b4e2d48751d4c54bfc5c4b065fc3b616d140c49130",
     "events": [
       {
         "title": "BusinessNZ Services Index",
@@ -3823,12 +3822,6 @@
         "impact": "low"
       },
       {
-        "title": "NHPI m/m",
-        "currency": "CAD",
-        "ts": 1797514200.0,
-        "impact": "low"
-      },
-      {
         "title": "RMPI m/m",
         "currency": "CAD",
         "ts": 1797514200.0,
@@ -3869,6 +3862,12 @@
         "currency": "EUR",
         "ts": 1797515100.0,
         "impact": "high"
+      },
+      {
+        "title": "NHPI m/m",
+        "currency": "CAD",
+        "ts": 1797518100.0,
+        "impact": "low"
       },
       {
         "title": "Pending Home Sales m/m",
@@ -4019,7 +4018,7 @@
   "calendar_health": {
     "status": "PASS",
     "reason": "verified_no_blocking_event",
-    "checked_at": 1797515135.212798,
+    "checked_at": 1797516050.158354,
     "source": "https://nfs.faireconomy.media/ff_calendar_thisweek.json"
   },
   "portfolio": {
@@ -205020,7 +205019,7 @@
         "source": "twelvedata:XAU/USD",
         "entry_type": "market",
         "entry_ref": 3688.28297,
-        "status": "OPEN",
+        "status": "CLOSED",
         "policy": "tp1_full",
         "cost_price": 0.4,
         "not_before": 1797513360,
@@ -205031,25 +205030,36 @@
           "slippage": 0,
           "delay_seconds": 0
         },
-        "remaining": 1.0,
-        "realized_r": 0.0,
+        "remaining": 0.0,
+        "realized_r": -1.0,
         "mfe_r": 0.3109071564442334,
-        "mae_r": 0.7573433114041832,
+        "mae_r": 0.9422114593515053,
         "events": [
           {
             "type": "FILL",
             "ts": 1797513360,
             "price": 3688.52106
+          },
+          {
+            "type": "SL",
+            "ts": 1797515700,
+            "price": 3672.609557490448,
+            "fraction": 1.0
           }
         ],
         "purpose": "counterfactual from first_seen; baseline 6h limit; ignores admission filters; never sent",
-        "last_bar_t": 1797515040,
+        "last_bar_t": 1797515640,
         "initial_risk": 15.911502509552065,
         "active_sl": 3672.609557490448,
         "filled_ts": 1797513360,
-        "timeout_at": 1797945360
+        "timeout_at": 1797945360,
+        "outcome": "SL",
+        "closed_ts": 1797515700,
+        "net_r": -1.0251390464074572,
+        "correct": false,
+        "pips": -163.115
       },
-      "evaluation": "OPEN"
+      "evaluation": "SL"
     }
   ],
   "momentum": {
@@ -205062,10 +205072,6 @@
     "last_reason": "EXECUTION_DATA_REJECTED provider transport failure",
     "alerted": false,
     "recent": [
-      [
-        1797428739.35065,
-        0
-      ],
       [
         1797429649.849072,
         0
@@ -205461,15 +205467,19 @@
       [
         1797515134.763849,
         0
+      ],
+      [
+        1797516048.923737,
+        0
       ]
     ]
   },
   "pa_report": {
-    "generated_at": 1797515135.219983,
+    "generated_at": 1797516050.166843,
     "week": {
       "label": "Tuần 12/12 - 17/12/2026",
       "start": 1797033600.0,
-      "end": 1797515135.219983,
+      "end": 1797516050.166843,
       "stats": {
         "issued": 0,
         "filled": 0,
@@ -205566,7 +205576,7 @@
     "month": {
       "label": "Tháng 12/2026",
       "start": 1796058000.0,
-      "end": 1797515135.219983,
+      "end": 1797516050.166843,
       "stats": {
         "issued": 0,
         "filled": 0,
@@ -205663,7 +205673,7 @@
     "all": {
       "label": "Từ khi bắt đầu sổ lệnh v2",
       "start": 0,
-      "end": 1797515135.219983,
+      "end": 1797516050.166843,
       "stats": {
         "issued": 9,
         "filled": 5,
