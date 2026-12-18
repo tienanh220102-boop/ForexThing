@@ -2833,9 +2833,9 @@
   },
   "data_health": {
     "ok": true,
-    "ts": 1797606817.5334857,
+    "ts": 1797606937.2512345,
     "source": "twelvedata:XAU/USD",
-    "latest_bar_t": 1797606720
+    "latest_bar_t": 1797606840
   },
   "monitor": {
     "n": 5,
@@ -3194,8 +3194,7 @@
           "DATA_GAP": 1,
           "TIMEOUT": 1,
           "NOFILL": 2,
-          "OPEN": 2,
-          "PENDING": 1
+          "OPEN": 3
         },
         "later_accepted": 0
       },
@@ -4014,7 +4013,7 @@
   "calendar_health": {
     "status": "PASS",
     "reason": "verified_no_blocking_event",
-    "checked_at": 1797606817.536897,
+    "checked_at": 1797606937.254095,
     "source": "https://nfs.faireconomy.media/ff_calendar_thisweek.json"
   },
   "portfolio": {
@@ -206857,7 +206856,7 @@
           }
         ],
         "purpose": "counterfactual from first_seen; baseline 6h limit; ignores admission filters; never sent",
-        "last_bar_t": 1797606720,
+        "last_bar_t": 1797606840,
         "initial_risk": 23.867858940275255,
         "active_sl": 3670.450058940275,
         "filled_ts": 1797588960,
@@ -207787,7 +207786,7 @@
           }
         ],
         "purpose": "counterfactual from first_seen; baseline 6h limit; ignores admission filters; never sent",
-        "last_bar_t": 1797606720,
+        "last_bar_t": 1797606840,
         "initial_risk": 25.700080309134137,
         "active_sl": 3663.097170309134,
         "filled_ts": 1797603360,
@@ -208676,7 +208675,7 @@
       "shadow": {
         "setup": "breakout",
         "dir": "SELL",
-        "entry": 3636.6313,
+        "entry": 3637.2717,
         "sl": 3650.3522461482125,
         "tp1": 3609.189407703575,
         "tp2": 3595.4684615553624,
@@ -208694,7 +208693,7 @@
         "source": "twelvedata:XAU/USD",
         "entry_type": "market",
         "entry_ref": 3636.6313,
-        "status": "PENDING",
+        "status": "OPEN",
         "policy": "tp1_full",
         "cost_price": 0.4,
         "not_before": 1797606840,
@@ -208707,12 +208706,23 @@
         },
         "remaining": 1.0,
         "realized_r": 0.0,
-        "mfe_r": 0.0,
-        "mae_r": 0.0,
-        "events": [],
-        "purpose": "counterfactual from first_seen; baseline 6h limit; ignores admission filters; never sent"
+        "mfe_r": 0.2676470814238859,
+        "mae_r": 0.057330939511471855,
+        "events": [
+          {
+            "type": "FILL",
+            "ts": 1797606840,
+            "price": 3637.2717
+          }
+        ],
+        "purpose": "counterfactual from first_seen; baseline 6h limit; ignores admission filters; never sent",
+        "last_bar_t": 1797606840,
+        "initial_risk": 13.080546148212761,
+        "active_sl": 3650.3522461482125,
+        "filled_ts": 1797606840,
+        "timeout_at": 1798038840
       },
-      "evaluation": "PENDING"
+      "evaluation": "OPEN"
     }
   ],
   "momentum": {
@@ -208725,10 +208735,6 @@
     "last_reason": "EXECUTION_DATA_REJECTED provider transport failure",
     "alerted": false,
     "recent": [
-      [
-        1797520536.624885,
-        0
-      ],
       [
         1797521442.392173,
         0
@@ -209128,15 +209134,19 @@
       [
         1797606817.091843,
         0
+      ],
+      [
+        1797606936.879513,
+        0
       ]
     ]
   },
   "pa_report": {
-    "generated_at": 1797606817.544449,
+    "generated_at": 1797606937.259207,
     "week": {
       "label": "Tuần 12/12 - 18/12/2026",
       "start": 1797033600.0,
-      "end": 1797606817.544449,
+      "end": 1797606937.259207,
       "stats": {
         "issued": 0,
         "filled": 0,
@@ -209233,7 +209243,7 @@
     "month": {
       "label": "Tháng 12/2026",
       "start": 1796058000.0,
-      "end": 1797606817.544449,
+      "end": 1797606937.259207,
       "stats": {
         "issued": 0,
         "filled": 0,
@@ -209330,7 +209340,7 @@
     "all": {
       "label": "Từ khi bắt đầu sổ lệnh v2",
       "start": 0,
-      "end": 1797606817.544449,
+      "end": 1797606937.259207,
       "stats": {
         "issued": 9,
         "filled": 5,
