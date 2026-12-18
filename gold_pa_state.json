@@ -2833,9 +2833,9 @@
   },
   "data_health": {
     "ok": true,
-    "ts": 1797593449.617864,
+    "ts": 1797594340.551752,
     "source": "twelvedata:XAU/USD",
-    "latest_bar_t": 1797593340
+    "latest_bar_t": 1797594240
   },
   "monitor": {
     "n": 5,
@@ -4013,7 +4013,7 @@
   "calendar_health": {
     "status": "PASS",
     "reason": "verified_no_blocking_event",
-    "checked_at": 1797593449.675245,
+    "checked_at": 1797594340.55453,
     "source": "https://nfs.faireconomy.media/ff_calendar_thisweek.json"
   },
   "portfolio": {
@@ -206856,7 +206856,7 @@
           }
         ],
         "purpose": "counterfactual from first_seen; baseline 6h limit; ignores admission filters; never sent",
-        "last_bar_t": 1797593340,
+        "last_bar_t": 1797594240,
         "initial_risk": 23.867858940275255,
         "active_sl": 3670.450058940275,
         "filled_ts": 1797588960,
@@ -206875,10 +206875,6 @@
     "last_reason": "EXECUTION_DATA_REJECTED provider transport failure",
     "alerted": false,
     "recent": [
-      [
-        1797507933.289831,
-        0
-      ],
       [
         1797508850.093651,
         0
@@ -207278,15 +207274,19 @@
       [
         1797593449.133004,
         0
+      ],
+      [
+        1797594340.220927,
+        0
       ]
     ]
   },
   "pa_report": {
-    "generated_at": 1797593449.681954,
+    "generated_at": 1797594340.55972,
     "week": {
       "label": "Tuần 12/12 - 18/12/2026",
       "start": 1797033600.0,
-      "end": 1797593449.681954,
+      "end": 1797594340.55972,
       "stats": {
         "issued": 0,
         "filled": 0,
@@ -207383,7 +207383,7 @@
     "month": {
       "label": "Tháng 12/2026",
       "start": 1796058000.0,
-      "end": 1797593449.681954,
+      "end": 1797594340.55972,
       "stats": {
         "issued": 0,
         "filled": 0,
@@ -207480,7 +207480,7 @@
     "all": {
       "label": "Từ khi bắt đầu sổ lệnh v2",
       "start": 0,
-      "end": 1797593449.681954,
+      "end": 1797594340.55972,
       "stats": {
         "issued": 9,
         "filled": 5,
