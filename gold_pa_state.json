@@ -2833,9 +2833,9 @@
   },
   "data_health": {
     "ok": true,
-    "ts": 1797605135.910771,
+    "ts": 1797606056.2105088,
     "source": "twelvedata:XAU/USD",
-    "latest_bar_t": 1797605040
+    "latest_bar_t": 1797605940
   },
   "monitor": {
     "n": 5,
@@ -3216,7 +3216,7 @@
   "calendar_snapshot": {
     "status": "VERIFIED",
     "source": "https://nfs.faireconomy.media/ff_calendar_thisweek.json",
-    "fetched_at": 1797604247.829958,
+    "fetched_at": 1797606056.214015,
     "coverage_start": 1797138000.0,
     "coverage_end": 1797742800.0,
     "coverage_basis": "thisweek export contract; America/New_York week, not event min/max",
@@ -4011,9 +4011,9 @@
     ]
   },
   "calendar_health": {
-    "status": "SOFT",
-    "reason": "Revised UoM Consumer Sentiment; Revised UoM Inflation Expectations",
-    "checked_at": 1797605135.914151,
+    "status": "PASS",
+    "reason": "verified_no_blocking_event",
+    "checked_at": 1797606056.362446,
     "source": "https://nfs.faireconomy.media/ff_calendar_thisweek.json"
   },
   "portfolio": {
@@ -206846,7 +206846,7 @@
         },
         "remaining": 1.0,
         "realized_r": 0.0,
-        "mfe_r": 0.6604618386360434,
+        "mfe_r": 0.6825517965714917,
         "mae_r": 0.5710315296443125,
         "events": [
           {
@@ -206856,7 +206856,7 @@
           }
         ],
         "purpose": "counterfactual from first_seen; baseline 6h limit; ignores admission filters; never sent",
-        "last_bar_t": 1797605040,
+        "last_bar_t": 1797605940,
         "initial_risk": 23.867858940275255,
         "active_sl": 3670.450058940275,
         "filled_ts": 1797588960,
@@ -207776,7 +207776,7 @@
         },
         "remaining": 1.0,
         "realized_r": 0.0,
-        "mfe_r": 0.2559797448439051,
+        "mfe_r": 0.27649485583414213,
         "mae_r": 0.22784403509894524,
         "events": [
           {
@@ -207786,7 +207786,7 @@
           }
         ],
         "purpose": "counterfactual from first_seen; baseline 6h limit; ignores admission filters; never sent",
-        "last_bar_t": 1797605040,
+        "last_bar_t": 1797605940,
         "initial_risk": 25.700080309134137,
         "active_sl": 3663.097170309134,
         "filled_ts": 1797603360,
@@ -207805,14 +207805,6 @@
     "last_reason": "EXECUTION_DATA_REJECTED provider transport failure",
     "alerted": false,
     "recent": [
-      [
-        1797518737.287986,
-        0
-      ],
-      [
-        1797519649.051444,
-        0
-      ],
       [
         1797520536.624885,
         0
@@ -208208,15 +208200,19 @@
       [
         1797605135.420628,
         0
+      ],
+      [
+        1797606055.776151,
+        0
       ]
     ]
   },
   "pa_report": {
-    "generated_at": 1797605135.920466,
+    "generated_at": 1797606056.369573,
     "week": {
       "label": "Tuần 12/12 - 18/12/2026",
       "start": 1797033600.0,
-      "end": 1797605135.920466,
+      "end": 1797606056.369573,
       "stats": {
         "issued": 0,
         "filled": 0,
@@ -208313,7 +208309,7 @@
     "month": {
       "label": "Tháng 12/2026",
       "start": 1796058000.0,
-      "end": 1797605135.920466,
+      "end": 1797606056.369573,
       "stats": {
         "issued": 0,
         "filled": 0,
@@ -208410,7 +208406,7 @@
     "all": {
       "label": "Từ khi bắt đầu sổ lệnh v2",
       "start": 0,
-      "end": 1797605135.920466,
+      "end": 1797606056.369573,
       "stats": {
         "issued": 9,
         "filled": 5,
