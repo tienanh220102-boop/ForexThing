@@ -2833,9 +2833,9 @@
   },
   "data_health": {
     "ok": true,
-    "ts": 1797633936.6041276,
+    "ts": 1797634851.0043645,
     "source": "twelvedata:XAU/USD",
-    "latest_bar_t": 1797633840
+    "latest_bar_t": 1797634740
   },
   "monitor": {
     "n": 5,
@@ -3216,7 +3216,7 @@
   "calendar_snapshot": {
     "status": "VERIFIED",
     "source": "https://nfs.faireconomy.media/ff_calendar_thisweek.json",
-    "fetched_at": 1797633046.663717,
+    "fetched_at": 1797634851.007279,
     "coverage_start": 1797138000.0,
     "coverage_end": 1797742800.0,
     "coverage_basis": "thisweek export contract; America/New_York week, not event min/max",
@@ -4013,7 +4013,7 @@
   "calendar_health": {
     "status": "PASS",
     "reason": "verified_no_blocking_event",
-    "checked_at": 1797633936.606978,
+    "checked_at": 1797634851.084887,
     "source": "https://nfs.faireconomy.media/ff_calendar_thisweek.json"
   },
   "portfolio": {
@@ -206856,7 +206856,7 @@
           }
         ],
         "purpose": "counterfactual from first_seen; baseline 6h limit; ignores admission filters; never sent",
-        "last_bar_t": 1797633840,
+        "last_bar_t": 1797634740,
         "initial_risk": 23.867858940275255,
         "active_sl": 3670.450058940275,
         "filled_ts": 1797588960,
@@ -209168,11 +209168,11 @@
     ]
   },
   "pa_report": {
-    "generated_at": 1797633936.612013,
+    "generated_at": 1797634851.091228,
     "week": {
       "label": "Tuần 12/12 - 19/12/2026",
       "start": 1797033600.0,
-      "end": 1797633936.612013,
+      "end": 1797634851.091228,
       "stats": {
         "issued": 0,
         "filled": 0,
@@ -209269,7 +209269,7 @@
     "month": {
       "label": "Tháng 12/2026",
       "start": 1796058000.0,
-      "end": 1797633936.612013,
+      "end": 1797634851.091228,
       "stats": {
         "issued": 0,
         "filled": 0,
@@ -209366,7 +209366,7 @@
     "all": {
       "label": "Từ khi bắt đầu sổ lệnh v2",
       "start": 0,
-      "end": 1797633936.612013,
+      "end": 1797634851.091228,
       "stats": {
         "issued": 9,
         "filled": 5,
