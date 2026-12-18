@@ -14502,7 +14502,7 @@
       "H4 thuận (đã xác nhận)",
       "H1 thuận"
      ],
-     "status": "TRIGGERED",
+     "status": "EXPIRED_OPEN",
      "id": "US-20261218-0",
      "hist": {
       "n": 107,
@@ -14512,7 +14512,9 @@
      },
      "beyond": 0,
      "triggered_at": 1797617700,
-     "entry": 3658.50512
+     "entry": 3658.50512,
+     "r_at_expiry": 1.0646016557298243,
+     "r": 1.0646016557298243
     },
     {
      "type": "quet_dao",
@@ -14529,7 +14531,7 @@
       "ngày đi ngang hợp đảo chiều",
       "không có tin mạnh — dễ là phá giả"
      ],
-     "status": "WAITING",
+     "status": "NOT_TRIGGERED",
      "id": "US-20261218-1",
      "hist": {
       "n": 449,
@@ -14614,7 +14616,7 @@
       "H1 thuận",
       "ngày đi ngang hợp đảo chiều"
      ],
-     "status": "WAITING",
+     "status": "NOT_TRIGGERED",
      "id": "US-20261218-4",
      "hist": {
       "n": 40,
@@ -14625,12 +14627,14 @@
      "beyond": 0
     }
    ],
-   "status": "OPEN",
+   "status": "CLOSED",
    "pick": "SELL",
    "pick_basis": "history",
    "message_id": 1055,
-   "last_bar_t": 1797624900,
-   "last_price": 3655.90281
+   "last_bar_t": 1797626700,
+   "last_price": 3647.97249,
+   "actual_dir": "SELL",
+   "result_sent": true
   }
  ],
  "prior": {
@@ -14769,7 +14773,7 @@
    "basis": "hyp35, nghieng theo ky vong lich su TRAIN 60%"
   }
  },
- "last_fetch": 1797625844.4585505,
+ "last_fetch": 1797627652.4936635,
  "stats": {
   "by_type": [
    {
@@ -14799,14 +14803,14 @@
    {
     "type": "pha_that",
     "regime": "RANGE",
-    "n": 137,
-    "triggered": 38,
-    "hit": 23,
+    "n": 138,
+    "triggered": 39,
+    "hit": 24,
     "failed": 9,
     "open": 6,
-    "n_r": 38,
-    "sum_r": -2.8355,
-    "avg_r": -0.0746
+    "n_r": 39,
+    "sum_r": -2.4627,
+    "avg_r": -0.0631
    },
    {
     "type": "pha_that",
@@ -14823,7 +14827,7 @@
    {
     "type": "qml",
     "regime": "RANGE",
-    "n": 30,
+    "n": 31,
     "triggered": 6,
     "hit": 1,
     "failed": 3,
@@ -14847,14 +14851,14 @@
    {
     "type": "quet_dao",
     "regime": "RANGE",
-    "n": 151,
-    "triggered": 54,
+    "n": 153,
+    "triggered": 55,
     "hit": 16,
-    "failed": 25,
+    "failed": 26,
     "open": 13,
-    "n_r": 54,
-    "sum_r": 12.6817,
-    "avg_r": 0.2348
+    "n_r": 55,
+    "sum_r": 11.6817,
+    "avg_r": 0.2124
    },
    {
     "type": "quet_dao",
@@ -14871,14 +14875,14 @@
    {
     "type": "retest",
     "regime": "RANGE",
-    "n": 40,
-    "triggered": 18,
+    "n": 41,
+    "triggered": 19,
     "hit": 7,
     "failed": 8,
-    "open": 3,
-    "n_r": 18,
-    "sum_r": 4.8826,
-    "avg_r": 0.2713
+    "open": 4,
+    "n_r": 19,
+    "sum_r": 5.9472,
+    "avg_r": 0.313
    },
    {
     "type": "retest",
@@ -14894,10 +14898,10 @@
    }
   ],
   "pick": {
-   "n": 91,
-   "right": 39,
+   "n": 92,
+   "right": 40,
    "flat": 13
   }
  },
- "updated_at": 1797625844.4585505
+ "updated_at": 1797627652.4936635
 }
