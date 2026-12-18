@@ -2833,9 +2833,9 @@
   },
   "data_health": {
     "ok": true,
-    "ts": 1797603344.7847266,
+    "ts": 1797604247.826252,
     "source": "twelvedata:XAU/USD",
-    "latest_bar_t": 1797603240
+    "latest_bar_t": 1797604140
   },
   "monitor": {
     "n": 5,
@@ -3194,8 +3194,7 @@
           "DATA_GAP": 1,
           "TIMEOUT": 1,
           "NOFILL": 2,
-          "OPEN": 1,
-          "PENDING": 1
+          "OPEN": 2
         },
         "later_accepted": 0
       },
@@ -3217,7 +3216,7 @@
   "calendar_snapshot": {
     "status": "VERIFIED",
     "source": "https://nfs.faireconomy.media/ff_calendar_thisweek.json",
-    "fetched_at": 1797603344.78847,
+    "fetched_at": 1797604247.829958,
     "coverage_start": 1797138000.0,
     "coverage_end": 1797742800.0,
     "coverage_basis": "thisweek export contract; America/New_York week, not event min/max",
@@ -4012,9 +4011,9 @@
     ]
   },
   "calendar_health": {
-    "status": "PASS",
-    "reason": "verified_no_blocking_event",
-    "checked_at": 1797603345.022377,
+    "status": "SOFT",
+    "reason": "Revised UoM Consumer Sentiment; Revised UoM Inflation Expectations",
+    "checked_at": 1797604247.907299,
     "source": "https://nfs.faireconomy.media/ff_calendar_thisweek.json"
   },
   "portfolio": {
@@ -206857,7 +206856,7 @@
           }
         ],
         "purpose": "counterfactual from first_seen; baseline 6h limit; ignores admission filters; never sent",
-        "last_bar_t": 1797603240,
+        "last_bar_t": 1797604140,
         "initial_risk": 23.867858940275255,
         "active_sl": 3670.450058940275,
         "filled_ts": 1797588960,
@@ -207746,7 +207745,7 @@
       "shadow": {
         "setup": "breakout",
         "dir": "SELL",
-        "entry": 3638.63175,
+        "entry": 3637.39709,
         "sl": 3663.097170309134,
         "tp1": 3589.700909381732,
         "tp2": 3565.235489072598,
@@ -207764,7 +207763,7 @@
         "source": "twelvedata:XAU/USD",
         "entry_type": "market",
         "entry_ref": 3638.63175,
-        "status": "PENDING",
+        "status": "OPEN",
         "policy": "tp1_full",
         "cost_price": 0.4,
         "not_before": 1797603360,
@@ -207777,12 +207776,23 @@
         },
         "remaining": 1.0,
         "realized_r": 0.0,
-        "mfe_r": 0.0,
-        "mae_r": 0.0,
-        "events": [],
-        "purpose": "counterfactual from first_seen; baseline 6h limit; ignores admission filters; never sent"
+        "mfe_r": 0.06593325700222097,
+        "mae_r": 0.22784403509894524,
+        "events": [
+          {
+            "type": "FILL",
+            "ts": 1797603360,
+            "price": 3637.39709
+          }
+        ],
+        "purpose": "counterfactual from first_seen; baseline 6h limit; ignores admission filters; never sent",
+        "last_bar_t": 1797604140,
+        "initial_risk": 25.700080309134137,
+        "active_sl": 3663.097170309134,
+        "filled_ts": 1797603360,
+        "timeout_at": 1798035360
       },
-      "evaluation": "PENDING"
+      "evaluation": "OPEN"
     }
   ],
   "momentum": {
@@ -207795,10 +207805,6 @@
     "last_reason": "EXECUTION_DATA_REJECTED provider transport failure",
     "alerted": false,
     "recent": [
-      [
-        1797517841.619644,
-        0
-      ],
       [
         1797518311.402117,
         0
@@ -208198,15 +208204,19 @@
       [
         1797603344.516972,
         0
+      ],
+      [
+        1797604247.291716,
+        0
       ]
     ]
   },
   "pa_report": {
-    "generated_at": 1797603345.031461,
+    "generated_at": 1797604247.915746,
     "week": {
       "label": "Tuần 12/12 - 18/12/2026",
       "start": 1797033600.0,
-      "end": 1797603345.031461,
+      "end": 1797604247.915746,
       "stats": {
         "issued": 0,
         "filled": 0,
@@ -208303,7 +208313,7 @@
     "month": {
       "label": "Tháng 12/2026",
       "start": 1796058000.0,
-      "end": 1797603345.031461,
+      "end": 1797604247.915746,
       "stats": {
         "issued": 0,
         "filled": 0,
@@ -208400,7 +208410,7 @@
     "all": {
       "label": "Từ khi bắt đầu sổ lệnh v2",
       "start": 0,
-      "end": 1797603345.031461,
+      "end": 1797604247.915746,
       "stats": {
         "issued": 9,
         "filled": 5,
