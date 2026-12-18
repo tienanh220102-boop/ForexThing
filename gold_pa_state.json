@@ -2833,9 +2833,9 @@
   },
   "data_health": {
     "ok": true,
-    "ts": 1797604247.826252,
+    "ts": 1797605135.910771,
     "source": "twelvedata:XAU/USD",
-    "latest_bar_t": 1797604140
+    "latest_bar_t": 1797605040
   },
   "monitor": {
     "n": 5,
@@ -4013,7 +4013,7 @@
   "calendar_health": {
     "status": "SOFT",
     "reason": "Revised UoM Consumer Sentiment; Revised UoM Inflation Expectations",
-    "checked_at": 1797604247.907299,
+    "checked_at": 1797605135.914151,
     "source": "https://nfs.faireconomy.media/ff_calendar_thisweek.json"
   },
   "portfolio": {
@@ -206846,7 +206846,7 @@
         },
         "remaining": 1.0,
         "realized_r": 0.0,
-        "mfe_r": 0.5600921319943799,
+        "mfe_r": 0.6604618386360434,
         "mae_r": 0.5710315296443125,
         "events": [
           {
@@ -206856,7 +206856,7 @@
           }
         ],
         "purpose": "counterfactual from first_seen; baseline 6h limit; ignores admission filters; never sent",
-        "last_bar_t": 1797604140,
+        "last_bar_t": 1797605040,
         "initial_risk": 23.867858940275255,
         "active_sl": 3670.450058940275,
         "filled_ts": 1797588960,
@@ -207776,7 +207776,7 @@
         },
         "remaining": 1.0,
         "realized_r": 0.0,
-        "mfe_r": 0.06593325700222097,
+        "mfe_r": 0.2559797448439051,
         "mae_r": 0.22784403509894524,
         "events": [
           {
@@ -207786,7 +207786,7 @@
           }
         ],
         "purpose": "counterfactual from first_seen; baseline 6h limit; ignores admission filters; never sent",
-        "last_bar_t": 1797604140,
+        "last_bar_t": 1797605040,
         "initial_risk": 25.700080309134137,
         "active_sl": 3663.097170309134,
         "filled_ts": 1797603360,
@@ -207805,10 +207805,6 @@
     "last_reason": "EXECUTION_DATA_REJECTED provider transport failure",
     "alerted": false,
     "recent": [
-      [
-        1797518311.402117,
-        0
-      ],
       [
         1797518737.287986,
         0
@@ -208208,15 +208204,19 @@
       [
         1797604247.291716,
         0
+      ],
+      [
+        1797605135.420628,
+        0
       ]
     ]
   },
   "pa_report": {
-    "generated_at": 1797604247.915746,
+    "generated_at": 1797605135.920466,
     "week": {
       "label": "Tuần 12/12 - 18/12/2026",
       "start": 1797033600.0,
-      "end": 1797604247.915746,
+      "end": 1797605135.920466,
       "stats": {
         "issued": 0,
         "filled": 0,
@@ -208313,7 +208313,7 @@
     "month": {
       "label": "Tháng 12/2026",
       "start": 1796058000.0,
-      "end": 1797604247.915746,
+      "end": 1797605135.920466,
       "stats": {
         "issued": 0,
         "filled": 0,
@@ -208410,7 +208410,7 @@
     "all": {
       "label": "Từ khi bắt đầu sổ lệnh v2",
       "start": 0,
-      "end": 1797604247.915746,
+      "end": 1797605135.920466,
       "stats": {
         "issued": 9,
         "filled": 5,
