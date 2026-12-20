@@ -2833,9 +2833,9 @@
   },
   "data_health": {
     "ok": true,
-    "ts": 1797790541.8481247,
+    "ts": 1797791458.0576057,
     "source": "twelvedata:XAU/USD",
-    "latest_bar_t": 1797790440
+    "latest_bar_t": 1797791340
   },
   "monitor": {
     "n": 5,
@@ -3194,8 +3194,7 @@
           "DATA_GAP": 1,
           "TIMEOUT": 1,
           "NOFILL": 2,
-          "OPEN": 1,
-          "PENDING": 1
+          "OPEN": 2
         },
         "later_accepted": 0
       },
@@ -3217,7 +3216,7 @@
   "calendar_snapshot": {
     "status": "VERIFIED",
     "source": "https://nfs.faireconomy.media/ff_calendar_thisweek.json",
-    "fetched_at": 1797790541.851753,
+    "fetched_at": 1797791458.060396,
     "coverage_start": 1797742800.0,
     "coverage_end": 1798347600.0,
     "coverage_basis": "thisweek export contract; America/New_York week, not event min/max",
@@ -3522,7 +3521,7 @@
   "calendar_health": {
     "status": "PASS",
     "reason": "verified_no_blocking_event",
-    "checked_at": 1797790541.896332,
+    "checked_at": 1797791458.160023,
     "source": "https://nfs.faireconomy.media/ff_calendar_thisweek.json"
   },
   "portfolio": {
@@ -206365,7 +206364,7 @@
           }
         ],
         "purpose": "counterfactual from first_seen; baseline 6h limit; ignores admission filters; never sent",
-        "last_bar_t": 1797790440,
+        "last_bar_t": 1797791340,
         "initial_risk": 23.867858940275255,
         "active_sl": 3670.450058940275,
         "filled_ts": 1797588960,
@@ -208644,7 +208643,7 @@
       "shadow": {
         "setup": "breakout",
         "dir": "BUY",
-        "entry": 3657.02037,
+        "entry": 3656.93824,
         "sl": 3655.7792501367635,
         "tp1": 3659.5026097264736,
         "tp2": 3660.7437295897107,
@@ -208662,7 +208661,7 @@
         "source": "twelvedata:XAU/USD",
         "entry_type": "market",
         "entry_ref": 3657.02037,
-        "status": "PENDING",
+        "status": "OPEN",
         "policy": "tp1_full",
         "cost_price": 0.4,
         "not_before": 1797790560,
@@ -208675,12 +208674,23 @@
         },
         "remaining": 1.0,
         "realized_r": 0.0,
-        "mfe_r": 0.0,
-        "mae_r": 0.0,
-        "events": [],
-        "purpose": "counterfactual from first_seen; baseline 6h limit; ignores admission filters; never sent"
+        "mfe_r": 0.14022555775080262,
+        "mae_r": 0.04668720729699554,
+        "events": [
+          {
+            "type": "FILL",
+            "ts": 1797790560,
+            "price": 3656.93824
+          }
+        ],
+        "purpose": "counterfactual from first_seen; baseline 6h limit; ignores admission filters; never sent",
+        "last_bar_t": 1797791340,
+        "initial_risk": 1.1589898632364566,
+        "active_sl": 3655.7792501367635,
+        "filled_ts": 1797790560,
+        "timeout_at": 1798222560
       },
-      "evaluation": "PENDING"
+      "evaluation": "OPEN"
     }
   ],
   "momentum": {
@@ -209104,11 +209114,11 @@
     ]
   },
   "pa_report": {
-    "generated_at": 1797790541.905175,
+    "generated_at": 1797791458.166124,
     "week": {
       "label": "Tuần 19/12 - 21/12/2026",
       "start": 1797638400.0,
-      "end": 1797790541.905175,
+      "end": 1797791458.166124,
       "stats": {
         "issued": 0,
         "filled": 0,
@@ -209205,7 +209215,7 @@
     "month": {
       "label": "Tháng 12/2026",
       "start": 1796058000.0,
-      "end": 1797790541.905175,
+      "end": 1797791458.166124,
       "stats": {
         "issued": 0,
         "filled": 0,
@@ -209302,7 +209312,7 @@
     "all": {
       "label": "Từ khi bắt đầu sổ lệnh v2",
       "start": 0,
-      "end": 1797790541.905175,
+      "end": 1797791458.166124,
       "stats": {
         "issued": 9,
         "filled": 5,
