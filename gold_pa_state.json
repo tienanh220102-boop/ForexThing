@@ -2833,9 +2833,9 @@
   },
   "data_health": {
     "ok": true,
-    "ts": 1797849936.1832113,
+    "ts": 1797850846.6436305,
     "source": "twelvedata:XAU/USD",
-    "latest_bar_t": 1797849780
+    "latest_bar_t": 1797850740
   },
   "monitor": {
     "n": 5,
@@ -3215,11 +3215,11 @@
   "calendar_snapshot": {
     "status": "VERIFIED",
     "source": "https://nfs.faireconomy.media/ff_calendar_thisweek.json",
-    "fetched_at": 1797849043.027297,
+    "fetched_at": 1797850846.645471,
     "coverage_start": 1797742800.0,
     "coverage_end": 1798347600.0,
     "coverage_basis": "thisweek export contract; America/New_York week, not event min/max",
-    "sha256": "7c9cd78a23e0530fe8e55c7feb740bf65c8ebdb525c8901dfa8976a0114a99dd",
+    "sha256": "76a6cad01e4e3caa29527142503e47aed5a30016520b7fa8696f8a4d3b0749a8",
     "events": [
       {
         "title": "Private Sector Credit m/m",
@@ -3267,6 +3267,12 @@
         "title": "Monetary Policy Meeting Minutes",
         "currency": "AUD",
         "ts": 1797899400.0,
+        "impact": "low"
+      },
+      {
+        "title": "BOJ Core CPI y/y",
+        "currency": "JPY",
+        "ts": 1797915600.0,
         "impact": "low"
       },
       {
@@ -3520,7 +3526,7 @@
   "calendar_health": {
     "status": "PASS",
     "reason": "verified_no_blocking_event",
-    "checked_at": 1797849936.184815,
+    "checked_at": 1797850846.724769,
     "source": "https://nfs.faireconomy.media/ff_calendar_thisweek.json"
   },
   "portfolio": {
@@ -210172,15 +210178,19 @@
       [
         1797849936.025337,
         0
+      ],
+      [
+        1797850846.493055,
+        0
       ]
     ]
   },
   "pa_report": {
-    "generated_at": 1797849936.189505,
+    "generated_at": 1797850846.729976,
     "week": {
       "label": "Tuần 19/12 - 21/12/2026",
       "start": 1797638400.0,
-      "end": 1797849936.189505,
+      "end": 1797850846.729976,
       "stats": {
         "issued": 0,
         "filled": 0,
@@ -210277,7 +210287,7 @@
     "month": {
       "label": "Tháng 12/2026",
       "start": 1796058000.0,
-      "end": 1797849936.189505,
+      "end": 1797850846.729976,
       "stats": {
         "issued": 0,
         "filled": 0,
@@ -210374,7 +210384,7 @@
     "all": {
       "label": "Từ khi bắt đầu sổ lệnh v2",
       "start": 0,
-      "end": 1797849936.189505,
+      "end": 1797850846.729976,
       "stats": {
         "issued": 9,
         "filled": 5,
