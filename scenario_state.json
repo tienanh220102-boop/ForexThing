@@ -14865,7 +14865,7 @@
       "ngày đi ngang hợp đảo chiều",
       "không có tin mạnh — dễ là phá giả"
      ],
-     "status": "WAITING",
+     "status": "TRIGGERED",
      "id": "US-20261221-1",
      "hist": {
       "n": 451,
@@ -14874,7 +14874,9 @@
       "done": 315
      },
      "swept": true,
-     "beyond": 0
+     "beyond": 0,
+     "triggered_at": 1797858900,
+     "entry": 3645.87657
     },
     {
      "type": "pha_that",
@@ -14889,7 +14891,7 @@
       "H4 thuận",
       "H1 thuận"
      ],
-     "status": "TRIGGERED",
+     "status": "FAILED",
      "id": "US-20261221-2",
      "hist": {
       "n": 314,
@@ -14900,7 +14902,9 @@
      "run": 2,
      "beyond": 0,
      "triggered_at": 1797858000,
-     "entry": 3634.85592
+     "entry": 3634.85592,
+     "closed_at": 1797858900,
+     "r": -1.0
     },
     {
      "type": "pha_that",
@@ -14955,8 +14959,8 @@
    "pick": "SELL",
    "pick_basis": "history",
    "message_id": 1060,
-   "last_bar_t": 1797857100,
-   "last_price": 3634.85592
+   "last_bar_t": 1797858900,
+   "last_price": 3643.13983
   }
  ],
  "prior": {
@@ -15095,7 +15099,7 @@
    "basis": "hyp35, nghieng theo ky vong lich su TRAIN 60%"
   }
  },
- "last_fetch": 1797858051.5581527,
+ "last_fetch": 1797859847.4178348,
  "stats": {
   "by_type": [
    {
@@ -15225,5 +15229,5 @@
    "flat": 13
   }
  },
- "updated_at": 1797858051.5581527
+ "updated_at": 1797859847.4178348
 }
