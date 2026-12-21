@@ -2833,9 +2833,9 @@
   },
   "data_health": {
     "ok": true,
-    "ts": 1797887741.4039361,
+    "ts": 1797888647.1410306,
     "source": "twelvedata:XAU/USD",
-    "latest_bar_t": 1797887640
+    "latest_bar_t": 1797888540
   },
   "monitor": {
     "n": 5,
@@ -3215,7 +3215,7 @@
   "calendar_snapshot": {
     "status": "VERIFIED",
     "source": "https://nfs.faireconomy.media/ff_calendar_thisweek.json",
-    "fetched_at": 1797886846.175179,
+    "fetched_at": 1797888647.143117,
     "coverage_start": 1797742800.0,
     "coverage_end": 1798347600.0,
     "coverage_basis": "thisweek export contract; America/New_York week, not event min/max",
@@ -3526,7 +3526,7 @@
   "calendar_health": {
     "status": "PASS",
     "reason": "verified_no_blocking_event",
-    "checked_at": 1797887741.406413,
+    "checked_at": 1797888647.245339,
     "source": "https://nfs.faireconomy.media/ff_calendar_thisweek.json"
   },
   "portfolio": {
@@ -210736,10 +210736,6 @@
     "alerted": false,
     "recent": [
       [
-        1797801354.579472,
-        0
-      ],
-      [
         1797802260.682978,
         0
       ],
@@ -211126,15 +211122,19 @@
       [
         1797887741.197593,
         0
+      ],
+      [
+        1797888646.913657,
+        0
       ]
     ]
   },
   "pa_report": {
-    "generated_at": 1797887741.414782,
+    "generated_at": 1797888647.254301,
     "week": {
       "label": "Tuần 19/12 - 22/12/2026",
       "start": 1797638400.0,
-      "end": 1797887741.414782,
+      "end": 1797888647.254301,
       "stats": {
         "issued": 0,
         "filled": 0,
@@ -211231,7 +211231,7 @@
     "month": {
       "label": "Tháng 12/2026",
       "start": 1796058000.0,
-      "end": 1797887741.414782,
+      "end": 1797888647.254301,
       "stats": {
         "issued": 0,
         "filled": 0,
@@ -211328,7 +211328,7 @@
     "all": {
       "label": "Từ khi bắt đầu sổ lệnh v2",
       "start": 0,
-      "end": 1797887741.414782,
+      "end": 1797888647.254301,
       "stats": {
         "issued": 9,
         "filled": 5,
