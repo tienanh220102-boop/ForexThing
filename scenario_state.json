@@ -14848,7 +14848,9 @@
       "avg_r": 0.0629,
       "hit": 83,
       "done": 315
-     }
+     },
+     "swept": false,
+     "beyond": 0
     },
     {
      "type": "quet_dao",
@@ -14870,7 +14872,9 @@
       "avg_r": 0.0629,
       "hit": 83,
       "done": 315
-     }
+     },
+     "swept": true,
+     "beyond": 0
     },
     {
      "type": "pha_that",
@@ -14885,14 +14889,18 @@
       "H4 thuận",
       "H1 thuận"
      ],
-     "status": "WAITING",
+     "status": "TRIGGERED",
      "id": "US-20261221-2",
      "hist": {
       "n": 314,
       "avg_r": 0.0142,
       "hit": 217,
       "done": 274
-     }
+     },
+     "run": 2,
+     "beyond": 0,
+     "triggered_at": 1797858000,
+     "entry": 3634.85592
     },
     {
      "type": "pha_that",
@@ -14904,14 +14912,17 @@
      "text": "Phá thật đỉnh 3,655.9: 2 nến M15 đóng trên, không quay lại → theo mua, mục tiêu 3,664.4",
      "score": 0,
      "why": [],
-     "status": "WAITING",
+     "status": "INVALIDATED",
      "id": "US-20261221-3",
      "hist": {
       "n": 314,
       "avg_r": 0.0142,
       "hit": 217,
       "done": 274
-     }
+     },
+     "run": 0,
+     "beyond": 2,
+     "closed_at": 1797858000
     },
     {
      "type": "qml",
@@ -14929,20 +14940,23 @@
      "why": [
       "ngày đi ngang hợp đảo chiều"
      ],
-     "status": "WAITING",
+     "status": "INVALIDATED",
      "id": "US-20261221-4",
      "hist": {
       "n": 40,
       "avg_r": -0.0667,
       "hit": 6,
       "done": 21
-     }
+     },
+     "closed_at": 1797857100
     }
    ],
    "status": "OPEN",
    "pick": "SELL",
    "pick_basis": "history",
-   "message_id": 1060
+   "message_id": 1060,
+   "last_bar_t": 1797857100,
+   "last_price": 3634.85592
   }
  ],
  "prior": {
@@ -15081,7 +15095,7 @@
    "basis": "hyp35, nghieng theo ky vong lich su TRAIN 60%"
   }
  },
- "last_fetch": 1797856248.0569463,
+ "last_fetch": 1797858051.5581527,
  "stats": {
   "by_type": [
    {
@@ -15211,5 +15225,5 @@
    "flat": 13
   }
  },
- "updated_at": 1797856248.0569463
+ "updated_at": 1797858051.5581527
 }
