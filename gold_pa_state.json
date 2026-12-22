@@ -2833,9 +2833,9 @@
   },
   "data_health": {
     "ok": true,
-    "ts": 1797940850.9736006,
+    "ts": 1797941742.314362,
     "source": "twelvedata:XAU/USD",
-    "latest_bar_t": 1797940740
+    "latest_bar_t": 1797941640
   },
   "monitor": {
     "n": 5,
@@ -3527,7 +3527,7 @@
   "calendar_health": {
     "status": "PASS",
     "reason": "verified_no_blocking_event",
-    "checked_at": 1797940851.015638,
+    "checked_at": 1797941742.318484,
     "source": "https://nfs.faireconomy.media/ff_calendar_thisweek.json"
   },
   "portfolio": {
@@ -211161,7 +211161,7 @@
           }
         ],
         "purpose": "counterfactual from first_seen; baseline 6h limit; ignores admission filters; never sent",
-        "last_bar_t": 1797940740,
+        "last_bar_t": 1797941640,
         "initial_risk": 11.94111486013935,
         "active_sl": 3614.8131748601395,
         "filled_ts": 1797916560,
@@ -211605,7 +211605,7 @@
           }
         ],
         "purpose": "counterfactual from first_seen; baseline 6h limit; ignores admission filters; never sent",
-        "last_bar_t": 1797940740,
+        "last_bar_t": 1797941640,
         "initial_risk": 16.107927506957367,
         "active_sl": 3614.0858075069573,
         "filled_ts": 1797923760,
@@ -211745,7 +211745,7 @@
           }
         ],
         "purpose": "counterfactual from first_seen; baseline 6h limit; ignores admission filters; never sent",
-        "last_bar_t": 1797940740,
+        "last_bar_t": 1797941640,
         "initial_risk": 17.917098253046788,
         "active_sl": 3616.722625036177,
         "filled_ts": 1797927840,
@@ -212189,7 +212189,7 @@
           }
         ],
         "purpose": "counterfactual from first_seen; baseline 6h limit; ignores admission filters; never sent",
-        "last_bar_t": 1797940740,
+        "last_bar_t": 1797941640,
         "initial_risk": 21.20339335014023,
         "active_sl": 3607.11375335014,
         "filled_ts": 1797934560,
@@ -212208,10 +212208,6 @@
     "last_reason": "EXECUTION_DATA_REJECTED provider transport failure",
     "alerted": false,
     "recent": [
-      [
-        1797855338.536507,
-        0
-      ],
       [
         1797856246.882897,
         0
@@ -212599,15 +212595,19 @@
       [
         1797940850.692066,
         0
+      ],
+      [
+        1797941742.117546,
+        0
       ]
     ]
   },
   "pa_report": {
-    "generated_at": 1797940851.019959,
+    "generated_at": 1797941742.326471,
     "week": {
       "label": "Tuần 19/12 - 22/12/2026",
       "start": 1797638400.0,
-      "end": 1797940851.019959,
+      "end": 1797941742.326471,
       "stats": {
         "issued": 0,
         "filled": 0,
@@ -212704,7 +212704,7 @@
     "month": {
       "label": "Tháng 12/2026",
       "start": 1796058000.0,
-      "end": 1797940851.019959,
+      "end": 1797941742.326471,
       "stats": {
         "issued": 0,
         "filled": 0,
@@ -212801,7 +212801,7 @@
     "all": {
       "label": "Từ khi bắt đầu sổ lệnh v2",
       "start": 0,
-      "end": 1797940851.019959,
+      "end": 1797941742.326471,
       "stats": {
         "issued": 9,
         "filled": 5,
