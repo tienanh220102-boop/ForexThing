@@ -2833,9 +2833,9 @@
   },
   "data_health": {
     "ok": true,
-    "ts": 1797926446.6225526,
+    "ts": 1797927357.1088626,
     "source": "twelvedata:XAU/USD",
-    "latest_bar_t": 1797926340
+    "latest_bar_t": 1797927240
   },
   "monitor": {
     "n": 5,
@@ -3070,7 +3070,7 @@
     ]
   },
   "observation_summary": {
-    "count": 275,
+    "count": 276,
     "groups": {
       "ACCEPTED": {
         "candidates": 9,
@@ -3183,7 +3183,7 @@
         "later_accepted": 0
       },
       "MONITOR_REVIEW": {
-        "candidates": 206,
+        "candidates": 207,
         "shadow_resolved": 151,
         "shadow_net_r": 12.8742541463578,
         "shadow_wins": 68,
@@ -3194,7 +3194,8 @@
           "DATA_GAP": 1,
           "TIMEOUT": 1,
           "NOFILL": 2,
-          "OPEN": 2
+          "OPEN": 2,
+          "PENDING": 1
         },
         "later_accepted": 0
       },
@@ -3214,320 +3215,15 @@
     "capacity_reached": false
   },
   "calendar_snapshot": {
-    "status": "VERIFIED",
+    "status": "UNKNOWN",
     "source": "https://nfs.faireconomy.media/ff_calendar_thisweek.json",
-    "fetched_at": 1797926446.625604,
-    "coverage_start": 1797742800.0,
-    "coverage_end": 1798347600.0,
-    "coverage_basis": "thisweek export contract; America/New_York week, not event min/max",
-    "sha256": "f52d11a5d3f2d77432a1b23612061d58d4b716472c5c405c40b47663920eca2c",
-    "events": [
-      {
-        "title": "Private Sector Credit m/m",
-        "currency": "AUD",
-        "ts": 1797813000.0,
-        "impact": "low"
-      },
-      {
-        "title": "1-y Loan Prime Rate",
-        "currency": "CNY",
-        "ts": 1797814800.0,
-        "impact": "low"
-      },
-      {
-        "title": "5-y Loan Prime Rate",
-        "currency": "CNY",
-        "ts": 1797814800.0,
-        "impact": "low"
-      },
-      {
-        "title": "Credit Card Spending y/y",
-        "currency": "NZD",
-        "ts": 1797818400.0,
-        "impact": "low"
-      },
-      {
-        "title": "German Buba Monthly Report",
-        "currency": "EUR",
-        "ts": 1797850800.0,
-        "impact": "low"
-      },
-      {
-        "title": "CBI Realized Sales",
-        "currency": "GBP",
-        "ts": 1797850800.0,
-        "impact": "low"
-      },
-      {
-        "title": "Consumer Confidence",
-        "currency": "EUR",
-        "ts": 1797865200.0,
-        "impact": "low"
-      },
-      {
-        "title": "Monetary Policy Meeting Minutes",
-        "currency": "AUD",
-        "ts": 1797899400.0,
-        "impact": "low"
-      },
-      {
-        "title": "BOJ Core CPI y/y",
-        "currency": "JPY",
-        "ts": 1797915600.0,
-        "impact": "low"
-      },
-      {
-        "title": "Current Account",
-        "currency": "GBP",
-        "ts": 1797922800.0,
-        "impact": "low"
-      },
-      {
-        "title": "Final GDP q/q",
-        "currency": "GBP",
-        "ts": 1797922800.0,
-        "impact": "low"
-      },
-      {
-        "title": "Public Sector Net Borrowing",
-        "currency": "GBP",
-        "ts": 1797922800.0,
-        "impact": "low"
-      },
-      {
-        "title": "Revised Business Investment q/q",
-        "currency": "GBP",
-        "ts": 1797922800.0,
-        "impact": "low"
-      },
-      {
-        "title": "ADP Weekly Employment Change",
-        "currency": "USD",
-        "ts": 1797945300.0,
-        "impact": "low"
-      },
-      {
-        "title": "NHPI m/m",
-        "currency": "CAD",
-        "ts": 1797946200.0,
-        "impact": "low"
-      },
-      {
-        "title": "CB Leading Index m/m",
-        "currency": "CNY",
-        "ts": 1797948000.0,
-        "impact": "low"
-      },
-      {
-        "title": "CB Consumer Confidence",
-        "currency": "USD",
-        "ts": 1797951600.0,
-        "impact": "medium"
-      },
-      {
-        "title": "Richmond Manufacturing Index",
-        "currency": "USD",
-        "ts": 1797951600.0,
-        "impact": "low"
-      },
-      {
-        "title": "API Weekly Statistical Bulletin",
-        "currency": "USD",
-        "ts": 1797975000.0,
-        "impact": "low"
-      },
-      {
-        "title": "Monetary Policy Meeting Minutes",
-        "currency": "JPY",
-        "ts": 1797983400.0,
-        "impact": "low"
-      },
-      {
-        "title": "Foreign Direct Investment ytd/y",
-        "currency": "CNY",
-        "ts": 1798009320.0,
-        "impact": "low"
-      },
-      {
-        "title": "UBS Economic Expectations",
-        "currency": "CHF",
-        "ts": 1798016400.0,
-        "impact": "low"
-      },
-      {
-        "title": "GDP m/m",
-        "currency": "CAD",
-        "ts": 1798032600.0,
-        "impact": "high"
-      },
-      {
-        "title": "Core PCE Price Index m/m",
-        "currency": "USD",
-        "ts": 1798032600.0,
-        "impact": "high"
-      },
-      {
-        "title": "Final GDP q/q",
-        "currency": "USD",
-        "ts": 1798032600.0,
-        "impact": "high"
-      },
-      {
-        "title": "Final GDP Price Index q/q",
-        "currency": "USD",
-        "ts": 1798032600.0,
-        "impact": "medium"
-      },
-      {
-        "title": "Core Durable Goods Orders m/m",
-        "currency": "USD",
-        "ts": 1798032600.0,
-        "impact": "low"
-      },
-      {
-        "title": "Durable Goods Orders m/m",
-        "currency": "USD",
-        "ts": 1798032600.0,
-        "impact": "low"
-      },
-      {
-        "title": "Personal Income m/m",
-        "currency": "USD",
-        "ts": 1798032600.0,
-        "impact": "low"
-      },
-      {
-        "title": "Personal Spending m/m",
-        "currency": "USD",
-        "ts": 1798032600.0,
-        "impact": "low"
-      },
-      {
-        "title": "New Home Sales",
-        "currency": "USD",
-        "ts": 1798038000.0,
-        "impact": "low"
-      },
-      {
-        "title": "Crude Oil Inventories",
-        "currency": "USD",
-        "ts": 1798039800.0,
-        "impact": "low"
-      },
-      {
-        "title": "Natural Gas Storage",
-        "currency": "USD",
-        "ts": 1798045200.0,
-        "impact": "low"
-      },
-      {
-        "title": "BOC Summary of Deliberations",
-        "currency": "CAD",
-        "ts": 1798050600.0,
-        "impact": "low"
-      },
-      {
-        "title": "SPPI y/y",
-        "currency": "JPY",
-        "ts": 1798069800.0,
-        "impact": "low"
-      },
-      {
-        "title": "BOJ Gov Ueda Speaks",
-        "currency": "JPY",
-        "ts": 1798074300.0,
-        "impact": "high"
-      },
-      {
-        "title": "German Bank Holiday",
-        "currency": "EUR",
-        "ts": 1798095720.0,
-        "impact": "holiday"
-      },
-      {
-        "title": "Unemployment Claims",
-        "currency": "USD",
-        "ts": 1798119000.0,
-        "impact": "low"
-      },
-      {
-        "title": "Bank Holiday",
-        "currency": "NZD",
-        "ts": 1798142400.0,
-        "impact": "holiday"
-      },
-      {
-        "title": "Bank Holiday",
-        "currency": "AUD",
-        "ts": 1798146000.0,
-        "impact": "holiday"
-      },
-      {
-        "title": "Tokyo Core CPI y/y",
-        "currency": "JPY",
-        "ts": 1798155000.0,
-        "impact": "medium"
-      },
-      {
-        "title": "Unemployment Rate",
-        "currency": "JPY",
-        "ts": 1798155000.0,
-        "impact": "low"
-      },
-      {
-        "title": "Housing Starts y/y",
-        "currency": "JPY",
-        "ts": 1798174800.0,
-        "impact": "low"
-      },
-      {
-        "title": "Bank Holiday",
-        "currency": "CHF",
-        "ts": 1798182000.0,
-        "impact": "holiday"
-      },
-      {
-        "title": "French Bank Holiday",
-        "currency": "EUR",
-        "ts": 1798182060.0,
-        "impact": "holiday"
-      },
-      {
-        "title": "German Bank Holiday",
-        "currency": "EUR",
-        "ts": 1798182120.0,
-        "impact": "holiday"
-      },
-      {
-        "title": "Italian Bank Holiday",
-        "currency": "EUR",
-        "ts": 1798182180.0,
-        "impact": "holiday"
-      },
-      {
-        "title": "Bank Holiday",
-        "currency": "GBP",
-        "ts": 1798185600.0,
-        "impact": "holiday"
-      },
-      {
-        "title": "Bank Holiday",
-        "currency": "CAD",
-        "ts": 1798203600.0,
-        "impact": "holiday"
-      },
-      {
-        "title": "Bank Holiday",
-        "currency": "USD",
-        "ts": 1798203600.0,
-        "impact": "holiday"
-      }
-    ]
+    "fetched_at": 1797927357.112319,
+    "reason": "http_429"
   },
   "calendar_health": {
-    "status": "PASS",
-    "reason": "verified_no_blocking_event",
-    "checked_at": 1797926446.683045,
+    "status": "UNKNOWN",
+    "reason": "CALENDAR_UNVERIFIED",
+    "checked_at": 1797927357.13373,
     "source": "https://nfs.faireconomy.media/ff_calendar_thisweek.json"
   },
   "portfolio": {
@@ -211161,7 +210857,7 @@
           }
         ],
         "purpose": "counterfactual from first_seen; baseline 6h limit; ignores admission filters; never sent",
-        "last_bar_t": 1797926340,
+        "last_bar_t": 1797927240,
         "initial_risk": 11.94111486013935,
         "active_sl": 3614.8131748601395,
         "filled_ts": 1797916560,
@@ -211595,7 +211291,7 @@
         },
         "remaining": 1.0,
         "realized_r": 0.0,
-        "mfe_r": 0.31788571172724706,
+        "mfe_r": 0.5180517478984012,
         "mae_r": 0.37412075497591474,
         "events": [
           {
@@ -211605,13 +211301,142 @@
           }
         ],
         "purpose": "counterfactual from first_seen; baseline 6h limit; ignores admission filters; never sent",
-        "last_bar_t": 1797926340,
+        "last_bar_t": 1797927240,
         "initial_risk": 16.107927506957367,
         "active_sl": 3614.0858075069573,
         "filled_ts": 1797923760,
         "timeout_at": 1798355760
       },
       "evaluation": "OPEN"
+    },
+    {
+      "id": "5ec68ccd5d0506723e2d",
+      "first_seen": 1797927357.137947,
+      "first_reason": "MONITOR_REVIEW",
+      "order": {
+        "setup": "sweep_reclaim",
+        "dir": "SELL",
+        "signal_bar_t": 1797922800,
+        "level": 3600,
+        "structure": 3604.00419,
+        "entry": 3598.80552678313,
+        "sl": 3616.722625036177,
+        "tp1": 3580.8884285300833,
+        "tp2": 3571.9298794035594,
+        "entry_type": "limit",
+        "session": "EU_US",
+        "regime": "RANGE (dailyER=0.033)",
+        "reason": "Quét thanh khoản trên mức tâm lý 3,600 (râu trên 8.9$ = 44.6× thân) rồi đóng cửa ngược xuống dưới — từ chối giá"
+      },
+      "context": {
+        "source": "twelvedata:XAU/USD",
+        "data_fetched_at": 1797927356.3606322,
+        "bars_sha256": "01930f9e0119f4b9586f0a1298893e311b7947248b90901967a80de3d282c7e4",
+        "rule_version": "2026-10-06-entry-v3",
+        "study_id": "2026-10-06-controls-v1:911ec8637bcc:1792124131",
+        "atr": 11.944732168697962,
+        "h1": {
+          "trend": "DOWN",
+          "confirmed": true,
+          "last_event": "BOS_DOWN",
+          "swing_hi": 3630.02759,
+          "swing_lo": null,
+          "hi_list": [
+            3654.14822,
+            3654.14822,
+            3654.14822,
+            3657.68793,
+            3687.85957,
+            3630.02759
+          ],
+          "lo_list": [
+            3653.92903,
+            3653.92903,
+            3653.92903,
+            3653.67151,
+            3652.96804,
+            3612.19477
+          ],
+          "note": "GIẢM đã xác nhận (BOS xuống)"
+        },
+        "h4": {
+          "trend": "DOWN",
+          "confirmed": false,
+          "last_event": "CHOCH_DOWN",
+          "swing_hi": 3687.85957,
+          "swing_lo": null,
+          "hi_list": [
+            3852.46272,
+            3749.84553,
+            3726.08391,
+            3719.87962,
+            3654.14955,
+            3687.85957
+          ],
+          "lo_list": [
+            3720.33084,
+            3642.58915,
+            3654.13173,
+            3613.8918,
+            3628.53579,
+            3653.92902
+          ],
+          "note": "GIẢM CHƯA xác nhận (mới CHoCH xuống — chờ BOS)"
+        },
+        "calendar": {
+          "status": "UNKNOWN",
+          "source": "https://nfs.faireconomy.media/ff_calendar_thisweek.json",
+          "fetched_at": 1797927357.112319,
+          "reason": "http_429"
+        },
+        "regime": "RANGE (dailyER=0.033)"
+      },
+      "decisions": [
+        {
+          "ts": 1797927357.137947,
+          "reason": "MONITOR_REVIEW"
+        }
+      ],
+      "shadow": {
+        "setup": "sweep_reclaim",
+        "dir": "SELL",
+        "entry": 3598.80552678313,
+        "sl": 3616.722625036177,
+        "tp1": 3580.8884285300833,
+        "tp2": 3571.9298794035594,
+        "stars": null,
+        "probe": null,
+        "align": null,
+        "sl_dist_atr": null,
+        "session": "EU_US",
+        "regime": null,
+        "signal_bar_t": 1797922800,
+        "ts": 1797927357.137947,
+        "date": "2026-12-22",
+        "ledger_version": 2,
+        "mode": "paper",
+        "source": "twelvedata:XAU/USD",
+        "entry_type": "limit",
+        "entry_ref": 3598.80552678313,
+        "status": "PENDING",
+        "policy": "tp1_full",
+        "cost_price": 0.4,
+        "not_before": 1797927360,
+        "expires_at": 1797948957.137947,
+        "execution": {
+          "pricing": "source_cost_allowance",
+          "spread": 0,
+          "slippage": 0,
+          "delay_seconds": 0
+        },
+        "remaining": 1.0,
+        "realized_r": 0.0,
+        "mfe_r": 0.0,
+        "mae_r": 0.0,
+        "events": [],
+        "purpose": "counterfactual from first_seen; baseline 6h limit; ignores admission filters; never sent"
+      },
+      "evaluation": "PENDING"
     }
   ],
   "momentum": {
@@ -211624,14 +211449,6 @@
     "last_reason": "EXECUTION_DATA_REJECTED provider transport failure",
     "alerted": false,
     "recent": [
-      [
-        1797840046.623387,
-        0
-      ],
-      [
-        1797840938.892474,
-        0
-      ],
       [
         1797841846.829322,
         0
@@ -212019,15 +211836,19 @@
       [
         1797926446.341518,
         0
+      ],
+      [
+        1797927356.886562,
+        0
       ]
     ]
   },
   "pa_report": {
-    "generated_at": 1797926446.688822,
+    "generated_at": 1797927357.139985,
     "week": {
       "label": "Tuần 19/12 - 22/12/2026",
       "start": 1797638400.0,
-      "end": 1797926446.688822,
+      "end": 1797927357.139985,
       "stats": {
         "issued": 0,
         "filled": 0,
@@ -212124,7 +211945,7 @@
     "month": {
       "label": "Tháng 12/2026",
       "start": 1796058000.0,
-      "end": 1797926446.688822,
+      "end": 1797927357.139985,
       "stats": {
         "issued": 0,
         "filled": 0,
@@ -212221,7 +212042,7 @@
     "all": {
       "label": "Từ khi bắt đầu sổ lệnh v2",
       "start": 0,
-      "end": 1797926446.688822,
+      "end": 1797927357.139985,
       "stats": {
         "issued": 9,
         "filled": 5,
