@@ -2833,9 +2833,9 @@
   },
   "data_health": {
     "ok": true,
-    "ts": 1797916544.3407304,
+    "ts": 1797917443.2940905,
     "source": "twelvedata:XAU/USD",
-    "latest_bar_t": 1797916440
+    "latest_bar_t": 1797917340
   },
   "monitor": {
     "n": 5,
@@ -3194,7 +3194,7 @@
           "DATA_GAP": 1,
           "TIMEOUT": 1,
           "NOFILL": 2,
-          "PENDING": 1
+          "OPEN": 1
         },
         "later_accepted": 0
       },
@@ -3527,7 +3527,7 @@
   "calendar_health": {
     "status": "PASS",
     "reason": "verified_no_blocking_event",
-    "checked_at": 1797916544.422448,
+    "checked_at": 1797917443.29733,
     "source": "https://nfs.faireconomy.media/ff_calendar_thisweek.json"
   },
   "portfolio": {
@@ -211120,7 +211120,7 @@
       "shadow": {
         "setup": "breakout",
         "dir": "SELL",
-        "entry": 3602.64446,
+        "entry": 3602.87206,
         "sl": 3614.8131748601395,
         "tp1": 3578.307030279721,
         "tp2": 3566.1383154195814,
@@ -211138,7 +211138,7 @@
         "source": "twelvedata:XAU/USD",
         "entry_type": "market",
         "entry_ref": 3602.64446,
-        "status": "PENDING",
+        "status": "OPEN",
         "policy": "tp1_full",
         "cost_price": 0.4,
         "not_before": 1797916560,
@@ -211152,11 +211152,22 @@
         "remaining": 1.0,
         "realized_r": 0.0,
         "mfe_r": 0.0,
-        "mae_r": 0.0,
-        "events": [],
-        "purpose": "counterfactual from first_seen; baseline 6h limit; ignores admission filters; never sent"
+        "mae_r": 0.4423682429881808,
+        "events": [
+          {
+            "type": "FILL",
+            "ts": 1797916560,
+            "price": 3602.87206
+          }
+        ],
+        "purpose": "counterfactual from first_seen; baseline 6h limit; ignores admission filters; never sent",
+        "last_bar_t": 1797917340,
+        "initial_risk": 11.94111486013935,
+        "active_sl": 3614.8131748601395,
+        "filled_ts": 1797916560,
+        "timeout_at": 1798348560
       },
-      "evaluation": "PENDING"
+      "evaluation": "OPEN"
     }
   ],
   "momentum": {
@@ -211169,10 +211180,6 @@
     "last_reason": "EXECUTION_DATA_REJECTED provider transport failure",
     "alerted": false,
     "recent": [
-      [
-        1797831040.12009,
-        0
-      ],
       [
         1797831939.772384,
         0
@@ -211560,15 +211567,19 @@
       [
         1797916544.156288,
         0
+      ],
+      [
+        1797917442.962312,
+        0
       ]
     ]
   },
   "pa_report": {
-    "generated_at": 1797916544.429715,
+    "generated_at": 1797917443.303167,
     "week": {
       "label": "Tuần 19/12 - 22/12/2026",
       "start": 1797638400.0,
-      "end": 1797916544.429715,
+      "end": 1797917443.303167,
       "stats": {
         "issued": 0,
         "filled": 0,
@@ -211665,7 +211676,7 @@
     "month": {
       "label": "Tháng 12/2026",
       "start": 1796058000.0,
-      "end": 1797916544.429715,
+      "end": 1797917443.303167,
       "stats": {
         "issued": 0,
         "filled": 0,
@@ -211762,7 +211773,7 @@
     "all": {
       "label": "Từ khi bắt đầu sổ lệnh v2",
       "start": 0,
-      "end": 1797916544.429715,
+      "end": 1797917443.303167,
       "stats": {
         "issued": 9,
         "filled": 5,
