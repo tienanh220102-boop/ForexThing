@@ -2833,9 +2833,9 @@
   },
   "data_health": {
     "ok": true,
-    "ts": 1798029044.9572966,
+    "ts": 1798029941.0811791,
     "source": "twelvedata:XAU/USD",
-    "latest_bar_t": 1798028940
+    "latest_bar_t": 1798029840
   },
   "monitor": {
     "n": 5,
@@ -3532,7 +3532,7 @@
   "calendar_health": {
     "status": "HARD",
     "reason": "Core PCE Price Index m/m; Final GDP q/q",
-    "checked_at": 1798029045.097228,
+    "checked_at": 1798029941.083676,
     "source": "https://nfs.faireconomy.media/ff_calendar_thisweek.json"
   },
   "portfolio": {
@@ -212713,14 +212713,6 @@
     "alerted": false,
     "recent": [
       [
-        1797942647.736099,
-        0
-      ],
-      [
-        1797943538.872528,
-        0
-      ],
-      [
         1797944453.197043,
         0
       ],
@@ -213115,15 +213107,19 @@
       [
         1798029044.797158,
         0
+      ],
+      [
+        1798029940.865573,
+        0
       ]
     ]
   },
   "pa_report": {
-    "generated_at": 1798029045.104044,
+    "generated_at": 1798029941.092253,
     "week": {
       "label": "Tuần 19/12 - 23/12/2026",
       "start": 1797638400.0,
-      "end": 1798029045.104044,
+      "end": 1798029941.092253,
       "stats": {
         "issued": 0,
         "filled": 0,
@@ -213220,7 +213216,7 @@
     "month": {
       "label": "Tháng 12/2026",
       "start": 1796058000.0,
-      "end": 1798029045.104044,
+      "end": 1798029941.092253,
       "stats": {
         "issued": 0,
         "filled": 0,
@@ -213317,7 +213313,7 @@
     "all": {
       "label": "Từ khi bắt đầu sổ lệnh v2",
       "start": 0,
-      "end": 1798029045.104044,
+      "end": 1798029941.092253,
       "stats": {
         "issued": 9,
         "filled": 5,
