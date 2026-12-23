@@ -2833,9 +2833,9 @@
   },
   "data_health": {
     "ok": true,
-    "ts": 1798061442.8439794,
+    "ts": 1798062342.578999,
     "source": "twelvedata:XAU/USD",
-    "latest_bar_t": 1798061340
+    "latest_bar_t": 1798062240
   },
   "monitor": {
     "n": 5,
@@ -3533,7 +3533,7 @@
   "calendar_health": {
     "status": "PASS",
     "reason": "verified_no_blocking_event",
-    "checked_at": 1798061442.910951,
+    "checked_at": 1798062342.582503,
     "source": "https://nfs.faireconomy.media/ff_calendar_thisweek.json"
   },
   "portfolio": {
@@ -213605,7 +213605,7 @@
           }
         ],
         "purpose": "counterfactual from first_seen; baseline 6h limit; ignores admission filters; never sent",
-        "last_bar_t": 1798061340,
+        "last_bar_t": 1798062240,
         "initial_risk": 16.408520967809636,
         "active_sl": 3606.26798903219,
         "filled_ts": 1798060560,
@@ -213624,10 +213624,6 @@
     "last_reason": "EXECUTION_DATA_REJECTED provider transport failure",
     "alerted": false,
     "recent": [
-      [
-        1797975051.161886,
-        0
-      ],
       [
         1797975955.071478,
         0
@@ -214027,15 +214023,19 @@
       [
         1798061442.637164,
         0
+      ],
+      [
+        1798062341.534741,
+        0
       ]
     ]
   },
   "pa_report": {
-    "generated_at": 1798061442.917575,
+    "generated_at": 1798062342.590912,
     "week": {
       "label": "Tuần 19/12 - 24/12/2026",
       "start": 1797638400.0,
-      "end": 1798061442.917575,
+      "end": 1798062342.590912,
       "stats": {
         "issued": 0,
         "filled": 0,
@@ -214132,7 +214132,7 @@
     "month": {
       "label": "Tháng 12/2026",
       "start": 1796058000.0,
-      "end": 1798061442.917575,
+      "end": 1798062342.590912,
       "stats": {
         "issued": 0,
         "filled": 0,
@@ -214229,7 +214229,7 @@
     "all": {
       "label": "Từ khi bắt đầu sổ lệnh v2",
       "start": 0,
-      "end": 1798061442.917575,
+      "end": 1798062342.590912,
       "stats": {
         "issued": 9,
         "filled": 5,
