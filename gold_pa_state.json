@@ -2833,9 +2833,9 @@
   },
   "data_health": {
     "ok": true,
-    "ts": 1798011035.9763627,
+    "ts": 1798011940.2903268,
     "source": "twelvedata:XAU/USD",
-    "latest_bar_t": 1798010940
+    "latest_bar_t": 1798011840
   },
   "monitor": {
     "n": 5,
@@ -3215,11 +3215,11 @@
   "calendar_snapshot": {
     "status": "VERIFIED",
     "source": "https://nfs.faireconomy.media/ff_calendar_thisweek.json",
-    "fetched_at": 1798011035.977663,
+    "fetched_at": 1798011940.292302,
     "coverage_start": 1797742800.0,
     "coverage_end": 1798347600.0,
     "coverage_basis": "thisweek export contract; America/New_York week, not event min/max",
-    "sha256": "1cf82798fd2166af4accfe074e2c102376e62c44ebc3d4d3ca2ac5ababea770a",
+    "sha256": "759b90a0381c2249e44b8d224b620194a5bceda26620997fb8f8073ff890daa7",
     "events": [
       {
         "title": "Private Sector Credit m/m",
@@ -3348,12 +3348,6 @@
         "impact": "low"
       },
       {
-        "title": "Foreign Direct Investment ytd/y",
-        "currency": "CNY",
-        "ts": 1798009320.0,
-        "impact": "low"
-      },
-      {
         "title": "UBS Economic Expectations",
         "currency": "CHF",
         "ts": 1798016400.0,
@@ -3444,6 +3438,12 @@
         "impact": "high"
       },
       {
+        "title": "Foreign Direct Investment ytd/y",
+        "currency": "CNY",
+        "ts": 1798095720.0,
+        "impact": "low"
+      },
+      {
         "title": "German Bank Holiday",
         "currency": "EUR",
         "ts": 1798095720.0,
@@ -3532,7 +3532,7 @@
   "calendar_health": {
     "status": "PASS",
     "reason": "verified_no_blocking_event",
-    "checked_at": 1798011036.018856,
+    "checked_at": 1798011940.469946,
     "source": "https://nfs.faireconomy.media/ff_calendar_thisweek.json"
   },
   "portfolio": {
@@ -212713,10 +212713,6 @@
     "alerted": false,
     "recent": [
       [
-        1797924658.355839,
-        0
-      ],
-      [
         1797925540.207063,
         0
       ],
@@ -213115,15 +213111,19 @@
       [
         1798011035.874682,
         0
+      ],
+      [
+        1798011940.089948,
+        0
       ]
     ]
   },
   "pa_report": {
-    "generated_at": 1798011036.023983,
+    "generated_at": 1798011940.4769,
     "week": {
       "label": "Tuần 19/12 - 23/12/2026",
       "start": 1797638400.0,
-      "end": 1798011036.023983,
+      "end": 1798011940.4769,
       "stats": {
         "issued": 0,
         "filled": 0,
@@ -213220,7 +213220,7 @@
     "month": {
       "label": "Tháng 12/2026",
       "start": 1796058000.0,
-      "end": 1798011036.023983,
+      "end": 1798011940.4769,
       "stats": {
         "issued": 0,
         "filled": 0,
@@ -213317,7 +213317,7 @@
     "all": {
       "label": "Từ khi bắt đầu sổ lệnh v2",
       "start": 0,
-      "end": 1798011036.023983,
+      "end": 1798011940.4769,
       "stats": {
         "issued": 9,
         "filled": 5,
