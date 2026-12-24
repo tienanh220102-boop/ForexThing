@@ -2833,9 +2833,9 @@
   },
   "data_health": {
     "ok": true,
-    "ts": 1798094741.137917,
+    "ts": 1798095649.774806,
     "source": "twelvedata:XAU/USD",
-    "latest_bar_t": 1798094640
+    "latest_bar_t": 1798095540
   },
   "monitor": {
     "n": 5,
@@ -3216,11 +3216,11 @@
   "calendar_snapshot": {
     "status": "VERIFIED",
     "source": "https://nfs.faireconomy.media/ff_calendar_thisweek.json",
-    "fetched_at": 1798093849.272857,
+    "fetched_at": 1798095649.778231,
     "coverage_start": 1797742800.0,
     "coverage_end": 1798347600.0,
     "coverage_basis": "thisweek export contract; America/New_York week, not event min/max",
-    "sha256": "961a11528ee24f4b530b995073688aaee99f1be18e1a1c5475aa595da4233a51",
+    "sha256": "33aef132239bf6f9ae0da3c85ae8673da814811d8b7020cb2f34aff14e5de3de",
     "events": [
       {
         "title": "Private Sector Credit m/m",
@@ -3445,12 +3445,6 @@
         "impact": "high"
       },
       {
-        "title": "Foreign Direct Investment ytd/y",
-        "currency": "CNY",
-        "ts": 1798095720.0,
-        "impact": "low"
-      },
-      {
         "title": "German Bank Holiday",
         "currency": "EUR",
         "ts": 1798095720.0,
@@ -3499,6 +3493,12 @@
         "impact": "holiday"
       },
       {
+        "title": "Foreign Direct Investment ytd/y",
+        "currency": "CNY",
+        "ts": 1798182120.0,
+        "impact": "low"
+      },
+      {
         "title": "German Bank Holiday",
         "currency": "EUR",
         "ts": 1798182120.0,
@@ -3533,7 +3533,7 @@
   "calendar_health": {
     "status": "PASS",
     "reason": "verified_no_blocking_event",
-    "checked_at": 1798094741.141733,
+    "checked_at": 1798095649.832249,
     "source": "https://nfs.faireconomy.media/ff_calendar_thisweek.json"
   },
   "portfolio": {
@@ -215450,7 +215450,7 @@
           }
         ],
         "purpose": "counterfactual from first_seen; baseline 6h limit; ignores admission filters; never sent",
-        "last_bar_t": 1798094640,
+        "last_bar_t": 1798095540,
         "initial_risk": 13.992089458859027,
         "active_sl": 3622.355020541141,
         "filled_ts": 1798085760,
@@ -215900,7 +215900,7 @@
           }
         ],
         "purpose": "counterfactual from first_seen; baseline 6h limit; ignores admission filters; never sent",
-        "last_bar_t": 1798094640,
+        "last_bar_t": 1798095540,
         "initial_risk": 14.53970610465467,
         "active_sl": 3629.1223738953454,
         "filled_ts": 1798089360,
@@ -216350,7 +216350,7 @@
           }
         ],
         "purpose": "counterfactual from first_seen; baseline 6h limit; ignores admission filters; never sent",
-        "last_bar_t": 1798094640,
+        "last_bar_t": 1798095540,
         "initial_risk": 14.946872275751048,
         "active_sl": 3638.149527724249,
         "filled_ts": 1798092960,
@@ -216369,10 +216369,6 @@
     "last_reason": "EXECUTION_DATA_REJECTED provider transport failure",
     "alerted": false,
     "recent": [
-      [
-        1798008341.472594,
-        0
-      ],
       [
         1798009255.329014,
         0
@@ -216772,15 +216768,19 @@
       [
         1798094740.639148,
         0
+      ],
+      [
+        1798095649.279131,
+        0
       ]
     ]
   },
   "pa_report": {
-    "generated_at": 1798094741.148675,
+    "generated_at": 1798095649.838908,
     "week": {
       "label": "Tuần 19/12 - 24/12/2026",
       "start": 1797638400.0,
-      "end": 1798094741.148675,
+      "end": 1798095649.838908,
       "stats": {
         "issued": 0,
         "filled": 0,
@@ -216877,7 +216877,7 @@
     "month": {
       "label": "Tháng 12/2026",
       "start": 1796058000.0,
-      "end": 1798094741.148675,
+      "end": 1798095649.838908,
       "stats": {
         "issued": 0,
         "filled": 0,
@@ -216974,7 +216974,7 @@
     "all": {
       "label": "Từ khi bắt đầu sổ lệnh v2",
       "start": 0,
-      "end": 1798094741.148675,
+      "end": 1798095649.838908,
       "stats": {
         "issued": 9,
         "filled": 5,
