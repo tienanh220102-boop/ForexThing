@@ -2833,9 +2833,9 @@
   },
   "data_health": {
     "ok": true,
-    "ts": 1798105535.3427691,
+    "ts": 1798106456.5651307,
     "source": "twelvedata:XAU/USD",
-    "latest_bar_t": 1798105440
+    "latest_bar_t": 1798106340
   },
   "monitor": {
     "n": 5,
@@ -3216,7 +3216,7 @@
   "calendar_snapshot": {
     "status": "VERIFIED",
     "source": "https://nfs.faireconomy.media/ff_calendar_thisweek.json",
-    "fetched_at": 1798104639.189419,
+    "fetched_at": 1798106456.569165,
     "coverage_start": 1797742800.0,
     "coverage_end": 1798347600.0,
     "coverage_basis": "thisweek export contract; America/New_York week, not event min/max",
@@ -3533,7 +3533,7 @@
   "calendar_health": {
     "status": "PASS",
     "reason": "verified_no_blocking_event",
-    "checked_at": 1798105535.345676,
+    "checked_at": 1798106456.724422,
     "source": "https://nfs.faireconomy.media/ff_calendar_thisweek.json"
   },
   "portfolio": {
@@ -215911,7 +215911,7 @@
           }
         ],
         "purpose": "counterfactual from first_seen; baseline 6h limit; ignores admission filters; never sent",
-        "last_bar_t": 1798105440,
+        "last_bar_t": 1798106340,
         "initial_risk": 14.53970610465467,
         "active_sl": 3629.1223738953454,
         "filled_ts": 1798089360,
@@ -216361,7 +216361,7 @@
           }
         ],
         "purpose": "counterfactual from first_seen; baseline 6h limit; ignores admission filters; never sent",
-        "last_bar_t": 1798105440,
+        "last_bar_t": 1798106340,
         "initial_risk": 14.946872275751048,
         "active_sl": 3638.149527724249,
         "filled_ts": 1798092960,
@@ -216811,7 +216811,7 @@
           }
         ],
         "purpose": "counterfactual from first_seen; baseline 6h limit; ignores admission filters; never sent",
-        "last_bar_t": 1798105440,
+        "last_bar_t": 1798106340,
         "initial_risk": 12.484779881360737,
         "active_sl": 3637.1218501186395,
         "filled_ts": 1798096560,
@@ -216830,14 +216830,6 @@
     "last_reason": "EXECUTION_DATA_REJECTED provider transport failure",
     "alerted": false,
     "recent": [
-      [
-        1798019138.256899,
-        0
-      ],
-      [
-        1798020043.485071,
-        0
-      ],
       [
         1798020946.177647,
         0
@@ -217233,15 +217225,19 @@
       [
         1798105534.999797,
         0
+      ],
+      [
+        1798106456.055027,
+        0
       ]
     ]
   },
   "pa_report": {
-    "generated_at": 1798105535.35016,
+    "generated_at": 1798106456.733031,
     "week": {
       "label": "Tuần 19/12 - 24/12/2026",
       "start": 1797638400.0,
-      "end": 1798105535.35016,
+      "end": 1798106456.733031,
       "stats": {
         "issued": 0,
         "filled": 0,
@@ -217338,7 +217334,7 @@
     "month": {
       "label": "Tháng 12/2026",
       "start": 1796058000.0,
-      "end": 1798105535.35016,
+      "end": 1798106456.733031,
       "stats": {
         "issued": 0,
         "filled": 0,
@@ -217435,7 +217431,7 @@
     "all": {
       "label": "Từ khi bắt đầu sổ lệnh v2",
       "start": 0,
-      "end": 1798105535.35016,
+      "end": 1798106456.733031,
       "stats": {
         "issued": 9,
         "filled": 5,
