@@ -2833,9 +2833,9 @@
   },
   "data_health": {
     "ok": true,
-    "ts": 1798083939.2997262,
+    "ts": 1798084846.118731,
     "source": "twelvedata:XAU/USD",
-    "latest_bar_t": 1798083840
+    "latest_bar_t": 1798084740
   },
   "monitor": {
     "n": 5,
@@ -3216,11 +3216,11 @@
   "calendar_snapshot": {
     "status": "VERIFIED",
     "source": "https://nfs.faireconomy.media/ff_calendar_thisweek.json",
-    "fetched_at": 1798083046.044526,
+    "fetched_at": 1798084846.122379,
     "coverage_start": 1797742800.0,
     "coverage_end": 1798347600.0,
     "coverage_basis": "thisweek export contract; America/New_York week, not event min/max",
-    "sha256": "f21c45b54cf1aaef70e16b56fa5c08b12275752e4a87325133b001b5aece8fb1",
+    "sha256": "de5661f9836c80fa55e07ab5d112b903b3adc7ac8fef5e449af2657ef7e8b772",
     "events": [
       {
         "title": "Private Sector Credit m/m",
@@ -3441,7 +3441,7 @@
       {
         "title": "BOJ Gov Ueda Speaks",
         "currency": "JPY",
-        "ts": 1798074300.0,
+        "ts": 1798086900.0,
         "impact": "high"
       },
       {
@@ -3533,7 +3533,7 @@
   "calendar_health": {
     "status": "PASS",
     "reason": "verified_no_blocking_event",
-    "checked_at": 1798083939.303571,
+    "checked_at": 1798084846.168335,
     "source": "https://nfs.faireconomy.media/ff_calendar_thisweek.json"
   },
   "portfolio": {
@@ -214519,7 +214519,7 @@
         "remaining": 1.0,
         "realized_r": 0.0,
         "mfe_r": 0.6457062109122554,
-        "mae_r": 0.9345104688938475,
+        "mae_r": 0.9966910333577518,
         "events": [
           {
             "type": "FILL",
@@ -214528,7 +214528,7 @@
           }
         ],
         "purpose": "counterfactual from first_seen; baseline 6h limit; ignores admission filters; never sent",
-        "last_bar_t": 1798083840,
+        "last_bar_t": 1798084740,
         "initial_risk": 19.134274676628593,
         "active_sl": 3636.559184676629,
         "filled_ts": 1798071360,
@@ -214968,7 +214968,7 @@
         },
         "remaining": 1.0,
         "realized_r": 0.0,
-        "mfe_r": 0.48695733100229743,
+        "mfe_r": 0.6184151161303955,
         "mae_r": 0.21876224252392523,
         "events": [
           {
@@ -214978,7 +214978,7 @@
           }
         ],
         "purpose": "counterfactual from first_seen; baseline 6h limit; ignores admission filters; never sent",
-        "last_bar_t": 1798083840,
+        "last_bar_t": 1798084740,
         "initial_risk": 13.071268455694735,
         "active_sl": 3615.3411315443054,
         "filled_ts": 1798082160,
@@ -215396,15 +215396,19 @@
       [
         1798083939.027206,
         0
+      ],
+      [
+        1798084845.869128,
+        0
       ]
     ]
   },
   "pa_report": {
-    "generated_at": 1798083939.31159,
+    "generated_at": 1798084846.176035,
     "week": {
       "label": "Tuần 19/12 - 24/12/2026",
       "start": 1797638400.0,
-      "end": 1798083939.31159,
+      "end": 1798084846.176035,
       "stats": {
         "issued": 0,
         "filled": 0,
@@ -215501,7 +215505,7 @@
     "month": {
       "label": "Tháng 12/2026",
       "start": 1796058000.0,
-      "end": 1798083939.31159,
+      "end": 1798084846.176035,
       "stats": {
         "issued": 0,
         "filled": 0,
@@ -215598,7 +215602,7 @@
     "all": {
       "label": "Từ khi bắt đầu sổ lệnh v2",
       "start": 0,
-      "end": 1798083939.31159,
+      "end": 1798084846.176035,
       "stats": {
         "issued": 9,
         "filled": 5,
