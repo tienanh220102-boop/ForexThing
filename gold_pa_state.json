@@ -2829,13 +2829,13 @@
   "pa_knowledge": {
     "adjust": {},
     "disabled": "audit_recovery",
-    "updated": 1798045270.250298
+    "updated": 1798132543.840338
   },
   "data_health": {
     "ok": true,
-    "ts": 1798131649.584397,
+    "ts": 1798132543.982448,
     "source": "twelvedata:XAU/USD",
-    "latest_bar_t": 1798131540
+    "latest_bar_t": 1798132440
   },
   "monitor": {
     "n": 5,
@@ -2848,7 +2848,7 @@
     "review_required": true
   },
   "last_weekly": 1797638453.622681,
-  "last_learn": 1798045270.250298,
+  "last_learn": 1798132543.840338,
   "entry_rules": {
     "version": "2026-10-06-entry-v3",
     "max_signal_age_seconds": 2700,
@@ -3532,7 +3532,7 @@
   "calendar_health": {
     "status": "PASS",
     "reason": "verified_no_blocking_event",
-    "checked_at": 1798131649.624728,
+    "checked_at": 1798132543.984473,
     "source": "https://nfs.faireconomy.media/ff_calendar_thisweek.json"
   },
   "portfolio": {
@@ -217325,10 +217325,6 @@
     "alerted": false,
     "recent": [
       [
-        1798045270.250298,
-        0
-      ],
-      [
         1798046155.478164,
         0
       ],
@@ -217727,15 +217723,19 @@
       [
         1798131649.472281,
         0
+      ],
+      [
+        1798132543.840338,
+        0
       ]
     ]
   },
   "pa_report": {
-    "generated_at": 1798131649.633122,
+    "generated_at": 1798132543.990829,
     "week": {
       "label": "Tuần 19/12 - 25/12/2026",
       "start": 1797638400.0,
-      "end": 1798131649.633122,
+      "end": 1798132543.990829,
       "stats": {
         "issued": 0,
         "filled": 0,
@@ -217832,7 +217832,7 @@
     "month": {
       "label": "Tháng 12/2026",
       "start": 1796058000.0,
-      "end": 1798131649.633122,
+      "end": 1798132543.990829,
       "stats": {
         "issued": 0,
         "filled": 0,
@@ -217929,7 +217929,7 @@
     "all": {
       "label": "Từ khi bắt đầu sổ lệnh v2",
       "start": 0,
-      "end": 1798131649.633122,
+      "end": 1798132543.990829,
       "stats": {
         "issued": 9,
         "filled": 5,
