@@ -2833,9 +2833,9 @@
   },
   "data_health": {
     "ok": true,
-    "ts": 1798129850.1643414,
+    "ts": 1798130744.110202,
     "source": "twelvedata:XAU/USD",
-    "latest_bar_t": 1798129740
+    "latest_bar_t": 1798130640
   },
   "monitor": {
     "n": 5,
@@ -3184,17 +3184,16 @@
       },
       "MONITOR_REVIEW": {
         "candidates": 219,
-        "shadow_resolved": 165,
-        "shadow_net_r": 11.5480396590708,
+        "shadow_resolved": 166,
+        "shadow_net_r": 10.520528786628066,
         "shadow_wins": 73,
         "evaluations": {
-          "SL": 92,
+          "SL": 93,
           "TP1": 72,
           "NOT_EVALUABLE": 50,
           "DATA_GAP": 1,
           "TIMEOUT": 1,
-          "NOFILL": 2,
-          "OPEN": 1
+          "NOFILL": 2
         },
         "later_accepted": 0
       },
@@ -3533,7 +3532,7 @@
   "calendar_health": {
     "status": "PASS",
     "reason": "verified_no_blocking_event",
-    "checked_at": 1798129850.24741,
+    "checked_at": 1798130744.113772,
     "source": "https://nfs.faireconomy.media/ff_calendar_thisweek.json"
   },
   "portfolio": {
@@ -215888,7 +215887,7 @@
         "source": "twelvedata:XAU/USD",
         "entry_type": "market",
         "entry_ref": 3643.86241,
-        "status": "OPEN",
+        "status": "CLOSED",
         "policy": "tp1_full",
         "cost_price": 0.4,
         "not_before": 1798089360,
@@ -215899,25 +215898,36 @@
           "slippage": 0,
           "delay_seconds": 0
         },
-        "remaining": 1.0,
-        "realized_r": 0.0,
+        "remaining": 0.0,
+        "realized_r": -1.0,
         "mfe_r": 1.345192252114272,
-        "mae_r": 0.8881747613774741,
+        "mae_r": 0.9830480683116736,
         "events": [
           {
             "type": "FILL",
             "ts": 1798089360,
             "price": 3643.66208
+          },
+          {
+            "type": "SL",
+            "ts": 1798130640,
+            "price": 3629.1223738953454,
+            "fraction": 1.0
           }
         ],
         "purpose": "counterfactual from first_seen; baseline 6h limit; ignores admission filters; never sent",
-        "last_bar_t": 1798129740,
+        "last_bar_t": 1798130580,
         "initial_risk": 14.53970610465467,
         "active_sl": 3629.1223738953454,
         "filled_ts": 1798089360,
-        "timeout_at": 1798521360
+        "timeout_at": 1798521360,
+        "outcome": "SL",
+        "closed_ts": 1798130640,
+        "net_r": -1.0275108724427344,
+        "correct": false,
+        "pips": -149.3971
       },
-      "evaluation": "OPEN"
+      "evaluation": "SL"
     },
     {
       "id": "7d5e260c7549bbb4a166",
@@ -217315,10 +217325,6 @@
     "alerted": false,
     "recent": [
       [
-        1798044340.693938,
-        0
-      ],
-      [
         1798045270.250298,
         0
       ],
@@ -217713,15 +217719,19 @@
       [
         1798129849.792642,
         0
+      ],
+      [
+        1798130743.74973,
+        0
       ]
     ]
   },
   "pa_report": {
-    "generated_at": 1798129850.25451,
+    "generated_at": 1798130744.121359,
     "week": {
       "label": "Tuần 19/12 - 24/12/2026",
       "start": 1797638400.0,
-      "end": 1798129850.25451,
+      "end": 1798130744.121359,
       "stats": {
         "issued": 0,
         "filled": 0,
@@ -217818,7 +217828,7 @@
     "month": {
       "label": "Tháng 12/2026",
       "start": 1796058000.0,
-      "end": 1798129850.25451,
+      "end": 1798130744.121359,
       "stats": {
         "issued": 0,
         "filled": 0,
@@ -217915,7 +217925,7 @@
     "all": {
       "label": "Từ khi bắt đầu sổ lệnh v2",
       "start": 0,
-      "end": 1798129850.25451,
+      "end": 1798130744.121359,
       "stats": {
         "issued": 9,
         "filled": 5,
