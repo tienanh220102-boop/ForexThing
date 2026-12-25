@@ -3,6 +3,7 @@
 
 Luat PULLBACK, chon tren du lieu 2020-2023 (workshop/hyp40_swing_direction.py):
 - Moi ngay, tu 23:00 UTC (06:00 VN): D1 dong tren EMA50 ma 2 ngay qua giam -> BUY; nguoc lai -> SELL.
+- Chi vao khi USD 20 phien ung ho (USD giam -> BUY, tang -> SELL) va VIX <= 30 (hyp44b, hyp45). Thieu so -> khong vao.
 - 40/30/30% tai 0 / 0.5 / 1.0 ATR nguoc chieu. SL chung 1.5 ATR, KHONG doi. TP 1.5 ATR. Het han 72 gio giao dich.
 - 1R = khoan lo khi khop du 3 phan roi cham SL. Mot chu ky tai mot thoi diem.
 KET QUA KIEM CHUNG: chua co loi the co y nghia thong ke -> khong bat tien that.
@@ -25,6 +26,7 @@ SL_ATR = TP_ATR = 1.5
 HOLD_HOURS = 72
 COST, SWAP_DAY = .40, .00015        # USD/oz; %/ngay
 OPEN_HOUR, WINDOW = 23 * 3600, 3 * 3600
+VIX_MAX, MAX_AGE = 30, 5            # MAX_AGE: so ngay toi da cua so USD/VIX
 
 
 def trading(t):
@@ -54,6 +56,20 @@ def direction(d1):
     tr = [max(d['h'] - d['l'], abs(d['h'] - p['c']), abs(d['l'] - p['c'])) for p, d in zip(d1, d1[1:])]
     trend, move = (c[-1] > ema) - (c[-1] < ema), (c[-1] > c[-3]) - (c[-1] < c[-3])
     return (trend if trend and move == -trend else 0), sum(tr[-14:]) / 14, ema
+
+
+def gate(d, m, now):
+    """-> (co vao khong, ly do). Thieu/cu so lieu thi raise de lan chay sau thu lai."""
+    oldest = time.strftime('%Y-%m-%d', time.gmtime(now - MAX_AGE * 86400))
+    if any(k not in m for k in ('usd_20d', 'vix')) or min(m['usd_day'], m['vix_day']) < oldest:
+        raise DataQualityError('thieu so USD hoac VIX, chua vao lenh')
+    u, side = m['usd_20d'], 'BUY' if d > 0 else 'SELL'
+    usd = f"USD {'tăng' if u > 0 else 'giảm'} {abs(u):.1f}% trong 20 phiên"
+    if m['vix'] > VIX_MAX:
+        return False, f"Đứng ngoài: VIX {m['vix']:.0f}, thị trường đang hoảng loạn"
+    if u * d >= 0:
+        return False, f'Đứng ngoài: có tín hiệu {side} nhưng {usd}, không ủng hộ'
+    return True, f'{usd}, cùng ủng hộ {side}'
 
 
 def new_cycle(d, price, atr, now, ema=None):
@@ -134,8 +150,8 @@ def open_message(c):
             f"SL cả 3: <b>{c['sl']:,.1f}</b>\nTP cả 3: <b>{c['tp']:,.1f}</b>\n"
             f"Lỗ tối đa dự kiến: ${c['risk'] * 10:,.0f} cho tổng 0,10 lot\n"
             f"Quá {HOLD_HOURS} giờ giao dịch chưa chạm thì đóng, bot sẽ báo.\n\n"
-            f"Vì sao {word}: giá {trend} EMA50 ngày, vừa {pull} 2 ngày. {mg.bias_text(c.get('macro') or {}, c['dir'])}\n"
-            f"⚠ Cách này chưa chứng minh có lãi trên dữ liệu 2020–2026.")
+            f"Vì sao {word}: giá {trend} EMA50 ngày, vừa {pull} 2 ngày. {c.get('why', '')}.\n"
+            f"⚠ Chưa chứng minh có lãi: 2020–2026 lãi nhẹ, 2005–2019 lỗ nhẹ.")
 
 
 def fill_message(c, n):
@@ -205,9 +221,11 @@ def step(state, now, fetch, send, macro=dict):
     d, atr, ema = direction(d1)
     state['last_view'] = {'at': now, 'dir': d, 'atr': atr, 'ema50': ema, 'close': d1[-1]['c'], 'price': price}
     m = state['macro'] = macro()
-    if d:
+    ok, why = gate(d, m, now) if d else (False, 'Đứng ngoài: giá chưa hồi ngược xu hướng')
+    state['last_view'].update(ok=ok, why=why)
+    if ok:
         c = new_cycle(d, price, atr, now, ema)
-        c['macro'] = m
+        c['macro'], c['why'] = m, why
         r = send(open_message(c), None)
         if not r.get('ok'):
             return                                  # chua ghi lenh; lan chay sau thu lai
@@ -249,7 +267,8 @@ def main():
         print(f'[SWING] du lieu: {e}')
     if now - state.get('macro_at', 0) > 20 * 3600:  # dashboard: lam moi bang vi mo moi ngay
         state['macro'], state['macro_at'] = mg.load(), now
-    state['macro_lines'] = mg.lines(state.get('macro') or {}) + [mg.bias_text(state.get('macro') or {})]
+    seen = (state.get('last_view') or {}).get('why')
+    state['macro_lines'] = ([f"• Lần xét lệnh {_vn(state['last_view']['at'])}: {seen}"] if seen else []) + mg.lines(state.get('macro') or {}) + [mg.bias_text(state.get('macro') or {})]
     cur = state['cycles'][-1] if state.get('cycles') else None
     if cur and cur['status'] == 'OPEN' and trading(now):
         try:

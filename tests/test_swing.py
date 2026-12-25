@@ -26,7 +26,31 @@ def h1_uptrend_pullback():
     return out
 
 
+def good(usd=-1.5, vix=15., t=T0):
+    day = datetime.fromtimestamp(t, timezone.utc).strftime('%Y-%m-%d')
+    return {'usd_20d': usd, 'usd_day': day, 'vix': vix, 'vix_day': day}
+
+
 class Swing(unittest.TestCase):
+    def test_gate_usd_vix_and_missing_data(self):
+        self.assertEqual([sw.gate(d, good(u, v), T0)[0] for d, u, v in
+                          ((1, -1, 15), (1, 1, 15), (-1, 1, 15), (-1, -1, 15), (1, -1, 31), (1, 0, 15))],
+                         [True, False, True, False, False, False])
+        for bad in ({}, {'usd_20d': 1.}, good(t=T0 - 9 * 86400)):
+            with self.assertRaises(sw.DataQualityError):
+                sw.gate(1, bad, T0)
+
+    def test_blocked_signal_is_silent_and_missing_data_retries(self):
+        h1, sent, st = h1_uptrend_pullback(), [], {}
+        send = lambda x, r: (sent.append(x), {'ok': True, 'result': {'message_id': 1}})[1]
+        with self.assertRaises(sw.DataQualityError):
+            sw.step(st, T0 + 60, lambda i, n: h1, send, dict)
+        self.assertNotIn('last_day', st)                                 # thu lai o lan chay sau
+        sw.step(st, T0 + 960, lambda i, n: h1, send, lambda: good(2.))
+        self.assertEqual((sent, st['cycles']), ([], []))
+        self.assertIn('không ủng hộ', st['last_view']['why'])
+        self.assertIn('last_day', st)
+
     def test_fill_then_tp(self):
         c = sw.new_cycle(1, 4000., 40., T0, 3900.)
         ev = sw.advance(c, [bar(T0, 4000, 4005, 3979, 3990), bar(T0 + 3600, 3990, 4061, 3989, 4060)], 3600)
@@ -57,11 +81,12 @@ class Swing(unittest.TestCase):
         h1, sent, ok = h1_uptrend_pullback(), [], [False]
         send = lambda text, reply: (sent.append((text, reply)), {'ok': ok[0], 'result': {'message_id': 5}})[1]
         st = {}
-        sw.step(st, T0 + 60, lambda i, n: h1, send)
+        sw.step(st, T0 + 60, lambda i, n: h1, send, good)
         self.assertEqual(st['cycles'], [])               # gui loi -> chua ghi lenh
         ok[0] = True
-        sw.step(st, T0 + 960, lambda i, n: h1, send)
+        sw.step(st, T0 + 960, lambda i, n: h1, send, good)
         self.assertEqual(st['cycles'][0]['dir'], 1)
+        self.assertIn('cùng ủng hộ BUY', sent[-1][0])
         self.assertIn('BUY VÀNG', sent[-1][0])
         self.assertIn('MÔ PHỎNG', sent[-1][0])
         e, a = st['cycles'][0]['entry'], st['cycles'][0]['atr']
@@ -111,10 +136,13 @@ class Macro(unittest.TestCase):
         self.assertNotIn('oil_corr', mg.summarize(px=p))
         self.assertIn('ít liên quan', mg.block(mg.summarize(px=p)))
 
-    def test_empty_macro_never_blocks_order(self):
-        c = sw.new_cycle(1, 4000., 40., T0, 3900.)
-        c['macro'] = {'errors': ['px']}
-        self.assertIn('Chưa đủ số liệu', sw.open_message(c))
+    def test_usd_20d_and_vix_from_prices(self):
+        p = px(); p['^VIX'] = 18.
+        m = mg.summarize(px=p)
+        self.assertAlmostEqual(m['usd_20d'], 100 * (108.9 / 106.9 - 1))
+        self.assertEqual((m['vix'], m['usd_day']), (18., str(p.index[-1].date())))
+        self.assertNotIn('vix', mg.summarize(px=px()))
+        self.assertIn('Chưa đủ số liệu', mg.bias_text({'errors': ['px']}))
         self.assertIn('ngược chiều', mg.block(mg.summarize(px=px()), 1))
 
     def test_shock_sent_once_per_session(self):

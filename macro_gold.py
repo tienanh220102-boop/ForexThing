@@ -27,7 +27,7 @@ def _get(url):
 
 def _yahoo():
     import yfinance as yf
-    return yf.download(['DX-Y.NYB', 'BZ=F', 'GLD'], period='6mo', progress=False, auto_adjust=False)['Close']
+    return yf.download(['DX-Y.NYB', 'BZ=F', 'GLD', '^VIX'], period='6mo', progress=False, auto_adjust=False)['Close']
 
 
 def _fred(code):
@@ -66,6 +66,11 @@ def summarize(px=None, ry=None, spr=None, com=None, gpr=None, y2=None, y10=None,
         usd, oil = px['DX-Y.NYB'].dropna(), px['BZ=F'].dropna()
         m['usd'], m['usd_5d'] = float(usd.iloc[-1]), float(100 * (usd.iloc[-1] / usd.iloc[-6] - 1))
         m['oil'], m['oil_5d'] = float(oil.iloc[-1]), float(100 * (oil.iloc[-1] / oil.iloc[-6] - 1))
+        if len(usd) > 20:
+            m['usd_20d'], m['usd_day'] = float(100 * (usd.iloc[-1] / usd.iloc[-21] - 1)), str(usd.index[-1].date())
+        vix = px['^VIX'].dropna() if '^VIX' in px else []
+        if len(vix):
+            m['vix'], m['vix_day'] = float(vix.iloc[-1]), str(vix.index[-1].date())
         r = px[['GLD', 'BZ=F']].dropna().pct_change(3).tail(60)
         m['oil_corr'] = float(r['GLD'].corr(r['BZ=F']))
     if ry is not None:
@@ -114,7 +119,10 @@ def _date(s):
 def lines(m):
     out = []
     if 'usd' in m:
-        out.append(f"• USD {m['usd']:.1f} ({m['usd_5d']:+.1f}% / 5 phiên)")
+        more = f", {m['usd_20d']:+.1f}% / 20 phiên" if 'usd_20d' in m else ''
+        out.append(f"• USD {m['usd']:.1f} ({m['usd_5d']:+.1f}% / 5 phiên{more})")
+    if 'vix' in m:
+        out.append(f"• VIX {m['vix']:.1f}: {'thị trường hoảng loạn, bot đứng ngoài' if m['vix'] > 30 else 'chưa hoảng loạn'}")
     if 'ry' in m:
         out.append(f"• Lãi suất thực Mỹ 10 năm {m['ry']:.2f}% ({m['ry_5d_bp']:+.0f} điểm cơ bản / 5 phiên)")
     if 'y2' in m and 'y10' in m:
