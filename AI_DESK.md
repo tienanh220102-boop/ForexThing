@@ -13,4 +13,6 @@ Mục tiêu: ra LỆNH 1–3 ngày bằng phán đoán, không chạy theo công
 5. Ghi `ai_order.json` (định dạng ở đầu `ai_desk.py`), `id` mới, `decided_at` là giờ hiện tại có múi giờ. `why` 2–4 ý ngắn tiếng Việt, đọc riêng vẫn hiểu; `change_mind` nói rõ điều gì chứng minh mình sai.
 6. `python ai_desk.py` phải in `HOP LE`. Commit riêng `ai_order.json`, `git pull --rebase`, push, rồi `gh workflow run main.yml --ref main`. Đọc log: `[AI] ... da_xu_ly=<id> loi=None`.
 
+Chạy tự động trên GitHub (`ai_brain.py`) thì bước 1, 5, 6 do máy làm; AI chỉ nộp quyết định.
+
 Không sửa code, không bật tiền thật, không bịa số. Không chứng minh được bằng dữ liệu quá khứ vì AI đã biết quá khứ: chỉ thành tích từ 25/12/2026 mới tính.

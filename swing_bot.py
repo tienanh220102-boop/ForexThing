@@ -282,6 +282,11 @@ def main():
     import ai_desk
     try:
         ai_desk.step(state, now, fetch, send, ai_desk.read_order())
+        import ai_brain
+        order = ai_brain.think(state, now, fetch)
+        if order:
+            state['ai']['queued'] = order
+            ai_desk.step(state, now, fetch, send, None)
         if trading(now) and now - state.get('tape_at', 0) > 3300:
             state['tape'], state['tape_at'] = ai_desk.tape(fetch('1h', 1000)), now
         state['ai_error'] = None
@@ -301,7 +306,10 @@ def main():
     cur = ((state.get('ai') or {}).get('cycles') or [None])[-1]
     if cur and cur['status'] == 'OPEN' and trading(now):
         try:
+            before = dict(state.get('shocks_sent', {}))
             watch_shocks(state, cur, now, mg._yahoo, send)
+            if state.get('shocks_sent', {}) != before:      # dau/USD soc -> lan chay sau goi AI xem lai kem tim tin
+                state['ai'].setdefault('brain', {})['shock'] = 'Dầu hoặc USD vừa biến động mạnh khi đang có lệnh'
         except Exception as e:                      # noqa: BLE001 - canh bao phu, khong duoc lam mat state
             print(f'[SWING] soi soc loi: {type(e).__name__}')
     state.update(updated_at=now, stats=stats(state.get('cycles', [])), mode='paper')

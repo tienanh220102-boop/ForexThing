@@ -182,6 +182,8 @@ def update(c, o, bars):
         else:
             c.update(status='CANCELLED', outcome='AI', closed_at=b['t'])
         return None
+    if o.get('drop_adds') and len(c['fills']) < len(c['legs']) and c['fills']:
+        c['legs'] = c['legs'][:len(c['fills'])]; say.append('bỏ các lần nhồi còn lại')
     if 'sl' in o:
         if d * (o['sl'] - c['sl']) < 0 or d * (b['c'] - o['sl']) <= 0:
             raise ValueError('SL moi bi noi rong hoac sai phia')
@@ -190,14 +192,18 @@ def update(c, o, bars):
         if d * (o['tp'] - b['c']) <= 0:
             raise ValueError('TP moi sai phia')
         c['tp'] = o['tp']; say.append(f"TP về <b>{o['tp']:,.1f}</b>")
+    if not say:
+        raise ValueError('khong co gi de sua')
     return f"✏️ <b>Sửa lệnh {_side(c)[1]} vàng (mô phỏng)</b>: {', '.join(say)}\n" + '\n'.join('• ' + w for w in o['why'])
 
 
 def step(state, now, fetch, send, order):
     """order = dict doc tu ai_order.json (hoac None). Moi id chi xu ly mot lan."""
     ai = state.setdefault('ai', {'cycles': [], 'outbox': [], 'seen': None})
+    done = ai.setdefault('done', [ai['seen']] if ai['seen'] else [])
     cur = ai['cycles'][-1] if ai['cycles'] and ai['cycles'][-1]['status'] in ('PENDING', 'OPEN') else None
-    new = order if order and order.get('id') != ai['seen'] else None
+    order = ai.get('queued') or order               # lenh AI tren GitHub chua gui duoc -> thu lai truoc
+    new = order if order and order.get('id') not in done else None
     if (cur or new) and sw.trading(now):
         bars = [b for b in fetch('5min', 1000) if b['closed']]
         if not bars:
@@ -233,7 +239,8 @@ def step(state, now, fetch, send, order):
             except (KeyError, ValueError, TypeError) as e:
                 ai['error'] = f'{type(e).__name__}: {e}'
                 print('[AI] tu choi quyet dinh:', ai['error'])
-            ai['seen'] = new['id']
+            ai['seen'], ai['queued'] = new['id'], None
+            ai['done'] = (done + [new['id']])[-50:]
     while ai['outbox'] and send(ai['outbox'][0]['text'], ai['outbox'][0]['reply_to']).get('ok'):
         ai['outbox'].pop(0)
     ai['stats'] = stats(ai)

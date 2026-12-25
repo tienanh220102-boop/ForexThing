@@ -64,7 +64,10 @@ jobs:
           TELEGRAM_TOKEN:   ${{ secrets.TELEGRAM_TOKEN }}
           TELEGRAM_CHAT:    ${{ secrets.TELEGRAM_CHAT }}
           TWELVE_DATA_KEY:  ${{ secrets.TWELVE_DATA_KEY }}
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}   # chua co khoa -> AI nam im
+          AI_MONTHLY_USD:   ${{ vars.AI_MONTHLY_USD || '30' }}
         run: |
+          if [ -n "$ANTHROPIC_API_KEY" ]; then pip install -q 'anthropic>=1,<2' || true; fi
           pip install -q xlrd==2.0.2 || true   # doc file kho dau EIA, chi so GPR (khong them vao requirements: file do nam trong hash nghien cuu)
           python swing_bot.py
 
