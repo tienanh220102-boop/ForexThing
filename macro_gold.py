@@ -180,4 +180,4 @@ def shock_message(k, pct, d):
     note = ('USD thường đi ngược vàng.' if k == 'DX-Y.NYB' else
             'Dầu tác động hai chiều: tăng do chiến sự có thể kéo lãi suất lên và đè vàng, hoặc kéo tiền vào vàng.')
     return (f"⚠ <b>{name} {pct:+.1f}% trong phiên</b> khi đang có lệnh {side} vàng (mô phỏng).\n{note}\n"
-            f"SL và TP giữ nguyên, đừng vào thêm ngoài 3 mức đã định.")
+            f"Giữ đúng SL, TP và các mức nhồi đã gửi, đừng vào thêm ngoài kế hoạch.")

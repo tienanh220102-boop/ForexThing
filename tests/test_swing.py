@@ -51,23 +51,36 @@ class Swing(unittest.TestCase):
         self.assertIn('không ủng hộ', st['last_view']['why'])
         self.assertIn('last_day', st)
 
-    def test_fill_then_tp(self):
-        c = sw.new_cycle(1, 4000., 40., T0, 3900.)
-        ev = sw.advance(c, [bar(T0, 4000, 4005, 3979, 3990), bar(T0 + 3600, 3990, 4061, 3989, 4060)], 3600)
-        self.assertEqual(ev, [('FILL', 2), ('CLOSE', 'TP')])
-        self.assertAlmostEqual(c['exit'], 4060)
-        self.assertGreater(c['net_r'], 0)
+    def test_adds_only_in_profit_then_tp(self):
+        c = sw.new_cycle(1, 4000., 40., T0, 3900., (4015., 4030.))
+        self.assertEqual((c['levels'], c['sl'], c['tp']), ([4000., 4015., 4030.], 3940., 4100.))
+        self.assertEqual(sw.advance(c, [bar(T0, 4000, 4005, 3950, 3990)], 3600), [])          # nguoc chieu: khong vao them
+        self.assertEqual(sw.advance(c, [bar(T0 + 3600, 3990, 4016, 3989, 4014)], 3600), [('FILL', 2)])
+        self.assertEqual(c['sl'], 4000.)                                                       # ve gia vao
+        ev = sw.advance(c, [bar(T0 + 7200, 4020, 4101, 4018, 4100)], 3600)
+        self.assertEqual(ev, [('FILL', 3), ('CLOSE', 'TP')])
+        self.assertAlmostEqual(c['net_r'], (.4 * 100 + .3 * 85 + .3 * 70) / 24, delta=.03)
+        self.assertIn('Dời SL tất cả về <b>4,015.0', sw.fill_message(c, 3))
 
-    def test_full_stop_is_about_minus_one_r_and_sl_wins_ties(self):
-        c = sw.new_cycle(-1, 4000., 40., T0, 4100.)
-        ev = sw.advance(c, [bar(T0, 4000, 4061, 3930, 4000)], 3600)
-        self.assertEqual(ev[-1], ('CLOSE', 'SL'))
-        self.assertEqual(c['filled'], 3)
+    def test_first_stop_is_minus_one_r_and_sl_wins_ties(self):
+        c = sw.new_cycle(-1, 4000., 40., T0, 4100., (3990., 3980.))
+        ev = sw.advance(c, [bar(T0, 4000, 4061, 3880, 4000)], 3600)
+        self.assertEqual((ev, c['filled']), ([('CLOSE', 'SL')], 1))
         self.assertAlmostEqual(c['net_r'], -1, delta=.02)
 
+    def test_moved_stop_gap_fill_and_min_gap(self):
+        c = sw.new_cycle(-1, 4000., 40., T0, 4100., (4050., 3995.))                            # vung nam sai phia -> cach toi thieu
+        self.assertEqual(c['levels'], [4000., 3992., 3984.])
+        sw.advance(c, [bar(T0, 3990, 3991, 3988, 3989)], 3600)
+        self.assertEqual((c['fills'], c['sl']), ([4000., 3990.], 4000.))                       # mo cua nhay qua -> khop gia mo
+        self.assertEqual(sw.advance(c, [bar(T0 + 3600, 3989, 4001, 3988, 4000)], 3600), [('CLOSE', 'SL')])
+        self.assertIn('chạm SL đã dời', sw.close_message(c, sw.stats([c])))
+        far = sw.new_cycle(1, 4000., 40., T0, 3900., (4110., 4120.))                           # vung xa hon TP -> khong nhoi
+        self.assertNotIn('STOP', sw.open_message(far))
+
     def test_no_double_count_and_ignores_bars_before_entry(self):
-        c = sw.new_cycle(1, 4000., 40., T0, 3900.)
-        b = [bar(T0 - 300, 4000, 4000, 3900, 4000), bar(T0, 4000, 4005, 3979, 3990)]
+        c = sw.new_cycle(1, 4000., 40., T0, 3900., (4015., 4030.))
+        b = [bar(T0 - 300, 4000, 4090, 3999, 4000), bar(T0, 4000, 4016, 3999, 4014)]
         self.assertEqual(sw.advance(c, b, 300), [('FILL', 2)])
         self.assertEqual(sw.advance(c, b, 300), [])
 
@@ -89,15 +102,17 @@ class Swing(unittest.TestCase):
         self.assertIn('cùng ủng hộ BUY', sent[-1][0])
         self.assertIn('BUY VÀNG', sent[-1][0])
         self.assertIn('MÔ PHỎNG', sent[-1][0])
-        e, a = st['cycles'][0]['entry'], st['cycles'][0]['atr']
-        m5 = [bar(T0 + 1200, e, e + 1, e - .6 * a, e), bar(T0 + 1500, e, e + 2 * a, e, e + 2 * a)]
+        e, (_, a1, a2), tp = (st['cycles'][0][k] for k in ('entry', 'levels', 'tp'))
+        self.assertIn('BUY STOP', sent[-1][0])
+        m5 = [bar(T0 + 1200, e, a1 + 1, e - 1, a1 + .5), bar(T0 + 1500, a1 + .5, a2 - 1, e + 1, a2 - 1), bar(T0 + 1800, a2 - 1, tp + 1, a2 - 2, tp)]
         ok[0] = False
-        sw.step(st, T0 + 1900, lambda i, n: m5, send)
+        sw.step(st, T0 + 2200, lambda i, n: m5, send)
+        self.assertGreaterEqual(a2, tp)                  # vung 5 ngay xa hon TP -> chi nhoi mot lan
         self.assertEqual(len(st['outbox']), 2)
         ok[0] = True
         k = len(sent)
         sw.step(st, T0 + 2800, lambda i, n: h1, send)
-        self.assertIn('Khớp lần 2/3', sent[k][0])
+        self.assertIn('đã nhồi lần 1', sent[k][0])
         self.assertIn('KẾT QUẢ BUY', sent[k + 1][0])
         self.assertEqual(sent[k + 1][1], 5)
         self.assertEqual((st['outbox'], len(st['cycles'])), ([], 1))   # khong mo lai trong cung ngay

@@ -1,11 +1,12 @@
 #!/usr/bin/env python3
-"""Lenh SWING vang 1-3 ngay, vao 3 phan (DCA co gioi han), bao cao tron chu ky. CHI MO PHONG.
+"""Lenh SWING vang 1-3 ngay, vao 3 phan (nhoi khi dung chieu), bao cao tron chu ky. CHI MO PHONG.
 
 Luat PULLBACK, chon tren du lieu 2020-2023 (workshop/hyp40_swing_direction.py):
 - Moi ngay, tu 23:00 UTC (06:00 VN): D1 dong tren EMA50 ma 2 ngay qua giam -> BUY; nguoc lai -> SELL.
 - Chi vao khi USD 20 phien ung ho (USD giam -> BUY, tang -> SELL) va VIX <= 30 (hyp44b, hyp45). Thieu so -> khong vao.
-- 40/30/30% tai 0 / 0.5 / 1.0 ATR nguoc chieu. SL chung 1.5 ATR, KHONG doi. TP 1.5 ATR. Het han 72 gio giao dich.
-- 1R = khoan lo khi khop du 3 phan roi cham SL. Mot chu ky tai mot thoi diem.
+- Vao 40% ngay. DUNG CHIEU moi nhoi: 30% khi pha dinh (BUY)/day (SELL) ngay truoc, 30% khi pha dinh/day 5 ngay (hyp46 F).
+  Nhoi lan 1 -> SL ve gia vao; nhoi lan 2 -> SL ve gia nhoi lan 1. SL dau 1.5 ATR, TP 2.5 ATR. Het han 72 gio giao dich.
+- 1R = khoan lo khi 40% dau cham SL ban dau. Mot chu ky tai mot thoi diem.
 KET QUA KIEM CHUNG: chua co loi the co y nghia thong ke -> khong bat tien that.
 State: swing_state.json. Nam ngoai configuration_hash cua gold_pa_bot; loi o day khong lam hong cron.
 """
@@ -21,8 +22,8 @@ from market_data import parse_twelve, DataQualityError
 
 STATE = Path(__file__).resolve().parent / 'swing_state.json'
 SYM = 'XAU/USD'
-WEIGHTS, STEPS = (.4, .3, .3), (0, .5, 1.)
-SL_ATR = TP_ATR = 1.5
+WEIGHTS = (.4, .3, .3)
+SL_ATR, TP_ATR, GAP = 1.5, 2.5, .2   # GAP: khoang cach toi thieu giua hai lan vao, ATR
 HOLD_HOURS = 72
 COST, SWAP_DAY = .40, .00015        # USD/oz; %/ngay
 OPEN_HOUR, WINDOW = 23 * 3600, 3 * 3600
@@ -72,23 +73,27 @@ def gate(d, m, now):
     return True, f'{usd}, cùng ủng hộ {side}'
 
 
-def new_cycle(d, price, atr, now, ema=None):
+def new_cycle(d, price, atr, now, ema=None, zones=None):
+    """zones = (dinh/day ngay truoc, dinh/day 5 ngay) theo chieu lenh."""
+    z1, z5 = zones or (price, price)
+    a1 = d * max(d * z1, d * price + GAP * atr)
+    a2 = d * max(d * z5, d * a1 + GAP * atr)
     return {'id': int(now), 'dir': d, 'opened_at': now, 'entry': price, 'atr': atr, 'ema50': ema,
-            'levels': [price - d * s * atr for s in STEPS], 'filled': 1,
+            'levels': [price, a1, a2], 'fills': [price], 'adds': {}, 'filled': 1,
             'sl': price - d * SL_ATR * atr, 'tp': price + d * TP_ATR * atr,
-            'risk': sum(w * (SL_ATR - s) * atr for w, s in zip(WEIGHTS, STEPS)),
+            'risk': WEIGHTS[0] * SL_ATR * atr,
             'best': price, 'worst': price, 'hours': 0, 'last_hour': None, 'last_t': None, 'status': 'OPEN'}
 
 
 def average(c):
     n = c['filled']
-    return sum(w * x for w, x in zip(WEIGHTS, c['levels'][:n])) / sum(WEIGHTS[:n])
+    return sum(w * x for w, x in zip(WEIGHTS, c['fills'][:n])) / sum(WEIGHTS[:n])
 
 
 def net_r(c, px, t):
     nights = max(0, t - c['opened_at']) / 86400
     return sum(w * (c['dir'] * (px - x) - COST - SWAP_DAY * c['entry'] * nights)
-               for w, x in zip(WEIGHTS, c['levels'][:c['filled']])) / c['risk']
+               for w, x in zip(WEIGHTS, c['fills'])) / c['risk']
 
 
 def advance(c, bars, interval):
@@ -103,14 +108,21 @@ def advance(c, bars, interval):
             c['last_hour'] = t // 3600
             c['hours'] += 1
         adv, fav = (b['l'], b['h']) if d > 0 else (b['h'], b['l'])
-        while c['filled'] < len(STEPS) and d * (adv - c['levels'][c['filled']]) <= 0:
-            c['filled'] += 1
-            ev.append(('FILL', c['filled']))
         px = out = None
-        if d * (adv - c['sl']) <= 0:
+        stopped, added = d * (adv - c['sl']) <= 0, False
+        while not stopped and c['hours'] <= HOLD_HOURS and c['filled'] < len(WEIGHTS) and \
+                d * (fav - c['levels'][c['filled']]) >= 0 and d * (c['tp'] - c['levels'][c['filled']]) > 0:
+            n = c['filled']
+            c['fills'].append(d * max(d * c['levels'][n], d * b['o']))     # mo cua nhay qua muc -> khop gia mo
+            c['sl'], c['filled'], added = d * max(d * c['sl'], d * c['levels'][n - 1]), n + 1, True
+            c['adds'][str(n + 1)] = {'price': c['fills'][-1], 'sl': c['sl'], 'avg': average(c)}
+            ev.append(('FILL', n + 1))
+        if stopped:
             px, out = (b['o'] if d * (b['o'] - c['sl']) < 0 else c['sl']), 'SL'
         elif d * (fav - c['tp']) >= 0:
             px, out = c['tp'], 'TP'
+        elif added and d * (b['c'] - c['sl']) <= 0:
+            px, out = b['c'], 'SL'
         elif c['hours'] > HOLD_HOURS:
             px, out = b['o'], 'TIME'
         elif c['hours'] == HOLD_HOURS and (t + interval) % 3600 == 0:
@@ -141,33 +153,36 @@ def _side(c):
 
 def open_message(c):
     icon, word, side = _side(c)
-    trend, pull = ('trên', 'giảm') if c['dir'] > 0 else ('dưới', 'tăng')
-    kind = 'BUY LIMIT' if c['dir'] > 0 else 'SELL LIMIT'
-    rows = '\n'.join(f"{i}. {side + ' ngay' if i == 1 else kind} <b>{x:,.1f}</b> · {w / 10:.2f} lot"
-                     for i, (x, w) in enumerate(zip(c['levels'], WEIGHTS), 1))
-    # 0.10 lot = 10 oz
-    return (f"{icon} <b>{side} VÀNG</b> · giữ 1–3 ngày · MÔ PHỎNG\n\n{rows}\n\n"
-            f"SL cả 3: <b>{c['sl']:,.1f}</b>\nTP cả 3: <b>{c['tp']:,.1f}</b>\n"
-            f"Lỗ tối đa dự kiến: ${c['risk'] * 10:,.0f} cho tổng 0,10 lot\n"
+    d, (e, a1, a2) = c['dir'], c['levels']
+    trend, pull, zone = ('trên', 'giảm', 'đỉnh') if d > 0 else ('dưới', 'tăng', 'đáy')
+    rows = [f"1. {side} ngay <b>{e:,.1f}</b> · 0.04 lot · SL <b>{c['sl']:,.1f}</b>"]
+    for i, (x, sl, name) in enumerate(((a1, e, 'hôm trước'), (a2, a1, '5 ngày')), 2):
+        if d * (c['tp'] - x) > 0:
+            rows.append(f"{i}. {side} STOP <b>{x:,.1f}</b> · 0.03 lot (vượt {zone} {name}); khớp thì dời SL tất cả về <b>{sl:,.1f}</b>")
+    worst = max(c['risk'], WEIGHTS[1] * d * (a1 - e) if len(rows) > 1 else 0) * 10      # 0.10 lot = 10 oz
+    return (f"{icon} <b>{side} VÀNG</b> · giữ 1–3 ngày · MÔ PHỎNG\n\n" + '\n'.join(rows) + '\n\n'
+            f"TP tất cả: <b>{c['tp']:,.1f}</b>\nLỗ tối đa dự kiến: ${worst:,.0f}\n"
+            f"Chỉ nhồi khi giá đi đúng chiều, không gỡ khi đang lỗ.\n"
             f"Quá {HOLD_HOURS} giờ giao dịch chưa chạm thì đóng, bot sẽ báo.\n\n"
             f"Vì sao {word}: giá {trend} EMA50 ngày, vừa {pull} 2 ngày. {c.get('why', '')}.\n"
-            f"⚠ Chưa chứng minh có lãi: 2020–2026 lãi nhẹ, 2005–2019 lỗ nhẹ.")
+            f"⚠ Kiểu nhồi này thua nhỏ nhiều lần, thắng lớn ít lần (thắng 39% ở 2020–2026). Chưa chứng minh có lãi.")
 
 
 def fill_message(c, n):
-    return (f"➕ <b>Khớp lần {n}/3</b> tại {c['levels'][n - 1]:,.1f}\nGiá vào trung bình: <b>{c['avg_at'][str(n)]:,.1f}</b>\n"
-            f"SL {c['sl']:,.1f} và TP {c['tp']:,.1f} giữ nguyên.")
+    a = c['adds'][str(n)]
+    return (f"➕ <b>Đúng chiều, đã nhồi lần {n - 1}</b> tại {a['price']:,.1f}\nGiá vào trung bình: <b>{a['avg']:,.1f}</b>\n"
+            f"👉 Dời SL tất cả về <b>{a['sl']:,.1f}</b>. TP giữ {c['tp']:,.1f}.")
 
 
 def close_message(c, st):
     _, word, side = _side(c)
-    why = {'SL': 'chạm SL', 'TP': 'chạm TP', 'TIME': f'hết {HOLD_HOURS} giờ giao dịch'}[c['outcome']]
+    why = {'SL': 'chạm SL' + (' đã dời' if c['filled'] > 1 else ''), 'TP': 'chạm TP', 'TIME': f'hết {HOLD_HOURS} giờ giao dịch'}[c['outcome']]
     d, e = c['dir'], c['entry']
     move = d * (c['exit'] - e)
     return (f"{'✅' if c['net_r'] > 0 else '❌'} <b>KẾT QUẢ {side} VÀNG (mô phỏng): {c['net_r']:+.2f}R</b>\nĐóng vì {why}.\n\n"
             f"Xác nhận {word}: {_vn(c['opened_at'])} tại {e:,.1f}\nĐóng: {_vn(c['closed_at'])} tại {c['exit']:,.1f}\n"
             f"Hướng {'ĐÚNG' if move > 0 else 'SAI'}: giá đi {move:+,.1f} USD theo chiều đã chọn\n\n"
-            f"Khớp {c['filled']}/3 lần, giá trung bình {average(c):,.1f}\n"
+            f"Vào {c['filled']}/3 lần, giá trung bình {average(c):,.1f}\n"
             f"Thuận nhất {max(0, d * (c['best'] - e)):,.1f} USD, ngược nhất {max(0, -d * (c['worst'] - e)):,.1f} USD\n"
             f"{('Lúc vào lệnh: ' + mg.bias_text(c['macro'], c['dir']) + chr(10)) if c.get('macro') else ''}Tổng 0,10 lot: khoảng {'+' if c['net_r'] > 0 else '-'}${abs(c['net_r'] * c['risk'] * 10):,.0f} sau phí ước tính\n\n"
             f"Luỹ kế: {st['n']} lệnh, thắng {st['wins']}, tổng {st['total_r']:+.2f}R")
@@ -193,8 +208,6 @@ def step(state, now, fetch, send, macro=dict):
         bars = [b for b in fetch('5min', 1000) if b['closed']]
         for kind, x in advance(cur, bars, 300):
             if kind == 'FILL':
-                full = {**cur, 'filled': x}
-                cur.setdefault('avg_at', {})[str(x)] = average(full)
                 text = fill_message(cur, x)
             else:
                 text = close_message(cur, stats(cycles))
@@ -224,7 +237,8 @@ def step(state, now, fetch, send, macro=dict):
     ok, why = gate(d, m, now) if d else (False, 'Đứng ngoài: giá chưa hồi ngược xu hướng')
     state['last_view'].update(ok=ok, why=why)
     if ok:
-        c = new_cycle(d, price, atr, now, ema)
+        last = [(x['h'] if d > 0 else x['l']) for x in d1[-5:]]
+        c = new_cycle(d, price, atr, now, ema, (last[-1], max(last) if d > 0 else min(last)))
         c['macro'], c['why'] = m, why
         r = send(open_message(c), None)
         if not r.get('ok'):
