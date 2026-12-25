@@ -93,6 +93,19 @@ class Macro(unittest.TestCase):
         self.assertNotIn('bias', mg.summarize(px=px()))
         self.assertEqual(mg.summarize(px=px(.001), ry=ry)['bias'], 0)          # USD gan nhu dung yen
 
+    def test_tic_uses_latest_month_and_net_not_holdings(self):
+        raw = '\n'.join('\t'.join(r) for r in (
+            ('Country', 'Country Code', 'Date', 'Holdings', 'Net U.S. Sales'),
+            ('China, Mainland', '1', '2026-10', '558694', '-12299'), ('China, Mainland', '1', '2026-09', '563935', '-13123'),
+            ('Japan', '2', '2026-10', '1094000', '30000'), ('Japan', '2', '2026-09', '1', '5'), ('Grand Total', '3', '2026-10', '9', '90000')))
+        old, mg._get = mg._get, lambda url: raw.encode()
+        try:
+            t = mg._tic()
+        finally:
+            mg._get = old
+        self.assertEqual(t, {'month': '2026-10', 'cn': -12.299, 'jp': 30.0, 'all': 90.0})
+        self.assertIn('Trung Quốc -12', mg.block(mg.summarize(tic=t)))
+
     def test_nan_is_dropped(self):
         p = px(); p['GLD'] = 330.
         self.assertNotIn('oil_corr', mg.summarize(px=p))

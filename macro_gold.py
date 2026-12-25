@@ -12,7 +12,9 @@ import pandas as pd
 import requests
 
 EIA = 'https://www.eia.gov/dnav/pet/hist_xls/{}w.xls'
-FRED = 'https://fred.stlouisfed.org/graph/fredgraph.csv?id=DFII10&cosd={}'
+FRED = 'https://fred.stlouisfed.org/graph/fredgraph.csv?id={}&cosd={}'
+TIC = 'https://ticdata.treasury.gov/resource-center/data-chart-center/tic/Documents/slt_table3.txt'
+TIC_ROWS = {'China, Mainland': 'cn', 'Japan': 'jp', 'Grand Total': 'all'}
 GPR = 'https://www.matteoiacoviello.com/gpr_files/data_gpr_daily_recent.xls'
 SHOCK = {'BZ=F': ('Dầu Brent', 4.0), 'DX-Y.NYB': ('Chỉ số USD', .7)}     # % so voi phien truoc
 
@@ -28,10 +30,23 @@ def _yahoo():
     return yf.download(['DX-Y.NYB', 'BZ=F', 'GLD'], period='6mo', progress=False, auto_adjust=False)['Close']
 
 
-def _real_yield():
+def _fred(code):
     since = (datetime.now(timezone.utc) - timedelta(days=60)).strftime('%Y-%m-%d')
-    s = pd.read_csv(io.BytesIO(_get(FRED.format(since))), index_col=0, parse_dates=True).iloc[:, 0]
+    s = pd.read_csv(io.BytesIO(_get(FRED.format(code, since))), index_col=0, parse_dates=True).iloc[:, 0]
     return pd.to_numeric(s, errors='coerce').dropna()
+
+
+def _tic():
+    """Mua (+)/ban (-) rong trai phieu My cua nuoc ngoai, ty USD, thang moi nhat. Da tach khoi thay doi do gia."""
+    out = {}
+    for row in _get(TIC).decode('utf-8', 'replace').splitlines():
+        c = row.split('\t')
+        k = TIC_ROWS.get(c[0].strip())
+        if k and len(c) > 4 and c[2] > out.get('month', '') or k and len(c) > 4 and c[2] == out.get('month'):
+            if c[2] != out.get('month'):
+                out = {'month': c[2]}
+            out[k] = float(c[4]) / 1000
+    return out
 
 
 def _eia(code):
@@ -44,7 +59,7 @@ def _gpr():
     return pd.Series(x['GPRD'].values, pd.to_datetime(x['date'])).dropna().rolling(7).mean().dropna()
 
 
-def summarize(px=None, ry=None, spr=None, com=None, gpr=None):
+def summarize(px=None, ry=None, spr=None, com=None, gpr=None, y2=None, y10=None, tp=None, tic=None):
     """Chuoi so lieu -> dict gon (ghi vao state). Thieu chuoi nao thi thieu khoa do."""
     m = {}
     if px is not None:
@@ -55,6 +70,11 @@ def summarize(px=None, ry=None, spr=None, com=None, gpr=None):
         m['oil_corr'] = float(r['GLD'].corr(r['BZ=F']))
     if ry is not None:
         m['ry'], m['ry_5d_bp'] = float(ry.iloc[-1]), float(100 * (ry.iloc[-1] - ry.iloc[-6]))
+    for k, s in (('y2', y2), ('y10', y10), ('tp', tp)):
+        if s is not None:
+            m[k], m[k + '_20d_bp'] = float(s.iloc[-1]), float(100 * (s.iloc[-1] - s.iloc[-21]))
+    if tic:
+        m['tic'] = {k: v for k, v in tic.items() if k == 'month' or math.isfinite(v)}
     if spr is not None:
         m['spr'], m['spr_4w'], m['spr_date'] = float(spr.iloc[-1]), float(spr.iloc[-1] - spr.iloc[-5]), str(spr.index[-1].date())
     if com is not None:
@@ -72,7 +92,8 @@ def summarize(px=None, ry=None, spr=None, com=None, gpr=None):
 
 def load():
     parts, errors = {}, []
-    for name, f in (('px', _yahoo), ('ry', _real_yield), ('spr', lambda: _eia('WCSSTUS1')),
+    for name, f in (('px', _yahoo), ('ry', lambda: _fred('DFII10')), ('y2', lambda: _fred('DGS2')),
+                    ('y10', lambda: _fred('DGS10')), ('tp', lambda: _fred('THREEFYTP10')), ('tic', _tic), ('spr', lambda: _eia('WCSSTUS1')),
                     ('com', lambda: _eia('WCESTUS1')), ('gpr', _gpr)):
         try:
             v = f()
@@ -96,6 +117,14 @@ def lines(m):
         out.append(f"• USD {m['usd']:.1f} ({m['usd_5d']:+.1f}% / 5 phiên)")
     if 'ry' in m:
         out.append(f"• Lãi suất thực Mỹ 10 năm {m['ry']:.2f}% ({m['ry_5d_bp']:+.0f} điểm cơ bản / 5 phiên)")
+    if 'y2' in m and 'y10' in m:
+        out.append(f"• Lợi suất Mỹ 2 năm {m['y2']:.2f}% ({m['y2_20d_bp']:+.0f} điểm / 20 phiên), 10 năm {m['y10']:.2f}% ({m['y10_20d_bp']:+.0f})")
+    if 'tp' in m:
+        out.append(f"• Phần bù rủi ro nợ dài hạn {m['tp']:.2f}% ({m['tp_20d_bp']:+.0f} điểm / 20 phiên)")
+    t = m.get('tic') or {}
+    if all(k in t for k in TIC_ROWS.values()):
+        out.append(f"• Mua bán ròng trái phiếu Mỹ tháng {t['month'][5:]}/{t['month'][:4]} (tỷ USD): "
+                   f"nước ngoài {t['all']:+.0f}, Trung Quốc {t['cn']:+.0f}, Nhật {t['jp']:+.0f}")
     if 'oil' in m:
         c = m.get('oil_corr', 0)
         rel = 'dầu và vàng gần đây ngược chiều' if c < -.2 else 'dầu và vàng gần đây cùng chiều' if c > .2 else 'gần đây ít liên quan tới vàng'
