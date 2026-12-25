@@ -126,17 +126,16 @@ def _side(c):
 def open_message(c):
     icon, word, side = _side(c)
     trend, pull = ('trên', 'giảm') if c['dir'] > 0 else ('dưới', 'tăng')
-    rows = '\n'.join(f"• Lần {i}: <b>{x:,.1f}</b> ({w:.0%} khối lượng){' vào ngay' if i == 1 else ' đặt chờ'}"
+    kind = 'BUY LIMIT' if c['dir'] > 0 else 'SELL LIMIT'
+    rows = '\n'.join(f"{i}. {side + ' ngay' if i == 1 else kind} <b>{x:,.1f}</b> · {w / 10:.2f} lot"
                      for i, (x, w) in enumerate(zip(c['levels'], WEIGHTS), 1))
     # 0.10 lot = 10 oz
-    return (f"{icon} <b>VÀNG: nghiêng {word} 1–3 ngày tới</b>\n<b>{side} swing, lệnh MÔ PHỎNG</b>\n\n{rows}\n\n"
-            f"SL chung: <b>{c['sl']:,.1f}</b>\nTP: <b>{c['tp']:,.1f}</b>\n"
-            f"Tự đóng sau {HOLD_HOURS} giờ giao dịch nếu chưa chạm.\n\n"
-            f"Tổng 0,10 lot (0,04 + 0,03 + 0,03): lỗ khoảng ${c['risk'] * 10:,.0f} nếu khớp đủ rồi chạm SL. "
-            f"Không vào thêm lần 4, không dời SL ra xa.\n\n"
-            f"Lý do: giá ngày đóng {trend} EMA50 ({c['ema50']:,.1f}) và vừa {pull} 2 ngày, chờ quay lại theo xu hướng.\n\n"
-            f"{mg.block(c.get('macro'), c['dir'])}\n\n"
-            f"⚠ Kiểm trên 2020–2026: hướng sau 1–3 ngày chỉ đúng khoảng 49–56%, chưa chứng minh có lợi thế.")
+    return (f"{icon} <b>{side} VÀNG</b> · giữ 1–3 ngày · MÔ PHỎNG\n\n{rows}\n\n"
+            f"SL cả 3: <b>{c['sl']:,.1f}</b>\nTP cả 3: <b>{c['tp']:,.1f}</b>\n"
+            f"Lỗ tối đa dự kiến: ${c['risk'] * 10:,.0f} cho tổng 0,10 lot\n"
+            f"Quá {HOLD_HOURS} giờ giao dịch chưa chạm thì đóng, bot sẽ báo.\n\n"
+            f"Vì sao {word}: giá {trend} EMA50 ngày, vừa {pull} 2 ngày. {mg.bias_text(c.get('macro') or {}, c['dir'])}\n"
+            f"⚠ Cách này chưa chứng minh có lãi trên dữ liệu 2020–2026.")
 
 
 def fill_message(c, n):
@@ -156,12 +155,6 @@ def close_message(c, st):
             f"Thuận nhất {max(0, d * (c['best'] - e)):,.1f} USD, ngược nhất {max(0, -d * (c['worst'] - e)):,.1f} USD\n"
             f"{('Lúc vào lệnh: ' + mg.bias_text(c['macro'], c['dir']) + chr(10)) if c.get('macro') else ''}Tổng 0,10 lot: khoảng {'+' if c['net_r'] > 0 else '-'}${abs(c['net_r'] * c['risk'] * 10):,.0f} sau phí ước tính\n\n"
             f"Luỹ kế: {st['n']} lệnh, thắng {st['wins']}, tổng {st['total_r']:+.2f}R")
-
-
-def week_message(m, view):
-    lean = {1: 'nghiêng TĂNG', -1: 'nghiêng GIẢM', 0: 'chưa có hướng rõ, đứng ngoài'}[view['dir']]
-    return (f"🗓 <b>VÀNG đầu tuần: {view['price']:,.1f}</b>\nKỹ thuật: {lean} (EMA50 ngày {view['ema50']:,.1f}).\n\n"
-            f"{mg.block(m)}\n\nChỉ là bối cảnh, không phải lệnh.")
 
 
 def watch_shocks(state, cur, now, fetch_px, send):
@@ -220,9 +213,6 @@ def step(state, now, fetch, send, macro=dict):
             return                                  # chua ghi lenh; lan chay sau thu lai
         c['message_id'] = (r.get('result') or {}).get('message_id')
         cycles.append(c)
-    elif (today + 3) % 7 == 0:                      # thu Hai khong co lenh -> ban tin dau tuan
-        if not send(week_message(m, state['last_view']), None).get('ok'):
-            return
     state['last_day'] = today
 
 

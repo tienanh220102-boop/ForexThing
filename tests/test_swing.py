@@ -62,7 +62,7 @@ class Swing(unittest.TestCase):
         ok[0] = True
         sw.step(st, T0 + 960, lambda i, n: h1, send)
         self.assertEqual(st['cycles'][0]['dir'], 1)
-        self.assertIn('TĂNG', sent[-1][0])
+        self.assertIn('BUY VÀNG', sent[-1][0])
         self.assertIn('MÔ PHỎNG', sent[-1][0])
         e, a = st['cycles'][0]['entry'], st['cycles'][0]['atr']
         m5 = [bar(T0 + 1200, e, e + 1, e - .6 * a, e), bar(T0 + 1500, e, e + 2 * a, e, e + 2 * a)]
@@ -114,7 +114,7 @@ class Macro(unittest.TestCase):
     def test_empty_macro_never_blocks_order(self):
         c = sw.new_cycle(1, 4000., 40., T0, 3900.)
         c['macro'] = {'errors': ['px']}
-        self.assertIn('chưa lấy được', sw.open_message(c))
+        self.assertIn('Chưa đủ số liệu', sw.open_message(c))
         self.assertIn('ngược chiều', mg.block(mg.summarize(px=px()), 1))
 
     def test_shock_sent_once_per_session(self):
@@ -127,13 +127,13 @@ class Macro(unittest.TestCase):
         self.assertEqual(len(sent), 1)
         self.assertIn('Brent +12.5%', sent[0])
 
-    def test_monday_brief_when_no_trade(self):
+    def test_no_trade_sends_nothing(self):
         t = datetime(2026, 10, 18, 23, 1, tzinfo=timezone.utc).timestamp()
         h1 = [bar(t - 60 - k * 3600, 4000, 4005, 3995, 4000, k > 0) for k in range(2600, -1, -1) if sw.trading(t - 60 - k * 3600)]
         sent, st = [], {}
         sw.step(st, t, lambda i, n: h1, lambda x, r: (sent.append(x), {'ok': True})[1])
-        self.assertEqual((len(sent), st['cycles']), (1, []))
-        self.assertIn('đầu tuần', sent[0])
+        self.assertEqual((sent, st['cycles']), ([], []))          # khong co lenh thi im lang, khong gui ban tin
+        self.assertIn('last_day', st)
 
 
 if __name__ == '__main__':
