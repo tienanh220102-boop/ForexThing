@@ -1,0 +1,244 @@
+#!/usr/bin/env python3
+"""Lenh SWING vang 1-3 ngay, vao 3 phan (DCA co gioi han), bao cao tron chu ky. CHI MO PHONG.
+
+Luat PULLBACK, chon tren du lieu 2020-2023 (workshop/hyp40_swing_direction.py):
+- Moi ngay, tu 23:00 UTC (06:00 VN): D1 dong tren EMA50 ma 2 ngay qua giam -> BUY; nguoc lai -> SELL.
+- 40/30/30% tai 0 / 0.5 / 1.0 ATR nguoc chieu. SL chung 1.5 ATR, KHONG doi. TP 1.5 ATR. Het han 72 gio giao dich.
+- 1R = khoan lo khi khop du 3 phan roi cham SL. Mot chu ky tai mot thoi diem.
+KET QUA KIEM CHUNG: chua co loi the co y nghia thong ke -> khong bat tien that.
+State: swing_state.json. Nam ngoai configuration_hash cua gold_pa_bot; loi o day khong lam hong cron.
+"""
+import json, os, time
+from pathlib import Path
+from datetime import datetime, timezone
+
+import requests
+
+import forex_notifier as fx
+from market_data import parse_twelve, DataQualityError
+
+STATE = Path(__file__).resolve().parent / 'swing_state.json'
+SYM = 'XAU/USD'
+WEIGHTS, STEPS = (.4, .3, .3), (0, .5, 1.)
+SL_ATR = TP_ATR = 1.5
+HOLD_HOURS = 72
+COST, SWAP_DAY = .40, .00015        # USD/oz; %/ngay
+OPEN_HOUR, WINDOW = 23 * 3600, 3 * 3600
+
+
+def trading(t):
+    """False khi thi truong dong cuoi tuan (T6 22:00 -> CN 22:00 UTC); nguon van tra gia dung im."""
+    wd, hr = int(t // 86400 + 3) % 7, int(t % 86400 // 3600)
+    return not (wd == 5 or (wd == 4 and hr >= 22) or (wd == 6 and hr < 22))
+
+
+def daily(h1):
+    """H1 da dong -> D1 dong 22:00 UTC."""
+    g = {}
+    for b in h1:
+        if trading(b['t']):
+            g.setdefault(int(b['t'] + 7200) // 86400, []).append(b)
+    return [{'day': k, 'h': max(b['h'] for b in v), 'l': min(b['l'] for b in v), 'c': v[-1]['c']}
+            for k, v in sorted(g.items()) if len(v) >= 12]
+
+
+def direction(d1):
+    """-> (1/-1/0, atr, ema50). Chi dung nen D1 da dong."""
+    if len(d1) < 60:
+        return 0, None, None
+    c = [d['c'] for d in d1]
+    ema = c[0]
+    for x in c[1:]:
+        ema += 2 / 51 * (x - ema)
+    tr = [max(d['h'] - d['l'], abs(d['h'] - p['c']), abs(d['l'] - p['c'])) for p, d in zip(d1, d1[1:])]
+    trend, move = (c[-1] > ema) - (c[-1] < ema), (c[-1] > c[-3]) - (c[-1] < c[-3])
+    return (trend if trend and move == -trend else 0), sum(tr[-14:]) / 14, ema
+
+
+def new_cycle(d, price, atr, now, ema=None):
+    return {'id': int(now), 'dir': d, 'opened_at': now, 'entry': price, 'atr': atr, 'ema50': ema,
+            'levels': [price - d * s * atr for s in STEPS], 'filled': 1,
+            'sl': price - d * SL_ATR * atr, 'tp': price + d * TP_ATR * atr,
+            'risk': sum(w * (SL_ATR - s) * atr for w, s in zip(WEIGHTS, STEPS)),
+            'best': price, 'worst': price, 'hours': 0, 'last_hour': None, 'last_t': None, 'status': 'OPEN'}
+
+
+def average(c):
+    n = c['filled']
+    return sum(w * x for w, x in zip(WEIGHTS, c['levels'][:n])) / sum(WEIGHTS[:n])
+
+
+def net_r(c, px, t):
+    nights = max(0, t - c['opened_at']) / 86400
+    return sum(w * (c['dir'] * (px - x) - COST - SWAP_DAY * c['entry'] * nights)
+               for w, x in zip(WEIGHTS, c['levels'][:c['filled']])) / c['risk']
+
+
+def advance(c, bars, interval):
+    """Cham tren nen da dong, bat dau sau luc vao. SL tinh truoc TP trong cung nen. -> su kien."""
+    ev, d = [], c['dir']
+    for b in bars:
+        t = b['t']
+        if t < c['opened_at'] or (c['last_t'] is not None and t <= c['last_t']) or not trading(t):
+            continue
+        c['last_t'] = t
+        if t // 3600 != c['last_hour']:
+            c['last_hour'] = t // 3600
+            c['hours'] += 1
+        adv, fav = (b['l'], b['h']) if d > 0 else (b['h'], b['l'])
+        while c['filled'] < len(STEPS) and d * (adv - c['levels'][c['filled']]) <= 0:
+            c['filled'] += 1
+            ev.append(('FILL', c['filled']))
+        px = out = None
+        if d * (adv - c['sl']) <= 0:
+            px, out = (b['o'] if d * (b['o'] - c['sl']) < 0 else c['sl']), 'SL'
+        elif d * (fav - c['tp']) >= 0:
+            px, out = c['tp'], 'TP'
+        elif c['hours'] > HOLD_HOURS:
+            px, out = b['o'], 'TIME'
+        elif c['hours'] == HOLD_HOURS and (t + interval) % 3600 == 0:
+            px, out = b['c'], 'TIME'
+        # Khi da dong, khong tinh phan gia chay sau diem dong vao "di xa nhat"
+        c['worst'] = (min if d > 0 else max)(c['worst'], px if out == 'SL' else adv)
+        if out != 'SL':
+            c['best'] = (max if d > 0 else min)(c['best'], px if out == 'TP' else fav)
+        if out:
+            c.update(status='CLOSED', outcome=out, exit=px, closed_at=t + interval, net_r=net_r(c, px, t))
+            ev.append(('CLOSE', out))
+            break
+    return ev
+
+
+def stats(cycles):
+    r = [c['net_r'] for c in cycles if c['status'] == 'CLOSED']
+    return {'n': len(r), 'wins': sum(x > 0 for x in r), 'total_r': sum(r)}
+
+
+def _vn(t):
+    return datetime.fromtimestamp(t + 25200, timezone.utc).strftime('%H:%M %d/%m')
+
+
+def _side(c):
+    return ('🟢', 'TĂNG', 'BUY') if c['dir'] > 0 else ('🔴', 'GIẢM', 'SELL')
+
+
+def open_message(c):
+    icon, word, side = _side(c)
+    trend, pull = ('trên', 'giảm') if c['dir'] > 0 else ('dưới', 'tăng')
+    rows = '\n'.join(f"• Lần {i}: <b>{x:,.1f}</b> ({w:.0%} khối lượng){' vào ngay' if i == 1 else ' đặt chờ'}"
+                     for i, (x, w) in enumerate(zip(c['levels'], WEIGHTS), 1))
+    # 0.10 lot = 10 oz
+    return (f"{icon} <b>VÀNG: nghiêng {word} 1–3 ngày tới</b>\n<b>{side} swing, lệnh MÔ PHỎNG</b>\n\n{rows}\n\n"
+            f"SL chung: <b>{c['sl']:,.1f}</b>\nTP: <b>{c['tp']:,.1f}</b>\n"
+            f"Tự đóng sau {HOLD_HOURS} giờ giao dịch nếu chưa chạm.\n\n"
+            f"Tổng 0,10 lot (0,04 + 0,03 + 0,03): lỗ khoảng ${c['risk'] * 10:,.0f} nếu khớp đủ rồi chạm SL. "
+            f"Không vào thêm lần 4, không dời SL ra xa.\n\n"
+            f"Lý do: giá ngày đóng {trend} EMA50 ({c['ema50']:,.1f}) và vừa {pull} 2 ngày, chờ quay lại theo xu hướng.\n"
+            f"⚠ Kiểm trên 2020–2026: hướng sau 1–3 ngày chỉ đúng khoảng 49–56%, chưa chứng minh có lợi thế.")
+
+
+def fill_message(c, n):
+    return (f"➕ <b>Khớp lần {n}/3</b> tại {c['levels'][n - 1]:,.1f}\nGiá vào trung bình: <b>{c['avg_at'][str(n)]:,.1f}</b>\n"
+            f"SL {c['sl']:,.1f} và TP {c['tp']:,.1f} giữ nguyên.")
+
+
+def close_message(c, st):
+    _, word, side = _side(c)
+    why = {'SL': 'chạm SL', 'TP': 'chạm TP', 'TIME': f'hết {HOLD_HOURS} giờ giao dịch'}[c['outcome']]
+    d, e = c['dir'], c['entry']
+    move = d * (c['exit'] - e)
+    return (f"{'✅' if c['net_r'] > 0 else '❌'} <b>KẾT QUẢ {side} VÀNG (mô phỏng): {c['net_r']:+.2f}R</b>\nĐóng vì {why}.\n\n"
+            f"Xác nhận {word}: {_vn(c['opened_at'])} tại {e:,.1f}\nĐóng: {_vn(c['closed_at'])} tại {c['exit']:,.1f}\n"
+            f"Hướng {'ĐÚNG' if move > 0 else 'SAI'}: giá đi {move:+,.1f} USD theo chiều đã chọn\n\n"
+            f"Khớp {c['filled']}/3 lần, giá trung bình {average(c):,.1f}\n"
+            f"Thuận nhất {max(0, d * (c['best'] - e)):,.1f} USD, ngược nhất {max(0, -d * (c['worst'] - e)):,.1f} USD\n"
+            f"Tổng 0,10 lot: khoảng {'+' if c['net_r'] > 0 else '-'}${abs(c['net_r'] * c['risk'] * 10):,.0f} sau phí ước tính\n\n"
+            f"Luỹ kế: {st['n']} lệnh, thắng {st['wins']}, tổng {st['total_r']:+.2f}R")
+
+
+def step(state, now, fetch, send):
+    """Mot lan chay. fetch(interval, n) -> nen; send(text, reply_to) -> dict Telegram."""
+    cycles, outbox = state.setdefault('cycles', []), state.setdefault('outbox', [])
+    cur = cycles[-1] if cycles and cycles[-1]['status'] == 'OPEN' else None
+    if cur and trading(now):
+        bars = [b for b in fetch('5min', 1000) if b['closed']]
+        for kind, x in advance(cur, bars, 300):
+            if kind == 'FILL':
+                full = {**cur, 'filled': x}
+                cur.setdefault('avg_at', {})[str(x)] = average(full)
+                text = fill_message(cur, x)
+            else:
+                text = close_message(cur, stats(cycles))
+            outbox.append({'text': text, 'reply_to': cur.get('message_id')})
+        if cur['status'] == 'CLOSED':
+            cur = None
+    while outbox:                                   # gui loi -> giu lai, lan sau gui tiep dung thu tu
+        if not send(outbox[0]['text'], outbox[0]['reply_to']).get('ok'):
+            break
+        outbox.pop(0)
+    today = int(now + 7200) // 86400                # ngay D1 dang chay
+    if cur or outbox or state.get('last_day') == today or not trading(now) or \
+            not 0 <= (now - OPEN_HOUR) % 86400 < WINDOW:
+        return
+    h1 = fetch('1h', 5000)
+    if not h1 or now - h1[-1]['t'] >= 5400:
+        raise DataQualityError('H1 cu, chua xet huong')
+    d1 = [d for d in daily([b for b in h1 if b['closed']]) if d['day'] < today]
+    if not d1 or today - d1[-1]['day'] > 4:
+        raise DataQualityError('thieu nen D1 gan nhat')
+    price, (lo, hi) = h1[-1]['c'], fx.PRICE_SANITY[SYM]
+    if not lo <= price <= hi:
+        raise DataQualityError('gia ngoai vung hop le')
+    d, atr, ema = direction(d1)
+    state['last_view'] = {'at': now, 'dir': d, 'atr': atr, 'ema50': ema, 'close': d1[-1]['c'], 'price': price}
+    if d:
+        c = new_cycle(d, price, atr, now, ema)
+        r = send(open_message(c), None)
+        if not r.get('ok'):
+            return                                  # chua ghi lenh; lan chay sau thu lai
+        c['message_id'] = (r.get('result') or {}).get('message_id')
+        cycles.append(c)
+    state['last_day'] = today
+
+
+def fetch_bars(interval, n):
+    params = {'symbol': SYM, 'interval': interval, 'outputsize': n, 'apikey': fx.TWELVE_DATA_KEY,
+              'timezone': 'UTC', 'order': 'asc'}
+    try:
+        data = requests.get('https://api.twelvedata.com/time_series', params=params, timeout=30).json()
+    except (requests.RequestException, ValueError):
+        raise DataQualityError('loi ket noi nguon gia') from None    # khong in URL: co API key
+    if 'values' not in data:
+        raise DataQualityError(f"nguon khong tra nen (code={data.get('code')})")
+    return parse_twelve(data, time.time(), interval={'5min': 300, '1h': 3600}[interval], requested_timezone='UTC')
+
+
+def main():
+    if not (fx.TELEGRAM_TOKEN and fx.TELEGRAM_CHAT and fx.TWELVE_DATA_KEY):
+        print('[SWING] thieu TELEGRAM/TWELVE key'); return
+    # File co ma hong thi DUNG (loi JSON), khong ghi de lam mat lenh dang mo
+    state = json.loads(STATE.read_text(encoding='utf-8')) if STATE.exists() else {}
+    now = time.time()
+
+    def send(text, reply_to):
+        try:
+            r = fx.send_telegram(text, reply_to=reply_to)
+            return r if r.get('ok') or not reply_to else fx.send_telegram(text)
+        except (requests.RequestException, ValueError):
+            print('[SWING] gui Telegram loi'); return {'ok': False}
+    try:
+        step(state, now, fetch_bars, send)
+        state['error'] = None
+    except DataQualityError as e:
+        state['error'] = str(e)
+        print(f'[SWING] du lieu: {e}')
+    state.update(updated_at=now, stats=stats(state.get('cycles', [])), mode='paper')
+    tmp = STATE.with_suffix('.tmp')
+    tmp.write_text(json.dumps(state, ensure_ascii=False, indent=1, allow_nan=False), encoding='utf-8')
+    os.replace(tmp, STATE)
+    last = state['cycles'][-1] if state.get('cycles') else {}
+    print(f"[SWING] lenh={last.get('status')} huong={state.get('last_view', {}).get('dir')} cho_gui={len(state.get('outbox', []))}")
+
+
+if __name__ == '__main__':
+    main()

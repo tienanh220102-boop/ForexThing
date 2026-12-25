@@ -8,6 +8,7 @@ const FILES = {
   decisionsLog: 'data/decisions.log',
   prices: 'price_history.json',
   scenarios: 'scenario_state.json',
+  swing: 'swing_state.json',
 };
 
 const REFRESH_MS = 5 * 60 * 1000;
@@ -325,6 +326,26 @@ function renderDecisionsLog(text) {
   data.logTs = m ? new Date(m[1].replace(' ', 'T') + 'Z').getTime() / 1000 : null;
 }
 
+// ---------- Lệnh swing (swing_state.json, do swing_bot.py ghi) ----------
+function renderSwing(state) {
+  const cycles = (state.cycles || []).slice(-10).reverse();
+  const when = t => new Date(t * 1000).toLocaleString('vi-VN', { timeZone: 'Asia/Ho_Chi_Minh' });
+  const why = { SL: 'Chạm SL', TP: 'Chạm TP', TIME: 'Hết 72 giờ' };
+  const rows = cycles.map(c => {
+    const open = c.status === 'OPEN';
+    const result = open ? 'Đang mở' : `${why[c.outcome] || c.outcome} ${c.net_r > 0 ? '+' : ''}${c.net_r.toFixed(2)}R`;
+    return `<tr><td>${esc(when(c.opened_at))}</td><td>${c.dir > 0 ? 'MUA' : 'BÁN'}</td>
+      <td>${c.levels.map(fmtPrice).join(' / ')}</td><td>${esc(c.filled)}/3</td><td>${fmtPrice(c.sl)}</td><td>${fmtPrice(c.tp)}</td>
+      <td><span class="pill ${open ? 'open' : c.net_r > 0 ? 'win' : 'loss'}">${esc(result)}</span></td></tr>`;
+  }).join('');
+  const st = state.stats || { n: 0, wins: 0, total_r: 0 };
+  document.getElementById('swing').innerHTML = (rows
+    ? `<table><thead><tr><th>Xác nhận</th><th>Hướng</th><th>3 giá vào</th><th>Đã khớp</th><th>SL</th><th>TP</th><th>Kết quả</th></tr></thead><tbody>${rows}</tbody></table>`
+    : '<p class="muted">Chưa có lệnh. Bot xét hướng lúc 06:00 giờ VN mỗi ngày giao dịch.</p>')
+    + `<p>Đã đóng ${esc(st.n)} lệnh, thắng ${esc(st.wins)}, tổng ${st.total_r.toFixed(2)}R.</p>
+      ${state.error ? `<p class="muted">Lỗi dữ liệu lần chạy gần nhất: ${esc(state.error)}</p>` : ''}`;
+}
+
 // ---------- Bảng kịch bản PA (scenario_state.json, do scenario_board.py ghi) ----------
 const SCN_TYPES = {
   quet_dao: 'Quét đầu range rồi đảo chiều', pha_that: 'Phá thật range, chạy theo',
@@ -549,6 +570,10 @@ async function load() {
       renderGoldPa(data.goldPa);
     }).catch(e => {
       document.getElementById('gold-pa').innerHTML = `<div class="error-box">${esc(e.message)}</div>`;
+    }),
+
+    fetchRaw(FILES.swing).then(t => renderSwing(JSON.parse(t))).catch(e => {
+      document.getElementById('swing').innerHTML = `<div class="error-box">${esc(e.message)}</div>`;
     }),
 
     fetchRaw(FILES.scenarios).then(t => renderScenarios(JSON.parse(t))).catch(() => {
