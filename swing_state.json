@@ -2,7 +2,7 @@
  "cycles": [],
  "outbox": [],
  "error": null,
- "updated_at": 1798194644.6887777,
+ "updated_at": 1798194920.763965,
  "stats": {
   "n": 0,
   "wins": 0,
@@ -81,7 +81,7 @@
     "ref": 3639.8018,
     "hours": 0,
     "last_hour": null,
-    "last_t": null,
+    "last_t": 1798194600,
     "status": "PENDING",
     "message_id": 1076
    }
@@ -103,7 +103,10 @@
    "n": 0,
    "wins": 0,
    "total_r": 0
-  }
+  },
+  "done": [
+   "2026-12-25-sell-hoi"
+  ]
  },
  "tape": {
   "d1": [
