@@ -15,6 +15,7 @@ from datetime import datetime, timezone
 import requests
 
 import forex_notifier as fx
+import macro_gold as mg
 from market_data import parse_twelve, DataQualityError
 
 STATE = Path(__file__).resolve().parent / 'swing_state.json'
@@ -133,7 +134,8 @@ def open_message(c):
             f"Tự đóng sau {HOLD_HOURS} giờ giao dịch nếu chưa chạm.\n\n"
             f"Tổng 0,10 lot (0,04 + 0,03 + 0,03): lỗ khoảng ${c['risk'] * 10:,.0f} nếu khớp đủ rồi chạm SL. "
             f"Không vào thêm lần 4, không dời SL ra xa.\n\n"
-            f"Lý do: giá ngày đóng {trend} EMA50 ({c['ema50']:,.1f}) và vừa {pull} 2 ngày, chờ quay lại theo xu hướng.\n"
+            f"Lý do: giá ngày đóng {trend} EMA50 ({c['ema50']:,.1f}) và vừa {pull} 2 ngày, chờ quay lại theo xu hướng.\n\n"
+            f"{mg.block(c.get('macro'), c['dir'])}\n\n"
             f"⚠ Kiểm trên 2020–2026: hướng sau 1–3 ngày chỉ đúng khoảng 49–56%, chưa chứng minh có lợi thế.")
 
 
@@ -152,11 +154,29 @@ def close_message(c, st):
             f"Hướng {'ĐÚNG' if move > 0 else 'SAI'}: giá đi {move:+,.1f} USD theo chiều đã chọn\n\n"
             f"Khớp {c['filled']}/3 lần, giá trung bình {average(c):,.1f}\n"
             f"Thuận nhất {max(0, d * (c['best'] - e)):,.1f} USD, ngược nhất {max(0, -d * (c['worst'] - e)):,.1f} USD\n"
-            f"Tổng 0,10 lot: khoảng {'+' if c['net_r'] > 0 else '-'}${abs(c['net_r'] * c['risk'] * 10):,.0f} sau phí ước tính\n\n"
+            f"{('Lúc vào lệnh: ' + mg.bias_text(c['macro'], c['dir']) + chr(10)) if c.get('macro') else ''}Tổng 0,10 lot: khoảng {'+' if c['net_r'] > 0 else '-'}${abs(c['net_r'] * c['risk'] * 10):,.0f} sau phí ước tính\n\n"
             f"Luỹ kế: {st['n']} lệnh, thắng {st['wins']}, tổng {st['total_r']:+.2f}R")
 
 
-def step(state, now, fetch, send):
+def week_message(m, view):
+    lean = {1: 'nghiêng TĂNG', -1: 'nghiêng GIẢM', 0: 'chưa có hướng rõ, đứng ngoài'}[view['dir']]
+    return (f"🗓 <b>VÀNG đầu tuần: {view['price']:,.1f}</b>\nKỹ thuật: {lean} (EMA50 ngày {view['ema50']:,.1f}).\n\n"
+            f"{mg.block(m)}\n\nChỉ là bối cảnh, không phải lệnh.")
+
+
+def watch_shocks(state, cur, now, fetch_px, send):
+    """Dang co lenh: moi gio soi dau va USD, moi ma bao toi da 1 lan/phien."""
+    if now - state.get('shock_check', 0) < 3300:
+        return
+    state['shock_check'] = now
+    seen = state.setdefault('shocks_sent', {})
+    for k, x in mg.shocks(fetch_px()).items():
+        if x['day'] >= time.strftime('%Y-%m-%d', time.gmtime(cur['opened_at'])) and seen.get(k) != x['day'] and \
+                send(mg.shock_message(k, x['pct'], cur['dir']), cur.get('message_id')).get('ok'):
+            seen[k] = x['day']
+
+
+def step(state, now, fetch, send, macro=dict):
     """Mot lan chay. fetch(interval, n) -> nen; send(text, reply_to) -> dict Telegram."""
     cycles, outbox = state.setdefault('cycles', []), state.setdefault('outbox', [])
     cur = cycles[-1] if cycles and cycles[-1]['status'] == 'OPEN' else None
@@ -191,13 +211,18 @@ def step(state, now, fetch, send):
         raise DataQualityError('gia ngoai vung hop le')
     d, atr, ema = direction(d1)
     state['last_view'] = {'at': now, 'dir': d, 'atr': atr, 'ema50': ema, 'close': d1[-1]['c'], 'price': price}
+    m = state['macro'] = macro()
     if d:
         c = new_cycle(d, price, atr, now, ema)
+        c['macro'] = m
         r = send(open_message(c), None)
         if not r.get('ok'):
             return                                  # chua ghi lenh; lan chay sau thu lai
         c['message_id'] = (r.get('result') or {}).get('message_id')
         cycles.append(c)
+    elif (today + 3) % 7 == 0:                      # thu Hai khong co lenh -> ban tin dau tuan
+        if not send(week_message(m, state['last_view']), None).get('ok'):
+            return
     state['last_day'] = today
 
 
@@ -227,11 +252,20 @@ def main():
         except (requests.RequestException, ValueError):
             print('[SWING] gui Telegram loi'); return {'ok': False}
     try:
-        step(state, now, fetch_bars, send)
+        step(state, now, fetch_bars, send, mg.load)
         state['error'] = None
     except DataQualityError as e:
         state['error'] = str(e)
         print(f'[SWING] du lieu: {e}')
+    if now - state.get('macro_at', 0) > 20 * 3600:  # dashboard: lam moi bang vi mo moi ngay
+        state['macro'], state['macro_at'] = mg.load(), now
+    state['macro_lines'] = mg.lines(state.get('macro') or {}) + [mg.bias_text(state.get('macro') or {})]
+    cur = state['cycles'][-1] if state.get('cycles') else None
+    if cur and cur['status'] == 'OPEN' and trading(now):
+        try:
+            watch_shocks(state, cur, now, mg._yahoo, send)
+        except Exception as e:                      # noqa: BLE001 - canh bao phu, khong duoc lam mat state
+            print(f'[SWING] soi soc loi: {type(e).__name__}')
     state.update(updated_at=now, stats=stats(state.get('cycles', [])), mode='paper')
     tmp = STATE.with_suffix('.tmp')
     tmp.write_text(json.dumps(state, ensure_ascii=False, indent=1, allow_nan=False), encoding='utf-8')

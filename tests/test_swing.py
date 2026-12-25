@@ -6,6 +6,8 @@ import unittest
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 import swing_bot as sw  # noqa: E402
+import macro_gold as mg  # noqa: E402
+import pandas as pd  # noqa: E402
 
 T0 = datetime(2026, 10, 13, 23, tzinfo=timezone.utc).timestamp()   # thu Ba
 
@@ -74,6 +76,51 @@ class Swing(unittest.TestCase):
         self.assertIn('KẾT QUẢ BUY', sent[k + 1][0])
         self.assertEqual(sent[k + 1][1], 5)
         self.assertEqual((st['outbox'], len(st['cycles'])), ([], 1))   # khong mo lai trong cung ngay
+
+
+def px(usd=.1, oil=1.0, n=90):
+    i = pd.bdate_range('2026-08-01', periods=n)
+    return pd.DataFrame({'DX-Y.NYB': [100 + usd * k for k in range(n)], 'BZ=F': [80 + oil * (k % 7) for k in range(n)],
+                         'GLD': [330 - (k % 7) for k in range(n)]}, i)
+
+
+class Macro(unittest.TestCase):
+    def test_bias_needs_both_drivers(self):
+        ry = pd.Series([2 + .01 * k for k in range(20)], pd.bdate_range('2026-11-01', periods=20))
+        self.assertEqual(mg.summarize(px=px(), ry=ry)['bias'], -1)
+        self.assertEqual(mg.summarize(px=px(-.1), ry=-ry)['bias'], 1)
+        self.assertEqual(mg.summarize(px=px(-.1), ry=ry)['bias'], 0)
+        self.assertNotIn('bias', mg.summarize(px=px()))
+        self.assertEqual(mg.summarize(px=px(.001), ry=ry)['bias'], 0)          # USD gan nhu dung yen
+
+    def test_nan_is_dropped(self):
+        p = px(); p['GLD'] = 330.
+        self.assertNotIn('oil_corr', mg.summarize(px=p))
+        self.assertIn('ít liên quan', mg.block(mg.summarize(px=p)))
+
+    def test_empty_macro_never_blocks_order(self):
+        c = sw.new_cycle(1, 4000., 40., T0, 3900.)
+        c['macro'] = {'errors': ['px']}
+        self.assertIn('chưa lấy được', sw.open_message(c))
+        self.assertIn('ngược chiều', mg.block(mg.summarize(px=px()), 1))
+
+    def test_shock_sent_once_per_session(self):
+        p = px(oil=0); p.iloc[-1, 1] = 90
+        c = sw.new_cycle(1, 4000., 40., p.index[-1].timestamp(), 3900.); sent = []
+        send = lambda t, r: (sent.append(t), {'ok': True})[1]
+        st = {}
+        for k in range(3):
+            sw.watch_shocks(st, c, T0 + k * 3600, lambda: p, send)
+        self.assertEqual(len(sent), 1)
+        self.assertIn('Brent +12.5%', sent[0])
+
+    def test_monday_brief_when_no_trade(self):
+        t = datetime(2026, 10, 18, 23, 1, tzinfo=timezone.utc).timestamp()
+        h1 = [bar(t - 60 - k * 3600, 4000, 4005, 3995, 4000, k > 0) for k in range(2600, -1, -1) if sw.trading(t - 60 - k * 3600)]
+        sent, st = [], {}
+        sw.step(st, t, lambda i, n: h1, lambda x, r: (sent.append(x), {'ok': True})[1])
+        self.assertEqual((len(sent), st['cycles']), (1, []))
+        self.assertIn('đầu tuần', sent[0])
 
 
 if __name__ == '__main__':

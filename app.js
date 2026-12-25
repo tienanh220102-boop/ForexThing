@@ -343,6 +343,7 @@ function renderSwing(state) {
     ? `<table><thead><tr><th>Xác nhận</th><th>Hướng</th><th>3 giá vào</th><th>Đã khớp</th><th>SL</th><th>TP</th><th>Kết quả</th></tr></thead><tbody>${rows}</tbody></table>`
     : '<p class="muted">Chưa có lệnh. Bot xét hướng lúc 06:00 giờ VN mỗi ngày giao dịch.</p>')
     + `<p>Đã đóng ${esc(st.n)} lệnh, thắng ${esc(st.wins)}, tổng ${st.total_r.toFixed(2)}R.</p>
+      ${(state.macro_lines || []).length ? `<p><b>Bối cảnh vĩ mô</b><br>${state.macro_lines.map(esc).join('<br>')}</p>` : ''}
       ${state.error ? `<p class="muted">Lỗi dữ liệu lần chạy gần nhất: ${esc(state.error)}</p>` : ''}`;
 }
 
