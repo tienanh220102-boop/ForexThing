@@ -2833,9 +2833,9 @@
   },
   "data_health": {
     "ok": true,
-    "ts": 1798204532.5283675,
+    "ts": 1798205444.445889,
     "source": "twelvedata:XAU/USD",
-    "latest_bar_t": 1798204380
+    "latest_bar_t": 1798205340
   },
   "monitor": {
     "n": 5,
@@ -3215,7 +3215,7 @@
   "calendar_snapshot": {
     "status": "VERIFIED",
     "source": "https://nfs.faireconomy.media/ff_calendar_thisweek.json",
-    "fetched_at": 1798203650.694073,
+    "fetched_at": 1798205444.44878,
     "coverage_start": 1797742800.0,
     "coverage_end": 1798347600.0,
     "coverage_basis": "thisweek export contract; America/New_York week, not event min/max",
@@ -3532,7 +3532,7 @@
   "calendar_health": {
     "status": "PASS",
     "reason": "verified_no_blocking_event",
-    "checked_at": 1798204532.529469,
+    "checked_at": 1798205444.585269,
     "source": "https://nfs.faireconomy.media/ff_calendar_thisweek.json"
   },
   "portfolio": {
@@ -217325,10 +217325,6 @@
     "alerted": false,
     "recent": [
       [
-        1798118157.678199,
-        0
-      ],
-      [
         1798119045.605503,
         0
       ],
@@ -217759,15 +217755,19 @@
       [
         1798204532.425746,
         0
+      ],
+      [
+        1798205444.236996,
+        0
       ]
     ]
   },
   "pa_report": {
-    "generated_at": 1798204532.53465,
+    "generated_at": 1798205444.592264,
     "week": {
       "label": "Tuần 19/12 - 25/12/2026",
       "start": 1797638400.0,
-      "end": 1798204532.53465,
+      "end": 1798205444.592264,
       "stats": {
         "issued": 0,
         "filled": 0,
@@ -217864,7 +217864,7 @@
     "month": {
       "label": "Tháng 12/2026",
       "start": 1796058000.0,
-      "end": 1798204532.53465,
+      "end": 1798205444.592264,
       "stats": {
         "issued": 0,
         "filled": 0,
@@ -217961,7 +217961,7 @@
     "all": {
       "label": "Từ khi bắt đầu sổ lệnh v2",
       "start": 0,
-      "end": 1798204532.53465,
+      "end": 1798205444.592264,
       "stats": {
         "issued": 9,
         "filled": 5,
