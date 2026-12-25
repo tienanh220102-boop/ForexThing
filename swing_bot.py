@@ -273,8 +273,23 @@ def main():
             return r if r.get('ok') or not reply_to else fx.send_telegram(text)
         except (requests.RequestException, ValueError):
             print('[SWING] gui Telegram loi'); return {'ok': False}
+    cache = {}
+
+    def fetch(interval, n):                         # AI va luat doi chung dung chung nen, khong ton them luot API
+        if (interval, n) not in cache:
+            cache[interval, n] = fetch_bars(interval, n)
+        return cache[interval, n]
+    import ai_desk
     try:
-        step(state, now, fetch_bars, send, mg.load)
+        ai_desk.step(state, now, fetch, send, ai_desk.read_order())
+        if trading(now) and now - state.get('tape_at', 0) > 3300:
+            state['tape'], state['tape_at'] = ai_desk.tape(fetch('1h', 1000)), now
+        state['ai_error'] = None
+    except (DataQualityError, ValueError, OSError) as e:
+        state['ai_error'] = str(e)
+        print(f'[AI] {type(e).__name__}: {e}')
+    try:                                            # luat co dinh chay ngam lam doi chung, KHONG gui Telegram
+        step(state, now, fetch, lambda text, reply_to: {'ok': True}, mg.load)
         state['error'] = None
     except DataQualityError as e:
         state['error'] = str(e)
@@ -283,7 +298,7 @@ def main():
         state['macro'], state['macro_at'] = mg.load(), now
     seen = (state.get('last_view') or {}).get('why')
     state['macro_lines'] = ([f"• Lần xét lệnh {_vn(state['last_view']['at'])}: {seen}"] if seen else []) + mg.lines(state.get('macro') or {}) + [mg.bias_text(state.get('macro') or {})]
-    cur = state['cycles'][-1] if state.get('cycles') else None
+    cur = ((state.get('ai') or {}).get('cycles') or [None])[-1]
     if cur and cur['status'] == 'OPEN' and trading(now):
         try:
             watch_shocks(state, cur, now, mg._yahoo, send)
@@ -294,6 +309,8 @@ def main():
     tmp.write_text(json.dumps(state, ensure_ascii=False, indent=1, allow_nan=False), encoding='utf-8')
     os.replace(tmp, STATE)
     last = state['cycles'][-1] if state.get('cycles') else {}
+    ai = state.get('ai') or {}
+    print(f"[AI] lenh={(ai.get('cycles') or [{}])[-1].get('status')} da_xu_ly={ai.get('seen')} cho_gui={len(ai.get('outbox', []))} loi={ai.get('error') or state.get('ai_error')}")
     print(f"[SWING] lenh={last.get('status')} huong={state.get('last_view', {}).get('dir')} cho_gui={len(state.get('outbox', []))}")
 
 

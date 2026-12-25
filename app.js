@@ -327,6 +327,22 @@ function renderDecisionsLog(text) {
 }
 
 // ---------- Lệnh swing (swing_state.json, do swing_bot.py ghi) ----------
+function renderAi(ai) {
+  const when = t => new Date(t * 1000).toLocaleString('vi-VN', { timeZone: 'Asia/Ho_Chi_Minh' });
+  const why = { SL: 'Chạm SL', TP: 'Chạm TP', TIME: 'Hết giờ giữ', AI: 'AI đóng', EXPIRED: 'Hết hạn chờ', MISSED: 'Lỡ vùng vào' };
+  const rows = (ai.cycles || []).slice(-10).reverse().map(c => {
+    const label = c.status === 'PENDING' ? 'Đang chờ khớp' : c.status === 'OPEN' ? 'Đang mở'
+      : (why[c.outcome] || c.outcome) + (c.status === 'CLOSED' ? ` ${c.net_r > 0 ? '+' : ''}${c.net_r.toFixed(2)}R` : '');
+    const cls = c.status !== 'CLOSED' ? 'open' : c.net_r > 0 ? 'win' : 'loss';
+    return `<tr><td>${esc(when(c.created_at))}</td><td>${c.dir > 0 ? 'MUA' : 'BÁN'}</td><td>${c.legs.map(x => fmtPrice(x.price)).join(' / ')}</td>
+      <td>${esc(c.fills.length)}/${esc(c.legs.length)}</td><td>${fmtPrice(c.sl)}</td><td>${fmtPrice(c.tp)}</td><td><span class="pill ${cls}">${esc(label)}</span></td></tr>`;
+  }).join('');
+  const st = ai.stats || { n: 0, wins: 0, total_r: 0 };
+  const note = ai.note ? `<p><b>Nhận định gần nhất (${esc(when(ai.note.at))}, ${esc({ BUY: 'MUA', SELL: 'BÁN', WAIT: 'ĐỨNG NGOÀI', UPDATE: 'SỬA LỆNH' }[ai.note.action] || ai.note.action)})</b><br>${ai.note.why.map(esc).join('<br>')}</p>` : '';
+  return (rows ? `<table><thead><tr><th>Ra lệnh</th><th>Hướng</th><th>Các giá vào</th><th>Đã khớp</th><th>SL</th><th>TP</th><th>Kết quả</th></tr></thead><tbody>${rows}</tbody></table>` : '<p class="muted">AI chưa ra lệnh nào.</p>')
+    + `<p>AI đã đóng ${esc(st.n)} lệnh, thắng ${esc(st.wins)}, tổng ${st.total_r.toFixed(2)}R.</p>${note}<h3>Đối chứng: luật cố định, chạy ngầm</h3>`;
+}
+
 function renderSwing(state) {
   const cycles = (state.cycles || []).slice(-10).reverse();
   const when = t => new Date(t * 1000).toLocaleString('vi-VN', { timeZone: 'Asia/Ho_Chi_Minh' });
@@ -339,7 +355,7 @@ function renderSwing(state) {
       <td><span class="pill ${open ? 'open' : c.net_r > 0 ? 'win' : 'loss'}">${esc(result)}</span></td></tr>`;
   }).join('');
   const st = state.stats || { n: 0, wins: 0, total_r: 0 };
-  document.getElementById('swing').innerHTML = (rows
+  document.getElementById('swing').innerHTML = renderAi(state.ai || {}) + (rows
     ? `<table><thead><tr><th>Xác nhận</th><th>Hướng</th><th>3 giá vào</th><th>Đã khớp</th><th>SL</th><th>TP</th><th>Kết quả</th></tr></thead><tbody>${rows}</tbody></table>`
     : '<p class="muted">Chưa có lệnh. Bot xét hướng lúc 06:00 giờ VN mỗi ngày giao dịch.</p>')
     + `<p>Đã đóng ${esc(st.n)} lệnh, thắng ${esc(st.wins)}, tổng ${st.total_r.toFixed(2)}R.</p>

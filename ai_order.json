@@ -1,0 +1,22 @@
+{
+ "id": "2026-12-25-sell-hoi",
+ "decided_at": "2026-12-25T17:27:17+07:00",
+ "action": "SELL",
+ "ref_price": 3639.5,
+ "legs": [
+  {"kind": "limit", "price": 3662, "w": 0.4, "sl": 3724},
+  {"kind": "stop", "price": 3604, "w": 0.3, "sl": 3666},
+  {"kind": "stop", "price": 3566, "w": 0.3, "sl": 3614}
+ ],
+ "tp": 3535,
+ "valid_until": "2026-12-30T22:00:00+07:00",
+ "cancel_below": 3566,
+ "hold_hours": 72,
+ "why": [
+  "Từ 9/12 mỗi nhịp hồi đều dừng thấp hơn nhịp trước: 3.852, 3.750, 3.720, 3.688, 3.663. Bên bán vẫn nắm thế.",
+  "Không bán ngay ở 3.640 vì giá đang giữa vùng 3.568–3.663. Chờ hồi về 3.662, nơi vừa bị bán xuống hôm 24/12.",
+  "Chỉ nhồi khi giá thủng 3.605 (đáy 24/12), rồi 3.567 (đáy đã giữ hai lần ngày 22 và 23/12).",
+  "Fed vẫn đang tăng lãi suất, USD tăng 2,3% trong 20 phiên, lãi suất thực 2,86%: giữ vàng tốn kém."
+ ],
+ "change_mind": "giá vượt và đóng ngày trên 3.720. Khi đó chuỗi đỉnh thấp dần bị phá, và đáy đôi 3.567 thành tín hiệu mua. Tin hoà bình Iran hoặc biên bản họp Fed bớt cứng cũng có thể gây ra việc này."
+}

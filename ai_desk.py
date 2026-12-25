@@ -1,0 +1,265 @@
+"""Lenh vang do AI (Claude) phan doan. AI ghi ai_order.json; file nay CHI kiem hop le, gui, theo doi khop, cham diem. CHI MO PHONG.
+
+ai_order.json:
+ {"id", "decided_at", "action": "BUY|SELL|WAIT|UPDATE", "why": [..], "change_mind": "...",
+  "legs": [{"kind": "market|limit|stop", "price", "w", "sl"}],   # sl = SL chung SAU KHI chan nay khop; khop lan luot
+  "tp", "valid_until", "hold_hours", "cancel_below"|"cancel_above"}  # huy neu cham moc nay ma chua khop
+ UPDATE: {"target": id lenh, "sl"?, "tp"?, "close"?: true}. SL chi duoc siet, khong duoc noi.
+Moc gio: ISO co mui gio. Gia do AI chon theo tinh huong; o day khong co cong thuc nao sinh ra gia.
+"""
+import json
+from datetime import datetime
+from pathlib import Path
+
+import swing_bot as sw
+from market_data import DataQualityError
+
+ORDER = Path(__file__).resolve().parent / 'ai_order.json'
+MAX_AGE, MAX_VALID, MAX_DIST = 12 * 3600, 8 * 86400, .06    # chan loi go nham, khong phai luat vao lenh
+
+
+def _ts(s):
+    t = datetime.fromisoformat(s)
+    if t.tzinfo is None:
+        raise ValueError('thieu mui gio')
+    return t.timestamp()
+
+
+def worst_loss(d, legs):
+    """Lo lon nhat neu lan luot khop 1..k chan roi cham SL cua luc do (USD/oz x ty trong)."""
+    return max(sum(x['w'] * d * (x['price'] - legs[k]['sl']) for x in legs[:k + 1]) for k in range(len(legs)))
+
+
+def build(o, price, now):
+    """ai_order -> chu ky. Sai thi raise ValueError, khong gui lenh."""
+    d = {'BUY': 1, 'SELL': -1}[o['action']]
+    at, until, legs = _ts(o['decided_at']), _ts(o['valid_until']), [dict(x) for x in o['legs']]
+    if not -600 <= now - at <= MAX_AGE:
+        raise ValueError('quyet dinh qua cu')
+    if not now < until <= at + MAX_VALID:
+        raise ValueError('han lenh khong hop le')
+    if not 1 <= len(legs) <= 4 or min(x['w'] for x in legs) <= 0 or sum(x['w'] for x in legs) > 1.0001:
+        raise ValueError('ty trong khong hop le')
+    sl = None
+    for i, x in enumerate(legs):
+        if x['kind'] == 'market':
+            if i:
+                raise ValueError('chi chan dau duoc vao ngay')
+            x['price'] = price
+        if x['kind'] not in ('market', 'limit', 'stop') or any(abs(v / price - 1) > MAX_DIST for v in (x['price'], x['sl'])):
+            raise ValueError('gia xa bat thuong')
+        if d * (x['price'] - x['sl']) <= 0 or d * (o['tp'] - x['price']) <= 0:
+            raise ValueError('SL/TP sai phia')
+        if sl is not None and d * (x['sl'] - sl) < 0:
+            raise ValueError('SL bi noi rong')
+        sl = x['sl']
+        if x['kind'] != 'market' and (d * (price - x['price']) > 0) != (x['kind'] == 'limit') and i == 0:
+            raise ValueError('limit/stop sai phia so voi gia hien tai')
+    if abs(o['tp'] / price - 1) > MAX_DIST * 2 or not o.get('why'):
+        raise ValueError('TP xa bat thuong hoac thieu ly do')
+    return {'id': o['id'], 'dir': d, 'created_at': now, 'valid_until': until, 'legs': legs, 'fills': [], 'sl': legs[0]['sl'],
+            'tp': o['tp'], 'risk': worst_loss(d, legs), 'hold': o.get('hold_hours', 72), 'cancel_below': o.get('cancel_below'),
+            'cancel_above': o.get('cancel_above'), 'why': o['why'], 'change_mind': o.get('change_mind', ''), 'ref': price,
+            'hours': 0, 'last_hour': None, 'last_t': None, 'status': 'PENDING'}
+
+
+def net_r(c, px, t):
+    nights = max(0, t - c['opened_at']) / 86400
+    return sum(f['w'] * (c['dir'] * (px - f['price']) - sw.COST - sw.SWAP_DAY * f['price'] * nights) for f in c['fills']) / c['risk']
+
+
+def _fill(c, px, t):
+    leg = c['legs'][len(c['fills'])]
+    c['fills'].append({'price': px, 'w': leg['w'], 't': t})
+    c['sl'] = c['dir'] * max(c['dir'] * c['sl'], c['dir'] * leg['sl'])
+    if len(c['fills']) == 1:
+        c.update(status='OPEN', opened_at=t, best=px, worst=px)
+    return 'FILL', {'n': len(c['fills']), 'price': px, 'sl': c['sl']}
+
+
+def _close(c, px, t, out):
+    c.update(status='CLOSED', outcome=out, exit=px, closed_at=t, net_r=net_r(c, px, t))
+    return 'CLOSE', None
+
+
+def advance(c, bars, interval=300):
+    """Nen da dong, sau luc ra lenh. Trong mot nen: chan nguoc chieu -> SL -> chan thuan chieu -> TP (xau truoc)."""
+    ev, d = [], c['dir']
+    for b in bars:
+        t = b['t']
+        if c['status'] in ('CLOSED', 'CANCELLED'):
+            break
+        if t < c['created_at'] or (c['last_t'] is not None and t <= c['last_t']) or not sw.trading(t):
+            continue
+        c['last_t'] = t
+        adv, fav = (b['l'], b['h']) if d > 0 else (b['h'], b['l'])
+        nxt = lambda kind: len(c['fills']) < len(c['legs']) and c['legs'][len(c['fills'])]['kind'] == kind
+        lvl = lambda: c['legs'][len(c['fills'])]['price']
+        if c['status'] == 'PENDING' and t >= c['valid_until']:
+            c.update(status='CANCELLED', outcome='EXPIRED', closed_at=t); ev.append(('CANCEL', None)); break
+        fresh = not c['fills']
+        if nxt('market'):
+            ev.append(_fill(c, b['o'], t))
+        while nxt('limit') and d * (adv - lvl()) <= 0:
+            ev.append(_fill(c, lvl(), t))
+        if c['fills']:
+            if t // 3600 != c['last_hour']:
+                c['last_hour'], c['hours'] = t // 3600, c['hours'] + 1
+            if d * (adv - c['sl']) <= 0:
+                ev.append(_close(c, b['o'] if not fresh and d * (b['o'] - c['sl']) < 0 else c['sl'], t, 'SL'))
+        moved = False
+        while c['status'] != 'CLOSED' and nxt('stop') and d * (fav - lvl()) >= 0:
+            ev.append(_fill(c, d * max(d * lvl(), d * b['o']), t)); moved = True
+        if c['status'] == 'OPEN':
+            c['best'], c['worst'] = d * max(d * c['best'], d * fav), d * min(d * c['worst'], d * adv)
+            if not fresh and d * (fav - c['tp']) >= 0:
+                ev.append(_close(c, c['tp'], t, 'TP'))
+            elif moved and d * (b['c'] - c['sl']) <= 0:
+                ev.append(_close(c, b['c'], t, 'SL'))
+            elif c['hours'] > c['hold'] or c['hours'] == c['hold'] and (t + interval) % 3600 == 0:
+                ev.append(_close(c, b['c'], t, 'TIME'))
+        elif c['status'] == 'PENDING' and (c['cancel_below'] and b['l'] <= c['cancel_below'] or c['cancel_above'] and b['h'] >= c['cancel_above']):
+            c.update(status='CANCELLED', outcome='MISSED', closed_at=t); ev.append(('CANCEL', None))
+    return ev
+
+
+def average(c):
+    return sum(f['w'] * f['price'] for f in c['fills']) / sum(f['w'] for f in c['fills'])
+
+
+def _side(c):
+    return ('🟢', 'BUY') if c['dir'] > 0 else ('🔴', 'SELL')
+
+
+def open_message(c):
+    icon, side = _side(c)
+    rows = []
+    for i, x in enumerate(c['legs'], 1):
+        kind = {'market': f'{side} ngay', 'limit': f'{side} LIMIT', 'stop': f'{side} STOP'}[x['kind']]
+        rows.append(f"{i}. {kind} <b>{x['price']:,.1f}</b> · {x['w'] / 10:.2f} lot · SL {'' if i == 1 else 'tất cả về '}<b>{x['sl']:,.1f}</b>")
+    cut = [f"{w} {c[k]:,.0f}" for k, w in (('cancel_below', 'dưới'), ('cancel_above', 'trên')) if c.get(k)]
+    return (f"{icon} <b>{side} VÀNG</b> · AI phán đoán · MÔ PHỎNG\n\n" + '\n'.join(rows) + '\n\n'
+            f"TP tất cả: <b>{c['tp']:,.1f}</b>\nLỗ tối đa dự kiến: ${c['risk'] * 10:,.0f}\n"
+            f"Chỉ vào lần sau khi lần trước đã khớp. Bỏ lệnh nếu chưa khớp trước {sw._vn(c['valid_until'])}"
+            f"{' hoặc giá đi ' + ' / '.join(cut) + ' trước' if cut else ''}.\n\n"
+            '<b>Vì sao:</b>\n' + '\n'.join('• ' + w for w in c['why']) +
+            (f"\n\n<b>Tôi sai khi:</b> {c['change_mind']}" if c['change_mind'] else ''))
+
+
+def fill_message(c, x):
+    side = _side(c)[1]
+    left = len(c['legs']) - x['n']
+    return (f"➕ <b>{side} đã khớp lần {x['n']}</b> tại {x['price']:,.1f}\nSL tất cả: <b>{x['sl']:,.1f}</b>. TP {c['tp']:,.1f}."
+            + (f"\nCòn {left} lần vào." if left else ''))
+
+
+def close_message(c, st):
+    side, d, e = _side(c)[1], c['dir'], c['fills'][0]['price']
+    why = {'SL': 'chạm SL', 'TP': 'chạm TP', 'TIME': 'hết thời gian giữ', 'AI': 'AI quyết định đóng'}[c['outcome']]
+    usd = c['net_r'] * c['risk'] * 10
+    return (f"{'✅' if c['net_r'] > 0 else '❌'} <b>KẾT QUẢ {side} VÀNG (mô phỏng): {c['net_r']:+.2f}R</b>, khoảng {'+' if usd > 0 else '-'}${abs(usd):,.0f}\n"
+            f"Đóng vì {why}.\n\nRa lệnh lúc giá {c['ref']:,.1f} ({sw._vn(c['created_at'])}); vào {len(c['fills'])} lần, trung bình {average(c):,.1f}\n"
+            f"Đóng {c['exit']:,.1f} ({sw._vn(c['closed_at'])}): từ lúc xác nhận hướng, giá đi {d * (c['exit'] - c['ref']):+,.1f} USD theo chiều đã chọn\n"
+            f"Thuận nhất {max(0, d * (c['best'] - e)):,.1f} USD, ngược nhất {max(0, -d * (c['worst'] - e)):,.1f} USD\n\n"
+            f"Luỹ kế AI: {st['n']} lệnh, thắng {st['wins']}, tổng {st['total_r']:+.2f}R")
+
+
+def cancel_message(c):
+    return f"⏹ <b>Bỏ lệnh {_side(c)[1]} vàng (mô phỏng)</b>, chưa vào lần nào: " + (
+        'hết hạn chờ.' if c['outcome'] == 'EXPIRED' else 'giá đã chạy trước khi tới vùng vào.' if c['outcome'] == 'MISSED' else 'AI đổi nhận định.')
+
+
+def stats(ai):
+    return sw.stats([c for c in ai['cycles'] if c['status'] == 'CLOSED'])
+
+
+def update(c, o, bars):
+    """AI sua lenh dang song -> tin nhan."""
+    b, d, say = bars[-1], c['dir'], []
+    if o.get('close'):
+        if c['status'] == 'OPEN':
+            _close(c, b['c'], b['t'], 'AI')
+        else:
+            c.update(status='CANCELLED', outcome='AI', closed_at=b['t'])
+        return None
+    if 'sl' in o:
+        if d * (o['sl'] - c['sl']) < 0 or d * (b['c'] - o['sl']) <= 0:
+            raise ValueError('SL moi bi noi rong hoac sai phia')
+        c['sl'] = o['sl']; say.append(f"SL tất cả về <b>{o['sl']:,.1f}</b>")
+    if 'tp' in o:
+        if d * (o['tp'] - b['c']) <= 0:
+            raise ValueError('TP moi sai phia')
+        c['tp'] = o['tp']; say.append(f"TP về <b>{o['tp']:,.1f}</b>")
+    return f"✏️ <b>Sửa lệnh {_side(c)[1]} vàng (mô phỏng)</b>: {', '.join(say)}\n" + '\n'.join('• ' + w for w in o['why'])
+
+
+def step(state, now, fetch, send, order):
+    """order = dict doc tu ai_order.json (hoac None). Moi id chi xu ly mot lan."""
+    ai = state.setdefault('ai', {'cycles': [], 'outbox': [], 'seen': None})
+    cur = ai['cycles'][-1] if ai['cycles'] and ai['cycles'][-1]['status'] in ('PENDING', 'OPEN') else None
+    new = order if order and order.get('id') != ai['seen'] else None
+    if (cur or new) and sw.trading(now):
+        bars = [b for b in fetch('5min', 1000) if b['closed']]
+        if not bars:
+            raise DataQualityError('AI: khong co nen M5')
+        out = lambda text: text and ai['outbox'].append({'text': text, 'reply_to': cur and cur.get('message_id')})
+
+        def finish(kind):
+            out(close_message(cur, stats(ai)) if kind == 'CLOSE' else cancel_message(cur))
+        for kind, x in advance(cur, bars) if cur else []:
+            out(fill_message(cur, x)) if kind == 'FILL' else finish(kind)
+        if cur and cur['status'] in ('CLOSED', 'CANCELLED'):
+            cur = None if not ai['outbox'] else cur
+        live = cur if cur and cur['status'] in ('PENDING', 'OPEN') else None
+        if new and now - bars[-1]['t'] < 1800:
+            try:
+                ai['note'] = {'at': now, 'action': new['action'], 'why': new['why']}
+                if new['action'] == 'UPDATE':
+                    if not live or new.get('target') != live['id']:
+                        raise ValueError('lenh can sua khong con song')
+                    out(update(live, new, bars))
+                    if live['status'] in ('CLOSED', 'CANCELLED'):
+                        finish('CLOSE' if live['status'] == 'CLOSED' else 'CANCEL')
+                elif new['action'] != 'WAIT':
+                    if live:
+                        raise ValueError('dang co lenh song, phai UPDATE dong truoc')
+                    c = build(new, bars[-1]['c'], now)
+                    r = send(open_message(c), None)
+                    if not r.get('ok'):
+                        return                              # chua ghi lenh; lan chay sau thu lai
+                    c['message_id'] = (r.get('result') or {}).get('message_id')
+                    ai['cycles'].append(c)
+                ai['error'] = None
+            except (KeyError, ValueError, TypeError) as e:
+                ai['error'] = f'{type(e).__name__}: {e}'
+                print('[AI] tu choi quyet dinh:', ai['error'])
+            ai['seen'] = new['id']
+    while ai['outbox'] and send(ai['outbox'][0]['text'], ai['outbox'][0]['reply_to']).get('ok'):
+        ai['outbox'].pop(0)
+    ai['stats'] = stats(ai)
+
+
+def read_order():
+    return json.loads(ORDER.read_text(encoding='utf-8')) if ORDER.exists() else None
+
+
+def tape(h1):
+    """Bang gia that de AI doc: D1 40 cay, H4 42 cay, H1 30 cay; [gio VN, mo, cao, thap, dong]."""
+    b = [x for x in h1 if x['closed'] and sw.trading(x['t'])]
+
+    def agg(sec):
+        g = {}
+        for x in b:
+            g.setdefault((x['t'] + 7200) // sec, []).append(x)
+        return [[sw._vn(v[0]['t']), v[0]['o'], max(x['h'] for x in v), min(x['l'] for x in v), v[-1]['c']] for _, v in sorted(g.items())]
+    rnd = lambda rows: [[r[0]] + [round(x, 1) for x in r[1:]] for r in rows]
+    return {'d1': rnd(agg(86400)[-40:]), 'h4': rnd(agg(14400)[-42:]), 'h1': rnd(agg(3600)[-30:])}
+
+
+if __name__ == '__main__':          # python ai_desk.py -> kiem ai_order.json truoc khi day len
+    import time
+    st, o = json.loads(sw.STATE.read_text(encoding='utf-8')), read_order()
+    px = (st.get('tape') or {}).get('h1', [[None] * 4 + [None]])[-1][4] or o.get('ref_price')
+    if o['action'] in ('BUY', 'SELL'):
+        print(open_message(build(o, px, time.time())))
+    print('HOP LE', o['id'], o['action'], 'gia tham chieu', px)
