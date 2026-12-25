@@ -40,6 +40,7 @@ jobs:
 
       - name: Run Gold PA Bot (he Price Action doc lap cho XAU)
         env:
+          WEEKLY_REPORT:   'off'    # user chi can lenh (25/12/2026)
           PA_MODE:         'paper'  # Reviewed UTC ledger; simulated signals only.
           TELEGRAM_TOKEN:   ${{ secrets.TELEGRAM_TOKEN }}
           TELEGRAM_CHAT:    ${{ secrets.TELEGRAM_CHAT }}
@@ -49,6 +50,7 @@ jobs:
         run: python gold_pa_bot.py
 
       - name: Bang kich ban PA (chi phan tich, khong tao lenh)
+        if: ${{ vars.SCENARIO_BOARD == 'on' }}   # user tat 25/12/2026; dat bien repo SCENARIO_BOARD=on de bat lai
         continue-on-error: true   # loi o day khong duoc lam hong cron bot
         env:
           TELEGRAM_TOKEN:   ${{ secrets.TELEGRAM_TOKEN }}

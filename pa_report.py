@@ -5,6 +5,7 @@ numbers can be unit-tested and stay identical for the same state.
 Week = Saturday 00:00 UTC -> next Saturday 00:00 UTC (gold is closed then).
 Month = calendar month in Vietnam time (UTC+7).
 """
+import os
 from datetime import datetime, timezone, timedelta
 import pa_ledger as ledger
 
@@ -176,6 +177,8 @@ def week_end(now_ts):
 
 
 def weekly_due(last_weekly, now_ts):
+    if os.environ.get('WEEKLY_REPORT', 'on') == 'off':   # user tat 25/12/2026; dat 'on' trong main.yml de bat lai
+        return None
     end = week_end(now_ts)
     return end if (last_weekly or 0) < end else None
 
