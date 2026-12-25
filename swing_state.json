@@ -1,0 +1,12 @@
+{
+ "cycles": [],
+ "outbox": [],
+ "error": null,
+ "updated_at": 1798190719.701912,
+ "stats": {
+  "n": 0,
+  "wins": 0,
+  "total_r": 0
+ },
+ "mode": "paper"
+}
