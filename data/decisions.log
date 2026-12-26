@@ -29998,3 +29998,6 @@
 2026-12-10 06:00:46 UTC [XAU/USD] DATA_REJECTED provider HTTP 500
 2026-12-14 00:46:06 UTC [EUR/USD] DATA_REJECTED provider transport failure
 2026-12-25 09:41:07 UTC Failed to create TzCache, reason: Error creating TzCache folder: '/home/runner/.cache/py-yfinance' reason: [Errno 17] File exists: '/home/runner/.cache/py-yfinance'. TzCache will not be used. Tip: You can direct cache to use a different location with 'set_tz_cache_location(mylocation)'
+2026-12-26 05:45:43 UTC 
+1 Failed download:
+2026-12-26 05:45:43 UTC ['DX-Y.NYB']: OperationalError('database is locked')
