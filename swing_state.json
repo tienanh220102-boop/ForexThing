@@ -20,11 +20,11 @@
    "sl": 3750.46579,
    "tp": 3433.75011,
    "risk": 47.50735200000005,
-   "best": 3631.69741,
-   "worst": 3631.69741,
-   "hours": 0,
-   "last_hour": null,
-   "last_t": null,
+   "best": 3628.13548,
+   "worst": 3632.92887,
+   "hours": 1,
+   "last_hour": 499559,
+   "last_t": 1798413900,
    "status": "OPEN",
    "macro": {
     "usd": 106.15499877929688,
@@ -66,7 +66,7 @@
  ],
  "outbox": [],
  "error": null,
- "updated_at": 1798413342.6147668,
+ "updated_at": 1798414247.830451,
  "stats": {
   "n": 0,
   "wins": 0,
@@ -166,7 +166,7 @@
     "ref": 3639.8018,
     "hours": 0,
     "last_hour": null,
-    "last_t": 1798413000,
+    "last_t": 1798413900,
     "status": "PENDING",
     "message_id": 1076
    }
