@@ -29998,3 +29998,6 @@
 2026-12-26 05:45:43 UTC 
 1 Failed download:
 2026-12-26 05:45:43 UTC ['DX-Y.NYB']: OperationalError('database is locked')
+2026-12-27 01:48:21 UTC 
+1 Failed download:
+2026-12-27 01:48:21 UTC ['BZ=F']: OperationalError('database is locked')
