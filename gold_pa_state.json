@@ -2833,9 +2833,9 @@
   },
   "data_health": {
     "ok": true,
-    "ts": 1798432241.956239,
+    "ts": 1798433142.3627434,
     "source": "twelvedata:XAU/USD",
-    "latest_bar_t": 1798432140
+    "latest_bar_t": 1798433040
   },
   "monitor": {
     "n": 5,
@@ -3184,18 +3184,17 @@
       },
       "MONITOR_REVIEW": {
         "candidates": 225,
-        "shadow_resolved": 167,
-        "shadow_net_r": 9.335308382874306,
+        "shadow_resolved": 168,
+        "shadow_net_r": 8.288489504684552,
         "shadow_wins": 73,
         "evaluations": {
-          "SL": 94,
+          "SL": 95,
           "TP1": 72,
           "NOT_EVALUABLE": 53,
           "DATA_GAP": 1,
           "TIMEOUT": 1,
           "NOFILL": 2,
-          "AMBIGUOUS": 1,
-          "OPEN": 1
+          "AMBIGUOUS": 1
         },
         "later_accepted": 0
       },
@@ -3217,7 +3216,7 @@
   "calendar_snapshot": {
     "status": "VERIFIED",
     "source": "https://nfs.faireconomy.media/ff_calendar_thisweek.json",
-    "fetched_at": 1798431346.289669,
+    "fetched_at": 1798433142.365848,
     "coverage_start": 1798347600.0,
     "coverage_end": 1798952400.0,
     "coverage_basis": "thisweek export contract; America/New_York week, not event min/max",
@@ -3450,7 +3449,7 @@
   "calendar_health": {
     "status": "PASS",
     "reason": "verified_no_blocking_event",
-    "checked_at": 1798432241.958928,
+    "checked_at": 1798433142.425616,
     "source": "https://nfs.faireconomy.media/ff_calendar_thisweek.json"
   },
   "portfolio": {
@@ -219258,7 +219257,7 @@
         "source": "twelvedata:XAU/USD",
         "entry_type": "market",
         "entry_ref": 3592.50014,
-        "status": "OPEN",
+        "status": "CLOSED",
         "policy": "tp1_full",
         "cost_price": 0.4,
         "not_before": 1798431360,
@@ -219269,30 +219268,41 @@
           "slippage": 0,
           "delay_seconds": 0
         },
-        "remaining": 1.0,
-        "realized_r": 0.0,
+        "remaining": 0.0,
+        "realized_r": -1.0,
         "mfe_r": 0.10212484852331795,
-        "mae_r": 0.39638735030577005,
+        "mae_r": 0.9450332039003909,
         "events": [
           {
             "type": "FILL",
             "ts": 1798431360,
             "price": 3591.92361
+          },
+          {
+            "type": "SL",
+            "ts": 1798432500,
+            "price": 3600.46717224382,
+            "fraction": 1.0
           }
         ],
         "purpose": "counterfactual from first_seen; baseline 6h limit; ignores admission filters; never sent",
-        "last_bar_t": 1798432140,
+        "last_bar_t": 1798432440,
         "initial_risk": 8.543562243820361,
         "active_sl": 3600.46717224382,
         "filled_ts": 1798431360,
-        "timeout_at": 1798863360
+        "timeout_at": 1798863360,
+        "outcome": "SL",
+        "closed_ts": 1798432500,
+        "net_r": -1.0468188781897532,
+        "correct": false,
+        "pips": -89.4356
       },
-      "evaluation": "OPEN"
+      "evaluation": "SL"
     }
   ],
   "momentum": {
     "dir": "BEAR",
-    "ts": 1798432241.522707
+    "ts": 1798433142.085008
   },
   "data_watchdog": {
     "consecutive": 0,
@@ -219435,15 +219445,19 @@
       [
         1798432241.522707,
         0
+      ],
+      [
+        1798433142.085008,
+        0
       ]
     ]
   },
   "pa_report": {
-    "generated_at": 1798432241.964002,
+    "generated_at": 1798433142.432348,
     "week": {
       "label": "Tuần 26/12 - 28/12/2026",
       "start": 1798243200.0,
-      "end": 1798432241.964002,
+      "end": 1798433142.432348,
       "stats": {
         "issued": 0,
         "filled": 0,
@@ -219540,7 +219554,7 @@
     "month": {
       "label": "Tháng 12/2026",
       "start": 1796058000.0,
-      "end": 1798432241.964002,
+      "end": 1798433142.432348,
       "stats": {
         "issued": 0,
         "filled": 0,
@@ -219637,7 +219651,7 @@
     "all": {
       "label": "Từ khi bắt đầu sổ lệnh v2",
       "start": 0,
-      "end": 1798432241.964002,
+      "end": 1798433142.432348,
       "stats": {
         "issued": 9,
         "filled": 5,
