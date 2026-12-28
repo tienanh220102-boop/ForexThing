@@ -16,3 +16,11 @@ Mục tiêu: ra LỆNH 1–3 ngày bằng phán đoán, không chạy theo công
 Chạy tự động trên GitHub (`ai_brain.py`) thì bước 1, 5, 6 do máy làm; AI chỉ nộp quyết định.
 
 Không sửa code, không bật tiền thật, không bịa số. Không chứng minh được bằng dữ liệu quá khứ vì AI đã biết quá khứ: chỉ thành tích từ 25/12/2026 mới tính.
+
+## Canh liên tục trong phiên Claude (máy phải bật)
+
+`python watch_gold.py --below <mốc> --above <mốc> --minutes <phút>` chạy nền; có chuyện thì in một dòng rồi thoát. Khi được gọi dậy:
+1. Đọc lại giá, tin mới nếu cần, và lệnh đang sống. Không sửa chỉ vì giá nhúc nhích.
+2. Trước mức nhồi, hỏi: giá thủng thật hay chỉ quét qua rồi bật lại? Không tin thì `UPDATE` với `drop_adds`. Lệnh nhồi luôn đặt sẵn tại sàn nên không phụ thuộc vào việc phiên này có đang chạy.
+3. Muốn đổi thì làm bước 5–6 ở trên; giữ nguyên thì không nhắn Telegram.
+4. Bật lại canh với mốc mới. Lệnh xong thì thôi canh.

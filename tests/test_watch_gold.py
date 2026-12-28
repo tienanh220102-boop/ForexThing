@@ -1,0 +1,35 @@
+"""watch_gold: moc goi AI theo trang thai lenh."""
+from pathlib import Path
+import sys
+import unittest
+
+sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+import watch_gold as w  # noqa: E402
+
+C = {'id': 'a', 'status': 'PENDING', 'dir': -1, 'fills': [], 'sl': 3668, 'tp': 3524, 'cancel_below': 3564, 'cancel_above': None,
+     'legs': [dict(kind='limit', price=3624, w=.4, sl=3668), dict(kind='stop', price=3564, w=.3, sl=3612)]}
+OPEN = {**C, 'status': 'OPEN', 'fills': [{'price': 3624}]}
+
+
+class Watch(unittest.TestCase):
+    def test_pending(self):
+        h = lambda px: w.hit(C, px, 3603, 100)
+        self.assertIsNone(h(3603)); self.assertIsNone(h(3623.9))
+        self.assertIn('vào lần 1', h(3624)); self.assertIn('bỏ lệnh', h(3563))
+
+    def test_open_sell(self):
+        h = lambda px: w.hit(OPEN, px, 3620, 200)
+        self.assertIsNone(h(3600)); self.assertIn('vào lần 2', h(3564)); self.assertIn('SL', h(3668))
+        full = {**OPEN, 'fills': [1, 2], 'sl': 3612}
+        self.assertIsNone(w.hit(full, 3560, 3560, 200)); self.assertIn('TP', w.hit(full, 3524, 3560, 200)); self.assertIn('SL', w.hit(full, 3612, 3560, 200))
+
+    def test_buy_mirrors(self):
+        b = {**OPEN, 'dir': 1, 'sl': 3560, 'tp': 3700, 'legs': [dict(kind='limit', price=3600), dict(kind='stop', price=3650)]}
+        self.assertIsNone(w.hit(b, 3620, 3620, 200)); self.assertIn('vào lần 2', w.hit(b, 3650, 3620, 200)); self.assertIn('SL', w.hit(b, 3560, 3620, 200))
+
+    def test_move_and_own_marks(self):
+        self.assertIn('-20', w.hit(None, 3600, 3620, 20)); self.assertIn('mốc AI', w.hit(None, 3590, 3595, 20, below=3591)); self.assertIsNone(w.hit(None, 3600, 3605, 20))
+
+
+if __name__ == '__main__':
+    unittest.main()
