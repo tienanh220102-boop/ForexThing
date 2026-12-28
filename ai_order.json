@@ -1,10 +1,31 @@
 {
- "id": "2026-12-28-huy-ban-3662",
- "decided_at": "2026-12-28T09:36:25+07:00",
- "action": "UPDATE",
- "target": "2026-12-25-sell-hoi",
- "close": true,
+ "id": "2026-12-28-sell-3624",
+ "decided_at": "2026-12-28T09:37:25+07:00",
+ "action": "SELL",
+ "ref_price": 3603,
+ "legs": [
+  {
+   "kind": "limit",
+   "price": 3624,
+   "w": 0.4,
+   "sl": 3668
+  },
+  {
+   "kind": "stop",
+   "price": 3564,
+   "w": 0.3,
+   "sl": 3612
+  }
+ ],
+ "tp": 3524,
+ "valid_until": "2026-12-30T22:00:00+07:00",
+ "cancel_below": 3564,
+ "hold_hours": 72,
  "why": [
-  "Sáng 28/12 giá chỉ hồi tới 3.643 rồi rơi xuống 3.602, thủng đáy 24/12 là 3.605. Chờ bán ở 3.662 khó khớp, thay bằng lệnh bán gần hơn."
- ]
+  "Đỉnh hồi tiếp tục thấp dần: 3.688, 3.663, sáng nay chỉ 3.643. Bên bán vẫn nắm thế.",
+  "Không bán đuổi quanh 3.603 vì đáy 3.567 đã đỡ giá hai lần. Chờ hồi về 3.624, vùng giá vừa rơi khỏi sáng nay.",
+  "Chỉ nhồi khi thủng 3.564, tức đáy đôi 22 và 23/12 đã vỡ.",
+  "Thị trường đang nghiêng về khả năng Fed tăng lãi suất tiếp trong tháng 1, USD tăng 2,1% trong 20 phiên. Lệnh chờ hết hạn trước biên bản họp Fed (rạng sáng 31/12)."
+ ],
+ "change_mind": "giá đóng ngày trên 3.663. Khi đó chuỗi đỉnh thấp dần bị phá, và đáy đôi 3.567 thành tín hiệu mua. Mỹ và Iran đàm phán làm dầu giảm sâu, hoặc biên bản Fed bớt cứng, cũng có thể gây ra việc này."
 }
