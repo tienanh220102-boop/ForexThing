@@ -77,7 +77,7 @@
  ],
  "outbox": [],
  "error": null,
- "updated_at": 1798425043.2388642,
+ "updated_at": 1798425427.219299,
  "stats": {
   "n": 1,
   "wins": 0,
@@ -177,21 +177,20 @@
     "ref": 3639.8018,
     "hours": 0,
     "last_hour": null,
-    "last_t": 1798424700,
-    "status": "PENDING",
-    "message_id": 1076
+    "last_t": 1798425000,
+    "status": "CANCELLED",
+    "message_id": 1076,
+    "outcome": "AI",
+    "closed_at": 1798425000
    }
   ],
   "outbox": [],
-  "seen": "2026-12-25-sell-hoi",
+  "seen": "2026-12-28-huy-ban-3662",
   "note": {
-   "at": 1798194519.850539,
-   "action": "SELL",
+   "at": 1798425427.219299,
+   "action": "UPDATE",
    "why": [
-    "Từ 9/12 mỗi nhịp hồi đều dừng thấp hơn nhịp trước: 3.852, 3.750, 3.720, 3.688, 3.663. Bên bán vẫn nắm thế.",
-    "Không bán ngay ở 3.640 vì giá đang giữa vùng 3.568–3.663. Chờ hồi về 3.662, nơi vừa bị bán xuống hôm 24/12.",
-    "Chỉ nhồi khi giá thủng 3.605 (đáy 24/12), rồi 3.567 (đáy đã giữ hai lần ngày 22 và 23/12).",
-    "Fed vẫn đang tăng lãi suất, USD tăng 2,3% trong 20 phiên, lãi suất thực 2,86%: giữ vàng tốn kém."
+    "Sáng 28/12 giá chỉ hồi tới 3.643 rồi rơi xuống 3.602, thủng đáy 24/12 là 3.605. Chờ bán ở 3.662 khó khớp, thay bằng lệnh bán gần hơn."
    ]
   },
   "error": null,
@@ -201,8 +200,10 @@
    "total_r": 0
   },
   "done": [
-   "2026-12-25-sell-hoi"
-  ]
+   "2026-12-25-sell-hoi",
+   "2026-12-28-huy-ban-3662"
+  ],
+  "queued": null
  },
  "tape": {
   "d1": [
