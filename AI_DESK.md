@@ -24,3 +24,13 @@ Không sửa code, không bật tiền thật, không bịa số. Không chứng
 2. Trước mức nhồi, hỏi: giá thủng thật hay chỉ quét qua rồi bật lại? Không tin thì `UPDATE` với `drop_adds`. Lệnh nhồi luôn đặt sẵn tại sàn nên không phụ thuộc vào việc phiên này có đang chạy.
 3. Muốn đổi thì làm bước 5–6 ở trên; giữ nguyên thì không nhắn Telegram.
 4. Bật lại canh với mốc mới. Lệnh xong thì thôi canh.
+
+## Chạy theo lịch đám mây (máy người dùng tắt)
+
+Mỗi lần chạy là một phiên mới, không nhớ lần trước: mọi thứ cần biết nằm trong `swing_state.json` và `ai_order.json`. Làm bước 1–6 ở trên, với các khác biệt sau:
+1. Chuẩn bị: `pip install -q -r requirements.txt`, đứng ở nhánh `main` mới nhất. Đặt `PYTHONUTF8=1`.
+2. Không gọi được API giá thì dùng `tape` và `ai` trong `swing_state.json`; tin lấy bằng công cụ tìm trên web. Tin phải có ngày; không có tin mới thì coi là không biết, không suy ra "không có chuyện gì".
+3. Chỉ được sửa và commit `ai_order.json`. Trước khi push, đọc lại `swing_state.json` mới nhất: lệnh đã khớp hoặc đổi trạng thái thì xét lại từ đầu. Đẩy bằng `git push origin HEAD:main`, không dùng force.
+4. Không có `gh` cũng không sao: bot tự chạy khoảng 15 phút một lần và đọc `ai_order.json` trên `main`.
+5. Thay một lệnh đang sống cần HAI lần đẩy: `UPDATE` với `close: true` trước; đợi tới khi `id` đó nằm trong `ai.done` (kéo về vài phút một lần, tối đa 40 phút) rồi mới đẩy lệnh mới. Quá 40 phút thì dừng, để lần chạy sau quyết định.
+6. Giữ nguyên lệnh thì không commit gì. Đẩy lỗi thì dừng và ghi rõ lỗi ở câu cuối, không tìm đường vòng.
