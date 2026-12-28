@@ -2833,9 +2833,9 @@
   },
   "data_health": {
     "ok": true,
-    "ts": 1798465543.5751164,
+    "ts": 1798466447.844432,
     "source": "twelvedata:XAU/USD",
-    "latest_bar_t": 1798465440
+    "latest_bar_t": 1798466340
   },
   "monitor": {
     "n": 5,
@@ -3216,11 +3216,11 @@
   "calendar_snapshot": {
     "status": "VERIFIED",
     "source": "https://nfs.faireconomy.media/ff_calendar_thisweek.json",
-    "fetched_at": 1798464645.050276,
+    "fetched_at": 1798466447.846242,
     "coverage_start": 1798347600.0,
     "coverage_end": 1798952400.0,
     "coverage_basis": "thisweek export contract; America/New_York week, not event min/max",
-    "sha256": "ba674b6ded34a95dfe69d34244cdf1617cb965e9def357e648a27f6d6fd979b0",
+    "sha256": "a1a04713b23bfa40684b22d76a5f482f5d5f72aade96a8be51a4555fd96b2384",
     "events": [
       {
         "title": "Bank Holiday",
@@ -3275,6 +3275,12 @@
         "currency": "USD",
         "ts": 1798464600.0,
         "impact": "low"
+      },
+      {
+        "title": "President Trump Speaks",
+        "currency": "USD",
+        "ts": 1798468200.0,
+        "impact": "medium"
       },
       {
         "title": "HPI m/m",
@@ -3447,9 +3453,9 @@
     ]
   },
   "calendar_health": {
-    "status": "PASS",
-    "reason": "verified_no_blocking_event",
-    "checked_at": 1798465543.577527,
+    "status": "SOFT",
+    "reason": "President Trump Speaks",
+    "checked_at": 1798466448.01011,
     "source": "https://nfs.faireconomy.media/ff_calendar_thisweek.json"
   },
   "portfolio": {
@@ -219597,15 +219603,19 @@
       [
         1798465543.362477,
         0
+      ],
+      [
+        1798466447.680792,
+        0
       ]
     ]
   },
   "pa_report": {
-    "generated_at": 1798465543.585977,
+    "generated_at": 1798466448.015206,
     "week": {
       "label": "Tuần 26/12 - 28/12/2026",
       "start": 1798243200.0,
-      "end": 1798465543.585977,
+      "end": 1798466448.015206,
       "stats": {
         "issued": 0,
         "filled": 0,
@@ -219702,7 +219712,7 @@
     "month": {
       "label": "Tháng 12/2026",
       "start": 1796058000.0,
-      "end": 1798465543.585977,
+      "end": 1798466448.015206,
       "stats": {
         "issued": 0,
         "filled": 0,
@@ -219799,7 +219809,7 @@
     "all": {
       "label": "Từ khi bắt đầu sổ lệnh v2",
       "start": 0,
-      "end": 1798465543.585977,
+      "end": 1798466448.015206,
       "stats": {
         "issued": 9,
         "filled": 5,
