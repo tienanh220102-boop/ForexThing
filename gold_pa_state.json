@@ -2833,9 +2833,9 @@
   },
   "data_health": {
     "ok": true,
-    "ts": 1798466447.844432,
+    "ts": 1798467338.602131,
     "source": "twelvedata:XAU/USD",
-    "latest_bar_t": 1798466340
+    "latest_bar_t": 1798467240
   },
   "monitor": {
     "n": 5,
@@ -3455,7 +3455,7 @@
   "calendar_health": {
     "status": "SOFT",
     "reason": "President Trump Speaks",
-    "checked_at": 1798466448.01011,
+    "checked_at": 1798467338.603925,
     "source": "https://nfs.faireconomy.media/ff_calendar_thisweek.json"
   },
   "portfolio": {
@@ -219607,15 +219607,19 @@
       [
         1798466447.680792,
         0
+      ],
+      [
+        1798467338.448402,
+        0
       ]
     ]
   },
   "pa_report": {
-    "generated_at": 1798466448.015206,
+    "generated_at": 1798467338.609173,
     "week": {
       "label": "Tuần 26/12 - 28/12/2026",
       "start": 1798243200.0,
-      "end": 1798466448.015206,
+      "end": 1798467338.609173,
       "stats": {
         "issued": 0,
         "filled": 0,
@@ -219712,7 +219716,7 @@
     "month": {
       "label": "Tháng 12/2026",
       "start": 1796058000.0,
-      "end": 1798466448.015206,
+      "end": 1798467338.609173,
       "stats": {
         "issued": 0,
         "filled": 0,
@@ -219809,7 +219813,7 @@
     "all": {
       "label": "Từ khi bắt đầu sổ lệnh v2",
       "start": 0,
-      "end": 1798466448.015206,
+      "end": 1798467338.609173,
       "stats": {
         "issued": 9,
         "filled": 5,
