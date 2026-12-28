@@ -31,7 +31,7 @@
    "worst": 3632.92887,
    "hours": 2,
    "last_hour": 499560,
-   "last_t": 1798417500,
+   "last_t": 1798418400,
    "status": "OPEN",
    "macro": {
     "usd": 106.15499877929688,
@@ -73,7 +73,7 @@
  ],
  "outbox": [],
  "error": null,
- "updated_at": 1798417848.054032,
+ "updated_at": 1798418746.6676276,
  "stats": {
   "n": 0,
   "wins": 0,
@@ -173,7 +173,7 @@
     "ref": 3639.8018,
     "hours": 0,
     "last_hour": null,
-    "last_t": 1798417500,
+    "last_t": 1798418400,
     "status": "PENDING",
     "message_id": 1076
    }
