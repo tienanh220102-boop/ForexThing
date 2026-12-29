@@ -77,7 +77,7 @@
  ],
  "outbox": [],
  "error": null,
- "updated_at": 1798540245.8007638,
+ "updated_at": 1798540777.672049,
  "stats": {
   "n": 1,
   "wins": 0,
@@ -219,21 +219,20 @@
     "ref": 3602.55958,
     "hours": 0,
     "last_hour": null,
-    "last_t": 1798539900,
+    "last_t": 1798540200,
     "status": "PENDING",
     "message_id": 1078
    }
   ],
   "outbox": [],
-  "seen": "2026-12-28-sell-3624",
+  "seen": "2026-12-29-tin-my-danh-cuba",
   "note": {
-   "at": 1798425486.6294725,
-   "action": "SELL",
+   "at": 1798540777.672049,
+   "action": "ALERT",
    "why": [
-    "Đỉnh hồi tiếp tục thấp dần: 3.688, 3.663, sáng nay chỉ 3.643. Bên bán vẫn nắm thế.",
-    "Không bán đuổi quanh 3.603 vì đáy 3.567 đã đỡ giá hai lần. Chờ hồi về 3.624, vùng giá vừa rơi khỏi sáng nay.",
-    "Chỉ nhồi khi thủng 3.564, tức đáy đôi 22 và 23/12 đã vỡ.",
-    "Thị trường đang nghiêng về khả năng Fed tăng lãi suất tiếp trong tháng 1, USD tăng 2,1% trong 20 phiên. Lệnh chờ hết hạn trước biên bản họp Fed (rạng sáng 31/12)."
+    "Báo muộn hơn một ngày. Mỹ đánh một xưởng đóng tàu hải quân ở Havana; Cuba cắt quan hệ ngoại giao với Mỹ.",
+    "Vàng không tăng vì tin này: tiền chạy vào USD, vàng rơi xuống quanh 3.582 trong đêm rồi hồi lại. Lý do bán chưa đổi.",
+    "Rủi ro ngược chiều: Cuba trả đũa hoặc Mỹ đánh tiếp. Hội đồng Bảo an họp 22:00 tối nay giờ VN."
    ]
   },
   "error": null,
@@ -245,9 +244,17 @@
   "done": [
    "2026-12-25-sell-hoi",
    "2026-12-28-huy-ban-3662",
-   "2026-12-28-sell-3624"
+   "2026-12-28-sell-3624",
+   "2026-12-29-tin-my-danh-cuba"
   ],
-  "queued": null
+  "queued": null,
+  "alerts": [
+   {
+    "at": 1798540777.672049,
+    "id": "2026-12-29-tin-my-danh-cuba",
+    "event": "Mỹ không kích Cuba (chiều 28/12 giờ VN)"
+   }
+  ]
  },
  "tape": {
   "d1": [
