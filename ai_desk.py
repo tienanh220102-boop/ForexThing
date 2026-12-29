@@ -4,6 +4,7 @@ ai_order.json:
  {"id", "decided_at", "action": "BUY|SELL|WAIT|UPDATE", "why": [..], "change_mind": "...",
   "legs": [{"kind": "market|limit|stop", "price", "w", "sl"}],   # sl = SL chung SAU KHI chan nay khop; khop lan luot
   "tp", "valid_until", "hold_hours", "cancel_below"|"cancel_above"}  # huy neu cham moc nay ma chua khop
+ ALERT: {"event": tin lon, "why": [tac dong toi vang, lenh giu hay doi]}: chi bao Telegram, khong dung vao lenh.
  UPDATE: {"target": id lenh, "sl"?, "tp"?, "close"?: true}. SL chi duoc siet, khong duoc noi.
 Moc gio: ISO co mui gio. Gia do AI chon theo tinh huong; o day khong co cong thuc nao sinh ra gia.
 """
@@ -169,6 +170,15 @@ def cancel_message(c):
         'hết hạn chờ.' if c['outcome'] == 'EXPIRED' else 'giá đã chạy trước khi tới vùng vào.' if c['outcome'] == 'MISSED' else 'AI đổi nhận định.')
 
 
+def alert_message(o, c):
+    if not o.get('event') or not o.get('why'):
+        raise ValueError('ALERT thieu event hoac why')
+    live = c and c['status'] in ('PENDING', 'OPEN')
+    tail = (f"Lệnh {_side(c)[1]} vàng (mô phỏng) vẫn giữ: {'đang chờ khớp' if c['status'] == 'PENDING' else 'đang chạy'}, "
+            f"SL <b>{c['sl']:,.1f}</b>, TP <b>{c['tp']:,.1f}</b>.") if live else 'Hiện không có lệnh vàng nào.'
+    return f"⚠️ <b>TIN LỚN: {o['event']}</b>\n\n" + '\n'.join('• ' + w for w in o['why']) + '\n\n' + tail
+
+
 def stats(ai):
     return sw.stats([c for c in ai['cycles'] if c['status'] == 'CLOSED'])
 
@@ -220,7 +230,10 @@ def step(state, now, fetch, send, order):
         if new and now - bars[-1]['t'] < 1800:
             try:
                 ai['note'] = {'at': now, 'action': new['action'], 'why': new['why']}
-                if new['action'] == 'UPDATE':
+                if new['action'] == 'ALERT':
+                    out(alert_message(new, live))
+                    ai['alerts'] = (ai.get('alerts', []) + [{'at': now, 'id': new['id'], 'event': new['event']}])[-10:]
+                elif new['action'] == 'UPDATE':
                     if not live or new.get('target') != live['id']:
                         raise ValueError('lenh can sua khong con song')
                     out(update(live, new, bars))
@@ -269,4 +282,6 @@ if __name__ == '__main__':          # python ai_desk.py -> kiem ai_order.json tr
     px = (st.get('tape') or {}).get('h1', [[None] * 4 + [None]])[-1][4] or o.get('ref_price')
     if o['action'] in ('BUY', 'SELL'):
         print(open_message(build(o, px, time.time())))
+    if o['action'] == 'ALERT':
+        print(alert_message(o, (st['ai']['cycles'] or [None])[-1]))
     print('HOP LE', o['id'], o['action'], 'gia tham chieu', px)

@@ -1,5 +1,6 @@
 """ai_desk: kiem hop le, khop tung chan, doi SL, huy, sua, gui lai khi loi."""
 from datetime import datetime, timezone
+import json
 from pathlib import Path
 import sys
 import unittest
@@ -52,6 +53,24 @@ class AiDesk(unittest.TestCase):
                     dict(legs=[legs[0], {**legs[1], 'sl': 3750}]), dict(legs=[{**legs[0], 'w': 1.2}])):
             with self.assertRaises(ValueError, msg=bad):
                 ad.build(order(**bad), 3640, T0)
+
+    def test_alert_is_sent_once_and_leaves_live_order_alone(self):
+        sent, st = [], {}
+        send = lambda text, reply: sent.append(text) or {'ok': True, 'result': {'message_id': 1}}
+        bars = [bar(0, 3640, 3641, 3639, 3640), bar(1, 3640, 3641, 3639, 3640)]
+        run = lambda o: ad.step(st, T0 + 610, lambda i, n: bars, send, o)
+        run(order())
+        before = json.dumps(st['ai']['cycles'])
+        al = {'id': 'tin-1', 'decided_at': iso(T0), 'action': 'ALERT', 'event': 'Tin A', 'why': ['tac dong']}
+        run(al); run(al)
+        self.assertEqual(json.loads(before)[0]['legs'], st['ai']['cycles'][0]['legs'])
+        self.assertEqual((len(sent), st['ai']['cycles'][0]['status'], len(st['ai']['alerts'])), (2, 'PENDING', 1))
+        self.assertIn('TIN LỚN: Tin A', sent[1]); self.assertIn('đang chờ khớp', sent[1])
+        run({**al, 'id': 'tin-2', 'event': ''})
+        self.assertIn('ALERT thieu', st['ai']['error']); self.assertEqual(len(sent), 2)
+        fresh = {}
+        ad.step(fresh, T0 + 610, lambda i, n: bars, send, al)
+        self.assertIn('không có lệnh vàng nào', sent[-1])
 
     def test_step_sends_once_retries_updates_and_rejects_loosening(self):
         st, sent, ok, bars = {}, [], [False], [bar(-1, 3640, 3641, 3639, 3640)]
