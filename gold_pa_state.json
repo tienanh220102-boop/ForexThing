@@ -2833,9 +2833,9 @@
   },
   "data_health": {
     "ok": true,
-    "ts": 1798560416.209486,
+    "ts": 1798560959.4866972,
     "source": "twelvedata:XAU/USD",
-    "latest_bar_t": 1798560300
+    "latest_bar_t": 1798560840
   },
   "monitor": {
     "n": 5,
@@ -3195,8 +3195,7 @@
           "TIMEOUT": 1,
           "NOFILL": 4,
           "AMBIGUOUS": 1,
-          "OPEN": 1,
-          "PENDING": 1
+          "OPEN": 2
         },
         "later_accepted": 0
       },
@@ -3218,7 +3217,7 @@
   "calendar_snapshot": {
     "status": "VERIFIED",
     "source": "https://nfs.faireconomy.media/ff_calendar_thisweek.json",
-    "fetched_at": 1798560050.58412,
+    "fetched_at": 1798560959.490216,
     "coverage_start": 1798347600.0,
     "coverage_end": 1798952400.0,
     "coverage_basis": "thisweek export contract; America/New_York week, not event min/max",
@@ -3457,7 +3456,7 @@
   "calendar_health": {
     "status": "PASS",
     "reason": "verified_no_blocking_event",
-    "checked_at": 1798560416.212643,
+    "checked_at": 1798560959.53399,
     "source": "https://nfs.faireconomy.media/ff_calendar_thisweek.json"
   },
   "portfolio": {
@@ -220797,7 +220796,7 @@
           }
         ],
         "purpose": "counterfactual from first_seen; baseline 6h limit; ignores admission filters; never sent",
-        "last_bar_t": 1798560300,
+        "last_bar_t": 1798560840,
         "initial_risk": 17.646388534426478,
         "active_sl": 3595.1860585344266,
         "filled_ts": 1798557180,
@@ -221128,7 +221127,7 @@
       "shadow": {
         "setup": "breakout",
         "dir": "SELL",
-        "entry": 3562.45953,
+        "entry": 3562.45787,
         "sl": 3585.764093639111,
         "tp1": 3515.8504027217787,
         "tp2": 3492.545839082668,
@@ -221146,7 +221145,7 @@
         "source": "twelvedata:XAU/USD",
         "entry_type": "market",
         "entry_ref": 3562.45953,
-        "status": "PENDING",
+        "status": "OPEN",
         "policy": "tp1_full",
         "cost_price": 0.4,
         "not_before": 1798560420,
@@ -221159,12 +221158,23 @@
         },
         "remaining": 1.0,
         "realized_r": 0.0,
-        "mfe_r": 0.0,
-        "mae_r": 0.0,
-        "events": [],
-        "purpose": "counterfactual from first_seen; baseline 6h limit; ignores admission filters; never sent"
+        "mfe_r": 0.029903600462784532,
+        "mae_r": 0.18813687141668745,
+        "events": [
+          {
+            "type": "FILL",
+            "ts": 1798560420,
+            "price": 3562.45787
+          }
+        ],
+        "purpose": "counterfactual from first_seen; baseline 6h limit; ignores admission filters; never sent",
+        "last_bar_t": 1798560840,
+        "initial_risk": 23.306223639110613,
+        "active_sl": 3585.764093639111,
+        "filled_ts": 1798560420,
+        "timeout_at": 1798992420
       },
-      "evaluation": "PENDING"
+      "evaluation": "OPEN"
     }
   ],
   "momentum": {
@@ -221177,10 +221187,6 @@
     "last_reason": "EXECUTION_DATA_REJECTED M1 feed is stale",
     "alerted": false,
     "recent": [
-      [
-        1798474541.224436,
-        0
-      ],
       [
         1798475455.135732,
         0
@@ -221572,15 +221578,19 @@
       [
         1798560415.949988,
         0
+      ],
+      [
+        1798560959.001927,
+        0
       ]
     ]
   },
   "pa_report": {
-    "generated_at": 1798560416.219361,
+    "generated_at": 1798560959.540138,
     "week": {
       "label": "Tuần 26/12 - 29/12/2026",
       "start": 1798243200.0,
-      "end": 1798560416.219361,
+      "end": 1798560959.540138,
       "stats": {
         "issued": 0,
         "filled": 0,
@@ -221677,7 +221687,7 @@
     "month": {
       "label": "Tháng 12/2026",
       "start": 1796058000.0,
-      "end": 1798560416.219361,
+      "end": 1798560959.540138,
       "stats": {
         "issued": 0,
         "filled": 0,
@@ -221774,7 +221784,7 @@
     "all": {
       "label": "Từ khi bắt đầu sổ lệnh v2",
       "start": 0,
-      "end": 1798560416.219361,
+      "end": 1798560959.540138,
       "stats": {
         "issued": 9,
         "filled": 5,
