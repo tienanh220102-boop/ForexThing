@@ -2833,9 +2833,9 @@
   },
   "data_health": {
     "ok": true,
-    "ts": 1798548357.9018714,
+    "ts": 1798549246.4783783,
     "source": "twelvedata:XAU/USD",
-    "latest_bar_t": 1798548240
+    "latest_bar_t": 1798549140
   },
   "monitor": {
     "n": 5,
@@ -3455,7 +3455,7 @@
   "calendar_health": {
     "status": "PASS",
     "reason": "verified_no_blocking_event",
-    "checked_at": 1798548357.974798,
+    "checked_at": 1798549246.480226,
     "source": "https://nfs.faireconomy.media/ff_calendar_thisweek.json"
   },
   "portfolio": {
@@ -220833,15 +220833,19 @@
       [
         1798548357.717484,
         0
+      ],
+      [
+        1798549246.317813,
+        0
       ]
     ]
   },
   "pa_report": {
-    "generated_at": 1798548357.980995,
+    "generated_at": 1798549246.485489,
     "week": {
       "label": "Tuần 26/12 - 29/12/2026",
       "start": 1798243200.0,
-      "end": 1798548357.980995,
+      "end": 1798549246.485489,
       "stats": {
         "issued": 0,
         "filled": 0,
@@ -220938,7 +220942,7 @@
     "month": {
       "label": "Tháng 12/2026",
       "start": 1796058000.0,
-      "end": 1798548357.980995,
+      "end": 1798549246.485489,
       "stats": {
         "issued": 0,
         "filled": 0,
@@ -221035,7 +221039,7 @@
     "all": {
       "label": "Từ khi bắt đầu sổ lệnh v2",
       "start": 0,
-      "end": 1798548357.980995,
+      "end": 1798549246.485489,
       "stats": {
         "issued": 9,
         "filled": 5,
