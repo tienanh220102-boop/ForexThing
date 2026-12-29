@@ -77,7 +77,7 @@
  ],
  "outbox": [],
  "error": null,
- "updated_at": 1798557358.128834,
+ "updated_at": 1798558249.0172548,
  "stats": {
   "n": 1,
   "wins": 0,
@@ -219,9 +219,11 @@
     "ref": 3602.55958,
     "hours": 0,
     "last_hour": null,
-    "last_t": 1798557000,
-    "status": "PENDING",
-    "message_id": 1078
+    "last_t": 1798557600,
+    "status": "CANCELLED",
+    "message_id": 1078,
+    "outcome": "MISSED",
+    "closed_at": 1798557600
    }
   ],
   "outbox": [],
