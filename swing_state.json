@@ -77,7 +77,7 @@
  ],
  "outbox": [],
  "error": null,
- "updated_at": 1798560052.013293,
+ "updated_at": 1798560417.6982362,
  "stats": {
   "n": 1,
   "wins": 0,
@@ -224,17 +224,58 @@
     "message_id": 1078,
     "outcome": "MISSED",
     "closed_at": 1798557600
+   },
+   {
+    "id": "2026-12-29-sell-3580",
+    "dir": -1,
+    "created_at": 1798560417.6982362,
+    "valid_until": 1798653600.0,
+    "legs": [
+     {
+      "kind": "limit",
+      "price": 3580,
+      "w": 0.5,
+      "sl": 3626
+     },
+     {
+      "kind": "stop",
+      "price": 3543,
+      "w": 0.3,
+      "sl": 3590
+     }
+    ],
+    "fills": [],
+    "sl": 3626,
+    "tp": 3508,
+    "risk": 23.0,
+    "hold": 60,
+    "cancel_below": 3522,
+    "cancel_above": null,
+    "why": [
+     "Giá vừa thủng đáy đôi 3.567 (22 và 23/12), xuống 3.560. Đỉnh hồi vẫn thấp dần: 3.663, 3.643, hôm nay 3.623.",
+     "Không bán đuổi ở 3.563 vì cuối năm giao dịch mỏng, cú thủng có thể là quét giả. Chờ hồi về 3.580, vùng vừa vỡ; SL trên đỉnh hôm nay. Chỉ nhồi khi thủng 3.546, đáy ngày 26/11.",
+     "Lợi suất Mỹ 10 năm lên quanh 5,1%, USD sát đỉnh 21 tháng, thị trường nghiêng về Fed tăng lãi suất tháng 1. Vụ Mỹ đánh Cuba và các vụ tấn công tàu gần Hormuz chưa kéo được tiền vào vàng.",
+     "Lệnh chờ hết hạn 01:00 ngày 31/12, trước biên bản họp Fed. Nếu đã khớp thì phải xét lại trước giờ đó."
+    ],
+    "change_mind": "giá vượt 3.626, tức cú thủng đáy đôi là giả và bên mua lấy lại đỉnh hôm nay. Biên bản Fed bớt cứng, lợi suất giảm mạnh, hoặc Cuba, Iran leo thang mà vàng bắt đầu tăng theo cũng cho thấy tôi sai.",
+    "ref": 3563.74683,
+    "hours": 0,
+    "last_hour": null,
+    "last_t": null,
+    "status": "PENDING",
+    "message_id": 1081
    }
   ],
   "outbox": [],
-  "seen": "2026-12-29-tin-my-danh-cuba",
+  "seen": "2026-12-29-sell-3580",
   "note": {
-   "at": 1798540777.672049,
-   "action": "ALERT",
+   "at": 1798560417.6982362,
+   "action": "SELL",
    "why": [
-    "Báo muộn hơn một ngày. Mỹ đánh một xưởng đóng tàu hải quân ở Havana; Cuba cắt quan hệ ngoại giao với Mỹ.",
-    "Vàng không tăng vì tin này: tiền chạy vào USD, vàng rơi xuống quanh 3.582 trong đêm rồi hồi lại. Lý do bán chưa đổi.",
-    "Rủi ro ngược chiều: Cuba trả đũa hoặc Mỹ đánh tiếp. Hội đồng Bảo an họp 22:00 tối nay giờ VN."
+    "Giá vừa thủng đáy đôi 3.567 (22 và 23/12), xuống 3.560. Đỉnh hồi vẫn thấp dần: 3.663, 3.643, hôm nay 3.623.",
+    "Không bán đuổi ở 3.563 vì cuối năm giao dịch mỏng, cú thủng có thể là quét giả. Chờ hồi về 3.580, vùng vừa vỡ; SL trên đỉnh hôm nay. Chỉ nhồi khi thủng 3.546, đáy ngày 26/11.",
+    "Lợi suất Mỹ 10 năm lên quanh 5,1%, USD sát đỉnh 21 tháng, thị trường nghiêng về Fed tăng lãi suất tháng 1. Vụ Mỹ đánh Cuba và các vụ tấn công tàu gần Hormuz chưa kéo được tiền vào vàng.",
+    "Lệnh chờ hết hạn 01:00 ngày 31/12, trước biên bản họp Fed. Nếu đã khớp thì phải xét lại trước giờ đó."
    ]
   },
   "error": null,
@@ -247,7 +288,8 @@
    "2026-12-25-sell-hoi",
    "2026-12-28-huy-ban-3662",
    "2026-12-28-sell-3624",
-   "2026-12-29-tin-my-danh-cuba"
+   "2026-12-29-tin-my-danh-cuba",
+   "2026-12-29-sell-3580"
   ],
   "queued": null,
   "alerts": [
