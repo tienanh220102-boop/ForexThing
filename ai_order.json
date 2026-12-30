@@ -1,6 +1,6 @@
 {
- "id": "2026-12-30-chinh-theo-day-moi-3521",
- "decided_at": "2026-12-30T22:01:54+07:00",
+ "id": "2026-12-30-nhoi-sl-rieng",
+ "decided_at": "2026-12-30T22:24:05+07:00",
  "action": "UPDATE",
  "target": "2026-12-30-sell-hai-can-sl-rieng-can-lon",
  "slack": 0.1,
@@ -26,7 +26,8 @@
    "price": 3517,
    "w": 0.3,
    "sl": 3540,
-   "close": 15
+   "close": 15,
+   "own": true
   }
  ],
  "tp": 3480,
@@ -34,10 +35,9 @@
  "cancel_below": null,
  "cancel_above": null,
  "why": [
-  "Lệnh trước chốt ở 3.545 vì giá xuống 3.521 rồi bật mạnh. Đáy mới là 3.521 nên mốc phá đáy cũ 3.531 không còn dùng được.",
+  "Từ nay phần nhồi có SL riêng. Phần nhồi bị cắt thì lệnh gốc vẫn giữ SL cũ, không bị kéo ra theo.",
   "Đỉnh trong ngày 3.567–3.572 cũng là đáy cũ đã vỡ: chờ giá hồi lên đó rồi quay đầu mới bán, SL ngay trên đỉnh.",
-  "Phá đáy dùng nến 15 phút, vì lần nhồi bằng nến 5 phút vừa bị quét.",
-  "TP 3.480: thủng 3.504 (đáy 20/11) thì phía dưới trống tới 3.426."
+  "Đáy mới là 3.521: nến 15 phút đóng dưới đó mới tính là phá đáy."
  ],
  "change_mind": "giá vượt 3.603, hoặc biên bản Fed lúc 2:00 bớt cứng làm lợi suất và USD giảm mạnh."
 }

@@ -38,7 +38,7 @@ def marks(c):
         else:
             out.append((ad.trigger(c, leg) if leg.get('close') else leg['price'], (d > 0) == (leg['kind'] == 'stop'), f'mức vào lần {n + 1}', leg.get('close')))
     if n:
-        out += [(c['sl'], d < 0, 'SL'), (c['tp'], d > 0, 'TP')]
+        out += [(c['sl'], d < 0, 'SL'), (c['tp'], d > 0, 'TP')] + [(f['sl'], d < 0, 'SL riêng phần nhồi') for f in c['fills'] if 'sl' in f and 'exit' not in f]
     else:
         out += [(c[k], up, 'mức bỏ lệnh') for k, up in (('cancel_below', False), ('cancel_above', True)) if c.get(k)]
     return out
@@ -72,7 +72,7 @@ def news_hit(rows, known):
 
 
 def sig(c):
-    return c and (c['id'], c['status'], len(c['fills']), c['sl'], c['tp'])
+    return c and (c['id'], c['status'], len(c['fills']), sum('exit' in f for f in c['fills']), c['sl'], c['tp'])
 
 
 def main():

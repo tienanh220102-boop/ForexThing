@@ -182,6 +182,26 @@ class AiDesk(unittest.TestCase):
         ev = ad.advance(c, [bar(4, 3584, 3585, 3575, 3577)])
         self.assertEqual(([f['price'] for f in c['fills']], c['sl']), ([3602, 3577], 3596)); self.assertIn('nhồi SELL', ad.fill_message(c, ev[0][1]))
 
+    def test_add_with_own_sl_does_not_drag_base_out(self):
+        def make(**kw):
+            return ad.build(order(tp=3500, cancel_below=None, legs=[dict(kind='market', w=.4, sl=3620), dict(kind='stop', price=3570, w=.3, sl=3580, close=5, **kw)]), 3600, T0)
+        down = [bar(0, 3600, 3601, 3590, 3591), bar(1, 3591, 3592, 3565, 3568)]
+        c = make(own=True)
+        self.assertAlmostEqual(c['risk'], .4 * 20 + .3 * 10); self.assertIn('riêng phần này', ad.open_message(c))
+        ev = ad.advance(c, down[:1]) + ad.advance(c, down[1:])
+        self.assertEqual((len(c['fills']), c['sl'], c['fills'][1]['sl']), (2, 3620, 3580)); self.assertIn('Lệnh gốc giữ SL <b>3,620.0', ad.fill_message(c, ev[-1][1]))
+        ev = ad.advance(c, [bar(2, 3568, 3585, 3567, 3584)])
+        self.assertEqual(([k for k, _ in ev], c['status'], c['fills'][1]['exit']), (['PART'], 'OPEN', 3580)); self.assertIn('-$36', ad.part_message(c, ev[0][1]))
+        self.assertEqual(ad.advance(c, [bar(3, 3584, 3590, 3560, 3561)]), [])               # khong cat lan hai, khong nhoi lai
+        ad.advance(c, [bar(4, 3561, 3562, 3499, 3501)])
+        self.assertEqual(c['outcome'], 'TP'); self.assertAlmostEqual(c['net_r'], (.4 * 100 - .3 * 12) / 11, delta=.06)
+        c = make(); ad.advance(c, down[:1]); ad.advance(c, down[1:]); ad.advance(c, [bar(2, 3568, 3585, 3567, 3584)])
+        self.assertEqual((c['outcome'], c['exit']), ('SL', 3580))                            # khong co own: nhu cu
+        c = make(own=True); ad.advance(c, down[:1]); ad.advance(c, down[1:]); ev = ad.advance(c, [bar(2, 3568, 3625, 3567, 3624)])
+        self.assertEqual(([k for k, _ in ev], c['exit']), (['PART', 'CLOSE'], 3620))
+        with self.assertRaisesRegex(ValueError, 'own'):
+            ad.build(order(legs=[dict(kind='market', w=.4, sl=3620, own=True)]), 3600, T0)
+
     def test_adjust_keeps_touched_zone(self):
         c = ad.build(self.split(), 3600, T0); c['legs'][0]['armed'] = T0
         ad.update(c, dict(id='u', decided_at=iso(T0 + 300), action='UPDATE', target=c['id'], why=['x'], legs=self.split()['legs']), [bar(1, 3600, 3601, 3599, 3600)])

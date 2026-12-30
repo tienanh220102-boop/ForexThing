@@ -9,6 +9,7 @@ ai_order.json:
            # "touched_at": gio gia da cham can be truoc khi ra lenh (bot tu doi chieu nen that)
            # SL can be dat TRUOC can lon = hai lenh rieng: can be dinh SL nho thi tu chuyen sang cho can lon
            # "close": 5|15 = doi nen bao nhieu phut DONG qua "price". "turn" mac dinh 15. "stop" co "close" thi cham khong tinh, phai dong nen (LUON dat)
+           # "own": true tren chan nhoi = SL RIENG: SL cua chan nay chi cat phan nhoi, lenh goc giu nguyen SL cu. Khong co "own" thi SL ca lenh doi theo
            # "slack" (cap lenh, mac dinh 0.1): chap nhan dong nen lech moc 10% quang duong tu moc toi TP; "turn" con phai lui khoi dinh it nhat chung do
   "tp", "valid_until", "hold_hours", "cancel_below"|"cancel_above"}  # huy neu cham moc nay ma chua khop
  ALERT: {"event": tin lon, "why": [tac dong toi vang, lenh giu hay doi]}: chi bao Telegram, khong dung vao lenh.
@@ -37,7 +38,9 @@ def _ts(s):
 
 def worst_loss(d, legs):
     """Lo lon nhat neu lan luot khop 1..k chan roi cham SL cua luc do (USD/oz x ty trong)."""
-    return max(sum(x['w'] * d * (x['price'] - legs[k]['sl']) for x in legs[:k + 1]) for k in range(len(legs)))
+    own = lambda i: bool(i and legs[i].get('own'))
+    base = lambda k: next(legs[i]['sl'] for i in range(k, -1, -1) if not own(i))
+    return max(sum(x['w'] * d * (x['price'] - (x['sl'] if own(i) else base(k))) for i, x in enumerate(legs[:k + 1])) for k in range(len(legs)))
 
 
 def rr(d, x, tp):
@@ -102,7 +105,9 @@ def build(o, price, now):
         apart = x['kind'] == 'turn' and i and d * (sl - x['touch']) > 0       # can lon la lenh rieng sau khi can be da dinh SL
         if sl is not None and not apart and d * (x['sl'] - sl) < 0:
             raise ValueError('SL bi noi rong')
-        sl = x['sl']
+        if x.get('own') and (not i or x['kind'] != 'stop'):
+            raise ValueError('own chi dung cho chan nhoi "stop"')
+        sl = sl if x.get('own') else x['sl']
         if x['kind'] in ('limit', 'stop') and (d * (price - x['price']) > 0) != (x['kind'] == 'limit') and i == 0:
             raise ValueError('limit/stop sai phia so voi gia hien tai')
     if turns and not o.get('cancel_above' if d > 0 else 'cancel_below'):
@@ -121,13 +126,15 @@ def build(o, price, now):
 
 def net_r(c, px, t):
     nights = max(0, t - c['opened_at']) / 86400
-    return sum(f['w'] * (c['dir'] * (px - f['price']) - sw.COST - sw.SWAP_DAY * f['price'] * nights) for f in c['fills']) / c['risk']
+    return sum(f['w'] * (c['dir'] * (f.get('exit', px) - f['price']) - sw.COST - sw.SWAP_DAY * f['price'] * nights) for f in c['fills']) / c['risk']
 
 
 def _fill(c, px, t):
     leg = c['legs'][len(c['fills'])]
-    c['fills'].append({'price': px, 'w': leg['w'], 't': t})
-    c['sl'] = c['dir'] * max(c['dir'] * c['sl'], c['dir'] * leg['sl'])
+    own = bool(c['fills'] and leg.get('own'))               # nhoi SL rieng: khong keo SL lenh goc theo
+    c['fills'].append({'price': px, 'w': leg['w'], 't': t, **({'sl': leg['sl']} if own else {})})
+    if not own:
+        c['sl'] = c['dir'] * max(c['dir'] * c['sl'], c['dir'] * leg['sl'])
     if len(c['fills']) == 1:
         c.update(status='OPEN', opened_at=t, best=px, worst=px)
     return 'FILL', {'n': len(c['fills']), 'price': px, 'sl': c['sl']}
@@ -253,6 +260,10 @@ def advance(c, bars, interval=300):
         if c['fills']:
             if t // 3600 != c['last_hour']:
                 c['last_hour'], c['hours'] = t // 3600, c['hours'] + 1
+            for f in c['fills']:                            # phan nhoi co SL rieng: cat rieng no, lenh goc chay tiep
+                if 'sl' in f and 'exit' not in f and f['t'] < t and d * (adv - f['sl']) <= 0:
+                    f['exit'] = d * min(d * b['o'], d * f['sl'])
+                    ev.append(('PART', {'price': f['price'], 'w': f['w'], 'exit': f['exit']}))
             if d * (adv - c['sl']) <= 0:
                 ev.append(_close(c, b['o'] if not fresh and d * (b['o'] - c['sl']) < 0 else c['sl'], t, 'SL'))
         moved = False
@@ -298,10 +309,10 @@ def open_message(c):
                         f"{'dưới' if up else 'trên'} <b>{trigger(c, x):,.1f}</b>{off} · {x['w'] / 10:.2f} lot · SL <b>{x['sl']:,.1f}</b> · lời/lỗ {rr(c['dir'], x, c['tp']):.1f}\n   {'Giá đã chạm vùng này. ' if x.get('armed') else ''}Chưa đặt lệnh trên sàn, chờ bot báo xác nhận.")
             continue
         if x.get('close'):
-            rows.append(f"{i}. {side} khi nến {x['close']} phút đóng {'dưới' if c['dir'] < 0 else 'trên'} <b>{trigger(c, x):,.1f}</b> · {x['w'] / 10:.2f} lot · SL {'' if i == 1 else 'tất cả về '}<b>{x['sl']:,.1f}</b>\n"
+            rows.append(f"{i}. {side} khi nến {x['close']} phút đóng {'dưới' if c['dir'] < 0 else 'trên'} <b>{trigger(c, x):,.1f}</b> · {x['w'] / 10:.2f} lot · SL {'' if i == 1 else 'riêng phần này ' if x.get('own') else 'tất cả về '}<b>{x['sl']:,.1f}</b>{', lệnh gốc nếu đã có thì giữ SL cũ' if x.get('own') else ''}\n"
                         "   Chạm rồi rút lại thì không vào. Chưa đặt lệnh trên sàn, chờ bot báo.")
             continue
-        rows.append(f"{i}. {kind} <b>{x['price']:,.1f}</b> · {x['w'] / 10:.2f} lot · SL {'' if i == 1 else 'tất cả về '}<b>{x['sl']:,.1f}</b>")
+        rows.append(f"{i}. {kind} <b>{x['price']:,.1f}</b> · {x['w'] / 10:.2f} lot · SL {'' if i == 1 else 'riêng phần này ' if x.get('own') else 'tất cả về '}<b>{x['sl']:,.1f}</b>")
     cut = [f"{w} {c[k]:,.0f}" for k, w in (('cancel_below', 'dưới'), ('cancel_above', 'trên')) if c.get(k)]
     return (f"{icon} <b>{side} VÀNG</b> · AI phán đoán · MÔ PHỎNG\n\n" + '\n'.join(rows) + '\n\n'
             + ('Giá phá mốc cuối trước khi tới cản: vẫn vào theo mốc đó, không bỏ lệnh.\n' if c['legs'][0]['kind'] == 'turn' and c['legs'][-1]['kind'] == 'stop' and not breakout_cancelled(c) else '') +
@@ -317,10 +328,19 @@ def fill_message(c, x):
     left = len(c['legs']) - x['n']
     leg = c['legs'][x['n'] - 1]
     turn = leg['kind'] == 'turn'
+    if 'sl' in c['fills'][x['n'] - 1]:
+        return (f"✅ <b>Đã phá mốc, nhồi {side} ngay</b> quanh {x['price']:,.1f} · {leg['w'] / 10:.2f} lot (mô phỏng)\nSL riêng phần nhồi <b>{leg['sl']:,.1f}</b>. "
+                f"Lệnh gốc giữ SL <b>{x['sl']:,.1f}</b>. TP <b>{c['tp']:,.1f}</b>.")
     if leg.get('close') and not turn:
         return (f"✅ <b>Nến {leg['close']} phút đã đóng qua mốc, {'nhồi' if x['n'] > 1 else 'vào'} {side} ngay</b> quanh {x['price']:,.1f} · {leg['w'] / 10:.2f} lot (mô phỏng)\nSL tất cả <b>{x['sl']:,.1f}</b>. TP <b>{c['tp']:,.1f}</b>.")
     return (f"✅ <b>Đã quay đầu, {'thêm' if x['n'] > 1 else 'vào'} {side} ngay</b> quanh {x['price']:,.1f} · {leg['w'] / 10:.2f} lot (mô phỏng)\nSL tất cả <b>{x['sl']:,.1f}</b>. TP <b>{c['tp']:,.1f}</b>." if turn else f"➕ <b>{side} đã khớp lần {x['n']}</b> tại {x['price']:,.1f}\nSL tất cả: <b>{x['sl']:,.1f}</b>. TP {c['tp']:,.1f}."
             + (f"\nCòn {left} lần vào." if left else ''))
+
+
+def part_message(c, x):
+    usd = x['w'] * 10 * c['dir'] * (x['exit'] - x['price'])
+    return (f"✂️ <b>Cắt riêng phần nhồi {_side(c)[1]}</b> {x['w'] / 10:.2f} lot tại {x['exit']:,.1f}, khoảng {'+' if usd > 0 else '-'}${abs(usd):,.0f} chưa trừ phí (mô phỏng)\n"
+            f"Lệnh gốc giữ nguyên: SL <b>{c['sl']:,.1f}</b>, TP <b>{c['tp']:,.1f}</b>.")
 
 
 def close_message(c, st):
@@ -404,7 +424,7 @@ def step(state, now, fetch, send, order):
         def finish(kind):
             out(close_message(cur, stats(ai)) if kind == 'CLOSE' else cancel_message(cur))
         for kind, x in advance(cur, bars) if cur else []:
-            out(fill_message(cur, x)) if kind == 'FILL' else finish(kind)
+            out(fill_message(cur, x)) if kind == 'FILL' else out(part_message(cur, x)) if kind == 'PART' else finish(kind)
         after = next_zone(cur) if cur and cur['status'] == 'CLOSED' and not (new and new['action'] in ('BUY', 'SELL')) else None
         if after:
             ai['cycles'].append(after); cur = after
