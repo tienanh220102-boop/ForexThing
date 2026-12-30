@@ -77,7 +77,7 @@
  ],
  "outbox": [],
  "error": null,
- "updated_at": 1798650052.6131213,
+ "updated_at": 1798650961.1698334,
  "stats": {
   "n": 1,
   "wins": 0,
@@ -491,7 +491,7 @@
     "ref": 3545,
     "hours": 0,
     "last_hour": null,
-    "last_t": 1798649700,
+    "last_t": 1798650600,
     "status": "PENDING",
     "message_id": 1088,
     "next": [],
@@ -1296,34 +1296,64 @@
  },
  "last_day": 20817,
  "news": {
-  "at": 1798650052.6131213,
+  "at": 1798650961.1698334,
   "trending_yahoo": [
-   "PANW",
-   "PLTR",
-   "CRWD",
    "BB",
+   "CRWD",
    "OKTA",
+   "PLTR",
+   "PANW",
+   "USO",
    "RBRK",
    "S",
-   "USO",
-   "NET",
    "ABT",
-   "ZS",
-   "CL=F",
-   "DIA",
    "GLD",
-   "CSCO"
+   "TSLA",
+   "CL=F",
+   "^DJI",
+   "^IXIC",
+   "NET"
   ],
   "tin": [
    [
-    "23:58 30/12",
+    "00:05 31/12",
     "CNBC",
     "Stocks fall for a third day as SpaceX pressures tech trade; Wall Street awaits Fed minutes: Live updates"
+   ],
+   [
+    "00:04 31/12",
+    "BBC",
+    "Snapchat owner agrees to pay up to $500m in US child safety settlement"
+   ],
+   [
+    "00:02 31/12",
+    "Yahoo hàng hoá",
+    "European Equities Higher in Wednesday Trading; Stellantis Sells StarPlus Energy Stake to Samsung SDI"
+   ],
+   [
+    "00:00 31/12",
+    "Al Jazeera",
+    "Record crises, eroding rules: Is the world becoming more unstable?"
+   ],
+   [
+    "23:57 30/12",
+    "Al Jazeera",
+    "Cuban president says US claims of drone threat ‘completely ridiculous’"
    ],
    [
     "23:55 30/12",
     "Yahoo thị trường",
     "Bulgaria's stock market beat Wall Street: How did the rest of Europe fare in 2026?"
+   ],
+   [
+    "23:51 30/12",
+    "Al Jazeera",
+    "Switzerland offers to negotiate US-Cuba crisis as European criticism grows"
+   ],
+   [
+    "23:50 30/12",
+    "Yahoo thị trường",
+    "If a Bear Market Is Coming in 2027, This Was Warren Buffett's Best Investing Advice"
    ],
    [
     "23:40 30/12",
@@ -1411,6 +1441,11 @@
     "Rising Interest Rates Weighed on WEC Energy Group’s (WEC) Performance"
    ],
    [
+    "23:19 30/12",
+    "Yahoo thị trường",
+    "Uber, Lyft Suffer Worst Years Since 2022 as Rideshare Tides Turn"
+   ],
+   [
     "23:18 30/12",
     "Yahoo hàng hoá",
     "Company-Specific Catalysts Drive Chevron Corp. (CVX) Outperformance"
@@ -1422,17 +1457,12 @@
    ],
    [
     "23:12 30/12",
-    "Yahoo thị trường",
-    "Okta Stock Is Having the Best Year in Its History, Up 180%"
-   ],
-   [
-    "23:12 30/12",
     "BBC",
     "Cuba 'will not kneel before the empire', President Díaz-Canel says"
    ],
    [
     "23:08 30/12",
-    "Yahoo thị trường",
+    "Yahoo hàng hoá",
     "US Stock Market Santa Rally Hopes Struggle Ahead Of Fed Minutes – Bitcoin Tracks First Gain In 5 Sessions, Oil Falls On High Inventory Build"
    ],
    [
@@ -1502,11 +1532,6 @@
    ],
    [
     "22:00 30/12",
-    "Yahoo hàng hoá",
-    "Before You Sign a Gold IRA Agreement, Read These 5 Clauses"
-   ],
-   [
-    "22:00 30/12",
     "Al Jazeera",
     "Expedition to Chernobyl: A Cultural Journey into the Exclusion Zone"
    ],
@@ -1524,21 +1549,6 @@
     "21:05 30/12",
     "Al Jazeera",
     "Tourist bypasses security and parachutes from Tower of Pisa"
-   ],
-   [
-    "21:02 30/12",
-    "Al Jazeera",
-    "Which countries support US aggression towards Cuba, and why?"
-   ],
-   [
-    "20:59 30/12",
-    "Al Jazeera",
-    "Ben-Gvir’s appointment as head of Knesset child rights body draws criticism"
-   ],
-   [
-    "20:56 30/12",
-    "Al Jazeera",
-    "Israel joining UNICEF board despite killing more than 20,000 children"
    ],
    [
     "20:48 30/12",
@@ -1589,11 +1599,6 @@
     "18:50 30/12",
     "BBC",
     "Corsican crime figure shot dead in French Riviera"
-   ],
-   [
-    "18:43 30/12",
-    "BBC",
-    "What reasons are US leaders giving for Cuba strikes?"
    ],
    [
     "18:43 30/12",
