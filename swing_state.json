@@ -77,7 +77,7 @@
  ],
  "outbox": [],
  "error": null,
- "updated_at": 1798605936.496825,
+ "updated_at": 1798605986.1756399,
  "stats": {
   "n": 1,
   "wins": 0,
@@ -305,20 +305,19 @@
     "hours": 0,
     "last_hour": null,
     "last_t": 1798605600,
-    "status": "PENDING",
-    "message_id": 1084
+    "status": "CANCELLED",
+    "message_id": 1084,
+    "outcome": "AI",
+    "closed_at": 1798605600
    }
   ],
   "outbox": [],
-  "seen": "2026-12-30-sell-quay-dau-3567",
+  "seen": "2026-12-30-doi-sang-can-be-lon",
   "note": {
-   "at": 1798600818.107219,
-   "action": "SELL",
+   "at": 1798605986.1756399,
+   "action": "UPDATE",
    "why": [
-    "Hướng vẫn giảm: đỉnh hồi thấp dần 3.663, 3.643, 3.623 và giá đã thủng đáy đôi 3.567. Sáng nay giá xuống 3.533 rồi hồi về quanh 3.553.",
-    "3.567 là đáy cũ vừa vỡ, giờ thành cản. Lên tới đó rồi quay đầu dưới 3.559 là đủ để bán, không đòi chạm đúng 3.580.",
-    "SL trên 3.592, đỉnh lúc 21:00 hôm qua ngay trước cú rơi. Chỉ nhồi khi thủng đáy sáng nay 3.533.",
-    "Lợi suất Mỹ 10 năm trên 5%, USD mạnh, dầu chưa bật dù có tin Houthi và Cuba. Lệnh chờ hết hạn 01:00, trước biên bản Fed; nếu đã vào thì phải xét lại trước giờ đó."
+    "Đổi cách vào: thêm cản bé phía dưới, không chỉ chờ cản lớn 3.567. Hướng vẫn là giảm."
    ]
   },
   "error": null,
@@ -335,7 +334,8 @@
    "2026-12-29-sell-3580",
    "2026-12-30-tin-houthi-a-rap-xe-ut",
    "2026-12-30-bo-sell-3580",
-   "2026-12-30-sell-quay-dau-3567"
+   "2026-12-30-sell-quay-dau-3567",
+   "2026-12-30-doi-sang-can-be-lon"
   ],
   "queued": null,
   "alerts": [
@@ -1094,7 +1094,7 @@
  },
  "last_day": 20817,
  "news": {
-  "at": 1798605936.496825,
+  "at": 1798605986.1756399,
   "trending_yahoo": [
    "OKTA",
    "PANW",
