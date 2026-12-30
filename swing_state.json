@@ -77,7 +77,7 @@
  ],
  "outbox": [],
  "error": null,
- "updated_at": 1798629342.5758014,
+ "updated_at": 1798630256.4973419,
  "stats": {
   "n": 1,
   "wins": 0,
@@ -407,7 +407,7 @@
     "ref": 3554.81301,
     "hours": 5,
     "last_hour": 499619,
-    "last_t": 1798629000,
+    "last_t": 1798629900,
     "status": "OPEN",
     "message_id": 1088,
     "next": [
@@ -430,7 +430,7 @@
     ],
     "slack": 0.1,
     "opened_at": 1798615500,
-    "best": 3542.83285,
+    "best": 3540.70035,
     "worst": 3568.11532
    }
   ],
@@ -1228,7 +1228,7 @@
  },
  "last_day": 20817,
  "news": {
-  "at": 1798629342.5758014,
+  "at": 1798630256.4973419,
   "trending_yahoo": [
    "PANW",
    "CRWD",
@@ -1248,6 +1248,31 @@
   ],
   "tin": [
    [
+    "18:20 30/12",
+    "Yahoo thị trường",
+    "Warren Buffett Once Said the Stock Market Transfers Money From the Impatient to the Patient. History Shows He Was Right Every Single Time."
+   ],
+   [
+    "18:15 30/12",
+    "Yahoo thị trường",
+    "Oil Prices, Fed Minutes Cap Wall Street Pre-Bell; Asia, Europe Up"
+   ],
+   [
+    "18:08 30/12",
+    "Yahoo hàng hoá",
+    "Gold Price Today on December 30, 2026"
+   ],
+   [
+    "18:06 30/12",
+    "Yahoo thị trường",
+    "Tesla’s Gains Since SpaceX Merger Talks Collapsed Signal Shift In Investor Focus, Says Baird – Flags Two Potential Catalysts For 2027"
+   ],
+   [
+    "18:00 30/12",
+    "Yahoo hàng hoá",
+    "Clifton Mining Company (OTCBB: CFTN) (Clifton) - \"December 2026 Report\""
+   ],
+   [
     "17:58 30/12",
     "CNBC",
     "Trump saw Israeli intelligence suggesting Cuba threat: Reuters"
@@ -1256,6 +1281,11 @@
     "17:54 30/12",
     "Yahoo hàng hoá",
     "Crude Oil, Tech Auto Outlook Lift Asian Stock Marlets"
+   ],
+   [
+    "17:53 30/12",
+    "Al Jazeera",
+    "Bangladesh launches security crackdown after Sheikh Hasina’s failed return"
    ],
    [
     "17:50 30/12",
@@ -1354,11 +1384,6 @@
    ],
    [
     "16:16 30/12",
-    "Yahoo thị trường",
-    "DAL And RCL Crushed Travel Peers In 2026 – How Delta Airlines And Royal Caribbean Outran Energy Shock"
-   ],
-   [
-    "16:16 30/12",
     "Al Jazeera",
     "UN warns heavy rain worsening Gaza crisis as tents flood for second day"
    ],
@@ -1388,11 +1413,6 @@
     "Two US fighter jets collide on airport runway"
    ],
    [
-    "15:36 30/12",
-    "Yahoo thị trường",
-    "S&P 500 Flashes First ‘Death Cross’ Since Trump’s Liberation Day — Strategist Flags Bigger Threat To AI Boom In 2027"
-   ],
-   [
     "15:25 30/12",
     "BBC",
     "South Korea set to end year with no foreign adoptions, for first time in 70 years"
@@ -1403,11 +1423,6 @@
     "Andreeva wins in South Korea as tennis stars balance burnout and big money"
    ],
    [
-    "15:22 30/12",
-    "Yahoo thị trường",
-    "Stock Market News for Dec 30, 2026"
-   ],
-   [
     "15:09 30/12",
     "Al Jazeera",
     "In 2026, everyone could block and no one could build"
@@ -1416,11 +1431,6 @@
     "15:07 30/12",
     "Al Jazeera",
     "Dune to show in China after premiere cancelled over Dalai Lama row"
-   ],
-   [
-    "15:06 30/12",
-    "Al Jazeera",
-    "Turkiye says Russian-made S-400 missile systems have left the country"
    ],
    [
     "14:53 30/12",
@@ -1478,11 +1488,6 @@
     "The boldest bitcoin predictions for 2027 are in — from $25,000 to $150,000"
    ],
    [
-    "13:35 30/12",
-    "Yahoo hàng hoá",
-    "Is the US Dollar Rally About to End? The Clue in Wall Street's Most Crowded Trade List"
-   ],
-   [
     "13:23 30/12",
     "CNBC",
     "Oracle lines up to $15.7 billion from Broadcom for OpenAI chips, report says"
@@ -1496,16 +1501,6 @@
     "13:05 30/12",
     "BBC",
     "'The space mission that's kept me awake at night'"
-   ],
-   [
-    "13:00 30/12",
-    "Yahoo hàng hoá",
-    "Oil Prices Slip as Massive U.S. Crude Build Overshadows Houthi Attacks"
-   ],
-   [
-    "12:10 30/12",
-    "Yahoo hàng hoá",
-    "World shares are mixed after a pullback in major tech stocks drags Wall St lower"
    ],
    [
     "12:02 30/12",
@@ -1545,7 +1540,7 @@
   ],
   "loi": []
  },
- "shock_check": 1798626653.5759196,
+ "shock_check": 1798630256.4973419,
  "shocks_sent": {
   "BZ=F": "2026-12-30"
  }
