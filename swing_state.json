@@ -77,7 +77,7 @@
  ],
  "outbox": [],
  "error": null,
- "updated_at": 1798610452.4585104,
+ "updated_at": 1798611343.66455,
  "stats": {
   "n": 1,
   "wins": 0,
@@ -406,7 +406,7 @@
     "ref": 3554.81301,
     "hours": 0,
     "last_hour": null,
-    "last_t": 1798610100,
+    "last_t": 1798611000,
     "status": "PENDING",
     "message_id": 1088
    }
@@ -1200,25 +1200,45 @@
  },
  "last_day": 20817,
  "news": {
-  "at": 1798610452.4585104,
+  "at": 1798611343.66455,
   "trending_yahoo": [
    "OKTA",
    "PANW",
    "DIA",
    "CSCO",
-   "CBRL",
    "QQQ",
-   "1378.HK",
+   "CBRL",
    "SPY",
-   "S",
    "CRWD",
    "FTNT",
-   "^GSPC",
-   "WTF",
-   "RBRK",
-   "MU"
+   "GLD",
+   "MU",
+   "S",
+   "^IXIC",
+   "TSM",
+   "ZEC-USD"
   ],
   "tin": [
+   [
+    "13:07 30/12",
+    "CNBC",
+    "Trump says patience with 'Cuban dictatorship is not unlimited' as UN chief condemns American strikes"
+   ],
+   [
+    "13:06 30/12",
+    "CNBC",
+    "The boldest bitcoin predictions for 2026 are in — from $25,000 to $150,000"
+   ],
+   [
+    "13:00 30/12",
+    "CNBC",
+    "From diamonds to wine, luxury investments are in a downturn — but 'emotional dividends' are paying out"
+   ],
+   [
+    "12:46 30/12",
+    "Al Jazeera",
+    "Sudan’s year of war in numbers: Drones, displacement and hunger"
+   ],
    [
     "12:42 30/12",
     "CNBC",
@@ -1237,12 +1257,17 @@
    [
     "12:30 30/12",
     "Al Jazeera",
-    "US strikes Cuba live: Trump says Rubio in talks with Cuban leaders"
+    "US strikes Cuba live: Trump says Rubio holding talks with Cuban leaders"
    ],
    [
     "12:10 30/12",
     "Yahoo hàng hoá",
     "Asian shares are mixed after a pullback in major tech stocks drags Wall St lower"
+   ],
+   [
+    "12:09 30/12",
+    "BBC",
+    "AI allegations against award-winning Australian writer prompt magazine to remove stories"
    ],
    [
     "12:08 30/12",
@@ -1253,6 +1278,11 @@
     "12:07 30/12",
     "BBC",
     "Adoption rights campaigner Philomena Lee dies"
+   ],
+   [
+    "12:02 30/12",
+    "BBC",
+    "Singapore charges man with assaulting elderly stall owner who patted his daughter's head"
    ],
    [
     "12:00 30/12",
@@ -1293,11 +1323,6 @@
     "11:21 30/12",
     "Yahoo hàng hoá",
     "How Investors Are Reacting To EOG Resources (EOG) Dividend Hike"
-   ],
-   [
-    "11:09 30/12",
-    "CNBC",
-    "Trump says patience with 'Cuban dictatorship is not unlimited' as UN chief condemns American strikes"
    ],
    [
     "11:05 30/12",
@@ -1425,11 +1450,6 @@
     "The Stock Market Is Sounding an Alarm for the First Time in Nearly 30 Years. Here's Where the S&P 500 Is Headed in 2027, According to History."
    ],
    [
-    "07:01 30/12",
-    "Al Jazeera",
-    "Mahamid Arabs fleeing Niger raise tensions along Nigeria border"
-   ],
-   [
     "06:53 30/12",
     "Yahoo thị trường",
     "Why Brink's Stock Topped the Market on Tuesday"
@@ -1495,29 +1515,9 @@
     "Why has the US struck Cuba and what do we know so far?"
    ],
    [
-    "00:48 30/12",
-    "BBC",
-    "Hawaii volcano breaks record with 59th eruption since 2024"
-   ],
-   [
     "23:55 29/12",
     "CNBC",
     "Amazon shares are doing something unusual"
-   ],
-   [
-    "23:44 29/12",
-    "BBC",
-    "Finland's president tells BBC how Putin apologised for downed Russian missile"
-   ],
-   [
-    "20:11 29/12",
-    "CNBC",
-    "Cuba posed ‘direct threat to our homeland’, says Trump after U.S. attacks island"
-   ],
-   [
-    "20:00 29/12",
-    "CNBC",
-    "Trump says U.S. has 'total control' of Hormuz as Iran questions Washington's commitment to talks"
    ]
   ],
   "loi": []
