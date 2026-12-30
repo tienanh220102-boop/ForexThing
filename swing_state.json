@@ -77,7 +77,7 @@
  ],
  "outbox": [],
  "error": null,
- "updated_at": 1798663542.8463447,
+ "updated_at": 1798664452.5724912,
  "stats": {
   "n": 1,
   "wins": 0,
@@ -481,7 +481,7 @@
     "ref": 3545,
     "hours": 4,
     "last_hour": 499628,
-    "last_t": 1798663200,
+    "last_t": 1798664100,
     "status": "OPEN",
     "message_id": 1088,
     "next": [],
@@ -553,8 +553,8 @@
  "tape": {
   "d1": [
    [
-    "11:00 19/11",
-    3721.9,
+    "12:00 19/11",
+    3723.2,
     3743.4,
     3621.0,
     3625.0
@@ -1061,13 +1061,6 @@
   ],
   "h1": [
    [
-    "21:00 29/12",
-    3588.8,
-    3592.2,
-    3574.4,
-    3575.7
-   ],
-   [
     "22:00 29/12",
     3576.1,
     3582.6,
@@ -1269,10 +1262,17 @@
     3537.2,
     3521.0,
     3521.1
+   ],
+   [
+    "03:00 31/12",
+    3521.3,
+    3530.2,
+    3518.6,
+    3521.1
    ]
   ]
  },
- "tape_at": 1798660847.731857,
+ "tape_at": 1798664452.5724912,
  "ai_error": null,
  "last_view": {
   "at": 1798585254.5130138,
@@ -1286,7 +1286,7 @@
  },
  "last_day": 20817,
  "news": {
-  "at": 1798663542.8463447,
+  "at": 1798664452.5724912,
   "trending_yahoo": [
    "BB",
    "CRWD",
@@ -1306,9 +1306,39 @@
   ],
   "tin": [
    [
+    "03:42 31/12",
+    "Yahoo thị trường",
+    "Sector Update: Energy"
+   ],
+   [
+    "03:41 31/12",
+    "Al Jazeera",
+    "Three Colombian soldiers killed in drone attacks blamed on rebel group"
+   ],
+   [
+    "03:40 31/12",
+    "Al Jazeera",
+    "Israeli strike in Tripoli marks first attack in northern Lebanon since June"
+   ],
+   [
+    "03:39 31/12",
+    "Yahoo hàng hoá",
+    "US enacts first law regulating prediction market bets, banning contracts tied to war, terrorism"
+   ],
+   [
     "03:35 31/12",
     "CNBC",
     "Stocks fall for third day on tech weakness; Dow slides nearly 500 points: Live updates"
+   ],
+   [
+    "03:35 31/12",
+    "Al Jazeera",
+    "Greece to enforce social media ban for under-15s from January 1"
+   ],
+   [
+    "03:35 31/12",
+    "Yahoo thị trường",
+    "The S&P 500 Is Ending 2026 5% Below Its Record. Should You Sell Before 2027?"
    ],
    [
     "03:33 31/12",
@@ -1456,16 +1486,6 @@
     "50 Years on Top Isn’t Saving Ford Stock"
    ],
    [
-    "02:00 31/12",
-    "Yahoo thị trường",
-    "2 AI Stocks Crushing the S&P 500 in 2026 With Massive Upside Ahead"
-   ],
-   [
-    "01:59 31/12",
-    "Yahoo thị trường",
-    "European medtech stocks: valuation map and Smith & Nephew outlook"
-   ],
-   [
     "01:56 31/12",
     "Al Jazeera",
     "Trump says the US made billions in Venezuela. Is Cuba next?"
@@ -1486,19 +1506,9 @@
     "Analysis: Vance and Rubio navigate 2028 election tightrope after Cuba attack"
    ],
    [
-    "01:44 31/12",
-    "Yahoo hàng hoá",
-    "Sector Update: Energy Stocks Decline in Afternoon Trading"
-   ],
-   [
     "01:33 31/12",
     "BBC",
     "Ukrainians hope for respite ahead of new year ceasefire"
-   ],
-   [
-    "01:24 31/12",
-    "Yahoo hàng hoá",
-    "US Dollar Nudges Higher Against Canada's Loonie on Rate Hike Expectations"
    ],
    [
     "01:24 31/12",
@@ -1544,21 +1554,6 @@
     "00:15 31/12",
     "Al Jazeera",
     "Aston Villa vs Liverpool LIVE: Premier League"
-   ],
-   [
-    "00:00 31/12",
-    "Al Jazeera",
-    "Record crises, eroding rules: Is the world becoming more unstable?"
-   ],
-   [
-    "23:57 30/12",
-    "Al Jazeera",
-    "Cuban president says US claims of drone threat ‘completely ridiculous’"
-   ],
-   [
-    "23:51 30/12",
-    "Al Jazeera",
-    "Switzerland offers to negotiate US-Cuba crisis as European criticism grows"
    ],
    [
     "23:35 30/12",
