@@ -77,7 +77,7 @@
  ],
  "outbox": [],
  "error": null,
- "updated_at": 1798613144.237216,
+ "updated_at": 1798613892.5999057,
  "stats": {
   "n": 1,
   "wins": 0,
@@ -363,64 +363,64 @@
    {
     "id": "2026-12-30-sell-hai-can-sl-rieng",
     "dir": -1,
-    "created_at": 1798606556.6568096,
-    "valid_until": 1798653600.0,
+    "created_at": 1798613800.0,
+    "valid_until": 1798729200.0,
     "legs": [
      {
       "kind": "turn",
-      "touch": 3554,
-      "price": 3548,
-      "w": 0.3,
-      "sl": 3563,
-      "armed": 1798606200
+      "touch": 3567,
+      "price": 3562,
+      "w": 0.4,
+      "sl": 3584,
+      "armed": 1798611000
      },
      {
       "kind": "turn",
-      "touch": 3567,
-      "price": 3559,
-      "w": 0.4,
-      "sl": 3584,
-      "armed": 1798608600
+      "touch": 3592,
+      "price": 3584,
+      "w": 0.3,
+      "sl": 3603
      },
      {
       "kind": "stop",
       "price": 3531,
       "w": 0.3,
-      "sl": 3551
+      "sl": 3545
      }
     ],
     "fills": [],
-    "sl": 3563,
+    "sl": 3584,
     "tp": 3508,
-    "risk": 17.5,
+    "risk": 14.5,
     "hold": 60,
-    "cancel_below": 3522,
+    "cancel_below": null,
     "cancel_above": null,
     "why": [
-     "Cản bé 3.554–3.558: sáng nay giá lên vùng này nhiều lần chưa vượt được. SL 3.563 ngay trên vùng: vượt qua đó là cản bé hỏng, cắt lỗ nhỏ.",
-     "Cản lớn 3.567–3.582: đáy đôi ngày 22 và 23/12 vừa vỡ. SL 3.584 ngay trên vùng.",
-     "Hướng vẫn giảm: đỉnh hồi thấp dần 3.663, 3.643, 3.623; lợi suất Mỹ 10 năm trên 5%, USD mạnh. Nhồi khi thủng đáy sáng nay 3.533.",
-     "Lệnh chờ hết hạn 01:00, trước biên bản Fed; nếu đã vào thì phải xét lại trước giờ đó."
+     "Phá đáy sáng nay 3.533 thì bán luôn ở 3.531, không bỏ lệnh nữa.",
+     "Giá đang trong cản 3.567–3.582. Hạ yêu cầu xác nhận: chỉ cần nến 15 phút đóng dưới 3.562, đáy của hơn một giờ qua, thay vì 3.559.",
+     "Nếu cản này hỏng thì còn cản lớn hơn 3.592–3.599, nơi cú rơi tối qua bắt đầu. SL 3.603 ngay trên vùng.",
+     "TP 3.508 nằm ngay trên đáy ngày 20/11 là 3.504. Lệnh chờ kéo tới 22:00 ngày 31/12, qua cả giờ ra biên bản Fed lúc 02:00."
     ],
-    "change_mind": "giá vượt 3.584, tức cú thủng đáy đôi là giả; hoặc dầu bật mạnh vì xuất khẩu Ả Rập Xê Út hay Hormuz bị gián đoạn mà vàng tăng theo.",
+    "change_mind": "giá vượt 3.603, tức nhịp giảm từ 3.623 đã bị lấy lại gần hết; hoặc biên bản Fed bớt cứng làm lợi suất và USD giảm mạnh.",
     "ref": 3554.81301,
     "hours": 0,
     "last_hour": null,
-    "last_t": 1798612800,
+    "last_t": null,
     "status": "PENDING",
-    "message_id": 1088
+    "message_id": 1088,
+    "next": []
    }
   ],
   "outbox": [],
-  "seen": "2026-12-30-sell-hai-can-sl-rieng",
+  "seen": "2026-12-30-chinh-vung-vao-pha-day",
   "note": {
-   "at": 1798606556.6568096,
-   "action": "SELL",
+   "at": 1798613892.5999057,
+   "action": "UPDATE",
    "why": [
-    "Cản bé 3.554–3.558: sáng nay giá lên vùng này nhiều lần chưa vượt được. SL 3.563 ngay trên vùng: vượt qua đó là cản bé hỏng, cắt lỗ nhỏ.",
-    "Cản lớn 3.567–3.582: đáy đôi ngày 22 và 23/12 vừa vỡ. SL 3.584 ngay trên vùng.",
-    "Hướng vẫn giảm: đỉnh hồi thấp dần 3.663, 3.643, 3.623; lợi suất Mỹ 10 năm trên 5%, USD mạnh. Nhồi khi thủng đáy sáng nay 3.533.",
-    "Lệnh chờ hết hạn 01:00, trước biên bản Fed; nếu đã vào thì phải xét lại trước giờ đó."
+    "Phá đáy sáng nay 3.533 thì bán luôn ở 3.531, không bỏ lệnh nữa.",
+    "Giá đang trong cản 3.567–3.582. Hạ yêu cầu xác nhận: chỉ cần nến 15 phút đóng dưới 3.562, đáy của hơn một giờ qua, thay vì 3.559.",
+    "Nếu cản này hỏng thì còn cản lớn hơn 3.592–3.599, nơi cú rơi tối qua bắt đầu. SL 3.603 ngay trên vùng.",
+    "TP 3.508 nằm ngay trên đáy ngày 20/11 là 3.504. Lệnh chờ kéo tới 22:00 ngày 31/12, qua cả giờ ra biên bản Fed lúc 02:00."
    ]
   },
   "error": null,
@@ -441,7 +441,8 @@
    "2026-12-30-doi-sang-can-be-lon",
    "2026-12-30-sell-can-be-3554-lon-3567",
    "2026-12-30-doi-sl-rieng-tung-can",
-   "2026-12-30-sell-hai-can-sl-rieng"
+   "2026-12-30-sell-hai-can-sl-rieng",
+   "2026-12-30-chinh-vung-vao-pha-day"
   ],
   "queued": null,
   "alerts": [
@@ -460,9 +461,9 @@
  "tape": {
   "d1": [
    [
-    "21:00 18/11",
-    3783.8,
-    3786.0,
+    "22:00 18/11",
+    3764.9,
+    3769.6,
     3719.2,
     3725.2
    ],
@@ -1186,7 +1187,7 @@
    ]
   ]
  },
- "tape_at": 1798610452.4585104,
+ "tape_at": 1798613892.5999057,
  "ai_error": null,
  "last_view": {
   "at": 1798585254.5130138,
@@ -1200,7 +1201,7 @@
  },
  "last_day": 20817,
  "news": {
-  "at": 1798613144.237216,
+  "at": 1798613892.5999057,
   "trending_yahoo": [
    "OKTA",
    "PANW",
@@ -1278,6 +1279,11 @@
     "13:00 30/12",
     "CNBC",
     "From diamonds to wine, luxury investments are in a downturn — but 'emotional dividends' are paying out"
+   ],
+   [
+    "13:00 30/12",
+    "Yahoo hàng hoá",
+    "Oil Prices Slip as Massive U.S. Crude Build Overshadows Houthi Attacks"
    ],
    [
     "12:46 30/12",
@@ -1453,11 +1459,6 @@
     "08:33 30/12",
     "BBC",
     "Cuba backlash at UN meeting puts distance between US and European allies"
-   ],
-   [
-    "08:29 30/12",
-    "Yahoo hàng hoá",
-    "Oil falls as U.S. stockpile build offsets Hormuz risks, renewed Iran tensions"
    ],
    [
     "07:35 30/12",
