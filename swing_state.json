@@ -77,7 +77,7 @@
  ],
  "outbox": [],
  "error": null,
- "updated_at": 1798609541.2662735,
+ "updated_at": 1798610452.4585104,
  "stats": {
   "n": 1,
   "wins": 0,
@@ -406,7 +406,7 @@
     "ref": 3554.81301,
     "hours": 0,
     "last_hour": null,
-    "last_t": 1798609200,
+    "last_t": 1798610100,
     "status": "PENDING",
     "message_id": 1088
    }
@@ -460,9 +460,9 @@
  "tape": {
   "d1": [
    [
-    "20:00 18/11",
-    3745.5,
-    3789.1,
+    "21:00 18/11",
+    3783.8,
+    3786.0,
     3719.2,
     3725.2
    ],
@@ -672,9 +672,9 @@
    [
     "05:00 30/12",
     3542.9,
-    3557.5,
+    3567.7,
     3533.0,
-    3549.7
+    3566.0
    ]
   ],
   "h4": [
@@ -968,26 +968,12 @@
    [
     "09:00 30/12",
     3554.2,
-    3555.3,
+    3567.7,
     3545.2,
-    3549.7
+    3566.0
    ]
   ],
   "h1": [
-   [
-    "05:00 29/12",
-    3594.3,
-    3595.2,
-    3593.2,
-    3593.9
-   ],
-   [
-    "06:00 29/12",
-    3593.9,
-    3609.3,
-    3591.8,
-    3603.5
-   ],
    [
     "07:00 29/12",
     3603.3,
@@ -1183,10 +1169,24 @@
     3555.3,
     3547.9,
     3549.7
+   ],
+   [
+    "11:00 30/12",
+    3550.1,
+    3555.4,
+    3547.5,
+    3555.2
+   ],
+   [
+    "12:00 30/12",
+    3554.7,
+    3567.7,
+    3553.7,
+    3566.0
    ]
   ]
  },
- "tape_at": 1798606556.6568096,
+ "tape_at": 1798610452.4585104,
  "ai_error": null,
  "last_view": {
   "at": 1798585254.5130138,
@@ -1200,7 +1200,7 @@
  },
  "last_day": 20817,
  "news": {
-  "at": 1798609541.2662735,
+  "at": 1798610452.4585104,
   "trending_yahoo": [
    "OKTA",
    "PANW",
@@ -1228,6 +1228,11 @@
     "12:31 30/12",
     "CNBC",
     "Stock futures slightly higher as Santa rally wavers, traders brace for Fed minutes: Live updates"
+   ],
+   [
+    "12:31 30/12",
+    "Al Jazeera",
+    "Anthony Davis heading to Warriors in blockbuster Wizards trade – reports"
    ],
    [
     "12:30 30/12",
@@ -1423,11 +1428,6 @@
     "07:01 30/12",
     "Al Jazeera",
     "Mahamid Arabs fleeing Niger raise tensions along Nigeria border"
-   ],
-   [
-    "07:00 30/12",
-    "Al Jazeera",
-    "Iran war live: Tehran says 2 tankers ablaze, slams S Korea’s Hormuz mission"
    ],
    [
     "06:53 30/12",
