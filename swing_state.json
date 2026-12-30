@@ -77,7 +77,7 @@
  ],
  "outbox": [],
  "error": null,
- "updated_at": 1798599649.3698714,
+ "updated_at": 1798600557.9632475,
  "stats": {
   "n": 1,
   "wins": 0,
@@ -261,7 +261,7 @@
     "ref": 3563.74683,
     "hours": 0,
     "last_hour": null,
-    "last_t": 1798599300,
+    "last_t": 1798600200,
     "status": "PENDING",
     "message_id": 1081
    }
@@ -1048,27 +1048,32 @@
  },
  "last_day": 20817,
  "news": {
-  "at": 1798599649.3698714,
+  "at": 1798600557.9632475,
   "trending_yahoo": [
-   "CBRL",
    "OKTA",
+   "CBRL",
    "PANW",
+   "DIA",
    "CSCO",
    "MU",
-   "DIA",
    "QQQ",
    "SPY",
    "CRWD",
-   "S",
-   "NGL",
-   "WTF",
    "FTNT",
+   "S",
    "^GSPC",
+   "WTF",
+   "NGL",
    "BEP"
   ],
   "tin": [
    [
-    "09:58 30/12",
+    "10:07 30/12",
+    "CNBC",
+    "Trump says patience with 'Cuban dictatorship is not unlimited' as UN condemns American strikes"
+   ],
+   [
+    "10:05 30/12",
     "BBC",
     "Google says cutting-edge AI code stolen in Christmas hack"
    ],
@@ -1311,11 +1316,6 @@
     "04:34 30/12",
     "BBC",
     "Cubans tell of anxiety and fears over what could follow US strikes"
-   ],
-   [
-    "04:31 30/12",
-    "CNBC",
-    "What Trump’s Cuba strike could mean for China’s Taiwan plans"
    ],
    [
     "04:08 30/12",
