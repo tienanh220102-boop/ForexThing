@@ -20,7 +20,9 @@ class Watch(unittest.TestCase):
     def test_open_sell(self):
         h = lambda px: w.hit(OPEN, px, 3620, 200)
         self.assertIsNone(h(3600)); self.assertIn('vào lần 2', h(3564)); self.assertIn('SL', h(3668))
-        full = {**OPEN, 'fills': [1, 2], 'sl': 3612}
+        own = {**OPEN, 'fills': [{'price': 3624}, {'price': 3564, 'sl': 3580}]}
+        self.assertIn('riêng phần nhồi', w.hit(own, 3581, 3575, 200)); own['fills'][1]['exit'] = 3580; self.assertIsNone(w.hit(own, 3581, 3575, 200))
+        full = {**OPEN, 'fills': [{'price': 3624}, {'price': 3564}], 'sl': 3612}
         self.assertIsNone(w.hit(full, 3560, 3560, 200)); self.assertIn('TP', w.hit(full, 3524, 3560, 200)); self.assertIn('SL', w.hit(full, 3612, 3560, 200))
 
     def test_buy_mirrors(self):
