@@ -77,7 +77,7 @@
  ],
  "outbox": [],
  "error": null,
- "updated_at": 1798651755.8519697,
+ "updated_at": 1798651846.5731697,
  "stats": {
   "n": 1,
   "wins": 0,
@@ -449,35 +449,25 @@
     "valid_until": 1799161200.0,
     "legs": [
      {
-      "kind": "turn",
-      "touch": 3567,
-      "price": 3562,
-      "w": 0.3,
-      "sl": 3603,
-      "close": 15
-     },
-     {
-      "kind": "turn",
-      "touch": 3592,
-      "price": 3584,
-      "w": 0.3,
-      "sl": 3603,
-      "close": 15
-     },
-     {
       "kind": "stop",
-      "price": 3517,
+      "price": 3518.10901,
       "w": 0.2,
       "sl": 3540,
       "close": 15,
       "own": true,
-      "ok": false
+      "ok": true
      }
     ],
-    "fills": [],
-    "sl": 3603,
+    "fills": [
+     {
+      "price": 3518.10901,
+      "w": 0.2,
+      "t": 1798651500
+     }
+    ],
+    "sl": 3540,
     "tp": 3480,
-    "risk": 22.6,
+    "risk": 4.378197999999975,
     "hold": 60,
     "cancel_below": null,
     "cancel_above": null,
@@ -491,14 +481,14 @@
     "ref": 3545,
     "hours": 0,
     "last_hour": null,
-    "last_t": 1798651200,
-    "status": "PENDING",
+    "last_t": 1798651500,
+    "status": "OPEN",
     "message_id": 1088,
     "next": [],
     "slack": 0.1,
-    "opened_at": null,
-    "best": null,
-    "worst": null,
+    "opened_at": 1798651500,
+    "best": 3518.10901,
+    "worst": 3518.10901,
     "outcome": null,
     "exit": null,
     "closed_at": null,
@@ -1296,7 +1286,7 @@
  },
  "last_day": 20817,
  "news": {
-  "at": 1798651755.8519697,
+  "at": 1798651846.5731697,
   "trending_yahoo": [
    "BB",
    "CRWD",
@@ -1618,7 +1608,7 @@
   ],
   "loi": []
  },
- "shock_check": 1798637445.5101628,
+ "shock_check": 1798651846.5731697,
  "shocks_sent": {
   "BZ=F": "2026-12-30"
  }
