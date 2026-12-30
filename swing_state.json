@@ -77,7 +77,7 @@
  ],
  "outbox": [],
  "error": null,
- "updated_at": 1798632944.1053886,
+ "updated_at": 1798633840.3430445,
  "stats": {
   "n": 1,
   "wins": 0,
@@ -412,7 +412,7 @@
     "ref": 3554.81301,
     "hours": 6,
     "last_hour": 499620,
-    "last_t": 1798632600,
+    "last_t": 1798633500,
     "status": "OPEN",
     "message_id": 1088,
     "next": [
@@ -435,7 +435,7 @@
     ],
     "slack": 0.1,
     "opened_at": 1798615500,
-    "best": 3532.44551,
+    "best": 3528.33251,
     "worst": 3568.11532
    }
   ],
@@ -1233,7 +1233,7 @@
  },
  "last_day": 20817,
  "news": {
-  "at": 1798632944.1053886,
+  "at": 1798633840.3430445,
   "trending_yahoo": [
    "PANW",
    "CRWD",
@@ -1253,14 +1253,79 @@
   ],
   "tin": [
    [
+    "19:30 30/12",
+    "CNBC",
+    "Stock futures edge higher as Santa rally wavers, traders brace for Fed minutes: Live updates"
+   ],
+   [
+    "19:24 30/12",
+    "Yahoo hàng hoá",
+    "US Dollar Rises Early Wednesday Ahead of Chicago PMI, Oil Stocks, FOMC Minutes"
+   ],
+   [
+    "19:18 30/12",
+    "Al Jazeera",
+    "Tensions flare in Beirut as Hezbollah supporters block major roads"
+   ],
+   [
+    "19:10 30/12",
+    "Yahoo thị trường",
+    "Home Depot Stock Needs Sales, Not A Housing Rebound"
+   ],
+   [
+    "19:05 30/12",
+    "Yahoo thị trường",
+    "P&G's Rising Costs Are A Bigger Risk Than Demand"
+   ],
+   [
+    "19:05 30/12",
+    "Yahoo thị trường",
+    "$1 Million In Consumer Fund XLY Fell To $410,000 By 2009. It Healed Before The S&P 500"
+   ],
+   [
+    "19:03 30/12",
+    "Yahoo thị trường",
+    "The S&P 500 and the Dow Just Flashed Death Crosses on the Same Day"
+   ],
+   [
     "19:01 30/12",
     "BBC",
     "Six dead during US East Coast storm as West Coast braces for own disruption"
    ],
    [
+    "19:01 30/12",
+    "Yahoo hàng hoá",
+    "What’s next for markets? Analyst shares his outlook for stocks, forex, gold"
+   ],
+   [
+    "19:00 30/12",
+    "Yahoo thị trường",
+    "Joby Stock Could Fall Further If The Market Turns"
+   ],
+   [
+    "19:00 30/12",
+    "CNBC",
+    "Trump's Cuba strikes raise stakes for Rubio in 2028"
+   ],
+   [
+    "19:00 30/12",
+    "Yahoo hàng hoá",
+    "Investors Circle Keeps Goldco Top Gold IRA Company To Start 2027"
+   ],
+   [
+    "18:59 30/12",
+    "Al Jazeera",
+    "Giant hailstones pelt Argentina during severe storm"
+   ],
+   [
     "18:56 30/12",
     "BBC",
     "Nigerian singer Seyi Vibez wanted by police after concert no-show sparks deadly rampage"
+   ],
+   [
+    "18:55 30/12",
+    "Yahoo thị trường",
+    "Can DTE Energy Stock Jump 40% After Its Run?"
    ],
    [
     "18:51 30/12",
@@ -1269,13 +1334,13 @@
    ],
    [
     "18:50 30/12",
-    "BBC",
-    "Corsican crime figure shot dead in French Riviera"
+    "Yahoo thị trường",
+    "What Next For Astera Labs Stock After The Drop?"
    ],
    [
-    "18:49 30/12",
-    "CNBC",
-    "Stock futures edge higher as Santa rally wavers, traders brace for Fed minutes: Live updates"
+    "18:50 30/12",
+    "BBC",
+    "Corsican crime figure shot dead in French Riviera"
    ],
    [
     "18:43 30/12",
@@ -1286,6 +1351,11 @@
     "18:43 30/12",
     "BBC",
     "What reasons are US leaders giving for Cuba strikes?"
+   ],
+   [
+    "18:43 30/12",
+    "CNBC",
+    "Wall Street looks for clues on next rate hike"
    ],
    [
     "18:33 30/12",
@@ -1363,11 +1433,6 @@
     "Bangladesh launches security crackdown after Sheikh Hasina’s failed return"
    ],
    [
-    "17:50 30/12",
-    "Yahoo thị trường",
-    "Can the S&P 500 Rally Without a Rate Cut in 2027? The Case For and Against"
-   ],
-   [
     "17:49 30/12",
     "Al Jazeera",
     "Why Iran has warned South Korea over naval operations near Hormuz"
@@ -1393,16 +1458,6 @@
     "Co-pilot who survived Nigeria plane crash dies in hospital"
    ],
    [
-    "17:26 30/12",
-    "Yahoo thị trường",
-    "SCHD Beat the S&P 500 in 2026. Can It Do It Again in 2027?"
-   ],
-   [
-    "17:26 30/12",
-    "Yahoo thị trường",
-    "Prediction: A $1,000 Investment in AMD Stock Will Be Worth This Much in 5 Years"
-   ],
-   [
     "17:15 30/12",
     "Al Jazeera",
     "Amsterdam protesters condemn US military strikes on Cuba"
@@ -1413,24 +1468,9 @@
     "Treasury yields edge higher ahead of Fed minutes, as traders weigh a January hike"
    ],
    [
-    "17:14 30/12",
-    "Yahoo thị trường",
-    "Will the Santa Claus rally show up for Wall Street this year?"
-   ],
-   [
     "17:13 30/12",
     "CNBC",
     "From diamonds to wine, luxury investments are in a downturn — but 'emotional dividends' are paying out"
-   ],
-   [
-    "17:10 30/12",
-    "Yahoo thị trường",
-    "Prediction: A Bear Market Is Coming. This Investing Strategy Is the Best Way to Prepare."
-   ],
-   [
-    "16:57 30/12",
-    "CNBC",
-    "Trump says patience with 'Cuban dictatorship is not unlimited' as UN chief condemns American strikes"
    ],
    [
     "16:54 30/12",
@@ -1438,13 +1478,8 @@
     "Adoption rights campaigner Philomena Lee dies"
    ],
    [
-    "16:48 30/12",
-    "Yahoo thị trường",
-    "Bulgaria's stock market beat Wall Street: How did the rest of Europe fare in 2026?"
-   ],
-   [
     "16:34 30/12",
-    "Yahoo thị trường",
+    "Yahoo hàng hoá",
     "Fed minutes, AI financing and cyberattacks - what’s moving markets"
    ],
    [
@@ -1455,7 +1490,7 @@
    [
     "16:10 30/12",
     "Al Jazeera",
-    "Russian attacks on Ukraine kill at least one, trap miners underground"
+    "Russian attacks on Ukraine kill at least one person, trap miners underground"
    ],
    [
     "16:00 30/12",
@@ -1466,16 +1501,6 @@
     "16:00 30/12",
     "Al Jazeera",
     "From Saddam to Khamenei, the US has learned little about regime change"
-   ],
-   [
-    "15:56 30/12",
-    "Al Jazeera",
-    "Photos: Freezing rains, sewage worsen Gaza’s displacement camp crisis"
-   ],
-   [
-    "15:43 30/12",
-    "Al Jazeera",
-    "Two US fighter jets collide on airport runway"
    ],
    [
     "15:25 30/12",
@@ -1494,23 +1519,8 @@
    ],
    [
     "14:34 30/12",
-    "Yahoo hàng hoá",
-    "India’s top state refiners shift all dollar buying to open market - Bloomberg"
-   ],
-   [
-    "14:34 30/12",
     "BBC",
     "Trump says US talking to Cuba 'on daily basis' after strikes"
-   ],
-   [
-    "14:34 30/12",
-    "Yahoo hàng hoá",
-    "Orosur Mining unearths new gold potential at Limonero prospect"
-   ],
-   [
-    "14:20 30/12",
-    "Yahoo hàng hoá",
-    "Hochschild Mining delays decision on $400mln Brazilian gold project"
    ],
    [
     "14:09 30/12",
@@ -1536,16 +1546,11 @@
     "06:03 30/12",
     "CNBC",
     "Wednesday's big stock stories: What’s likely to move the market in the next trading session"
-   ],
-   [
-    "04:53 30/12",
-    "CNBC",
-    "House Democrats call Musk, Amodei, Altman, Zuckerberg to testify in February"
    ]
   ],
   "loi": []
  },
- "shock_check": 1798630256.4973419,
+ "shock_check": 1798633840.3430445,
  "shocks_sent": {
   "BZ=F": "2026-12-30"
  }
