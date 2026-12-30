@@ -77,7 +77,7 @@
  ],
  "outbox": [],
  "error": null,
- "updated_at": 1798671698.1018097,
+ "updated_at": 1798672561.8649733,
  "stats": {
   "n": 1,
   "wins": 0,
@@ -479,20 +479,20 @@
     ],
     "change_mind": "giá vượt 3.603, hoặc biên bản Fed lúc 2:00 bớt cứng làm lợi suất và USD giảm mạnh.",
     "ref": 3545,
-    "hours": 6,
-    "last_hour": 499630,
-    "last_t": 1798671300,
-    "status": "OPEN",
+    "hours": 7,
+    "last_hour": 499631,
+    "last_t": 1798671600,
+    "status": "CLOSED",
     "message_id": 1088,
     "next": [],
     "slack": 0.1,
     "opened_at": 1798651500,
     "best": 3513.82691,
     "worst": 3538.22975,
-    "outcome": null,
-    "exit": null,
-    "closed_at": null,
-    "net_r": null
+    "outcome": "SL",
+    "exit": 3540,
+    "closed_at": 1798671600,
+    "net_r": -1.0238804798531935
    }
   ],
   "outbox": [],
@@ -508,9 +508,9 @@
   },
   "error": null,
   "stats": {
-   "n": 1,
+   "n": 2,
    "wins": 1,
-   "total_r": 0.3018690882480466
+   "total_r": -0.7220113916051469
   },
   "done": [
    "2026-12-25-sell-hoi",
@@ -1298,25 +1298,55 @@
  },
  "last_day": 20818,
  "news": {
-  "at": 1798671698.1018097,
+  "at": 1798672561.8649733,
   "trending_yahoo": [
    "BB",
    "PLTR",
    "CRWD",
+   "BTC-USD",
    "USO",
-   "^GSPC",
    "RBRK",
-   "OKTA",
-   "^DJI",
+   "MSTR",
    "RGC",
    "ABT",
+   "^GSPC",
    "SNAP",
-   "LEN",
    "AVPT",
-   "NET",
-   "TSLA"
+   "BUG",
+   "NTSK",
+   "NET"
   ],
   "tin": [
+   [
+    "06:13 31/12",
+    "CNBC",
+    "This tiny Asian country is set to be the first to fly tourists in air taxis"
+   ],
+   [
+    "06:10 31/12",
+    "CNBC",
+    "Stock futures are flat as traders limp into final trading day of 2026: Live updates"
+   ],
+   [
+    "05:59 31/12",
+    "Yahoo thị trường",
+    "Stock Market Today, Dec. 30: Opendoor Slides as Rate Concerns Cloud Housing Outlook"
+   ],
+   [
+    "05:46 31/12",
+    "Al Jazeera",
+    "Liverpool come back to rout 10-man Aston Villa 5-2 in thriller"
+   ],
+   [
+    "05:46 31/12",
+    "Yahoo thị trường",
+    "What Did Rubrik Show Before Its Stock Took Off?"
+   ],
+   [
+    "05:42 31/12",
+    "Al Jazeera",
+    "How are Cubans reacting to the US attack on Havana?"
+   ],
    [
     "05:37 31/12",
     "Yahoo thị trường",
@@ -1363,39 +1393,29 @@
     "Stock Market Today, Dec. 30: Grab Falls to 12-Month Low on Heavy Trading Volume"
    ],
    [
-    "04:50 31/12",
+    "05:00 31/12",
     "Yahoo thị trường",
-    "Viking Therapeutics, Inc. (VKTX) Declines More Than Market: Some Information for Investors"
+    "Vertex Pharmaceuticals (VRTX) Dips More Than Broader Market: What You Should Know"
    ],
    [
-    "04:50 31/12",
+    "05:00 31/12",
     "Yahoo thị trường",
-    "UnitedHealth Group (UNH) Dips More Than Broader Market: What You Should Know"
+    "United Parcel Service (UPS) Sees a More Significant Dip Than Broader Market: Some Facts to Know"
    ],
    [
-    "04:50 31/12",
+    "05:00 31/12",
     "Yahoo thị trường",
-    "SharkNinja, Inc. (SN) Sees a More Significant Dip Than Broader Market: Some Facts to Know"
+    "Tyson Foods (TSN) Suffers a Larger Drop Than the General Market: Key Insights"
    ],
    [
-    "04:50 31/12",
+    "05:00 31/12",
     "Yahoo thị trường",
-    "Why Goldman Sachs (GS) Dipped More Than Broader Market Today"
+    "Why Interactive Brokers Group, Inc. (IBKR) Dipped More Than Broader Market Today"
    ],
    [
-    "04:50 31/12",
+    "05:00 31/12",
     "Yahoo thị trường",
-    "Leidos (LDOS) Ascends While Market Falls: Some Facts to Note"
-   ],
-   [
-    "04:50 31/12",
-    "Yahoo thị trường",
-    "Lam Research (LRCX) Falls More Steeply Than Broader Market: What Investors Need to Know"
-   ],
-   [
-    "04:50 31/12",
-    "Yahoo thị trường",
-    "Why Aptiv PLC (APTV) Dipped More Than Broader Market Today"
+    "Southern Co. (SO) Dips More Than Broader Market: What You Should Know"
    ],
    [
     "04:48 31/12",
@@ -1406,11 +1426,6 @@
     "04:42 31/12",
     "Yahoo hàng hoá",
     "How major US stock indexes fared Wednesday 12/30/2026"
-   ],
-   [
-    "04:35 31/12",
-    "CNBC",
-    "Dow drops nearly 500 points as tech weakness drags market to a third losing day"
    ],
    [
     "04:29 31/12",
@@ -1518,16 +1533,6 @@
     "Jerusalem Daily: Israel joins UNICEF after killing children in Gaza"
    ],
    [
-    "02:21 31/12",
-    "Al Jazeera",
-    "Trump’s proposed Somalia remittance ban threatens a vital lifeline"
-   ],
-   [
-    "02:21 31/12",
-    "Al Jazeera",
-    "Snap agrees to pay up to $500m over teen safety and usage limits"
-   ],
-   [
     "02:17 31/12",
     "BBC",
     "Bonding at Bite Club: The shark attack survivor group you hope to never join"
@@ -1606,11 +1611,6 @@
     "20:33 30/12",
     "CNBC",
     "Oracle lines up to $15.7 billion from Broadcom for OpenAI chips, report says"
-   ],
-   [
-    "20:25 30/12",
-    "CNBC",
-    "Bombshell court ruling takes down one of crypto’s hottest trades"
    ]
   ],
   "loi": []
