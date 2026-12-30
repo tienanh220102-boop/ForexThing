@@ -77,7 +77,7 @@
  ],
  "outbox": [],
  "error": null,
- "updated_at": 1798608649.311643,
+ "updated_at": 1798609247.8342178,
  "stats": {
   "n": 1,
   "wins": 0,
@@ -379,7 +379,8 @@
       "touch": 3567,
       "price": 3559,
       "w": 0.4,
-      "sl": 3584
+      "sl": 3584,
+      "armed": 1798608600
      },
      {
       "kind": "stop",
@@ -405,7 +406,7 @@
     "ref": 3554.81301,
     "hours": 0,
     "last_hour": null,
-    "last_t": 1798608300,
+    "last_t": 1798608900,
     "status": "PENDING",
     "message_id": 1088
    }
@@ -1199,7 +1200,7 @@
  },
  "last_day": 20817,
  "news": {
-  "at": 1798608649.311643,
+  "at": 1798609247.8342178,
   "trending_yahoo": [
    "OKTA",
    "PANW",
@@ -1218,6 +1219,21 @@
    "MU"
   ],
   "tin": [
+   [
+    "12:31 30/12",
+    "CNBC",
+    "Stock futures slightly higher as Santa rally wavers, traders brace for Fed minutes: Live updates"
+   ],
+   [
+    "12:31 30/12",
+    "Al Jazeera",
+    "Anthony Davis heading to Warriors in blockbuster Wizards trade – reports"
+   ],
+   [
+    "12:30 30/12",
+    "Al Jazeera",
+    "US strikes Cuba live: Trump says Rubio in talks with Cuban leaders"
+   ],
    [
     "12:10 30/12",
     "Yahoo hàng hoá",
@@ -1307,11 +1323,6 @@
     "10:31 30/12",
     "Yahoo thị trường",
     "Jim Cramer Sees Weeks of ‘Purgatory’ for Stocks After Death Cross Hits S&P 500 and Dow"
-   ],
-   [
-    "10:27 30/12",
-    "CNBC",
-    "Stock futures flat as Santa rally wavers, traders brace for Fed minutes: Live updates"
    ],
    [
     "10:11 30/12",
@@ -1417,16 +1428,6 @@
     "07:01 30/12",
     "Al Jazeera",
     "Mahamid Arabs fleeing Niger raise tensions along Nigeria border"
-   ],
-   [
-    "07:00 30/12",
-    "Al Jazeera",
-    "Iran war live: Trump says US ‘not fighting very much, just hanging around’"
-   ],
-   [
-    "06:58 30/12",
-    "Al Jazeera",
-    "Astronauts complete spacewalk to repair ISS cooling system"
    ],
    [
     "06:53 30/12",
