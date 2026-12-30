@@ -77,7 +77,7 @@
  ],
  "outbox": [],
  "error": null,
- "updated_at": 1798657254.0610228,
+ "updated_at": 1798658150.6882777,
  "stats": {
   "n": 1,
   "wins": 0,
@@ -479,16 +479,16 @@
     ],
     "change_mind": "giá vượt 3.603, hoặc biên bản Fed lúc 2:00 bớt cứng làm lợi suất và USD giảm mạnh.",
     "ref": 3545,
-    "hours": 2,
-    "last_hour": 499626,
-    "last_t": 1798656900,
+    "hours": 3,
+    "last_hour": 499627,
+    "last_t": 1798657800,
     "status": "OPEN",
     "message_id": 1088,
     "next": [],
     "slack": 0.1,
     "opened_at": 1798651500,
     "best": 3513.82691,
-    "worst": 3529.20416,
+    "worst": 3533.5689,
     "outcome": null,
     "exit": null,
     "closed_at": null,
@@ -1286,25 +1286,50 @@
  },
  "last_day": 20817,
  "news": {
-  "at": 1798657254.0610228,
+  "at": 1798658150.6882777,
   "trending_yahoo": [
    "BB",
-   "CRWD",
-   "PLTR",
-   "OKTA",
    "USO",
-   "S",
+   "PLTR",
+   "CRWD",
+   "OKTA",
+   "^DJI",
    "RBRK",
-   "GLD",
-   "BUG",
-   "META",
    "AVPT",
-   "NET",
+   "S",
+   "META",
+   "GLD",
+   "^GSPC",
+   "JLHL",
    "ABT",
-   "PANW",
-   "SNAP"
+   "BUG"
   ],
   "tin": [
+   [
+    "02:13 31/12",
+    "CNBC",
+    "Fed officials see more rate hikes ahead, with some open to bigger moves, minutes show"
+   ],
+   [
+    "02:08 31/12",
+    "CNBC",
+    "Stocks fall for third day on tech weakness; Dow slides 500 points: Live updates"
+   ],
+   [
+    "02:04 31/12",
+    "CNBC",
+    "Treasury yields inch lower as investors assess Fed minutes"
+   ],
+   [
+    "01:59 31/12",
+    "Yahoo thị trường",
+    "European medtech stocks: valuation map and Smith & Nephew outlook"
+   ],
+   [
+    "01:53 31/12",
+    "Yahoo thị trường",
+    "Oklo Is Down 5% Today and 73% This Year as NuScale and Other Nuclear Stocks Slide. Can OKLO Stock Hit $25 by 2027?"
+   ],
    [
     "01:51 31/12",
     "Yahoo hàng hoá",
@@ -1381,11 +1406,6 @@
     "Stock market factors are converging for a 'sloppier mess' in 2027, strategist warns"
    ],
    [
-    "01:10 31/12",
-    "Yahoo thị trường",
-    "Did The Market Get Marvell Stock Right?"
-   ],
-   [
     "01:09 31/12",
     "BBC",
     "California reels from another winter storm as New Year's parade faces uncertainty"
@@ -1407,18 +1427,8 @@
    ],
    [
     "01:02 31/12",
-    "CNBC",
-    "Stocks fall for third day on tech weakness; Dow slides 400 points: Live updates"
-   ],
-   [
-    "01:02 31/12",
     "BBC",
     "Snapchat owner agrees to pay up to $500m in US child safety settlement"
-   ],
-   [
-    "00:50 31/12",
-    "Yahoo thị trường",
-    "45 Years of History Shows: It's Almost Never 'Too Late' to Buy SPY -- if You Can Do This One Thing"
    ],
    [
     "00:50 31/12",
@@ -1561,11 +1571,6 @@
     "Trump's Cuba strikes raise stakes for Rubio in 2028"
    ],
    [
-    "20:48 30/12",
-    "CNBC",
-    "Treasury yields edge higher ahead of Fed minutes, as traders weigh a January hike"
-   ],
-   [
     "20:33 30/12",
     "CNBC",
     "Oracle lines up to $15.7 billion from Broadcom for OpenAI chips, report says"
@@ -1589,11 +1594,6 @@
     "17:58 30/12",
     "CNBC",
     "Trump saw Israeli intelligence suggesting Cuba threat: Reuters"
-   ],
-   [
-    "17:31 30/12",
-    "CNBC",
-    "Claude Desktop privacy backlash tests Anthropic’s safety pitch"
    ]
   ],
   "loi": []
