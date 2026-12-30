@@ -77,7 +77,7 @@
  ],
  "outbox": [],
  "error": null,
- "updated_at": 1798672812.928943,
+ "updated_at": 1798673447.1771295,
  "stats": {
   "n": 1,
   "wins": 0,
@@ -534,7 +534,7 @@
     "ref": 3523.16605,
     "hours": 0,
     "last_hour": null,
-    "last_t": null,
+    "last_t": 1798673100,
     "status": "PENDING",
     "message_id": 1105
    }
@@ -1343,7 +1343,7 @@
  },
  "last_day": 20818,
  "news": {
-  "at": 1798672812.928943,
+  "at": 1798673447.1771295,
   "trending_yahoo": [
    "BB",
    "PLTR",
@@ -1363,14 +1363,19 @@
   ],
   "tin": [
    [
+    "06:30 31/12",
+    "CNBC",
+    "Stock futures are flat as traders limp into final trading day of 2026: Live updates"
+   ],
+   [
+    "06:17 31/12",
+    "BBC",
+    "The 'quiet' Indian films that made a mark in 2026"
+   ],
+   [
     "06:13 31/12",
     "CNBC",
     "This tiny Asian country is set to be the first to fly tourists in air taxis"
-   ],
-   [
-    "06:10 31/12",
-    "CNBC",
-    "Stock futures are flat as traders limp into final trading day of 2026: Live updates"
    ],
    [
     "05:59 31/12",
@@ -1641,11 +1646,6 @@
     "22:35 30/12",
     "BBC",
     "Bishop says more than 30 Christians beheaded in Mozambique"
-   ],
-   [
-    "22:32 30/12",
-    "BBC",
-    "Meta AI boss apologises for using slur and calling humans 'stupid' in leaked audio"
    ],
    [
     "21:09 30/12",
