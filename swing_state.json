@@ -77,7 +77,7 @@
  ],
  "outbox": [],
  "error": null,
- "updated_at": 1798614224.0104113,
+ "updated_at": 1798614944.790379,
  "stats": {
   "n": 1,
   "wins": 0,
@@ -388,7 +388,8 @@
       "price": 3531,
       "w": 0.3,
       "sl": 3545,
-      "close": 5
+      "close": 5,
+      "ok": false
      }
     ],
     "fills": [],
@@ -407,7 +408,7 @@
     "ref": 3554.81301,
     "hours": 0,
     "last_hour": null,
-    "last_t": null,
+    "last_t": 1798614600,
     "status": "PENDING",
     "message_id": 1088,
     "next": []
@@ -1203,25 +1204,30 @@
  },
  "last_day": 20817,
  "news": {
-  "at": 1798614224.0104113,
+  "at": 1798614944.790379,
   "trending_yahoo": [
    "OKTA",
    "PANW",
-   "DIA",
    "CSCO",
    "QQQ",
-   "CBRL",
-   "SPY",
+   "DIA",
+   "2206.HK",
    "CRWD",
-   "FTNT",
-   "GLD",
+   "SPY",
+   "CBRL",
    "MU",
    "S",
-   "^IXIC",
-   "TSM",
-   "ZEC-USD"
+   "ZEC-USD",
+   "BUG",
+   "FTNT",
+   "RBRK"
   ],
   "tin": [
+   [
+    "14:09 30/12",
+    "BBC",
+    "AI allegations against award-winning Australian writer prompt magazine to remove stories"
+   ],
    [
     "13:44 30/12",
     "CNBC",
@@ -1231,6 +1237,11 @@
     "13:44 30/12",
     "CNBC",
     "Asian bank cyberattacks led to $20 million in unauthorized transfers. Customers could face longer waits"
+   ],
+   [
+    "13:35 30/12",
+    "Yahoo hàng hoá",
+    "Is the US Dollar Rally About to End? The Clue in Wall Street's Most Crowded Trade List"
    ],
    [
     "13:28 30/12",
@@ -1311,11 +1322,6 @@
     "12:10 30/12",
     "Yahoo hàng hoá",
     "Asian shares are mixed after a pullback in major tech stocks drags Wall St lower"
-   ],
-   [
-    "12:09 30/12",
-    "BBC",
-    "AI allegations against award-winning Australian writer prompt magazine to remove stories"
    ],
    [
     "12:07 30/12",
@@ -1446,11 +1452,6 @@
     "08:51 30/12",
     "Yahoo hàng hoá",
     "Gold edges higher after two-session slide; Fed minutes in focus"
-   ],
-   [
-    "08:36 30/12",
-    "Yahoo hàng hoá",
-    "South Korea's KOSPI gains as investors ignore US strikes on Cuba"
    ],
    [
     "08:33 30/12",
