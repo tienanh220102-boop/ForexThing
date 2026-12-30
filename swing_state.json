@@ -77,7 +77,7 @@
  ],
  "outbox": [],
  "error": null,
- "updated_at": 1798600557.9632475,
+ "updated_at": 1798600744.1897645,
  "stats": {
   "n": 1,
   "wins": 0,
@@ -262,19 +262,19 @@
     "hours": 0,
     "last_hour": null,
     "last_t": 1798600200,
-    "status": "PENDING",
-    "message_id": 1081
+    "status": "CANCELLED",
+    "message_id": 1081,
+    "outcome": "AI",
+    "closed_at": 1798600200
    }
   ],
   "outbox": [],
-  "seen": "2026-12-30-tin-houthi-a-rap-xe-ut",
+  "seen": "2026-12-30-bo-sell-3580",
   "note": {
-   "at": 1798599313.421008,
-   "action": "ALERT",
+   "at": 1798600744.1897645,
+   "action": "UPDATE",
    "why": [
-    "Houthi nói đã đánh cơ sở năng lượng ở Najran, Jazan và một trạm bơm của Aramco phía đông Yanbu. Ả Rập Xê Út chưa xác nhận thiệt hại.",
-    "Giá dầu chưa phản ứng: Brent còn giảm sáng nay vì tồn kho Mỹ tăng mạnh. Vàng vẫn quanh 3.551, USD mạnh lên. Lý do bán chưa đổi.",
-    "Điều sẽ làm tôi xét lại: xác nhận xuất khẩu dầu qua Yanbu bị gián đoạn, hoặc dầu bật mạnh kéo vàng tăng theo."
+    "Đổi cách vào: không đòi giá chạm đúng 3.580 nữa. Lệnh mới sẽ bán khi giá lên gần cản rồi quay đầu xác nhận. Hướng vẫn là giảm."
    ]
   },
   "error": null,
@@ -289,7 +289,8 @@
    "2026-12-28-sell-3624",
    "2026-12-29-tin-my-danh-cuba",
    "2026-12-29-sell-3580",
-   "2026-12-30-tin-houthi-a-rap-xe-ut"
+   "2026-12-30-tin-houthi-a-rap-xe-ut",
+   "2026-12-30-bo-sell-3580"
   ],
   "queued": null,
   "alerts": [
@@ -1048,7 +1049,7 @@
  },
  "last_day": 20817,
  "news": {
-  "at": 1798600557.9632475,
+  "at": 1798600744.1897645,
   "trending_yahoo": [
    "OKTA",
    "CBRL",
@@ -1076,6 +1077,11 @@
     "10:05 30/12",
     "BBC",
     "Google says cutting-edge AI code stolen in Christmas hack"
+   ],
+   [
+    "09:59 30/12",
+    "Al Jazeera",
+    "Trump says Rubio holding daily talks with Cuba after US strikes"
    ],
    [
     "09:46 30/12",
@@ -1271,11 +1277,6 @@
     "06:25 30/12",
     "Yahoo thị trường",
     "Why Micron Stock Keeps Falling"
-   ],
-   [
-    "06:24 30/12",
-    "Al Jazeera",
-    "Zelenskyy warns Russia planning significant New Year’s Eve missile attack"
    ],
    [
     "06:12 30/12",
