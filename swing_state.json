@@ -77,7 +77,7 @@
  ],
  "outbox": [],
  "error": null,
- "updated_at": 1798628453.765612,
+ "updated_at": 1798629342.5758014,
  "stats": {
   "n": 1,
   "wins": 0,
@@ -405,9 +405,9 @@
     ],
     "change_mind": "giá vượt 3.603, tức nhịp giảm từ 3.623 đã bị lấy lại gần hết; hoặc biên bản Fed bớt cứng làm lợi suất và USD giảm mạnh.",
     "ref": 3554.81301,
-    "hours": 4,
-    "last_hour": 499618,
-    "last_t": 1798628100,
+    "hours": 5,
+    "last_hour": 499619,
+    "last_t": 1798629000,
     "status": "OPEN",
     "message_id": 1088,
     "next": [
@@ -430,7 +430,7 @@
     ],
     "slack": 0.1,
     "opened_at": 1798615500,
-    "best": 3543.33499,
+    "best": 3542.83285,
     "worst": 3568.11532
    }
   ],
@@ -1228,22 +1228,22 @@
  },
  "last_day": 20817,
  "news": {
-  "at": 1798628453.765612,
+  "at": 1798629342.5758014,
   "trending_yahoo": [
    "PANW",
-   "OKTA",
    "CRWD",
+   "OKTA",
    "CSCO",
    "DIA",
-   "QQQ",
    "S",
-   "NET",
+   "QQQ",
    "FTNT",
-   "RBRK",
-   "BUG",
-   "SPY",
+   "NET",
    "ZS",
-   "NTSK",
+   "RBRK",
+   "SPY",
+   "USO",
+   "GOOG",
    "AKAM"
   ],
   "tin": [
