@@ -77,7 +77,7 @@
  ],
  "outbox": [],
  "error": null,
- "updated_at": 1798632058.0278618,
+ "updated_at": 1798632944.1053886,
  "stats": {
   "n": 1,
   "wins": 0,
@@ -410,9 +410,9 @@
     ],
     "change_mind": "giá vượt 3.603, tức nhịp giảm từ 3.623 đã bị lấy lại gần hết; hoặc biên bản Fed bớt cứng làm lợi suất và USD giảm mạnh.",
     "ref": 3554.81301,
-    "hours": 5,
-    "last_hour": 499619,
-    "last_t": 1798631700,
+    "hours": 6,
+    "last_hour": 499620,
+    "last_t": 1798632600,
     "status": "OPEN",
     "message_id": 1088,
     "next": [
@@ -1233,29 +1233,44 @@
  },
  "last_day": 20817,
  "news": {
-  "at": 1798632058.0278618,
+  "at": 1798632944.1053886,
   "trending_yahoo": [
    "PANW",
    "CRWD",
+   "DIA",
    "OKTA",
    "CSCO",
-   "DIA",
-   "S",
    "QQQ",
-   "FTNT",
-   "NET",
-   "ZS",
-   "RBRK",
    "SPY",
+   "S",
+   "NET",
+   "FTNT",
    "USO",
-   "GOOG",
-   "AKAM"
+   "ZS",
+   "PLTR",
+   "AKAM",
+   "^GSPC"
   ],
   "tin": [
+   [
+    "19:01 30/12",
+    "BBC",
+    "Six dead during US East Coast storm as West Coast braces for own disruption"
+   ],
+   [
+    "18:56 30/12",
+    "BBC",
+    "Nigerian singer Seyi Vibez wanted by police after concert no-show sparks deadly rampage"
+   ],
    [
     "18:51 30/12",
     "Al Jazeera",
     "UAE orders trial of flydubai co-pilot for attempted murder and hijacking"
+   ],
+   [
+    "18:50 30/12",
+    "BBC",
+    "Corsican crime figure shot dead in French Riviera"
    ],
    [
     "18:49 30/12",
@@ -1266,6 +1281,11 @@
     "18:43 30/12",
     "Yahoo hàng hoá",
     "Easing Oil Bills, Tech Optimism Lift European Bourses Midday"
+   ],
+   [
+    "18:43 30/12",
+    "BBC",
+    "What reasons are US leaders giving for Cuba strikes?"
    ],
    [
     "18:33 30/12",
@@ -1508,29 +1528,9 @@
     "Oracle lines up to $15.7 billion from Broadcom for OpenAI chips, report says"
    ],
    [
-    "13:10 30/12",
-    "BBC",
-    "Cuba should have 'democracy at all costs', Fidel Castro's exiled daughter tells BBC"
-   ],
-   [
-    "13:05 30/12",
-    "BBC",
-    "'The space mission that's kept me awake at night'"
-   ],
-   [
-    "12:02 30/12",
-    "BBC",
-    "Singapore charges man with assaulting elderly stall owner who patted his daughter's head"
-   ],
-   [
     "11:51 30/12",
     "CNBC",
     "China's stock market is headed for its worst year since 2022. Here’s what to expect in 2027"
-   ],
-   [
-    "10:31 30/12",
-    "BBC",
-    "'Rig and die': Nigeria's controversial social media slogan against voter fraud"
    ],
    [
     "06:03 30/12",
