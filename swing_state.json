@@ -77,7 +77,7 @@
  ],
  "outbox": [],
  "error": null,
- "updated_at": 1798652742.085299,
+ "updated_at": 1798653654.551464,
  "stats": {
   "n": 1,
   "wins": 0,
@@ -481,13 +481,13 @@
     "ref": 3545,
     "hours": 1,
     "last_hour": 499625,
-    "last_t": 1798652400,
+    "last_t": 1798653300,
     "status": "OPEN",
     "message_id": 1088,
     "next": [],
     "slack": 0.1,
     "opened_at": 1798651500,
-    "best": 3515.92715,
+    "best": 3513.82691,
     "worst": 3520.32515,
     "outcome": null,
     "exit": null,
@@ -553,9 +553,9 @@
  "tape": {
   "d1": [
    [
-    "08:00 19/11",
-    3751.1,
-    3758.1,
+    "09:00 19/11",
+    3753.1,
+    3755.9,
     3621.0,
     3625.0
    ],
@@ -759,8 +759,8 @@
     "05:00 30/12",
     3542.9,
     3571.9,
-    3521.4,
-    3522.9
+    3513.8,
+    3515.6
    ]
   ],
   "h4": [
@@ -1055,18 +1055,11 @@
     "21:00 30/12",
     3537.0,
     3558.6,
-    3522.4,
-    3522.9
+    3513.8,
+    3515.6
    ]
   ],
   "h1": [
-   [
-    "18:00 29/12",
-    3596.1,
-    3596.2,
-    3587.6,
-    3589.3
-   ],
    [
     "19:00 29/12",
     3588.5,
@@ -1269,10 +1262,17 @@
     3537.7,
     3522.4,
     3522.9
+   ],
+   [
+    "00:00 31/12",
+    3523.3,
+    3525.0,
+    3513.8,
+    3515.6
    ]
   ]
  },
- "tape_at": 1798650052.6131213,
+ "tape_at": 1798653654.551464,
  "ai_error": null,
  "last_view": {
   "at": 1798585254.5130138,
@@ -1286,7 +1286,7 @@
  },
  "last_day": 20817,
  "news": {
-  "at": 1798652742.085299,
+  "at": 1798653654.551464,
   "trending_yahoo": [
    "BB",
    "CRWD",
@@ -1306,6 +1306,41 @@
   ],
   "tin": [
    [
+    "00:51 31/12",
+    "CNBC",
+    "Stocks fall for third day on tech weakness; Dow slides 400 points: Live updates"
+   ],
+   [
+    "00:50 31/12",
+    "Yahoo thị trường",
+    "45 Years of History Shows: It's Almost Never 'Too Late' to Buy SPY -- if You Can Do This One Thing"
+   ],
+   [
+    "00:50 31/12",
+    "BBC",
+    "Judi Dench pays tribute to 'remarkable' adoption rights campaigner Philomena Lee"
+   ],
+   [
+    "00:47 31/12",
+    "Yahoo thị trường",
+    "Netflix Is Down Over 30% This Year but Here’s What $1,000 Invested 10 Years Ago Is Worth Today"
+   ],
+   [
+    "00:46 31/12",
+    "BBC",
+    "Russia and Ukraine carry out deadly strikes ahead of new year ceasefire"
+   ],
+   [
+    "00:42 31/12",
+    "Al Jazeera",
+    "Spain’s king nominates right-wing leader to face parliamentary PM vote"
+   ],
+   [
+    "00:40 31/12",
+    "Yahoo hàng hoá",
+    "Update: US Equity Indexes Fall in Midday Trading as Tensions With Cuba Escalate"
+   ],
+   [
     "00:39 31/12",
     "CNBC",
     "Restaurant bankruptcies hit record high in 2026"
@@ -1313,12 +1348,17 @@
    [
     "00:35 31/12",
     "BBC",
-    "Analysis: Rubio and Vance navigate 2028 tightrope after Cuba attack"
+    "Analysis: Vance and Rubio navigate 2028 tightrope after Cuba attack"
    ],
    [
-    "00:24 31/12",
-    "BBC",
-    "Judi Dench pays tribute to 'remarkable' adoption rights campaigner Philomena Lee"
+    "00:29 31/12",
+    "Yahoo thị trường",
+    "The S&P 500 and Dow just logged ’death crosses.’ Can Santa still deliver a rally?"
+   ],
+   [
+    "00:22 31/12",
+    "Yahoo thị trường",
+    "What Did SentinelOne Tell You Before Its Stock Ran?"
    ],
    [
     "00:22 31/12",
@@ -1334,11 +1374,6 @@
     "00:09 31/12",
     "Yahoo thị trường",
     "Charles River Laboratories International (CRL), What Is Driving The Attention Now?"
-   ],
-   [
-    "00:05 31/12",
-    "CNBC",
-    "Stocks fall for a third day as SpaceX pressures tech trade; Wall Street awaits Fed minutes: Live updates"
    ],
    [
     "00:04 31/12",
@@ -1401,29 +1436,9 @@
     "Interest Rate Pressures and Private Equity Dynamics Create Headwind for Brookfield Corporation (BN)"
    ],
    [
-    "23:30 30/12",
-    "Yahoo thị trường",
-    "Hormel Is The Second Highest-Yielding Dividend Aristocrat: Here’s What $5,000 Invested 10 Years Ago Is Worth Now"
-   ],
-   [
-    "23:29 30/12",
-    "Yahoo thị trường",
-    "Upgraded Full-Year Guidance Signals Post-Destocking Rebound for Zebra Technologies (ZBRA)"
-   ],
-   [
-    "23:28 30/12",
-    "Yahoo thị trường",
-    "How Much Should Cerebras Stock's Fall Change Your View?"
-   ],
-   [
     "23:28 30/12",
     "Yahoo hàng hoá",
     "EIA: U.S. crude stocks rise, gasoline inventories fall"
-   ],
-   [
-    "23:27 30/12",
-    "Yahoo thị trường",
-    "Costco’s Hot Dog Combo Still Costs $1.50, but $1,000 in the Stock a Decade Ago Has Grown to More Than $7,000"
    ],
    [
     "23:27 30/12",
@@ -1439,11 +1454,6 @@
     "23:26 30/12",
     "CNBC",
     "Snap agrees to pay up to $500 million in settlement with state AGs over child social media use"
-   ],
-   [
-    "23:25 30/12",
-    "BBC",
-    "Russia and Ukraine carry out deadly strikes ahead of new year ceasefire"
    ],
    [
     "23:23 30/12",
@@ -1516,11 +1526,6 @@
     "Russia strikes Kyiv, damaging kindergarten ahead of New Year ceasefire"
    ],
    [
-    "22:28 30/12",
-    "Yahoo hàng hoá",
-    "Buy-Back of Securities"
-   ],
-   [
     "22:25 30/12",
     "Al Jazeera",
     "Sudan’s FM: Ethiopia has allowed its territory to be used by rebel groups"
@@ -1539,11 +1544,6 @@
     "22:00 30/12",
     "Al Jazeera",
     "Expedition to Chernobyl: A Cultural Journey into the Exclusion Zone"
-   ],
-   [
-    "21:26 30/12",
-    "Al Jazeera",
-    "Trump’s tariffs have been ‘abject failure’ in achieving any goals: Experts"
    ],
    [
     "21:09 30/12",
