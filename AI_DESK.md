@@ -9,6 +9,7 @@ Mục tiêu: ra LỆNH 1–3 ngày bằng phán đoán, không chạy theo công
    - Đang có lệnh sống: giữ (không ghi gì), hoặc `UPDATE` (siết SL, đổi TP, đóng) khi lý do vào lệnh đã đổi.
    - Chưa có lệnh: `BUY`, `SELL`, hoặc `WAIT` nếu không có lợi thế rõ. WAIT là quyết định bình thường.
    - Nhồi khi đúng chiều tại mốc thật. Trung bình giá ngược chiều chỉ khi vùng đó đã có trong kế hoạch từ đầu và SL không nới.
+   - Cách vào: chờ hồi về vùng cản thì ưu tiên kiểu `turn` (tới mép vùng rồi quay đầu xác nhận), đặt mép vùng thấp hơn đỉnh cũ một khoảng hợp lý, đừng đòi chạm đúng đỉnh. Lệnh bán 3.624 ngày 28/12/2026 lỡ cả nhịp giảm vì giá dừng ở 3.623,3. `limit` chỉ dùng khi thật sự muốn đúng giá đó.
    - Tránh để lệnh chờ khớp ngay lúc ra tin lớn, trừ khi đó là chủ ý.
 5. Ghi `ai_order.json` (định dạng ở đầu `ai_desk.py`), `id` mới, `decided_at` là giờ hiện tại có múi giờ. `why` 2–4 ý ngắn tiếng Việt, đọc riêng vẫn hiểu; `change_mind` nói rõ điều gì chứng minh mình sai.
 6. `python ai_desk.py` phải in `HOP LE`. Commit riêng `ai_order.json`, `git pull --rebase`, push, rồi `gh workflow run main.yml --ref main`. Đọc log: `[AI] ... da_xu_ly=<id> loi=None`.

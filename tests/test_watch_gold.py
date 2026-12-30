@@ -34,6 +34,13 @@ class Watch(unittest.TestCase):
         self.assertIsNone(w.news_hit([a], set())); self.assertIsNone(w.news_hit([a, b], {a[2]})); self.assertIsNone(w.news_hit([*y], set()))
         self.assertIsNone(w.news_hit([['1', 'BBC', 'Iran wins football game'], ['2', 'CNBC', 'Iran film award']], set()))
 
+    def test_turn_marks(self):
+        leg = dict(kind='turn', touch=3612, price=3606, w=.5, sl=3640)
+        c = {**C, 'legs': [leg]}
+        self.assertIsNone(w.hit(c, 3605, 3600, 100)); self.assertIn('mép vùng', w.hit(c, 3612, 3600, 100))
+        c = {**C, 'legs': [{**leg, 'armed': 1}]}
+        self.assertIsNone(w.hit(c, 3615, 3612, 100)); self.assertIn('xác nhận', w.hit(c, 3605, 3612, 100))
+
     def test_move_and_own_marks(self):
         self.assertIn('-20', w.hit(None, 3600, 3620, 20)); self.assertIn('mốc AI', w.hit(None, 3590, 3595, 20, below=3591)); self.assertIsNone(w.hit(None, 3600, 3605, 20))
 

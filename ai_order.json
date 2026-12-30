@@ -1,11 +1,10 @@
 {
- "id": "2026-12-30-tin-houthi-a-rap-xe-ut",
- "decided_at": "2026-12-30T09:51:46+07:00",
- "action": "ALERT",
- "event": "Houthi nói đã đánh cơ sở dầu Ả Rập Xê Út, dọa 7 cảng Biển Đỏ (đêm 29/12)",
+ "id": "2026-12-30-bo-sell-3580",
+ "decided_at": "2026-12-30T10:18:20+07:00",
+ "action": "UPDATE",
+ "target": "2026-12-29-sell-3580",
+ "close": true,
  "why": [
-  "Houthi nói đã đánh cơ sở năng lượng ở Najran, Jazan và một trạm bơm của Aramco phía đông Yanbu. Ả Rập Xê Út chưa xác nhận thiệt hại.",
-  "Giá dầu chưa phản ứng: Brent còn giảm sáng nay vì tồn kho Mỹ tăng mạnh. Vàng vẫn quanh 3.551, USD mạnh lên. Lý do bán chưa đổi.",
-  "Điều sẽ làm tôi xét lại: xác nhận xuất khẩu dầu qua Yanbu bị gián đoạn, hoặc dầu bật mạnh kéo vàng tăng theo."
+  "Đổi cách vào: không đòi giá chạm đúng 3.580 nữa. Lệnh mới sẽ bán khi giá lên gần cản rồi quay đầu xác nhận. Hướng vẫn là giảm."
  ]
 }

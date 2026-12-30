@@ -3,6 +3,8 @@
 ai_order.json:
  {"id", "decided_at", "action": "BUY|SELL|WAIT|UPDATE", "why": [..], "change_mind": "...",
   "legs": [{"kind": "market|limit|stop", "price", "w", "sl"}],   # sl = SL chung SAU KHI chan nay khop; khop lan luot
+           # chan dau con co kieu "turn": {"kind": "turn", "touch": mep vung can, "price": moc xac nhan, "w", "sl"}
+           # = gia toi mep vung roi nen 15 phut dong nguoc lai qua "price" thi vao theo gia luc bot thay; vuot SL truoc do thi bo
   "tp", "valid_until", "hold_hours", "cancel_below"|"cancel_above"}  # huy neu cham moc nay ma chua khop
  ALERT: {"event": tin lon, "why": [tac dong toi vang, lenh giu hay doi]}: chi bao Telegram, khong dung vao lenh.
  UPDATE: {"target": id lenh, "sl"?, "tp"?, "close"?: true}. SL chi duoc siet, khong duoc noi.
@@ -47,14 +49,16 @@ def build(o, price, now):
             if i:
                 raise ValueError('chi chan dau duoc vao ngay')
             x['price'] = price
-        if x['kind'] not in ('market', 'limit', 'stop') or any(abs(v / price - 1) > MAX_DIST for v in (x['price'], x['sl'])):
+        if x['kind'] == 'turn' and (i or not d * (x['price'] - x['touch']) > 0 or not d * (x['touch'] - x['sl']) > 0 or d * (price - x['touch']) <= 0):
+            raise ValueError('turn phai la chan dau, dung thu tu SL - mep vung - moc xac nhan, va gia chua toi vung')
+        if x['kind'] not in ('market', 'limit', 'stop', 'turn') or any(abs(v / price - 1) > MAX_DIST for v in (x['price'], x['sl'])):
             raise ValueError('gia xa bat thuong')
         if d * (x['price'] - x['sl']) <= 0 or d * (o['tp'] - x['price']) <= 0:
             raise ValueError('SL/TP sai phia')
         if sl is not None and d * (x['sl'] - sl) < 0:
             raise ValueError('SL bi noi rong')
         sl = x['sl']
-        if x['kind'] != 'market' and (d * (price - x['price']) > 0) != (x['kind'] == 'limit') and i == 0:
+        if x['kind'] in ('limit', 'stop') and (d * (price - x['price']) > 0) != (x['kind'] == 'limit') and i == 0:
             raise ValueError('limit/stop sai phia so voi gia hien tai')
     if abs(o['tp'] / price - 1) > MAX_DIST * 2 or not o.get('why'):
         raise ValueError('TP xa bat thuong hoac thieu ly do')
@@ -98,6 +102,20 @@ def advance(c, bars, interval=300):
         lvl = lambda: c['legs'][len(c['fills'])]['price']
         if c['status'] == 'PENDING' and t >= c['valid_until']:
             c.update(status='CANCELLED', outcome='EXPIRED', closed_at=t); ev.append(('CANCEL', None)); break
+        if nxt('turn'):
+            leg = c['legs'][0]
+            if not leg.get('ok') and d * (adv - leg['sl']) <= 0:
+                c.update(status='CANCELLED', outcome='BROKEN', closed_at=t); ev.append(('CANCEL', None)); break
+            if not leg.get('armed') and d * (adv - leg['touch']) <= 0:
+                leg['armed'] = t
+            if leg.get('armed') and (t + interval) % 900 == 0 and d * (b['c'] - leg['price']) >= 0:
+                leg['ok'] = t
+            if leg.get('ok') and b is bars[-1]:         # vao theo gia luc nguoi dung nhan duoc tin, khong theo gia dep luc xac nhan
+                if d * (b['c'] - leg['sl']) <= 0 or d * (c['tp'] - b['c']) <= 0:
+                    c.update(status='CANCELLED', outcome='MISSED', closed_at=t); ev.append(('CANCEL', None)); break
+                leg['price'] = b['c']
+                c['risk'] = worst_loss(d, c['legs'])
+                ev.append(_fill(c, b['c'], t)); break
         fresh = not c['fills']
         if nxt('market'):
             ev.append(_fill(c, b['o'], t))
@@ -136,7 +154,12 @@ def open_message(c):
     icon, side = _side(c)
     rows = []
     for i, x in enumerate(c['legs'], 1):
-        kind = {'market': f'{side} ngay', 'limit': f'{side} LIMIT', 'stop': f'{side} STOP'}[x['kind']]
+        kind = {'market': f'{side} ngay', 'limit': f'{side} LIMIT', 'stop': f'{side} STOP', 'turn': ''}[x['kind']]
+        if x['kind'] == 'turn':
+            up = c['dir'] < 0
+            rows.append(f"{i}. {side} khi quay đầu: giá {'lên' if up else 'xuống'} tới <b>{x['touch']:,.1f}</b>, rồi nến 15 phút đóng "
+                        f"{'dưới' if up else 'trên'} <b>{x['price']:,.1f}</b> · {x['w'] / 10:.2f} lot · SL <b>{x['sl']:,.1f}</b>\n   Chưa đặt lệnh trên sàn, chờ bot báo xác nhận.")
+            continue
         rows.append(f"{i}. {kind} <b>{x['price']:,.1f}</b> · {x['w'] / 10:.2f} lot · SL {'' if i == 1 else 'tất cả về '}<b>{x['sl']:,.1f}</b>")
     cut = [f"{w} {c[k]:,.0f}" for k, w in (('cancel_below', 'dưới'), ('cancel_above', 'trên')) if c.get(k)]
     return (f"{icon} <b>{side} VÀNG</b> · AI phán đoán · MÔ PHỎNG\n\n" + '\n'.join(rows) + '\n\n'
@@ -150,7 +173,8 @@ def open_message(c):
 def fill_message(c, x):
     side = _side(c)[1]
     left = len(c['legs']) - x['n']
-    return (f"➕ <b>{side} đã khớp lần {x['n']}</b> tại {x['price']:,.1f}\nSL tất cả: <b>{x['sl']:,.1f}</b>. TP {c['tp']:,.1f}."
+    turn = x['n'] == 1 and c['legs'][0]['kind'] == 'turn'
+    return (f"✅ <b>Đã quay đầu, vào {side} ngay</b> quanh {x['price']:,.1f} · {c['legs'][0]['w'] / 10:.2f} lot (mô phỏng)\nSL <b>{x['sl']:,.1f}</b>. TP <b>{c['tp']:,.1f}</b>." if turn else f"➕ <b>{side} đã khớp lần {x['n']}</b> tại {x['price']:,.1f}\nSL tất cả: <b>{x['sl']:,.1f}</b>. TP {c['tp']:,.1f}."
             + (f"\nCòn {left} lần vào." if left else ''))
 
 
@@ -167,7 +191,7 @@ def close_message(c, st):
 
 def cancel_message(c):
     return f"⏹ <b>Bỏ lệnh {_side(c)[1]} vàng (mô phỏng)</b>, chưa vào lần nào: " + (
-        'hết hạn chờ.' if c['outcome'] == 'EXPIRED' else 'giá đã chạy trước khi tới vùng vào.' if c['outcome'] == 'MISSED' else 'AI đổi nhận định.')
+        'hết hạn chờ.' if c['outcome'] == 'EXPIRED' else 'giá đã chạy trước khi tới vùng vào.' if c['outcome'] == 'MISSED' else 'giá phá thẳng qua vùng cản, không quay đầu.' if c['outcome'] == 'BROKEN' else 'AI đổi nhận định.')
 
 
 def alert_message(o, c):
