@@ -77,7 +77,7 @@
  ],
  "outbox": [],
  "error": null,
- "updated_at": 1798664452.5724912,
+ "updated_at": 1798665335.8218892,
  "stats": {
   "n": 1,
   "wins": 0,
@@ -479,9 +479,9 @@
     ],
     "change_mind": "giá vượt 3.603, hoặc biên bản Fed lúc 2:00 bớt cứng làm lợi suất và USD giảm mạnh.",
     "ref": 3545,
-    "hours": 4,
-    "last_hour": 499628,
-    "last_t": 1798664100,
+    "hours": 5,
+    "last_hour": 499629,
+    "last_t": 1798665000,
     "status": "OPEN",
     "message_id": 1088,
     "next": [],
@@ -1286,25 +1286,45 @@
  },
  "last_day": 20817,
  "news": {
-  "at": 1798664452.5724912,
+  "at": 1798665335.8218892,
   "trending_yahoo": [
    "BB",
-   "CRWD",
-   "USO",
-   "OKTA",
    "PLTR",
+   "USO",
+   "CRWD",
    "^GSPC",
+   "OKTA",
    "^DJI",
    "RBRK",
-   "META",
    "^IXIC",
-   "NVDA",
-   "S",
+   "SNAP",
+   "META",
+   "RGC",
    "AVPT",
    "ABT",
-   "BUG"
+   "GLD"
   ],
   "tin": [
+   [
+    "04:03 31/12",
+    "BBC",
+    "Second 48-hour ceasefire between Ukraine and Russia takes effect"
+   ],
+   [
+    "04:02 31/12",
+    "CNBC",
+    "Dow drops nearly 500 points as tech weakness drags market to a third losing day: Live updates"
+   ],
+   [
+    "04:02 31/12",
+    "CNBC",
+    "Snap agrees to pay up to $500 million in settlement with state AGs over child social media use"
+   ],
+   [
+    "04:01 31/12",
+    "CNBC",
+    "Short-term Treasury yields inch lower as investors assess Fed minutes"
+   ],
    [
     "03:42 31/12",
     "Yahoo thị trường",
@@ -1327,11 +1347,6 @@
    ],
    [
     "03:35 31/12",
-    "CNBC",
-    "Stocks fall for third day on tech weakness; Dow slides nearly 500 points: Live updates"
-   ],
-   [
-    "03:35 31/12",
     "Al Jazeera",
     "Greece to enforce social media ban for under-15s from January 1"
    ],
@@ -1339,11 +1354,6 @@
     "03:35 31/12",
     "Yahoo thị trường",
     "The S&P 500 Is Ending 2026 5% Below Its Record. Should You Sell Before 2027?"
-   ],
-   [
-    "03:33 31/12",
-    "CNBC",
-    "Snap agrees to pay up to $500 million in settlement with state AGs over child social media use"
    ],
    [
     "03:26 31/12",
@@ -1359,11 +1369,6 @@
     "03:20 31/12",
     "Yahoo thị trường",
     "The S&P 500 and Dow Are Flirting With a Correction. 3 Blue Chip Stocks Built for Times Like These."
-   ],
-   [
-    "03:12 31/12",
-    "CNBC",
-    "Short-term Treasury yields inch lower as investors assess Fed minutes"
    ],
    [
     "03:11 31/12",
@@ -1529,11 +1534,6 @@
     "00:50 31/12",
     "BBC",
     "Judi Dench pays tribute to 'remarkable' adoption rights campaigner Philomena Lee"
-   ],
-   [
-    "00:46 31/12",
-    "BBC",
-    "Russia and Ukraine carry out deadly strikes ahead of new year ceasefire"
    ],
    [
     "00:42 31/12",
