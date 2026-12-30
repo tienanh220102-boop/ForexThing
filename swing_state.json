@@ -77,7 +77,7 @@
  ],
  "outbox": [],
  "error": null,
- "updated_at": 1798596164.2201865,
+ "updated_at": 1798596939.4417233,
  "stats": {
   "n": 1,
   "wins": 0,
@@ -261,7 +261,7 @@
     "ref": 3563.74683,
     "hours": 0,
     "last_hour": null,
-    "last_t": 1798595700,
+    "last_t": 1798596600,
     "status": "PENDING",
     "message_id": 1081
    }
@@ -1043,25 +1043,35 @@
  },
  "last_day": 20817,
  "news": {
-  "at": 1798596164.2201865,
+  "at": 1798596939.4417233,
   "trending_yahoo": [
    "CBRL",
+   "OKTA",
    "PANW",
    "CSCO",
    "MU",
-   "OKTA",
+   "DIA",
+   "QQQ",
+   "SPY",
+   "CRWD",
+   "S",
    "NGL",
    "WTF",
-   "BEP",
-   "GLD",
-   "INSW",
-   "GOOG",
-   "SOUN",
-   "SES",
-   "S",
-   "AKAM"
+   "FTNT",
+   "^GSPC",
+   "BEP"
   ],
   "tin": [
+   [
+    "09:07 30/12",
+    "BBC",
+    "Google says cutting-edge AI code stolen in Christmas hack"
+   ],
+   [
+    "09:07 30/12",
+    "BBC",
+    "Eleven-year-old becomes Mongolia's top Buddhist leader"
+   ],
    [
     "08:51 30/12",
     "Yahoo hàng hoá",
@@ -1106,11 +1116,6 @@
     "08:21 30/12",
     "BBC",
     "US defends attack on Cuba after fierce criticism from China and Russia at emergency UN meeting"
-   ],
-   [
-    "08:21 30/12",
-    "BBC",
-    "Google says cutting-edge AI code stolen in Christmas hack"
    ],
    [
     "08:13 30/12",
@@ -1311,11 +1316,6 @@
     "02:26 30/12",
     "BBC",
     "Why has the US struck Cuba and what do we know so far?"
-   ],
-   [
-    "00:54 30/12",
-    "BBC",
-    "Eleven-year-old becomes Mongolia's top Buddhist leader"
    ],
    [
     "00:48 30/12",
