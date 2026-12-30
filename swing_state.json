@@ -77,7 +77,7 @@
  ],
  "outbox": [],
  "error": null,
- "updated_at": 1798633840.3430445,
+ "updated_at": 1798634743.2975717,
  "stats": {
   "n": 1,
   "wins": 0,
@@ -412,7 +412,7 @@
     "ref": 3554.81301,
     "hours": 6,
     "last_hour": 499620,
-    "last_t": 1798633500,
+    "last_t": 1798634400,
     "status": "OPEN",
     "message_id": 1088,
     "next": [
@@ -435,7 +435,7 @@
     ],
     "slack": 0.1,
     "opened_at": 1798615500,
-    "best": 3528.33251,
+    "best": 3527.71016,
     "worst": 3568.11532
    }
   ],
@@ -1233,7 +1233,7 @@
  },
  "last_day": 20817,
  "news": {
-  "at": 1798633840.3430445,
+  "at": 1798634743.2975717,
   "trending_yahoo": [
    "PANW",
    "CRWD",
@@ -1253,9 +1253,34 @@
   ],
   "tin": [
    [
+    "19:35 30/12",
+    "Yahoo thị trường",
+    "Stock market today: Dow, S&P 500, Nasdaq futures edge higher, keeping Santa Claus rally in view"
+   ],
+   [
+    "19:34 30/12",
+    "Yahoo thị trường",
+    "Stock Futures Rise Ahead of Fed Meeting Minutes"
+   ],
+   [
     "19:30 30/12",
     "CNBC",
     "Stock futures edge higher as Santa rally wavers, traders brace for Fed minutes: Live updates"
+   ],
+   [
+    "19:30 30/12",
+    "Yahoo hàng hoá",
+    "Revival Gold 2026 Year in Review"
+   ],
+   [
+    "19:30 30/12",
+    "Yahoo hàng hoá",
+    "Manulife Investments Announces Final 2026 Cash Distributions for Manulife Exchange Traded Funds and ETF Series of Manulife Funds"
+   ],
+   [
+    "19:30 30/12",
+    "Yahoo hàng hoá",
+    "Cambria Gold Mines Announces Amendment to Sprott Royalty and Issuance of Consideration Shares"
    ],
    [
     "19:24 30/12",
@@ -1263,9 +1288,24 @@
     "US Dollar Rises Early Wednesday Ahead of Chicago PMI, Oil Stocks, FOMC Minutes"
    ],
    [
+    "19:23 30/12",
+    "Al Jazeera",
+    "Why is Israel joining UNICEF’s board despite killing 21,000 children?"
+   ],
+   [
     "19:18 30/12",
     "Al Jazeera",
     "Tensions flare in Beirut as Hezbollah supporters block major roads"
+   ],
+   [
+    "19:15 30/12",
+    "Yahoo thị trường",
+    "The Bill Still Facing Air Products' Dividend"
+   ],
+   [
+    "19:15 30/12",
+    "Yahoo thị trường",
+    "Own Eli Lilly? Its Supply Quiet Is Good News"
    ],
    [
     "19:10 30/12",
@@ -1363,6 +1403,11 @@
     "Fan violence halts football game in Mogadishu"
    ],
    [
+    "18:33 30/12",
+    "Yahoo thị trường",
+    "Should You Add Charles River Stock to Your Portfolio Now?"
+   ],
+   [
     "18:30 30/12",
     "BBC",
     "Resident investigated after eight killed in German building collapse"
@@ -1383,34 +1428,14 @@
     "Iraq says progress made in al-Zaidi’s talks with Iran-aligned armed group"
    ],
    [
-    "18:24 30/12",
-    "Yahoo thị trường",
-    "If You Have $100 a Month to Invest, Here's the No. 1 ETF I'd Start With"
-   ],
-   [
-    "18:24 30/12",
-    "Yahoo thị trường",
-    "4 Financial Stocks to Buy That Haven't Had a Losing Year Since 2022"
-   ],
-   [
-    "18:20 30/12",
-    "Yahoo thị trường",
-    "Warren Buffett Once Said the Stock Market Transfers Money From the Impatient to the Patient. History Shows He Was Right Every Single Time."
-   ],
-   [
     "18:15 30/12",
-    "Yahoo thị trường",
+    "Yahoo hàng hoá",
     "Oil Prices, Fed Minutes Cap Wall Street Pre-Bell; Asia, Europe Up"
    ],
    [
     "18:08 30/12",
     "Yahoo hàng hoá",
     "Gold Price Today on December 30, 2026"
-   ],
-   [
-    "18:06 30/12",
-    "Yahoo thị trường",
-    "Tesla’s Gains Since SpaceX Merger Talks Collapsed Signal Shift In Investor Focus, Says Baird – Flags Two Potential Catalysts For 2027"
    ],
    [
     "18:00 30/12",
@@ -1443,11 +1468,6 @@
     "Google says cutting-edge AI code stolen in Christmas hack"
    ],
    [
-    "17:42 30/12",
-    "Yahoo hàng hoá",
-    "EOG Resources or Merck: Only One Gets My Dividend Dollars for the Next 10 Years"
-   ],
-   [
     "17:31 30/12",
     "CNBC",
     "Claude Desktop privacy backlash tests Anthropic’s safety pitch"
@@ -1478,11 +1498,6 @@
     "Adoption rights campaigner Philomena Lee dies"
    ],
    [
-    "16:34 30/12",
-    "Yahoo hàng hoá",
-    "Fed minutes, AI financing and cyberattacks - what’s moving markets"
-   ],
-   [
     "16:16 30/12",
     "Al Jazeera",
     "UN warns heavy rain worsening Gaza crisis as tents flood for second day"
@@ -1498,19 +1513,9 @@
     "Mongolia names 11-year-old boy as its highest Buddhist leader"
    ],
    [
-    "16:00 30/12",
-    "Al Jazeera",
-    "From Saddam to Khamenei, the US has learned little about regime change"
-   ],
-   [
     "15:25 30/12",
     "BBC",
     "South Korea set to end year with no foreign adoptions, for first time in 70 years"
-   ],
-   [
-    "14:53 30/12",
-    "Yahoo hàng hoá",
-    "Hochschild delays Monte do Carmo investment decision to H2 2027"
    ],
    [
     "14:50 30/12",
