@@ -77,7 +77,7 @@
  ],
  "outbox": [],
  "error": null,
- "updated_at": 1798606865.014876,
+ "updated_at": 1798607741.8919132,
  "stats": {
   "n": 1,
   "wins": 0,
@@ -405,7 +405,7 @@
     "ref": 3554.81301,
     "hours": 0,
     "last_hour": null,
-    "last_t": null,
+    "last_t": 1798607400,
     "status": "PENDING",
     "message_id": 1088
    }
@@ -1199,7 +1199,7 @@
  },
  "last_day": 20817,
  "news": {
-  "at": 1798606865.014876,
+  "at": 1798607741.8919132,
   "trending_yahoo": [
    "OKTA",
    "PANW",
@@ -1207,17 +1207,37 @@
    "CSCO",
    "CBRL",
    "QQQ",
+   "1378.HK",
    "SPY",
-   "CRWD",
    "S",
+   "CRWD",
    "FTNT",
-   "MU",
-   "WTF",
    "^GSPC",
+   "WTF",
    "RBRK",
-   "BABA"
+   "MU"
   ],
   "tin": [
+   [
+    "12:10 30/12",
+    "Yahoo hàng hoá",
+    "Asian shares are mixed after a pullback in major tech stocks drags Wall St lower"
+   ],
+   [
+    "12:08 30/12",
+    "BBC",
+    "Trump suggests Iran could have supplied weaponry to Cuba after US faces criticism at UN"
+   ],
+   [
+    "12:07 30/12",
+    "BBC",
+    "Adoption rights campaigner Philomena Lee dies"
+   ],
+   [
+    "12:00 30/12",
+    "Yahoo hàng hoá",
+    "Asian FX: Yen nears intervention levels as dollar heads for decade-best year"
+   ],
    [
     "11:51 30/12",
     "CNBC",
@@ -1359,16 +1379,6 @@
     "Gold Faces Worst Year Since 2013 — Mohamed El-Erian Calls It ‘Attractive’ As History Hints At A 2027 Comeback"
    ],
    [
-    "08:28 30/12",
-    "Yahoo hàng hoá",
-    "Gold Could See a $5 Billion Buying Spree in January. Will It End the Crash?"
-   ],
-   [
-    "08:21 30/12",
-    "BBC",
-    "US defends attack on Cuba after fierce criticism from China and Russia at emergency UN meeting"
-   ],
-   [
     "08:13 30/12",
     "Al Jazeera",
     "US arrests businessman with alleged ties to Venezuela’s Nicolas Maduro"
@@ -1384,11 +1394,6 @@
     "Muslims in German town to lose prayer space after AfD resolution"
    ],
    [
-    "07:47 30/12",
-    "BBC",
-    "Adoption rights campaigner Philomena Lee dies aged 93"
-   ],
-   [
     "07:45 30/12",
     "Al Jazeera",
     "‘Keeps hope alive’: A year of seeking accountability for US foreign policy"
@@ -1397,11 +1402,6 @@
     "07:35 30/12",
     "Yahoo thị trường",
     "U.S. stock futures muted after Wall St ends lower; Fed mins awaited"
-   ],
-   [
-    "07:20 30/12",
-    "Yahoo hàng hoá",
-    "Toyota Could Challenge GM For US Market Lead By 2027, Hyundai Eyes Ford’s Spot, Says Former Ford CEO"
    ],
    [
     "07:20 30/12",
