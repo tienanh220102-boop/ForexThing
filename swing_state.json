@@ -77,7 +77,7 @@
  ],
  "outbox": [],
  "error": null,
- "updated_at": 1798659050.2284405,
+ "updated_at": 1798659942.8294895,
  "stats": {
   "n": 1,
   "wins": 0,
@@ -481,7 +481,7 @@
     "ref": 3545,
     "hours": 3,
     "last_hour": 499627,
-    "last_t": 1798658700,
+    "last_t": 1798659600,
     "status": "OPEN",
     "message_id": 1088,
     "next": [],
@@ -1286,7 +1286,7 @@
  },
  "last_day": 20817,
  "news": {
-  "at": 1798659050.2284405,
+  "at": 1798659942.8294895,
   "trending_yahoo": [
    "BB",
    "USO",
@@ -1306,9 +1306,24 @@
   ],
   "tin": [
    [
-    "02:30 31/12",
+    "02:43 31/12",
     "CNBC",
     "Fed officials see more rate hikes ahead, with some open to bigger moves, minutes show"
+   ],
+   [
+    "02:42 31/12",
+    "Yahoo thị trường",
+    "If the Stock Market Crashes in 2027, Here's the 1 ETF I'm Still Buying"
+   ],
+   [
+    "02:32 31/12",
+    "Al Jazeera",
+    "Jerusalem Daily: Israel joins UNICEF after killing children in Gaza"
+   ],
+   [
+    "02:29 31/12",
+    "Yahoo hàng hoá",
+    "Occidental Cut $10.4B in Debt. What Comes Next?"
    ],
    [
     "02:25 31/12",
@@ -1319,6 +1334,16 @@
     "02:23 31/12",
     "CNBC",
     "Treasury yields inch lower as investors assess Fed minutes"
+   ],
+   [
+    "02:21 31/12",
+    "Al Jazeera",
+    "Trump’s proposed Somalia remittance ban threatens a vital lifeline"
+   ],
+   [
+    "02:21 31/12",
+    "Al Jazeera",
+    "Snap agrees to pay up to $500m over teen safety and usage limits"
    ],
    [
     "02:20 31/12",
@@ -1431,11 +1456,6 @@
     "Southern's Data Center Growth Faces Dilution Risk"
    ],
    [
-    "01:20 31/12",
-    "Yahoo thị trường",
-    "If You'd Invested $10,000 in the S&P 500 on the Last Day of 2025, You'd Have $10,980"
-   ],
-   [
     "01:09 31/12",
     "BBC",
     "California reels from another winter storm as New Year's parade faces uncertainty"
@@ -1454,6 +1474,11 @@
     "01:06 31/12",
     "Yahoo hàng hoá",
     "Russia's Urals discount hits record above $42 as crude slips below $50"
+   ],
+   [
+    "01:02 31/12",
+    "BBC",
+    "Snapchat owner agrees to pay up to $500m in US child safety settlement"
    ],
    [
     "00:50 31/12",
@@ -1489,11 +1514,6 @@
     "00:15 31/12",
     "Al Jazeera",
     "Aston Villa vs Liverpool LIVE: Premier League"
-   ],
-   [
-    "00:02 31/12",
-    "Yahoo hàng hoá",
-    "European Equities Higher in Wednesday Trading; Stellantis Sells StarPlus Energy Stake to Samsung SDI"
    ],
    [
     "00:00 31/12",
@@ -1551,21 +1571,6 @@
     "Meta AI boss apologises for using slur and calling humans 'stupid' in leaked audio"
    ],
    [
-    "22:31 30/12",
-    "Al Jazeera",
-    "Russia strikes Kyiv, damaging kindergarten ahead of New Year ceasefire"
-   ],
-   [
-    "22:25 30/12",
-    "Al Jazeera",
-    "Sudan’s FM: Ethiopia has allowed its territory to be used by rebel groups"
-   ],
-   [
-    "22:08 30/12",
-    "Al Jazeera",
-    "Indian airline SpiceJet extends flight suspensions as financial woes deepen"
-   ],
-   [
     "21:09 30/12",
     "CNBC",
     "NRG Energy to build $3.2 billion Texas plant under 15-year AI hyperscaler deal"
@@ -1579,11 +1584,6 @@
     "20:25 30/12",
     "CNBC",
     "Bombshell court ruling takes down one of crypto’s hottest trades"
-   ],
-   [
-    "20:02 30/12",
-    "BBC",
-    "Watch: Combining life on Kyiv's front line and backstage at the ballet"
    ],
    [
     "18:43 30/12",
