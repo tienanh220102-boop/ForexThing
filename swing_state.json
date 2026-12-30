@@ -77,7 +77,7 @@
  ],
  "outbox": [],
  "error": null,
- "updated_at": 1798661742.5384934,
+ "updated_at": 1798662647.2263227,
  "stats": {
   "n": 1,
   "wins": 0,
@@ -481,7 +481,7 @@
     "ref": 3545,
     "hours": 4,
     "last_hour": 499628,
-    "last_t": 1798661400,
+    "last_t": 1798662300,
     "status": "OPEN",
     "message_id": 1088,
     "next": [],
@@ -1286,7 +1286,7 @@
  },
  "last_day": 20817,
  "news": {
-  "at": 1798661742.5384934,
+  "at": 1798662647.2263227,
   "trending_yahoo": [
    "BB",
    "CRWD",
@@ -1306,9 +1306,49 @@
   ],
   "tin": [
    [
+    "03:26 31/12",
+    "CNBC",
+    "Snap agrees to pay up to $500 million in settlement with state AGs over child social media use"
+   ],
+   [
+    "03:19 31/12",
+    "CNBC",
+    "Stocks fall for third day on tech weakness; Dow slides 500 points: Live updates"
+   ],
+   [
     "03:12 31/12",
     "CNBC",
     "Short-term Treasury yields inch lower as investors assess Fed minutes"
+   ],
+   [
+    "03:00 31/12",
+    "Yahoo hàng hoá",
+    "BC-OILS"
+   ],
+   [
+    "03:00 31/12",
+    "Yahoo hàng hoá",
+    "BC-Gold-Silver"
+   ],
+   [
+    "03:00 31/12",
+    "Yahoo hàng hoá",
+    "TRIPLE ONE METALS SIGNS DEFINITIVE AGREEMENT TO ACQUIRE 300 MINERAL CLAIMS COVERING 7,500 HECTARES, MORE THAN DOUBLING ITS CALEDONIA BROOK PROJECT IN CENTRAL NEWFOUNDLAND"
+   ],
+   [
+    "02:59 31/12",
+    "Al Jazeera",
+    "In Lebanon’s capital, one crisis bleeds into the next"
+   ],
+   [
+    "02:56 31/12",
+    "Yahoo thị trường",
+    "Michael Burry Swapped His NVIDIA Calls for Broadcom Last Week. Broadcom Has Climbed 26% in a Month, While NVIDIA Is Falling 3% Today"
+   ],
+   [
+    "02:49 31/12",
+    "Yahoo thị trường",
+    "Why Ondas Stock Hinges On March Margin Results"
    ],
    [
     "02:47 31/12",
@@ -1331,6 +1371,11 @@
     "If the Stock Market Crashes in 2027, Here's the 1 ETF I'm Still Buying"
    ],
    [
+    "02:41 31/12",
+    "Yahoo thị trường",
+    "Don’t wait: Buy these stocks before a 10–15% rally"
+   ],
+   [
     "02:32 31/12",
     "Yahoo thị trường",
     "$1,000 in Estée Lauder Grew to Roughly $5,000 by the End of 2021. Five Years Later, It’s Back Down to About $1,500"
@@ -1346,11 +1391,6 @@
     "Occidental Cut $10.4B in Debt. What Comes Next?"
    ],
    [
-    "02:25 31/12",
-    "CNBC",
-    "Stocks fall for third day on tech weakness; Dow slides 500 points: Live updates"
-   ],
-   [
     "02:21 31/12",
     "Al Jazeera",
     "Trump’s proposed Somalia remittance ban threatens a vital lifeline"
@@ -1359,11 +1399,6 @@
     "02:21 31/12",
     "Al Jazeera",
     "Snap agrees to pay up to $500m over teen safety and usage limits"
-   ],
-   [
-    "02:20 31/12",
-    "CNBC",
-    "Snap agrees to pay up to $500 million in settlement with state AGs over child social media use"
    ],
    [
     "02:19 31/12",
@@ -1401,6 +1436,11 @@
     "50 Years on Top Isn’t Saving Ford Stock"
    ],
    [
+    "02:00 31/12",
+    "Yahoo thị trường",
+    "2 AI Stocks Crushing the S&P 500 in 2026 With Massive Upside Ahead"
+   ],
+   [
     "01:59 31/12",
     "Yahoo thị trường",
     "European medtech stocks: valuation map and Smith & Nephew outlook"
@@ -1436,24 +1476,9 @@
     "Sector Update: Energy Stocks Decline in Afternoon Trading"
    ],
    [
-    "01:43 31/12",
-    "Yahoo thị trường",
-    "Biggest AI takeaways from 2026 and a 2027 look-ahead for pharma and industrial stocks"
-   ],
-   [
     "01:33 31/12",
     "BBC",
     "Ukrainians hope for respite ahead of new year ceasefire"
-   ],
-   [
-    "01:28 31/12",
-    "Yahoo thị trường",
-    "Could 2027 be the year for industrials and pharma stocks?"
-   ],
-   [
-    "01:25 31/12",
-    "Yahoo thị trường",
-    "Equities Fall Intraday as Markets Await Fed Minutes"
    ],
    [
     "01:24 31/12",
@@ -1466,29 +1491,9 @@
     "Google says the Gemini hack was material. It hasn’t said why"
    ],
    [
-    "01:23 31/12",
-    "Yahoo thị trường",
-    "Bitcoin is headed for its first back-to-back losing years ever: ' The depths of despair'"
-   ],
-   [
     "01:09 31/12",
     "BBC",
     "California reels from another winter storm as New Year's parade faces uncertainty"
-   ],
-   [
-    "01:09 31/12",
-    "Yahoo hàng hoá",
-    "Exchange-Traded Funds Lower as US Equities Drop After Midday"
-   ],
-   [
-    "01:06 31/12",
-    "Yahoo hàng hoá",
-    "Russian-flagged tankers carry 43% of shadow fleet oil exports - KSE Institute"
-   ],
-   [
-    "01:06 31/12",
-    "Yahoo hàng hoá",
-    "Russia's Urals discount hits record above $42 as crude slips below $50"
    ],
    [
     "01:02 31/12",
@@ -1566,11 +1571,6 @@
     "Cuba 'will not kneel before the empire', President Díaz-Canel says"
    ],
    [
-    "22:56 30/12",
-    "Al Jazeera",
-    "How close is Iraq to gaining control over Iran-aligned Kataib Hezbollah?"
-   ],
-   [
     "22:35 30/12",
     "BBC",
     "Bishop says more than 30 Christians beheaded in Mozambique"
@@ -1598,7 +1598,7 @@
   ],
   "loi": []
  },
- "shock_check": 1798659050.2284405,
+ "shock_check": 1798662647.2263227,
  "shocks_sent": {
   "BZ=F": "2026-12-30"
  }
