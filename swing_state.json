@@ -77,7 +77,7 @@
  ],
  "outbox": [],
  "error": null,
- "updated_at": 1798621251.8794706,
+ "updated_at": 1798622154.919111,
  "stats": {
   "n": 1,
   "wins": 0,
@@ -405,9 +405,9 @@
     ],
     "change_mind": "giá vượt 3.603, tức nhịp giảm từ 3.623 đã bị lấy lại gần hết; hoặc biên bản Fed bớt cứng làm lợi suất và USD giảm mạnh.",
     "ref": 3554.81301,
-    "hours": 2,
-    "last_hour": 499616,
-    "last_t": 1798620900,
+    "hours": 3,
+    "last_hour": 499617,
+    "last_t": 1798621800,
     "status": "OPEN",
     "message_id": 1088,
     "next": [
@@ -430,7 +430,7 @@
     ],
     "slack": 0.1,
     "opened_at": 1798615500,
-    "best": 3553.69113,
+    "best": 3552.07838,
     "worst": 3568.11532
    }
   ],
@@ -1225,7 +1225,7 @@
  },
  "last_day": 20817,
  "news": {
-  "at": 1798621251.8794706,
+  "at": 1798622154.919111,
   "trending_yahoo": [
    "OKTA",
    "PANW",
@@ -1234,14 +1234,14 @@
    "DIA",
    "CRWD",
    "SPY",
-   "ZEC-USD",
+   "S",
    "FTNT",
-   "CBRL",
    "GLD",
    "^IXIC",
-   "S",
-   "NET",
-   "^GSPC"
+   "ZS",
+   "RBRK",
+   "CRML",
+   "USO"
   ],
   "tin": [
    [
@@ -1282,7 +1282,7 @@
    [
     "15:06 30/12",
     "Al Jazeera",
-    "Turkiye says Russian-made S-400 missile systems leave the country"
+    "Turkiye says Russian-made S-400 missile systems have left the country"
    ],
    [
     "14:59 30/12",
