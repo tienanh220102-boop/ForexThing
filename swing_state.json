@@ -77,7 +77,7 @@
  ],
  "outbox": [],
  "error": null,
- "updated_at": 1798623943.370277,
+ "updated_at": 1798624054.042502,
  "stats": {
   "n": 1,
   "wins": 0,
@@ -1225,7 +1225,7 @@
  },
  "last_day": 20817,
  "news": {
-  "at": 1798623943.370277,
+  "at": 1798624054.042502,
   "trending_yahoo": [
    "OKTA",
    "PANW",
@@ -1244,6 +1244,16 @@
    "USO"
   ],
   "tin": [
+   [
+    "16:34 30/12",
+    "Yahoo thị trường",
+    "Fed minutes, AI financing and cyberattacks - what’s moving markets"
+   ],
+   [
+    "16:26 30/12",
+    "Yahoo thị trường",
+    "Buckle Up! Here's How Many Fed Rate Hikes the FOMC, Investors, and Polymarket Are Forecasting in 2027."
+   ],
    [
     "16:22 30/12",
     "Yahoo thị trường",
@@ -1460,11 +1470,6 @@
     "China's stock market is headed for its worst year since 2022. Here’s what to expect in 2027"
    ],
    [
-    "11:40 30/12",
-    "Yahoo hàng hoá",
-    "QQQ Is Ending 2026 Up 10% — Martin Varsavsky Explains How The Fund Delivered 4.6x Returns In 9 Years"
-   ],
-   [
     "11:37 30/12",
     "CNBC",
     "Claude Desktop privacy backlash tests Anthropic’s safety pitch"
@@ -1513,16 +1518,6 @@
     "07:35 30/12",
     "Yahoo thị trường",
     "U.S. stock futures tick higher ahead of Fed minutes"
-   ],
-   [
-    "07:20 30/12",
-    "Yahoo thị trường",
-    "The Stock Market Is Sounding an Alarm for the First Time in Nearly 30 Years. Here's Where the S&P 500 Is Headed in 2027, According to History."
-   ],
-   [
-    "06:53 30/12",
-    "Yahoo thị trường",
-    "Why Brink's Stock Topped the Market on Tuesday"
    ],
    [
     "06:03 30/12",
