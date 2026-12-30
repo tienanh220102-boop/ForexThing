@@ -77,7 +77,7 @@
  ],
  "outbox": [],
  "error": null,
- "updated_at": 1798631143.3272865,
+ "updated_at": 1798632058.0278618,
  "stats": {
   "n": 1,
   "wins": 0,
@@ -378,11 +378,11 @@
      },
      {
       "kind": "stop",
-      "price": 3531,
+      "price": 3532.62834,
       "w": 0.3,
       "sl": 3545,
       "close": 5,
-      "ok": false
+      "ok": true
      }
     ],
     "fills": [
@@ -390,9 +390,14 @@
       "price": 3561.90432,
       "w": 0.4,
       "t": 1798615500
+     },
+     {
+      "price": 3532.62834,
+      "w": 0.3,
+      "t": 1798631700
      }
     ],
-    "sl": 3584,
+    "sl": 3545,
     "tp": 3508,
     "risk": 8.83827199999996,
     "hold": 60,
@@ -407,7 +412,7 @@
     "ref": 3554.81301,
     "hours": 5,
     "last_hour": 499619,
-    "last_t": 1798630800,
+    "last_t": 1798631700,
     "status": "OPEN",
     "message_id": 1088,
     "next": [
@@ -430,7 +435,7 @@
     ],
     "slack": 0.1,
     "opened_at": 1798615500,
-    "best": 3539.07135,
+    "best": 3532.44551,
     "worst": 3568.11532
    }
   ],
@@ -488,10 +493,10 @@
  "tape": {
   "d1": [
    [
-    "02:00 19/11",
-    3737.6,
-    3738.6,
-    3719.2,
+    "03:00 19/11",
+    3723.4,
+    3732.7,
+    3720.5,
     3725.2
    ],
    [
@@ -701,8 +706,8 @@
     "05:00 30/12",
     3542.9,
     3571.9,
-    3533.0,
-    3544.9
+    3532.4,
+    3532.6
    ]
   ],
   "h4": [
@@ -997,18 +1002,11 @@
     "17:00 30/12",
     3548.6,
     3551.1,
-    3543.3,
-    3544.9
+    3532.4,
+    3532.6
    ]
   ],
   "h1": [
-   [
-    "12:00 29/12",
-    3606.6,
-    3615.3,
-    3602.4,
-    3614.6
-   ],
    [
     "13:00 29/12",
     3613.7,
@@ -1211,10 +1209,17 @@
     3551.1,
     3543.3,
     3544.9
+   ],
+   [
+    "18:00 30/12",
+    3544.4,
+    3545.6,
+    3532.4,
+    3532.6
    ]
   ]
  },
- "tape_at": 1798628453.765612,
+ "tape_at": 1798632058.0278618,
  "ai_error": null,
  "last_view": {
   "at": 1798585254.5130138,
@@ -1228,7 +1233,7 @@
  },
  "last_day": 20817,
  "news": {
-  "at": 1798631143.3272865,
+  "at": 1798632058.0278618,
   "trending_yahoo": [
    "PANW",
    "CRWD",
@@ -1248,9 +1253,29 @@
   ],
   "tin": [
    [
+    "18:51 30/12",
+    "Al Jazeera",
+    "UAE orders trial of flydubai co-pilot for attempted murder and hijacking"
+   ],
+   [
+    "18:49 30/12",
+    "CNBC",
+    "Stock futures edge higher as Santa rally wavers, traders brace for Fed minutes: Live updates"
+   ],
+   [
+    "18:43 30/12",
+    "Yahoo hàng hoá",
+    "Easing Oil Bills, Tech Optimism Lift European Bourses Midday"
+   ],
+   [
     "18:33 30/12",
     "Al Jazeera",
     "Fan violence halts football game in Mogadishu"
+   ],
+   [
+    "18:30 30/12",
+    "BBC",
+    "Resident investigated after eight killed in German building collapse"
    ],
    [
     "18:30 30/12",
@@ -1333,6 +1358,11 @@
     "Google says cutting-edge AI code stolen in Christmas hack"
    ],
    [
+    "17:42 30/12",
+    "Yahoo hàng hoá",
+    "EOG Resources or Merck: Only One Gets My Dividend Dollars for the Next 10 Years"
+   ],
+   [
     "17:31 30/12",
     "CNBC",
     "Claude Desktop privacy backlash tests Anthropic’s safety pitch"
@@ -1371,11 +1401,6 @@
     "17:13 30/12",
     "CNBC",
     "From diamonds to wine, luxury investments are in a downturn — but 'emotional dividends' are paying out"
-   ],
-   [
-    "17:13 30/12",
-    "CNBC",
-    "Stock futures edge higher as Santa rally wavers, traders brace for Fed minutes: Live updates"
    ],
    [
     "17:10 30/12",
@@ -1438,11 +1463,6 @@
     "South Korea set to end year with no foreign adoptions, for first time in 70 years"
    ],
    [
-    "15:23 30/12",
-    "Al Jazeera",
-    "Andreeva wins in South Korea as tennis stars balance burnout and big money"
-   ],
-   [
     "14:53 30/12",
     "Yahoo hàng hoá",
     "Hochschild delays Monte do Carmo investment decision to H2 2027"
@@ -1471,16 +1491,6 @@
     "14:20 30/12",
     "Yahoo hàng hoá",
     "Hochschild Mining delays decision on $400mln Brazilian gold project"
-   ],
-   [
-    "14:15 30/12",
-    "Yahoo hàng hoá",
-    "India’s Oil Refiners Could Derail the Rupee’s Recovery"
-   ],
-   [
-    "14:13 30/12",
-    "Yahoo hàng hoá",
-    "Bitcoin recovers toward $49,000 as Treasury yields, ETF outflows weigh"
    ],
    [
     "14:09 30/12",
@@ -1521,11 +1531,6 @@
     "10:31 30/12",
     "BBC",
     "'Rig and die': Nigeria's controversial social media slogan against voter fraud"
-   ],
-   [
-    "09:28 30/12",
-    "BBC",
-    "Four dead after storms in US northeast as West Coast braces for severe weather"
    ],
    [
     "06:03 30/12",
