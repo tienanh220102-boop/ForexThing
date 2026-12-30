@@ -77,7 +77,7 @@
  ],
  "outbox": [],
  "error": null,
- "updated_at": 1798673447.1771295,
+ "updated_at": 1798674347.1584501,
  "stats": {
   "n": 1,
   "wins": 0,
@@ -534,7 +534,7 @@
     "ref": 3523.16605,
     "hours": 0,
     "last_hour": null,
-    "last_t": 1798673100,
+    "last_t": 1798674000,
     "status": "PENDING",
     "message_id": 1105
    }
@@ -1343,7 +1343,7 @@
  },
  "last_day": 20818,
  "news": {
-  "at": 1798673447.1771295,
+  "at": 1798674347.1584501,
   "trending_yahoo": [
    "BB",
    "PLTR",
@@ -1363,9 +1363,19 @@
   ],
   "tin": [
    [
-    "06:30 31/12",
+    "06:34 31/12",
     "CNBC",
     "Stock futures are flat as traders limp into final trading day of 2026: Live updates"
+   ],
+   [
+    "06:29 31/12",
+    "Al Jazeera",
+    "Israeli president condemns racism after attacks on Palestinian citizens"
+   ],
+   [
+    "06:20 31/12",
+    "Yahoo thị trường",
+    "Microsoft Stock Lagged in 2026. Is 2027 the Year It Catches Up?"
    ],
    [
     "06:17 31/12",
@@ -1428,44 +1438,39 @@
     "Oil prices rise as trouble returns to the Strait of Hormuz"
    ],
    [
+    "05:15 31/12",
+    "Yahoo thị trường",
+    "Why the Market Dipped But Tilray Brands, Inc. (TLRY) Gained Today"
+   ],
+   [
+    "05:15 31/12",
+    "Yahoo thị trường",
+    "Waste Management (WM) Declines More Than Market: Some Information for Investors"
+   ],
+   [
+    "05:15 31/12",
+    "Yahoo thị trường",
+    "PPL (PPL) Falls More Steeply Than Broader Market: What Investors Need to Know"
+   ],
+   [
+    "05:15 31/12",
+    "Yahoo thị trường",
+    "Dominion Energy (D) Suffers a Larger Drop Than the General Market: Key Insights"
+   ],
+   [
+    "05:15 31/12",
+    "Yahoo thị trường",
+    "Why M/I Homes (MHO) Dipped More Than Broader Market Today"
+   ],
+   [
+    "05:15 31/12",
+    "Yahoo thị trường",
+    "Kraft Heinz (KHC) Suffers a Larger Drop Than the General Market: Key Insights"
+   ],
+   [
     "05:12 31/12",
     "Yahoo hàng hoá",
     "Loonie weakens slightly amid climb in the U.S. dollar after hawkish Fed minutes"
-   ],
-   [
-    "05:12 31/12",
-    "Yahoo thị trường",
-    "Stock Market Today, Dec. 30: IonQ Rises, Defying the Broader Market's Decline"
-   ],
-   [
-    "05:11 31/12",
-    "Yahoo thị trường",
-    "Stock Market Today, Dec. 30: Grab Falls to 12-Month Low on Heavy Trading Volume"
-   ],
-   [
-    "05:00 31/12",
-    "Yahoo thị trường",
-    "Vertex Pharmaceuticals (VRTX) Dips More Than Broader Market: What You Should Know"
-   ],
-   [
-    "05:00 31/12",
-    "Yahoo thị trường",
-    "United Parcel Service (UPS) Sees a More Significant Dip Than Broader Market: Some Facts to Know"
-   ],
-   [
-    "05:00 31/12",
-    "Yahoo thị trường",
-    "Tyson Foods (TSN) Suffers a Larger Drop Than the General Market: Key Insights"
-   ],
-   [
-    "05:00 31/12",
-    "Yahoo thị trường",
-    "Why Interactive Brokers Group, Inc. (IBKR) Dipped More Than Broader Market Today"
-   ],
-   [
-    "05:00 31/12",
-    "Yahoo thị trường",
-    "Southern Co. (SO) Dips More Than Broader Market: What You Should Know"
    ],
    [
     "04:48 31/12",
@@ -1576,11 +1581,6 @@
     "02:43 31/12",
     "CNBC",
     "Fed officials see more rate hikes ahead, with some open to bigger moves, minutes show"
-   ],
-   [
-    "02:32 31/12",
-    "Al Jazeera",
-    "Jerusalem Daily: Israel joins UNICEF after killing children in Gaza"
    ],
    [
     "02:17 31/12",
