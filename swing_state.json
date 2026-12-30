@@ -77,7 +77,7 @@
  ],
  "outbox": [],
  "error": null,
- "updated_at": 1798641057.8529625,
+ "updated_at": 1798641944.2183235,
  "stats": {
   "n": 1,
   "wins": 0,
@@ -481,7 +481,7 @@
     "ref": 3545,
     "hours": 0,
     "last_hour": null,
-    "last_t": 1798640700,
+    "last_t": 1798641600,
     "status": "PENDING",
     "message_id": 1088,
     "next": [],
@@ -1282,7 +1282,7 @@
  },
  "last_day": 20817,
  "news": {
-  "at": 1798641057.8529625,
+  "at": 1798641944.2183235,
   "trending_yahoo": [
    "DIA",
    "PANW",
@@ -1302,14 +1302,64 @@
   ],
   "tin": [
    [
-    "21:30 30/12",
+    "21:43 30/12",
+    "BBC",
+    "Gucci owner shares fall after its boss said they 'milk' big spenders 'like cows'"
+   ],
+   [
+    "21:40 30/12",
     "CNBC",
-    "Nasdaq rises, led by tech, as traders await Fed minutes: Live updates"
+    "Stocks seesaw as traders brace for Fed minutes: Live updates"
+   ],
+   [
+    "21:40 30/12",
+    "Yahoo hàng hoá",
+    "Gold price today, Wednesday, December 30, 2026: Gold prices dip below $3,600 on strong dollar, Fed expectations"
+   ],
+   [
+    "21:40 30/12",
+    "Yahoo hàng hoá",
+    "Top Ships Announces Additional Revenue of Approximately $5.25 Million in the Fourth Quarter of 2026"
+   ],
+   [
+    "21:34 30/12",
+    "Yahoo hàng hoá",
+    "Gold price today Dec. 30, 2026: Live spot rate and historical chart"
+   ],
+   [
+    "21:26 30/12",
+    "Al Jazeera",
+    "Trump’s tariffs have been ‘abject failure’ in achieving any goals: Experts"
+   ],
+   [
+    "21:26 30/12",
+    "Yahoo hàng hoá",
+    "Sector Update: Energy Stocks Decline Premarket Wednesday"
+   ],
+   [
+    "21:25 30/12",
+    "Yahoo thị trường",
+    "Is Boeing Stock Still Worth Holding? $100,000 Became $79,000"
+   ],
+   [
+    "21:22 30/12",
+    "Yahoo hàng hoá",
+    "ExxonMobil Is Up 35% in a Year. TD Cowen Sees Another 16%"
+   ],
+   [
+    "21:20 30/12",
+    "Yahoo thị trường",
+    "In a record year for inflows, who were 2026's biggest ETF winners?"
    ],
    [
     "21:15 30/12",
     "Yahoo thị trường",
     "Exchange-Traded Funds Higher, Equity Futures Mixed Pre-Bell Wednesday Ahead of FOMC Meeting Minutes"
+   ],
+   [
+    "21:15 30/12",
+    "Yahoo thị trường",
+    "$500,000 In The S&P 500: All At Once Or Over 12 Months?"
    ],
    [
     "21:09 30/12",
@@ -1417,34 +1467,14 @@
     "Staples Fund XLP Beat The S&P 500 By $9,100 On $100,000 In A Year. Buy More?"
    ],
    [
-    "20:27 30/12",
-    "BBC",
-    "Gucci owner shares fall after its boss said they 'milk' big spenders 'like cows'"
-   ],
-   [
     "20:25 30/12",
     "CNBC",
     "Bombshell court ruling takes down one of crypto’s hottest trades"
    ],
    [
-    "20:25 30/12",
-    "Yahoo thị trường",
-    "Don’t Overweight Technology: Demmert’s 2027 Portfolio Allocation Advice"
-   ],
-   [
     "20:24 30/12",
     "Yahoo hàng hoá",
     "Canada futures flat ahead of Fed minutes; tests TSX’s 12% annual rally"
-   ],
-   [
-    "20:24 30/12",
-    "Yahoo thị trường",
-    "We May Be Witnessing a Historic Rotation Into Healthcare Stocks (and I'm Not Talking About Eli Lilly)"
-   ],
-   [
-    "20:24 30/12",
-    "Yahoo thị trường",
-    "This Is the Largest Stock in the S&P 500 Index With a 5%+ Dividend Yield"
    ],
    [
     "20:14 30/12",
@@ -1465,11 +1495,6 @@
     "20:10 30/12",
     "Al Jazeera",
     "Santos goalkeeper Diogenes dies aged 25 after speedboat accident in Brazil"
-   ],
-   [
-    "20:10 30/12",
-    "Yahoo hàng hoá",
-    "Canadian Stock Market Today: TSX Futures Nudge Higher On Hawkish Fed Minutes Watch"
    ],
    [
     "20:03 30/12",
@@ -1497,26 +1522,6 @@
     "German police suspect Leverkusen explosion that killed eight was deliberate"
    ],
    [
-    "19:45 30/12",
-    "Yahoo hàng hoá",
-    "ExxonMobil's Fuel Profit Isn't All From The Shortage"
-   ],
-   [
-    "19:32 30/12",
-    "Yahoo hàng hoá",
-    "Revival Gold Inc. (TSXV: RVG) Reviews 2026 Accomplishments, Highlighting Project Advancements and Significant Financing"
-   ],
-   [
-    "19:32 30/12",
-    "Yahoo hàng hoá",
-    "Cambria Gold Mines (TSXV: CAMB) Amends Royalty Agreement with Sprott, Extends Buy-Back Option"
-   ],
-   [
-    "19:30 30/12",
-    "Yahoo hàng hoá",
-    "Revival Gold 2026 Year in Review"
-   ],
-   [
     "19:23 30/12",
     "Al Jazeera",
     "Why is Israel joining UNICEF’s board despite killing 21,000 children?"
@@ -1530,11 +1535,6 @@
     "19:01 30/12",
     "BBC",
     "Six dead during US East Coast storm as West Coast braces for own disruption"
-   ],
-   [
-    "18:59 30/12",
-    "Al Jazeera",
-    "Giant hailstones pelt Argentina during severe storm"
    ],
    [
     "18:56 30/12",
