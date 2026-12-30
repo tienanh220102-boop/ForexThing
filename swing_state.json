@@ -77,7 +77,7 @@
  ],
  "outbox": [],
  "error": null,
- "updated_at": 1798656351.7321696,
+ "updated_at": 1798657254.0610228,
  "stats": {
   "n": 1,
   "wins": 0,
@@ -481,14 +481,14 @@
     "ref": 3545,
     "hours": 2,
     "last_hour": 499626,
-    "last_t": 1798656000,
+    "last_t": 1798656900,
     "status": "OPEN",
     "message_id": 1088,
     "next": [],
     "slack": 0.1,
     "opened_at": 1798651500,
     "best": 3513.82691,
-    "worst": 3528.73669,
+    "worst": 3529.20416,
     "outcome": null,
     "exit": null,
     "closed_at": null,
@@ -553,9 +553,9 @@
  "tape": {
   "d1": [
    [
-    "09:00 19/11",
-    3753.1,
-    3755.9,
+    "10:00 19/11",
+    3706.4,
+    3743.4,
     3621.0,
     3625.0
    ],
@@ -760,17 +760,10 @@
     3542.9,
     3571.9,
     3513.8,
-    3515.6
+    3525.5
    ]
   ],
   "h4": [
-   [
-    "01:00 22/12",
-    3622.5,
-    3626.1,
-    3612.2,
-    3618.6
-   ],
    [
     "05:00 22/12",
     3618.8,
@@ -1057,16 +1050,16 @@
     3558.6,
     3513.8,
     3515.6
+   ],
+   [
+    "01:00 31/12",
+    3515.6,
+    3529.2,
+    3515.0,
+    3525.5
    ]
   ],
   "h1": [
-   [
-    "19:00 29/12",
-    3588.5,
-    3592.5,
-    3587.6,
-    3588.8
-   ],
    [
     "20:00 29/12",
     3588.0,
@@ -1269,10 +1262,17 @@
     3525.0,
     3513.8,
     3515.6
+   ],
+   [
+    "01:00 31/12",
+    3515.6,
+    3529.2,
+    3515.0,
+    3525.5
    ]
   ]
  },
- "tape_at": 1798653654.551464,
+ "tape_at": 1798657254.0610228,
  "ai_error": null,
  "last_view": {
   "at": 1798585254.5130138,
@@ -1286,7 +1286,7 @@
  },
  "last_day": 20817,
  "news": {
-  "at": 1798656351.7321696,
+  "at": 1798657254.0610228,
   "trending_yahoo": [
    "BB",
    "CRWD",
@@ -1305,6 +1305,26 @@
    "SNAP"
   ],
   "tin": [
+   [
+    "01:51 31/12",
+    "Yahoo hàng hoá",
+    "Cuba holds 4% of world's cobalt reserves but its main mine stands idle"
+   ],
+   [
+    "01:49 31/12",
+    "Yahoo thị trường",
+    "Update: US Equity Indexes Fall as Markets Weigh Diverging Signals From Washington, Havana"
+   ],
+   [
+    "01:49 31/12",
+    "BBC",
+    "Analysis: Vance and Rubio navigate 2028 election tightrope after Cuba attack"
+   ],
+   [
+    "01:44 31/12",
+    "Yahoo thị trường",
+    "Sector Update: Energy Stocks Decline in Afternoon Trading"
+   ],
    [
     "01:33 31/12",
     "BBC",
@@ -1356,9 +1376,19 @@
     "Cleveland-Cliffs Stock Jumped 36% in 10 Days as the CEO’s Son Takes the Top Job"
    ],
    [
+    "01:11 31/12",
+    "Yahoo thị trường",
+    "Stock market factors are converging for a 'sloppier mess' in 2027, strategist warns"
+   ],
+   [
     "01:10 31/12",
     "Yahoo thị trường",
     "Did The Market Get Marvell Stock Right?"
+   ],
+   [
+    "01:09 31/12",
+    "BBC",
+    "California reels from another winter storm as New Year's parade faces uncertainty"
    ],
    [
     "01:09 31/12",
@@ -1396,11 +1426,6 @@
     "Judi Dench pays tribute to 'remarkable' adoption rights campaigner Philomena Lee"
    ],
    [
-    "00:47 31/12",
-    "Yahoo thị trường",
-    "Netflix Is Down Over 30% This Year but Here’s What $1,000 Invested 10 Years Ago Is Worth Today"
-   ],
-   [
     "00:46 31/12",
     "BBC",
     "Russia and Ukraine carry out deadly strikes ahead of new year ceasefire"
@@ -1419,21 +1444,6 @@
     "00:39 31/12",
     "CNBC",
     "Restaurant bankruptcies hit record high in 2026"
-   ],
-   [
-    "00:35 31/12",
-    "BBC",
-    "Analysis: Vance and Rubio navigate 2028 tightrope after Cuba attack"
-   ],
-   [
-    "00:29 31/12",
-    "Yahoo thị trường",
-    "The S&P 500 and Dow just logged ’death crosses.’ Can Santa still deliver a rally?"
-   ],
-   [
-    "00:22 31/12",
-    "Yahoo thị trường",
-    "What Did SentinelOne Tell You Before Its Stock Ran?"
    ],
    [
     "00:22 31/12",
@@ -1489,21 +1499,6 @@
     "23:23 30/12",
     "Al Jazeera",
     "South Korean regulator blocks Naver’s $11b purchase of crypto exchange"
-   ],
-   [
-    "23:22 30/12",
-    "Yahoo hàng hoá",
-    "Home Depot (HD) Detracted in Q3 Amid Frozen Housing Market Conditions"
-   ],
-   [
-    "23:20 30/12",
-    "Yahoo hàng hoá",
-    "Rising Interest Rates Weighed on WEC Energy Group’s (WEC) Performance"
-   ],
-   [
-    "23:18 30/12",
-    "Yahoo hàng hoá",
-    "Company-Specific Catalysts Drive Chevron Corp. (CVX) Outperformance"
    ],
    [
     "23:18 30/12",
@@ -1584,11 +1579,6 @@
     "20:02 30/12",
     "BBC",
     "Watch: Combining life on Kyiv's front line and backstage at the ballet"
-   ],
-   [
-    "19:51 30/12",
-    "BBC",
-    "New Dune film to be released in China despite cancellation of premiere"
    ],
    [
     "18:43 30/12",
