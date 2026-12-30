@@ -77,7 +77,7 @@
  ],
  "outbox": [],
  "error": null,
- "updated_at": 1798609247.8342178,
+ "updated_at": 1798609541.2662735,
  "stats": {
   "n": 1,
   "wins": 0,
@@ -406,7 +406,7 @@
     "ref": 3554.81301,
     "hours": 0,
     "last_hour": null,
-    "last_t": 1798608900,
+    "last_t": 1798609200,
     "status": "PENDING",
     "message_id": 1088
    }
@@ -1200,7 +1200,7 @@
  },
  "last_day": 20817,
  "news": {
-  "at": 1798609247.8342178,
+  "at": 1798609541.2662735,
   "trending_yahoo": [
    "OKTA",
    "PANW",
@@ -1220,14 +1220,14 @@
   ],
   "tin": [
    [
-    "12:31 30/12",
+    "12:42 30/12",
     "CNBC",
-    "Stock futures slightly higher as Santa rally wavers, traders brace for Fed minutes: Live updates"
+    "Asian bank cyberattacks led to $20 million in unauthorized transfers. Customers could face longer waits"
    ],
    [
     "12:31 30/12",
-    "Al Jazeera",
-    "Anthony Davis heading to Warriors in blockbuster Wizards trade – reports"
+    "CNBC",
+    "Stock futures slightly higher as Santa rally wavers, traders brace for Fed minutes: Live updates"
    ],
    [
     "12:30 30/12",
@@ -1270,14 +1270,14 @@
     "QQQ Is Ending 2026 Up 10% — Martin Varsavsky Explains How The Fund Delivered 4.6x Returns In 9 Years"
    ],
    [
-    "11:38 30/12",
-    "CNBC",
-    "Asian bank cyberattacks led to $20 million in unauthorized transfers. What could change in 2027"
-   ],
-   [
     "11:37 30/12",
     "CNBC",
     "Claude Desktop privacy backlash tests Anthropic’s safety pitch"
+   ],
+   [
+    "11:30 30/12",
+    "Yahoo hàng hoá",
+    "‘Extremely Bullish’: Anthony Scaramucci Sees a New Asset Class Emerging in 2027, Says It Could Become the Next Gold and Silver"
    ],
    [
     "11:24 30/12",
@@ -1387,12 +1387,7 @@
    [
     "08:29 30/12",
     "Yahoo hàng hoá",
-    "Oil falls as US stockpile build offsets Hormuz risks, renewed Iran tensions"
-   ],
-   [
-    "08:28 30/12",
-    "Yahoo hàng hoá",
-    "Gold Faces Worst Year Since 2013 — Mohamed El-Erian Calls It ‘Attractive’ As History Hints At A 2027 Comeback"
+    "Oil falls as U.S. stockpile build offsets Hormuz risks, renewed Iran tensions"
    ],
    [
     "08:13 30/12",
@@ -1428,6 +1423,11 @@
     "07:01 30/12",
     "Al Jazeera",
     "Mahamid Arabs fleeing Niger raise tensions along Nigeria border"
+   ],
+   [
+    "07:00 30/12",
+    "Al Jazeera",
+    "Iran war live: Tehran says 2 tankers ablaze, slams S Korea’s Hormuz mission"
    ],
    [
     "06:53 30/12",
