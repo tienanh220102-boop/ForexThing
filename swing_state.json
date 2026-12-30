@@ -77,7 +77,7 @@
  ],
  "outbox": [],
  "error": null,
- "updated_at": 1798606050.560753,
+ "updated_at": 1798606486.3197184,
  "stats": {
   "n": 1,
   "wins": 0,
@@ -355,20 +355,19 @@
     "hours": 0,
     "last_hour": null,
     "last_t": null,
-    "status": "PENDING",
-    "message_id": 1086
+    "status": "CANCELLED",
+    "message_id": 1086,
+    "outcome": "AI",
+    "closed_at": 1798605900
    }
   ],
   "outbox": [],
-  "seen": "2026-12-30-sell-can-be-3554-lon-3567",
+  "seen": "2026-12-30-doi-sl-rieng-tung-can",
   "note": {
-   "at": 1798606050.560753,
-   "action": "SELL",
+   "at": 1798606486.3197184,
+   "action": "UPDATE",
    "why": [
-    "Cản bé 3.554–3.558: sáng nay giá lên vùng này ba lần đều bị đẩy xuống, chưa vượt được 3.558. Vào nhỏ vì SL còn xa.",
-    "Cản lớn 3.567–3.582: đáy đôi ngày 22 và 23/12 vừa vỡ. Vào lớn hơn nếu giá lên tới và quay đầu.",
-    "SL trên 3.592, đỉnh lúc 21:00 hôm qua ngay trước cú rơi. Nhồi khi thủng đáy sáng nay 3.533.",
-    "Hướng vẫn giảm: đỉnh hồi thấp dần 3.663, 3.643, 3.623; lợi suất Mỹ 10 năm trên 5%, USD mạnh. Lệnh chờ hết hạn 01:00, trước biên bản Fed; nếu đã vào thì phải xét lại trước giờ đó."
+    "SL 3.594 quá xa so với TP. Thay bằng lệnh có SL riêng, sát trên từng cản."
    ]
   },
   "error": null,
@@ -387,7 +386,8 @@
    "2026-12-30-bo-sell-3580",
    "2026-12-30-sell-quay-dau-3567",
    "2026-12-30-doi-sang-can-be-lon",
-   "2026-12-30-sell-can-be-3554-lon-3567"
+   "2026-12-30-sell-can-be-3554-lon-3567",
+   "2026-12-30-doi-sl-rieng-tung-can"
   ],
   "queued": null,
   "alerts": [
@@ -1146,7 +1146,7 @@
  },
  "last_day": 20817,
  "news": {
-  "at": 1798606050.560753,
+  "at": 1798606486.3197184,
   "trending_yahoo": [
    "OKTA",
    "PANW",
@@ -1165,6 +1165,11 @@
    "BABA"
   ],
   "tin": [
+   [
+    "11:51 30/12",
+    "CNBC",
+    "China's stock market is headed for its worst year since 2022. Here’s what to expect in 2027"
+   ],
    [
     "11:38 30/12",
     "CNBC",
@@ -1359,11 +1364,6 @@
     "07:00 30/12",
     "Al Jazeera",
     "Iran war live: Trump says US ‘not fighting very much, just hanging around’"
-   ],
-   [
-    "06:59 30/12",
-    "CNBC",
-    "China's stock market is headed for its worst year since 2022. Here’s what to expect in 2027"
    ],
    [
     "06:58 30/12",
