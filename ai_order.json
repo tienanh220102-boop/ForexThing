@@ -1,39 +1,10 @@
 {
- "id": "2026-12-30-sell-can-be-3554-lon-3567",
- "decided_at": "2026-12-30T11:46:54+07:00",
- "action": "SELL",
- "legs": [
-  {
-   "kind": "turn",
-   "touch": 3554,
-   "price": 3548,
-   "w": 0.2,
-   "sl": 3594
-  },
-  {
-   "kind": "turn",
-   "touch": 3567,
-   "price": 3559,
-   "w": 0.3,
-   "sl": 3594
-  },
-  {
-   "kind": "stop",
-   "price": 3531,
-   "w": 0.3,
-   "sl": 3572
-  }
- ],
- "tp": 3508,
- "valid_until": "2026-12-31T01:00:00+07:00",
- "hold_hours": 60,
- "cancel_below": 3522,
- "cancel_above": null,
+ "id": "2026-12-30-doi-sl-rieng-tung-can",
+ "decided_at": "2026-12-30T11:54:12+07:00",
+ "action": "UPDATE",
+ "target": "2026-12-30-sell-can-be-3554-lon-3567",
+ "close": true,
  "why": [
-  "Cản bé 3.554–3.558: sáng nay giá lên vùng này ba lần đều bị đẩy xuống, chưa vượt được 3.558. Vào nhỏ vì SL còn xa.",
-  "Cản lớn 3.567–3.582: đáy đôi ngày 22 và 23/12 vừa vỡ. Vào lớn hơn nếu giá lên tới và quay đầu.",
-  "SL trên 3.592, đỉnh lúc 21:00 hôm qua ngay trước cú rơi. Nhồi khi thủng đáy sáng nay 3.533.",
-  "Hướng vẫn giảm: đỉnh hồi thấp dần 3.663, 3.643, 3.623; lợi suất Mỹ 10 năm trên 5%, USD mạnh. Lệnh chờ hết hạn 01:00, trước biên bản Fed; nếu đã vào thì phải xét lại trước giờ đó."
- ],
- "change_mind": "giá vượt 3.594, tức cú thủng đáy đôi là giả; hoặc dầu bật mạnh vì xuất khẩu Ả Rập Xê Út hay Hormuz bị gián đoạn mà vàng tăng theo."
+  "SL 3.594 quá xa so với TP. Thay bằng lệnh có SL riêng, sát trên từng cản."
+ ]
 }

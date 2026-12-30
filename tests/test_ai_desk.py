@@ -115,6 +115,37 @@ class AiDesk(unittest.TestCase):
             with self.assertRaises(ValueError):
                 ad.build(o, 3600, T0)
 
+    def split(self, **kw):
+        return order(tp=3540, cancel_below=3560, legs=[dict(kind='turn', touch=3610, price=3604, w=.3, sl=3618), dict(kind='turn', touch=3625, price=3617, w=.4, sl=3640),
+                                                       dict(kind='stop', price=3580, w=.3, sl=3606)], **kw)
+
+    def test_small_zone_has_own_sl_then_large_zone_takes_over(self):
+        c = ad.build(self.split(), 3600, T0)
+        self.assertAlmostEqual(c['risk'], .3 * 2 + .3 * 26 + .4 * 23)          # can be, nhoi, dinh SL, roi thua tiep can lon
+        self.assertIn('dính SL thì chờ tiếp cản lớn', ad.open_message(c)); self.assertIn('lời/lỗ 4.6', ad.open_message(c))
+        ad.advance(c, [bar(0, 3600, 3612, 3599, 3611), bar(1, 3611, 3612, 3604, 3605), bar(2, 3605, 3606, 3600, 3602)])
+        self.assertEqual((c['sl'], [x['kind'] for x in c['legs']], len(c['next'])), (3618, ['turn', 'stop'], 2)); self.assertAlmostEqual(c['risk'], .3 * 4 + .3 * 26)
+        self.assertIsNone(ad.next_zone({**c, 'outcome': 'TP'}))
+        ad.advance(c, [bar(3, 3602, 3627, 3601, 3624)])
+        self.assertEqual((c['outcome'], c['exit']), ('SL', 3618)); self.assertLess(c['net_r'], 0)
+        n = ad.next_zone(c)
+        self.assertEqual((n['status'], n['sl'], n['fills'], len(c['fills'])), ('PENDING', 3640, [], 1)); self.assertIn('cản lớn', ad.zone_message(n))
+        ev = ad.advance(n, [bar(3, 3602, 3627, 3601, 3624), bar(4, 3624, 3625, 3616, 3618), bar(5, 3618, 3619, 3613, 3614)])
+        self.assertEqual((ev[0][1]['price'], n['status'], n['fills'][0]['w']), (3614, 'OPEN', .4))
+
+    def test_touch_before_order_counts_only_if_bars_show_it(self):
+        o = self.split(); o['legs'][0]['touched_at'] = iso(T0 - 600)
+        c = ad.build(o, 3600, T0); ad.arm(c, [bar(-2, 3600, 3611, 3599, 3605)]); self.assertTrue(c['legs'][0]['armed'])
+        c = ad.build(o, 3600, T0); ad.arm(c, [bar(-2, 3600, 3609, 3599, 3605)]); self.assertNotIn('armed', c['legs'][0])
+
+    def test_bad_reward_is_refused_and_late_confirm_not_chased(self):
+        o = self.split(); o['legs'][0]['sl'] = 3650; o['legs'][1]['sl'] = 3650
+        with self.assertRaisesRegex(ValueError, 'SL qua xa'):
+            ad.build(o, 3600, T0)
+        c = ad.build(self.split(), 3600, T0)
+        self.assertEqual(ad.advance(c, [bar(0, 3600, 3612, 3599, 3611), bar(1, 3611, 3612, 3604, 3605), bar(2, 3605, 3606, 3570, 3572)]), [])
+        self.assertEqual((c['status'], c['fills']), ('PENDING', []))
+
     def test_alert_is_sent_once_and_leaves_live_order_alone(self):
         sent, st = [], {}
         send = lambda text, reply: sent.append(text) or {'ok': True, 'result': {'message_id': 1}}
