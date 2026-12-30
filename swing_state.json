@@ -77,7 +77,7 @@
  ],
  "outbox": [],
  "error": null,
- "updated_at": 1798658150.6882777,
+ "updated_at": 1798658677.4133544,
  "stats": {
   "n": 1,
   "wins": 0,
@@ -481,14 +481,14 @@
     "ref": 3545,
     "hours": 3,
     "last_hour": 499627,
-    "last_t": 1798657800,
+    "last_t": 1798658100,
     "status": "OPEN",
     "message_id": 1088,
     "next": [],
     "slack": 0.1,
     "opened_at": 1798651500,
     "best": 3513.82691,
-    "worst": 3533.5689,
+    "worst": 3537.19359,
     "outcome": null,
     "exit": null,
     "closed_at": null,
@@ -1286,7 +1286,7 @@
  },
  "last_day": 20817,
  "news": {
-  "at": 1798658150.6882777,
+  "at": 1798658677.4133544,
   "trending_yahoo": [
    "BB",
    "USO",
@@ -1306,24 +1306,44 @@
   ],
   "tin": [
    [
-    "02:13 31/12",
-    "CNBC",
-    "Fed officials see more rate hikes ahead, with some open to bigger moves, minutes show"
-   ],
-   [
-    "02:08 31/12",
+    "02:24 31/12",
     "CNBC",
     "Stocks fall for third day on tech weakness; Dow slides 500 points: Live updates"
    ],
    [
-    "02:04 31/12",
+    "02:23 31/12",
     "CNBC",
     "Treasury yields inch lower as investors assess Fed minutes"
+   ],
+   [
+    "02:22 31/12",
+    "CNBC",
+    "Fed officials see more rate hikes ahead, with some open to bigger moves, minutes show"
+   ],
+   [
+    "02:20 31/12",
+    "CNBC",
+    "Snap agrees to pay up to $500 million in settlement with state AGs over child social media use"
+   ],
+   [
+    "02:10 31/12",
+    "Yahoo hàng hoá",
+    "Oil Refiners Poised for 'Above-Midcycle' Profitability in 2027 Amid Supply Disruptions, TPH Says"
+   ],
+   [
+    "02:02 31/12",
+    "Yahoo thị trường",
+    "50 Years on Top Isn’t Saving Ford Stock"
    ],
    [
     "01:59 31/12",
     "Yahoo thị trường",
     "European medtech stocks: valuation map and Smith & Nephew outlook"
+   ],
+   [
+    "01:56 31/12",
+    "Al Jazeera",
+    "Trump says the US made billions in Venezuela. Is Cuba next?"
    ],
    [
     "01:53 31/12",
@@ -1354,11 +1374,6 @@
     "01:33 31/12",
     "BBC",
     "Ukrainians hope for respite ahead of new year ceasefire"
-   ],
-   [
-    "01:32 31/12",
-    "CNBC",
-    "Snap agrees to pay up to $500 million in settlement with state AGs over child social media use"
    ],
    [
     "01:28 31/12",
@@ -1399,11 +1414,6 @@
     "01:17 31/12",
     "Yahoo thị trường",
     "Cleveland-Cliffs Stock Jumped 36% in 10 Days as the CEO’s Son Takes the Top Job"
-   ],
-   [
-    "01:11 31/12",
-    "Yahoo thị trường",
-    "Stock market factors are converging for a 'sloppier mess' in 2027, strategist warns"
    ],
    [
     "01:09 31/12",
@@ -1491,6 +1501,11 @@
     "Switzerland offers to negotiate US-Cuba crisis as European criticism grows"
    ],
    [
+    "23:35 30/12",
+    "CNBC",
+    "How Trump is wielding Venezuela's oil to push for regime change in Cuba"
+   ],
+   [
     "23:28 30/12",
     "Yahoo hàng hoá",
     "EIA: U.S. crude stocks rise, gasoline inventories fall"
@@ -1499,11 +1514,6 @@
     "23:27 30/12",
     "BBC",
     "Boss of Gucci owner apologises after saying they 'milk' big spenders like cows"
-   ],
-   [
-    "23:27 30/12",
-    "Yahoo hàng hoá",
-    "Amgen (AMGN) Rose on Record Q2 Results and Guidance Raise"
    ],
    [
     "23:23 30/12",
@@ -1556,19 +1566,9 @@
     "Germany questions legality of US strikes on Cuba"
    ],
    [
-    "22:00 30/12",
-    "Al Jazeera",
-    "Expedition to Chernobyl: A Cultural Journey into the Exclusion Zone"
-   ],
-   [
     "21:09 30/12",
     "CNBC",
     "NRG Energy to build $3.2 billion Texas plant under 15-year AI hyperscaler deal"
-   ],
-   [
-    "20:48 30/12",
-    "CNBC",
-    "Trump's Cuba strikes raise stakes for Rubio in 2028"
    ],
    [
     "20:33 30/12",
