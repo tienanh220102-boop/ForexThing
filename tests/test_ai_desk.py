@@ -159,6 +159,34 @@ class AiDesk(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, 'da khop'):
             ad.update(c, o, [bar(4, 3579, 3580, 3578, 3579)])
 
+    def test_breakdown_needs_candle_close(self):
+        def make(close):
+            o = self.split(); o['cancel_below'] = None; o['legs'][2].update(sl=3600, close=close)
+            return ad.build(o, 3600, T0)
+        c = make(5)
+        self.assertIn('nến 5 phút đóng dưới', ad.open_message(c))
+        self.assertEqual(ad.advance(c, [bar(0, 3600, 3601, 3576, 3585)]), []); self.assertEqual(len(c['legs']), 3)        # cham roi rut lai: khong vao, van giu can
+        ev = ad.advance(c, [bar(1, 3585, 3586, 3577, 3578)])
+        self.assertEqual((ev[0][1]['price'], c['sl'], len(c['legs'])), (3578, 3600, 1)); self.assertIn('đã đóng qua mốc, vào SELL', ad.fill_message(c, ev[0][1]))
+        c = make(15)
+        self.assertEqual(ad.advance(c, [bar(0, 3600, 3601, 3576, 3578), bar(1, 3578, 3580, 3577, 3579)]), [])              # nen 15 phut chua dong
+        self.assertEqual(len(ad.advance(c, [bar(2, 3579, 3580, 3577, 3578)])), 1)
+        c = make(5)
+        self.assertEqual(ad.advance(c, [bar(0, 3600, 3601, 3560, 3562)]), []); self.assertEqual(c['status'], 'PENDING')   # chay qua xa: khong duoi, khong huy
+
+    def test_add_after_entry_needs_candle_close(self):
+        o = self.split(); o['cancel_below'] = None; o['legs'][2].update(sl=3596, close=5)
+        c = ad.build(o, 3600, T0)
+        ad.advance(c, [bar(0, 3600, 3612, 3599, 3611), bar(1, 3611, 3612, 3604, 3605), bar(2, 3605, 3606, 3600, 3602)])
+        self.assertEqual(ad.advance(c, [bar(3, 3602, 3603, 3578, 3584)]), [])
+        ev = ad.advance(c, [bar(4, 3584, 3585, 3575, 3577)])
+        self.assertEqual(([f['price'] for f in c['fills']], c['sl']), ([3602, 3577], 3596)); self.assertIn('nhồi SELL', ad.fill_message(c, ev[0][1]))
+
+    def test_adjust_keeps_touched_zone(self):
+        c = ad.build(self.split(), 3600, T0); c['legs'][0]['armed'] = T0
+        ad.update(c, dict(id='u', decided_at=iso(T0 + 300), action='UPDATE', target=c['id'], why=['x'], legs=self.split()['legs']), [bar(1, 3600, 3601, 3599, 3600)])
+        self.assertEqual(c['legs'][0]['armed'], T0)
+
     def test_bad_reward_is_refused_and_late_confirm_not_chased(self):
         o = self.split(); o['legs'][0]['sl'] = 3650; o['legs'][1]['sl'] = 3650
         with self.assertRaisesRegex(ValueError, 'SL qua xa'):

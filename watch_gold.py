@@ -25,17 +25,17 @@ def get(url):
 
 
 def marks(c):
-    """Lenh dang song -> [(moc, True neu cham khi gia LEN, ten)]."""
+    """Lenh dang song -> [(moc, True neu cham khi gia LEN, ten[, phut])]; co phut = chi tinh luc nen do vua dong."""
     d, n, out = c['dir'], len(c['fills']), []
     if n < len(c['legs']):
         leg = c['legs'][n]
         turns = [x for x in c['legs'][n:] if x['kind'] == 'turn']
         if turns:
             armed = [x for x in turns if x.get('armed')]
-            out += [(x['touch'], d < 0, 'mép vùng cản') for x in turns if not x.get('armed')] + [(x['price'], d > 0, 'mốc xác nhận quay đầu') for x in armed[-1:]]
-            out += [(x['price'], d > 0, 'mức nhồi/phá mốc') for x in c['legs'][n:] if (n or not c.get('cancel_above' if d > 0 else 'cancel_below')) and x['kind'] == 'stop'][:1]
+            out += [(x['touch'], d < 0, 'mép vùng cản') for x in turns if not x.get('armed')] + [(x['price'], d > 0, 'mốc xác nhận quay đầu', x.get('close', 15)) for x in armed[-1:]]
+            out += [(x['price'], d > 0, 'mức nhồi/phá mốc', x.get('close')) for x in c['legs'][n:] if (n or not c.get('cancel_above' if d > 0 else 'cancel_below')) and x['kind'] == 'stop'][:1]
         else:
-            out.append((leg['price'], (d > 0) == (leg['kind'] == 'stop'), f'mức vào lần {n + 1}'))
+            out.append((leg['price'], (d > 0) == (leg['kind'] == 'stop'), f'mức vào lần {n + 1}', leg.get('close')))
     if n:
         out += [(c['sl'], d < 0, 'SL'), (c['tp'], d > 0, 'TP')]
     else:
@@ -43,10 +43,12 @@ def marks(c):
     return out
 
 
-def hit(c, px, start, move, below=None, above=None):
+def hit(c, px, start, move, below=None, above=None, now=None):
     """-> ly do goi AI, hoac None."""
     ms = (marks(c) if c else []) + [(below, False, 'mốc AI đặt')] * bool(below) + [(above, True, 'mốc AI đặt')] * bool(above)
-    for lvl, up, name in ms:
+    for lvl, up, name, *tf in ms:
+        if now and tf and tf[0] and not 5 <= now % (tf[0] * 60) < 60:       # soi 30 giay/lan -> luon co it nhat mot lan trong khung nay
+            continue
         if px >= lvl if up else px <= lvl:
             return f'chạm {name} {lvl:,.0f}'
     return f'đi {px - start:+.0f} USD từ lúc bắt đầu canh' if abs(px - start) >= move else None
@@ -102,7 +104,7 @@ def main():
             if age < 300:
                 px, ok = float(q['price']), now
                 start = start or px
-                why = hit(cur, px, start, a.move, a.below, a.above)
+                why = hit(cur, px, start, a.move, a.below, a.above, now)
                 if why:
                     return say(why)
         except (OSError, ValueError, KeyError):

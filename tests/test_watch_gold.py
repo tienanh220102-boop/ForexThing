@@ -53,6 +53,10 @@ class Watch(unittest.TestCase):
         legs = [dict(kind='turn', touch=3610, price=3604, w=.2, sl=3650), dict(kind='stop', price=3580, w=.3, sl=3630)]
         self.assertIn('phá mốc', w.hit({**C, 'cancel_below': None, 'legs': legs}, 3579, 3600, 100))
 
+    def test_close_marks_wait_for_candle_end(self):
+        c = {**C, 'cancel_below': None, 'legs': [dict(kind='turn', touch=3610, price=3604, w=.2, sl=3650), dict(kind='stop', price=3580, w=.3, sl=3600, close=5)]}
+        self.assertIsNone(w.hit(c, 3579, 3600, 100, now=300 * 7 + 150)); self.assertIn('phá mốc', w.hit(c, 3579, 3600, 100, now=300 * 7 + 20))
+
     def test_move_and_own_marks(self):
         self.assertIn('-20', w.hit(None, 3600, 3620, 20)); self.assertIn('mốc AI', w.hit(None, 3590, 3595, 20, below=3591)); self.assertIsNone(w.hit(None, 3600, 3605, 20))
 
