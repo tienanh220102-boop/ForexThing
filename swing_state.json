@@ -77,7 +77,7 @@
  ],
  "outbox": [],
  "error": null,
- "updated_at": 1798617652.2277634,
+ "updated_at": 1798618543.5797417,
  "stats": {
   "n": 1,
   "wins": 0,
@@ -405,9 +405,9 @@
     ],
     "change_mind": "giá vượt 3.603, tức nhịp giảm từ 3.623 đã bị lấy lại gần hết; hoặc biên bản Fed bớt cứng làm lợi suất và USD giảm mạnh.",
     "ref": 3554.81301,
-    "hours": 1,
-    "last_hour": 499615,
-    "last_t": 1798617300,
+    "hours": 2,
+    "last_hour": 499616,
+    "last_t": 1798618200,
     "status": "OPEN",
     "message_id": 1088,
     "next": [
@@ -431,7 +431,7 @@
     "slack": 0.1,
     "opened_at": 1798615500,
     "best": 3557.45286,
-    "worst": 3562.40443
+    "worst": 3568.11532
    }
   ],
   "outbox": [],
@@ -1225,25 +1225,35 @@
  },
  "last_day": 20817,
  "news": {
-  "at": 1798617652.2277634,
+  "at": 1798618543.5797417,
   "trending_yahoo": [
    "OKTA",
    "PANW",
-   "CSCO",
    "QQQ",
+   "CSCO",
    "DIA",
-   "2206.HK",
    "CRWD",
    "SPY",
-   "CBRL",
-   "MU",
-   "S",
    "ZEC-USD",
-   "BUG",
    "FTNT",
-   "RBRK"
+   "CBRL",
+   "GLD",
+   "^IXIC",
+   "S",
+   "NET",
+   "^GSPC"
   ],
   "tin": [
+   [
+    "15:00 30/12",
+    "CNBC",
+    "Stock futures slightly higher as Santa rally wavers, traders brace for Fed minutes: Live updates"
+   ],
+   [
+    "14:59 30/12",
+    "Al Jazeera",
+    "Israel considers 427 new settlement homes in occupied West Bank"
+   ],
    [
     "14:53 30/12",
     "Yahoo hàng hoá",
@@ -1391,18 +1401,8 @@
    ],
    [
     "12:31 30/12",
-    "CNBC",
-    "Stock futures slightly higher as Santa rally wavers, traders brace for Fed minutes: Live updates"
-   ],
-   [
-    "12:31 30/12",
     "Al Jazeera",
     "Anthony Davis heading to Warriors in blockbuster Wizards trade – reports"
-   ],
-   [
-    "12:30 30/12",
-    "Al Jazeera",
-    "US strikes Cuba live: Trump says Rubio holding talks with Cuban leaders"
    ],
    [
     "12:10 30/12",
