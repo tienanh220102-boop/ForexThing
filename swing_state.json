@@ -77,7 +77,7 @@
  ],
  "outbox": [],
  "error": null,
- "updated_at": 1798603254.5295026,
+ "updated_at": 1798604143.7477565,
  "stats": {
   "n": 1,
   "wins": 0,
@@ -304,7 +304,7 @@
     "ref": 3552.74028,
     "hours": 0,
     "last_hour": null,
-    "last_t": 1798602900,
+    "last_t": 1798603800,
     "status": "PENDING",
     "message_id": 1084
    }
@@ -1094,29 +1094,39 @@
  },
  "last_day": 20817,
  "news": {
-  "at": 1798603254.5295026,
+  "at": 1798604143.7477565,
   "trending_yahoo": [
    "OKTA",
-   "CBRL",
    "PANW",
    "DIA",
    "CSCO",
-   "MU",
+   "CBRL",
    "QQQ",
    "SPY",
    "CRWD",
-   "FTNT",
    "S",
-   "^GSPC",
+   "FTNT",
+   "MU",
    "WTF",
-   "NGL",
-   "BEP"
+   "^GSPC",
+   "RBRK",
+   "BABA"
   ],
   "tin": [
    [
-    "10:52 30/12",
+    "11:09 30/12",
     "CNBC",
-    "Trump says patience with 'Cuban dictatorship is not unlimited' as UN condemns American strikes"
+    "Trump says patience with 'Cuban dictatorship is not unlimited' as UN chief condemns American strikes"
+   ],
+   [
+    "11:05 30/12",
+    "Al Jazeera",
+    "At least 41 killed in truck crash in central Nigeria"
+   ],
+   [
+    "11:01 30/12",
+    "Al Jazeera",
+    "Two F-16 fighter jets collide on tarmac at US airport in Arizona"
    ],
    [
     "10:47 30/12",
@@ -1312,16 +1322,6 @@
     "06:47 30/12",
     "Yahoo thị trường",
     "Nordson Stock Has One Thing Left To Prove"
-   ],
-   [
-    "06:44 30/12",
-    "Al Jazeera",
-    "What roles did Marco Rubio and Pete Hegseth play in US strikes on Cuba?"
-   ],
-   [
-    "06:42 30/12",
-    "Al Jazeera",
-    "Iran warns Seoul over expanding naval operations near Strait of Hormuz"
    ],
    [
     "06:40 30/12",
