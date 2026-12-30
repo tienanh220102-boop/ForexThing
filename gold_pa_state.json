@@ -2833,9 +2833,9 @@
   },
   "data_health": {
     "ok": true,
-    "ts": 1798593343.499321,
+    "ts": 1798594246.7364898,
     "source": "twelvedata:XAU/USD",
-    "latest_bar_t": 1798593240
+    "latest_bar_t": 1798594140
   },
   "monitor": {
     "n": 5,
@@ -3217,7 +3217,7 @@
   "calendar_snapshot": {
     "status": "VERIFIED",
     "source": "https://nfs.faireconomy.media/ff_calendar_thisweek.json",
-    "fetched_at": 1798592463.104921,
+    "fetched_at": 1798594246.740257,
     "coverage_start": 1798347600.0,
     "coverage_end": 1798952400.0,
     "coverage_basis": "thisweek export contract; America/New_York week, not event min/max",
@@ -3456,7 +3456,7 @@
   "calendar_health": {
     "status": "PASS",
     "reason": "verified_no_blocking_event",
-    "checked_at": 1798593343.504492,
+    "checked_at": 1798594246.788614,
     "source": "https://nfs.faireconomy.media/ff_calendar_thisweek.json"
   },
   "portfolio": {
@@ -221169,7 +221169,7 @@
         },
         "remaining": 1.0,
         "realized_r": 0.0,
-        "mfe_r": 1.2073873672429138,
+        "mfe_r": 1.262400140648564,
         "mae_r": 0.18813687141668745,
         "events": [
           {
@@ -221179,7 +221179,7 @@
           }
         ],
         "purpose": "counterfactual from first_seen; baseline 6h limit; ignores admission filters; never sent",
-        "last_bar_t": 1798593240,
+        "last_bar_t": 1798594140,
         "initial_risk": 23.306223639110613,
         "active_sl": 3585.764093639111,
         "filled_ts": 1798560420,
@@ -221541,7 +221541,7 @@
         },
         "remaining": 1.0,
         "realized_r": 0.0,
-        "mfe_r": 1.7633842270261344,
+        "mfe_r": 1.860632575233606,
         "mae_r": 0.17970245372861252,
         "events": [
           {
@@ -221551,7 +221551,7 @@
           }
         ],
         "purpose": "counterfactual from first_seen; baseline 6h limit; ignores admission filters; never sent",
-        "last_bar_t": 1798593240,
+        "last_bar_t": 1798594140,
         "initial_risk": 13.18418280241076,
         "active_sl": 3570.751192802411,
         "filled_ts": 1798564560,
@@ -221913,7 +221913,7 @@
         },
         "remaining": 1.0,
         "realized_r": 0.0,
-        "mfe_r": 1.2818543362867678,
+        "mfe_r": 1.3762984644747034,
         "mae_r": 0.012189475667675122,
         "events": [
           {
@@ -221923,7 +221923,7 @@
           }
         ],
         "purpose": "counterfactual from first_seen; baseline 6h limit; ignores admission filters; never sent",
-        "last_bar_t": 1798593240,
+        "last_bar_t": 1798594140,
         "initial_risk": 13.575645459381576,
         "active_sl": 3565.2958754593815,
         "filled_ts": 1798568160,
@@ -222285,7 +222285,7 @@
         },
         "remaining": 1.0,
         "realized_r": 0.0,
-        "mfe_r": 0.7618867150927596,
+        "mfe_r": 0.8688957003280974,
         "mae_r": 0.6417751508940157,
         "events": [
           {
@@ -222295,7 +222295,7 @@
           }
         ],
         "purpose": "counterfactual from first_seen; baseline 6h limit; ignores admission filters; never sent",
-        "last_bar_t": 1798593240,
+        "last_bar_t": 1798594140,
         "initial_risk": 11.981610676711625,
         "active_sl": 3555.4284706767116,
         "filled_ts": 1798575360,
@@ -222709,15 +222709,19 @@
       [
         1798593343.259095,
         0
+      ],
+      [
+        1798594246.382003,
+        0
       ]
     ]
   },
   "pa_report": {
-    "generated_at": 1798593343.51232,
+    "generated_at": 1798594246.795103,
     "week": {
       "label": "Tuần 26/12 - 30/12/2026",
       "start": 1798243200.0,
-      "end": 1798593343.51232,
+      "end": 1798594246.795103,
       "stats": {
         "issued": 0,
         "filled": 0,
@@ -222814,7 +222818,7 @@
     "month": {
       "label": "Tháng 12/2026",
       "start": 1796058000.0,
-      "end": 1798593343.51232,
+      "end": 1798594246.795103,
       "stats": {
         "issued": 0,
         "filled": 0,
@@ -222911,7 +222915,7 @@
     "all": {
       "label": "Từ khi bắt đầu sổ lệnh v2",
       "start": 0,
-      "end": 1798593343.51232,
+      "end": 1798594246.795103,
       "stats": {
         "issued": 9,
         "filled": 5,
