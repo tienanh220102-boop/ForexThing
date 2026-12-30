@@ -12,6 +12,7 @@ import time
 import urllib.request
 from datetime import datetime
 
+import ai_desk as ad
 import hot_news
 import swing_bot as sw
 
@@ -32,10 +33,10 @@ def marks(c):
         turns = [x for x in c['legs'][n:] if x['kind'] == 'turn']
         if turns:
             armed = [x for x in turns if x.get('armed')]
-            out += [(x['touch'], d < 0, 'mép vùng cản') for x in turns if not x.get('armed')] + [(x['price'], d > 0, 'mốc xác nhận quay đầu', x.get('close', 15)) for x in armed[-1:]]
-            out += [(x['price'], d > 0, 'mức nhồi/phá mốc', x.get('close')) for x in c['legs'][n:] if (n or not c.get('cancel_above' if d > 0 else 'cancel_below')) and x['kind'] == 'stop'][:1]
+            out += [(x['touch'], d < 0, 'mép vùng cản') for x in turns if not x.get('armed')] + [(ad.trigger(c, x), d > 0, 'mốc xác nhận quay đầu', x.get('close', 15)) for x in armed[-1:]]
+            out += [(ad.trigger(c, x) if x.get('close') else x['price'], d > 0, 'mức nhồi/phá mốc', x.get('close')) for x in c['legs'][n:] if (n or not c.get('cancel_above' if d > 0 else 'cancel_below')) and x['kind'] == 'stop'][:1]
         else:
-            out.append((leg['price'], (d > 0) == (leg['kind'] == 'stop'), f'mức vào lần {n + 1}', leg.get('close')))
+            out.append((ad.trigger(c, leg) if leg.get('close') else leg['price'], (d > 0) == (leg['kind'] == 'stop'), f'mức vào lần {n + 1}', leg.get('close')))
     if n:
         out += [(c['sl'], d < 0, 'SL'), (c['tp'], d > 0, 'TP')]
     else:

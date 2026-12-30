@@ -17,7 +17,7 @@ def bar(k, o, h, l, c):
 
 
 def order(**kw):
-    return {'id': 'x1', 'decided_at': iso(T0), 'action': 'SELL', 'why': ['ly do'], 'tp': 3535, 'valid_until': iso(T0 + 2 * 86400), 'cancel_below': 3566,
+    return {'id': 'x1', 'decided_at': iso(T0), 'action': 'SELL', 'why': ['ly do'], 'tp': 3535, 'slack': 0, 'valid_until': iso(T0 + 2 * 86400), 'cancel_below': 3566,
             'legs': [dict(kind='limit', price=3662, w=.4, sl=3724), dict(kind='stop', price=3604, w=.3, sl=3666), dict(kind='stop', price=3566, w=.3, sl=3614)], **kw}
 
 
@@ -186,6 +186,17 @@ class AiDesk(unittest.TestCase):
         c = ad.build(self.split(), 3600, T0); c['legs'][0]['armed'] = T0
         ad.update(c, dict(id='u', decided_at=iso(T0 + 300), action='UPDATE', target=c['id'], why=['x'], legs=self.split()['legs']), [bar(1, 3600, 3601, 3599, 3600)])
         self.assertEqual(c['legs'][0]['armed'], T0)
+
+    def test_slack_accepts_near_miss_but_needs_real_pullback(self):
+        o = self.split(); o['slack'] = .1; o['cancel_below'] = None; o['legs'][2].update(sl=3600, close=5)
+        c = ad.build(o, 3600, T0)                                                   # can be 3604 -> 3610.4; pha day 3580 -> 3584
+        self.assertIn('3,610.4', ad.open_message(c)); self.assertIn('đã lùi ít nhất 6 USD', ad.open_message(c))
+        self.assertEqual(ad.advance(c, [bar(0, 3600, 3611, 3599, 3610), bar(1, 3610, 3611, 3608, 3609), bar(2, 3609, 3610, 3607, 3608)]), [])     # moi lui 3 USD
+        ev = ad.advance(c, [bar(2, 3609, 3610, 3607, 3608), bar(3, 3608, 3613, 3607, 3612), bar(4, 3612, 3613, 3606, 3607), bar(5, 3607, 3608, 3605, 3606)])
+        self.assertEqual(ev[0][1]['price'], 3606)
+        c = ad.build(o, 3600, T0)
+        self.assertEqual(ad.advance(c, [bar(0, 3600, 3601, 3578, 3583.5)])[0][1]['price'], 3583.5)
+        self.assertEqual(ad.build({k: v for k, v in o.items() if k != 'slack'}, 3600, T0)['slack'], .1)
 
     def test_bad_reward_is_refused_and_late_confirm_not_chased(self):
         o = self.split(); o['legs'][0]['sl'] = 3650; o['legs'][1]['sl'] = 3650
