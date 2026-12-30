@@ -77,7 +77,7 @@
  ],
  "outbox": [],
  "error": null,
- "updated_at": 1798645543.04999,
+ "updated_at": 1798646462.4830737,
  "stats": {
   "n": 1,
   "wins": 0,
@@ -491,7 +491,7 @@
     "ref": 3545,
     "hours": 0,
     "last_hour": null,
-    "last_t": 1798645200,
+    "last_t": 1798646100,
     "status": "PENDING",
     "message_id": 1088,
     "next": [],
@@ -563,8 +563,8 @@
  "tape": {
   "d1": [
    [
-    "06:00 19/11",
-    3727.1,
+    "07:00 19/11",
+    3740.0,
     3758.1,
     3621.0,
     3625.0
@@ -770,7 +770,7 @@
     3542.9,
     3571.9,
     3521.4,
-    3556.2
+    3537.5
    ]
   ],
   "h4": [
@@ -1064,19 +1064,12 @@
    [
     "21:00 30/12",
     3537.0,
-    3557.1,
-    3537.0,
-    3556.2
+    3558.6,
+    3535.8,
+    3537.5
    ]
   ],
   "h1": [
-   [
-    "16:00 29/12",
-    3614.2,
-    3618.6,
-    3605.6,
-    3611.2
-   ],
    [
     "17:00 29/12",
     3610.9,
@@ -1279,10 +1272,17 @@
     3557.1,
     3537.0,
     3556.2
+   ],
+   [
+    "22:00 30/12",
+    3554.2,
+    3558.6,
+    3535.8,
+    3537.5
    ]
   ]
  },
- "tape_at": 1798642853.9836273,
+ "tape_at": 1798646462.4830737,
  "ai_error": null,
  "last_view": {
   "at": 1798585254.5130138,
@@ -1296,7 +1296,7 @@
  },
  "last_day": 20817,
  "news": {
-  "at": 1798645543.04999,
+  "at": 1798646462.4830737,
   "trending_yahoo": [
    "PANW",
    "PLTR",
@@ -1316,6 +1316,26 @@
   ],
   "tin": [
    [
+    "23:00 30/12",
+    "CNBC",
+    "Stocks fall as traders brace for Fed minutes: Live updates"
+   ],
+   [
+    "22:47 30/12",
+    "Yahoo thị trường",
+    "Matador Resources (MTDR) Upgraded Full-Year Production and CapEx Guidance Following Record Quarter"
+   ],
+   [
+    "22:42 30/12",
+    "Yahoo thị trường",
+    "Is the Recent Share Price Decline Creating an Opportunity in Abbott Laboratories (ABT)?"
+   ],
+   [
+    "22:36 30/12",
+    "Yahoo thị trường",
+    "Sandisk Was the Second-Best S&P 500 Performer in 2026. Can It Be the Best in 2027?"
+   ],
+   [
     "22:35 30/12",
     "BBC",
     "Bishop says more than 30 Christians beheaded in Mozambique"
@@ -1331,19 +1351,24 @@
     "Meta AI boss apologises for using slur and calling humans 'stupid' in leaked audio"
    ],
    [
+    "22:31 30/12",
+    "Al Jazeera",
+    "Russia strikes Kyiv, damaging kindergarten ahead of New Year ceasefire"
+   ],
+   [
     "22:28 30/12",
     "Yahoo hàng hoá",
     "Buy-Back of Securities"
    ],
    [
+    "22:25 30/12",
+    "Al Jazeera",
+    "Sudan’s FM: Ethiopia has allowed its territory to be used by rebel groups"
+   ],
+   [
     "22:21 30/12",
     "Yahoo thị trường",
     "Prediction: Trump's Attacks On Cuba Won't Crash the S&P 500. But They Could Give Rise to This 1 Big Risk."
-   ],
-   [
-    "22:17 30/12",
-    "CNBC",
-    "Stocks seesaw as traders brace for Fed minutes: Live updates"
    ],
    [
     "22:11 30/12",
@@ -1411,6 +1436,11 @@
     "This Key Market Metric Just Flipped Green"
    ],
    [
+    "21:46 30/12",
+    "Yahoo hàng hoá",
+    "Year-End Trading Remains Quiet"
+   ],
+   [
     "21:42 30/12",
     "CNBC",
     "Restaurant bankruptcies hit record high in 2026"
@@ -1436,11 +1466,6 @@
     "Top Ships Announces Additional Revenue of Approximately $5.25 Million in the Fourth Quarter of 2026"
    ],
    [
-    "21:34 30/12",
-    "Yahoo hàng hoá",
-    "Gold price today Dec. 30, 2026: Live spot rate and historical chart"
-   ],
-   [
     "21:28 30/12",
     "Yahoo thị trường",
     "LQDA Stock Surges 122.5% in Three Months: More Room to Grow?"
@@ -1464,21 +1489,6 @@
     "21:20 30/12",
     "Yahoo thị trường",
     "Crocs' Growth Efforts Gain Traction: Can Momentum Continue in 2027?"
-   ],
-   [
-    "21:15 30/12",
-    "Yahoo thị trường",
-    "Exchange-Traded Funds Higher, Equity Futures Mixed Pre-Bell Wednesday Ahead of FOMC Meeting Minutes"
-   ],
-   [
-    "21:15 30/12",
-    "Yahoo thị trường",
-    "$500,000 In The S&P 500: All At Once Or Over 12 Months?"
-   ],
-   [
-    "21:10 30/12",
-    "Yahoo thị trường",
-    "Capstone Stock Down Nearly 97% in a Year: Should You Buy the Dip?"
    ],
    [
     "21:09 30/12",
@@ -1541,11 +1551,6 @@
     "Train crashes into SUV stuck on railway tracks in New York"
    ],
    [
-    "20:10 30/12",
-    "Al Jazeera",
-    "Santos goalkeeper Diogenes dies aged 25 after speedboat accident in Brazil"
-   ],
-   [
     "20:03 30/12",
     "BBC",
     "Judi Dench pays tribute to 'remarkable' adoption rights campaigner Philomena Lee"
@@ -1554,11 +1559,6 @@
     "20:02 30/12",
     "BBC",
     "Watch: Combining life on Kyiv's front line and backstage at the ballet"
-   ],
-   [
-    "19:53 30/12",
-    "Al Jazeera",
-    "How 2027 will be ‘year of the machines’ with fewer jobs for Brits: Report"
    ],
    [
     "19:51 30/12",
