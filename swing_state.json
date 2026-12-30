@@ -77,7 +77,7 @@
  ],
  "outbox": [],
  "error": null,
- "updated_at": 1798600818.107219,
+ "updated_at": 1798601452.1670952,
  "stats": {
   "n": 1,
   "wins": 0,
@@ -304,7 +304,7 @@
     "ref": 3552.74028,
     "hours": 0,
     "last_hour": null,
-    "last_t": null,
+    "last_t": 1798601100,
     "status": "PENDING",
     "message_id": 1084
    }
@@ -1094,7 +1094,7 @@
  },
  "last_day": 20817,
  "news": {
-  "at": 1798600818.107219,
+  "at": 1798601452.1670952,
   "trending_yahoo": [
    "OKTA",
    "CBRL",
@@ -1114,24 +1114,29 @@
   ],
   "tin": [
    [
+    "10:27 30/12",
+    "CNBC",
+    "Stock futures flat as Santa rally wavers, traders brace for Fed minutes: Live updates"
+   ],
+   [
+    "10:26 30/12",
+    "CNBC",
+    "Claude Desktop privacy backlash tests Anthropic’s safety pitch"
+   ],
+   [
+    "10:24 30/12",
+    "BBC",
+    "Google says cutting-edge AI code stolen in Christmas hack"
+   ],
+   [
     "10:07 30/12",
     "CNBC",
     "Trump says patience with 'Cuban dictatorship is not unlimited' as UN condemns American strikes"
    ],
    [
-    "10:05 30/12",
-    "BBC",
-    "Google says cutting-edge AI code stolen in Christmas hack"
-   ],
-   [
     "09:59 30/12",
     "Al Jazeera",
     "Trump says Rubio holding daily talks with Cuba after US strikes"
-   ],
-   [
-    "09:46 30/12",
-    "CNBC",
-    "Stock futures flat as Santa rally wavers, traders brace for Fed minutes: Live updates"
    ],
    [
     "09:30 30/12",
@@ -1402,11 +1407,6 @@
     "20:00 29/12",
     "CNBC",
     "Trump says U.S. has 'total control' of Hormuz as Iran questions Washington's commitment to talks"
-   ],
-   [
-    "19:53 29/12",
-    "CNBC",
-    "China reportedly scoops up U.S. soybeans, nears 25-million-ton purchase target"
    ]
   ],
   "loi": []
