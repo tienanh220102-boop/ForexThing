@@ -77,7 +77,7 @@
  ],
  "outbox": [],
  "error": null,
- "updated_at": 1798647345.314371,
+ "updated_at": 1798648241.5734122,
  "stats": {
   "n": 1,
   "wins": 0,
@@ -491,7 +491,7 @@
     "ref": 3545,
     "hours": 0,
     "last_hour": null,
-    "last_t": 1798647000,
+    "last_t": 1798647900,
     "status": "PENDING",
     "message_id": 1088,
     "next": [],
@@ -1296,7 +1296,7 @@
  },
  "last_day": 20817,
  "news": {
-  "at": 1798647345.314371,
+  "at": 1798648241.5734122,
   "trending_yahoo": [
    "PANW",
    "PLTR",
@@ -1315,6 +1315,36 @@
    "CSCO"
   ],
   "tin": [
+   [
+    "23:27 30/12",
+    "BBC",
+    "Boss of Gucci owner apologises after saying they 'milk' big spenders like cows"
+   ],
+   [
+    "23:26 30/12",
+    "CNBC",
+    "Snap agrees to pay up to $500 million in settlement with state AGs over child social media use"
+   ],
+   [
+    "23:25 30/12",
+    "BBC",
+    "Russia and Ukraine carry out deadly strikes ahead of new year ceasefire"
+   ],
+   [
+    "23:23 30/12",
+    "Al Jazeera",
+    "South Korean regulator blocks Naver’s $11b purchase of crypto exchange"
+   ],
+   [
+    "23:18 30/12",
+    "CNBC",
+    "Kering CEO de Meo apologizes after calling Gucci's top clients 'crazies'"
+   ],
+   [
+    "23:12 30/12",
+    "BBC",
+    "Cuba 'will not kneel before the empire', President Díaz-Canel says"
+   ],
    [
     "23:09 30/12",
     "CNBC",
@@ -1344,6 +1374,11 @@
     "22:59 30/12",
     "Yahoo thị trường",
     "Rockwell Automation (ROK) Positioned at the Intersection of U.S. Reshoring and AI Automation"
+   ],
+   [
+    "22:56 30/12",
+    "Al Jazeera",
+    "How close is Iraq to gaining control over Iran-aligned Kataib Hezbollah?"
    ],
    [
     "22:47 30/12",
@@ -1404,11 +1439,6 @@
     "22:11 30/12",
     "Yahoo hàng hoá",
     "The Ammunition Boxes in His Nevada Garage Held $7.4 Million in Gold Coins. His Checking Account Held $1,200. When He Died at 69, the Only Heir Was a Cousin Who Worked as a Substitute Teacher"
-   ],
-   [
-    "22:10 30/12",
-    "BBC",
-    "Boss of Gucci owner apologises after saying they 'milk' big spenders like cows"
    ],
    [
     "22:09 30/12",
@@ -1511,11 +1541,6 @@
     "Israel joining UNICEF board despite killing more than 20,000 children"
    ],
    [
-    "20:51 30/12",
-    "Al Jazeera",
-    "‘Houthis of the Caribbean’: Could Cuba threaten shipping as the US claims?"
-   ],
-   [
     "20:48 30/12",
     "CNBC",
     "Trump's Cuba strikes raise stakes for Rubio in 2028"
@@ -1534,16 +1559,6 @@
     "20:25 30/12",
     "CNBC",
     "Bombshell court ruling takes down one of crypto’s hottest trades"
-   ],
-   [
-    "20:14 30/12",
-    "BBC",
-    "Russia and Ukraine carry out deadly strikes ahead of new year ceasefire"
-   ],
-   [
-    "20:13 30/12",
-    "Al Jazeera",
-    "Train crashes into SUV stuck on railway tracks in New York"
    ],
    [
     "20:03 30/12",
@@ -1586,11 +1601,6 @@
     "Wall Street looks for clues on next rate hike"
    ],
    [
-    "18:30 30/12",
-    "BBC",
-    "Resident investigated after eight killed in German building collapse"
-   ],
-   [
     "17:58 30/12",
     "CNBC",
     "Trump saw Israeli intelligence suggesting Cuba threat: Reuters"
@@ -1599,16 +1609,6 @@
     "17:31 30/12",
     "CNBC",
     "Claude Desktop privacy backlash tests Anthropic’s safety pitch"
-   ],
-   [
-    "17:13 30/12",
-    "CNBC",
-    "From diamonds to wine, luxury investments are in a downturn — but 'emotional dividends' are paying out"
-   ],
-   [
-    "14:50 30/12",
-    "CNBC",
-    "Asian bank cyberattacks led to $20 million in unauthorized transfers. Customers could face longer waits"
    ]
   ],
   "loi": []
