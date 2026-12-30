@@ -6,6 +6,7 @@ Moc lay tu lenh dang song trong swing_state.json tren GitHub, nen doi lenh la mo
 """
 import argparse
 import json
+import logging
 import re
 import time
 import urllib.request
@@ -70,6 +71,10 @@ def main():
     p.add_argument('--below', type=float); p.add_argument('--above', type=float)
     p.add_argument('--move', type=float, default=20); p.add_argument('--minutes', type=float, default=60)
     a = p.parse_args()
+    for name in (None, *logging.root.manager.loggerDict):     # forex_notifier mo data/decisions.log; giu file thi git tren Windows bi ket
+        for h in list(logging.getLogger(name).handlers):
+            if isinstance(h, logging.FileHandler):
+                logging.getLogger(name).removeHandler(h); h.close()
     t0 = ok = time.time()
     cur = first = start = px = None
     read = read_news = 0
