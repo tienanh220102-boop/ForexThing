@@ -77,7 +77,7 @@
  ],
  "outbox": [],
  "error": null,
- "updated_at": 1798640145.511615,
+ "updated_at": 1798641057.8529625,
  "stats": {
   "n": 1,
   "wins": 0,
@@ -481,7 +481,7 @@
     "ref": 3545,
     "hours": 0,
     "last_hour": null,
-    "last_t": null,
+    "last_t": 1798640700,
     "status": "PENDING",
     "message_id": 1088,
     "next": [],
@@ -1282,7 +1282,7 @@
  },
  "last_day": 20817,
  "news": {
-  "at": 1798640145.511615,
+  "at": 1798641057.8529625,
   "trending_yahoo": [
    "DIA",
    "PANW",
@@ -1302,14 +1302,64 @@
   ],
   "tin": [
    [
+    "21:30 30/12",
+    "CNBC",
+    "Nasdaq rises, led by tech, as traders await Fed minutes: Live updates"
+   ],
+   [
+    "21:15 30/12",
+    "Yahoo thị trường",
+    "Exchange-Traded Funds Higher, Equity Futures Mixed Pre-Bell Wednesday Ahead of FOMC Meeting Minutes"
+   ],
+   [
     "21:09 30/12",
     "CNBC",
     "NRG Energy to build $3.2 billion Texas plant under 15-year AI hyperscaler deal"
    ],
    [
-    "20:55 30/12",
-    "CNBC",
-    "S&P 500 futures edge higher as Santa rally wavers, traders brace for Fed minutes: Live updates"
+    "21:05 30/12",
+    "Al Jazeera",
+    "Tourist bypasses security and parachutes from Tower of Pisa"
+   ],
+   [
+    "21:05 30/12",
+    "Yahoo thị trường",
+    "$1 Million In SPY Since 2003: Held, $11.8M. Sold After Weak Januaries, $4.3M"
+   ],
+   [
+    "21:03 30/12",
+    "Yahoo thị trường",
+    "The S&P 500 Is Adding a New AI Infrastructure Stock. Here’s What to Know Before Investing"
+   ],
+   [
+    "21:02 30/12",
+    "Al Jazeera",
+    "Which countries support US aggression towards Cuba, and why?"
+   ],
+   [
+    "21:01 30/12",
+    "Yahoo hàng hoá",
+    "Locus Bio-Energy Reports Widening Oil Production Gains at 18 Months in Delaware Basin Trial"
+   ],
+   [
+    "21:00 30/12",
+    "Yahoo hàng hoá",
+    "Kurv Announces Ticker Changes for Kurv Technology Titans Select ETF and Kurv Gold Enhanced Income ETF"
+   ],
+   [
+    "20:59 30/12",
+    "Al Jazeera",
+    "Ben-Gvir’s appointment as head of Knesset child rights body draws criticism"
+   ],
+   [
+    "20:56 30/12",
+    "Al Jazeera",
+    "Israel joining UNICEF board despite killing more than 20,000 children"
+   ],
+   [
+    "20:51 30/12",
+    "Al Jazeera",
+    "‘Houthis of the Caribbean’: Could Cuba threaten shipping as the US claims?"
    ],
    [
     "20:50 30/12",
@@ -1330,6 +1380,16 @@
     "20:48 30/12",
     "CNBC",
     "Treasury yields edge higher ahead of Fed minutes, as traders weigh a January hike"
+   ],
+   [
+    "20:41 30/12",
+    "Yahoo thị trường",
+    "T-Bills Now Pay About What SPYD Does: Switch?"
+   ],
+   [
+    "20:41 30/12",
+    "Yahoo thị trường",
+    "Same Cash For 10 Years: Dividend Fund SCHD Left $434,000 Less Than An S&P 500 Fund"
    ],
    [
     "20:35 30/12",
@@ -1387,26 +1447,6 @@
     "This Is the Largest Stock in the S&P 500 Index With a 5%+ Dividend Yield"
    ],
    [
-    "20:21 30/12",
-    "Yahoo thị trường",
-    "HSBC Sets S&P 500 Target of 8,500 for 2027 as Corporate Earnings Growth Expected to Continue"
-   ],
-   [
-    "20:20 30/12",
-    "Yahoo thị trường",
-    "Salesforce Is Down 21% in a Month. What Will It Take to Get CRM Stock Back to $195?"
-   ],
-   [
-    "20:20 30/12",
-    "Yahoo thị trường",
-    "Why Molina Stock Rose While Its Profit Shrank"
-   ],
-   [
-    "20:20 30/12",
-    "Yahoo thị trường",
-    "Why Lululemon's China Growth Isn't Enough For The Stock"
-   ],
-   [
     "20:14 30/12",
     "BBC",
     "Russia and Ukraine carry out deadly strikes ahead of new year ceasefire"
@@ -1418,7 +1458,7 @@
    ],
    [
     "20:10 30/12",
-    "Yahoo thị trường",
+    "Yahoo hàng hoá",
     "Your Qualcomm Stock Is Cheaper, Not Safer"
    ],
    [
@@ -1477,16 +1517,6 @@
     "Revival Gold 2026 Year in Review"
    ],
    [
-    "19:30 30/12",
-    "Yahoo hàng hoá",
-    "Manulife Investments Announces Final 2026 Cash Distributions for Manulife Exchange Traded Funds and ETF Series of Manulife Funds"
-   ],
-   [
-    "19:30 30/12",
-    "Yahoo hàng hoá",
-    "Cambria Gold Mines Announces Amendment to Sprott Royalty and Issuance of Consideration Shares"
-   ],
-   [
     "19:23 30/12",
     "Al Jazeera",
     "Why is Israel joining UNICEF’s board despite killing 21,000 children?"
@@ -1512,11 +1542,6 @@
     "Nigerian singer Seyi Vibez wanted by police after concert no-show sparks deadly rampage"
    ],
    [
-    "18:51 30/12",
-    "Al Jazeera",
-    "UAE orders trial of flydubai co-pilot for attempted murder and hijacking"
-   ],
-   [
     "18:50 30/12",
     "BBC",
     "Corsican crime figure shot dead in French Riviera"
@@ -1532,34 +1557,14 @@
     "Wall Street looks for clues on next rate hike"
    ],
    [
-    "18:33 30/12",
-    "Al Jazeera",
-    "Fan violence halts football game in Mogadishu"
-   ],
-   [
     "18:30 30/12",
     "BBC",
     "Resident investigated after eight killed in German building collapse"
    ],
    [
-    "18:28 30/12",
-    "Al Jazeera",
-    "Iraq says progress made in al-Zaidi’s talks with Iran-aligned armed group"
-   ],
-   [
     "17:58 30/12",
     "CNBC",
     "Trump saw Israeli intelligence suggesting Cuba threat: Reuters"
-   ],
-   [
-    "17:53 30/12",
-    "Al Jazeera",
-    "Bangladesh launches security crackdown after Sheikh Hasina’s failed return"
-   ],
-   [
-    "17:49 30/12",
-    "Al Jazeera",
-    "Why Iran has warned South Korea over naval operations near Hormuz"
    ],
    [
     "17:47 30/12",
