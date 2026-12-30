@@ -3,8 +3,9 @@
 ai_order.json:
  {"id", "decided_at", "action": "BUY|SELL|WAIT|UPDATE", "why": [..], "change_mind": "...",
   "legs": [{"kind": "market|limit|stop", "price", "w", "sl"}],   # sl = SL chung SAU KHI chan nay khop; khop lan luot
-           # chan dau con co kieu "turn": {"kind": "turn", "touch": mep vung can, "price": moc xac nhan, "w", "sl"}
+           # cac chan dau con co kieu "turn": {"kind": "turn", "touch": mep vung can, "price": moc xac nhan, "w", "sl"}
            # = gia toi mep vung roi nen 15 phut dong nguoc lai qua "price" thi vao theo gia luc bot thay; vuot SL truoc do thi bo
+           # nhieu "turn" = can be truoc, can lon sau. Vao can be roi ma gia len can lon va quay dau thi them; xuyen thang can be thi don ty trong vao can lon
   "tp", "valid_until", "hold_hours", "cancel_below"|"cancel_above"}  # huy neu cham moc nay ma chua khop
  ALERT: {"event": tin lon, "why": [tac dong toi vang, lenh giu hay doi]}: chi bao Telegram, khong dung vao lenh.
  UPDATE: {"target": id lenh, "sl"?, "tp"?, "close"?: true}. SL chi duoc siet, khong duoc noi.
@@ -44,13 +45,16 @@ def build(o, price, now):
     if not 1 <= len(legs) <= 4 or min(x['w'] for x in legs) <= 0 or sum(x['w'] for x in legs) > 1.0001:
         raise ValueError('ty trong khong hop le')
     sl = None
+    turns = [x for x in legs if x['kind'] == 'turn']
+    if any(d * (b['touch'] - a['touch']) >= 0 or d * (b['price'] - a['price']) >= 0 for a, b in zip(turns, turns[1:])) or any(d * (x['sl'] - turns[-1]['touch']) >= 0 for x in turns):
+        raise ValueError('vung can phai xep tu be (gan) toi lon (xa), SL nam ngoai vung lon nhat')
     for i, x in enumerate(legs):
         if x['kind'] == 'market':
             if i:
                 raise ValueError('chi chan dau duoc vao ngay')
             x['price'] = price
-        if x['kind'] == 'turn' and (i or not d * (x['price'] - x['touch']) > 0 or not d * (x['touch'] - x['sl']) > 0 or d * (price - x['touch']) <= 0):
-            raise ValueError('turn phai la chan dau, dung thu tu SL - mep vung - moc xac nhan, va gia chua toi vung')
+        if x['kind'] == 'turn' and (any(y['kind'] != 'turn' for y in legs[:i]) or not d * (x['price'] - x['touch']) > 0 or not d * (x['touch'] - x['sl']) > 0 or d * (price - x['touch']) <= 0):
+            raise ValueError('turn phai dung dau, dung thu tu SL - mep vung - moc xac nhan, va gia chua toi vung')
         if x['kind'] not in ('market', 'limit', 'stop', 'turn') or any(abs(v / price - 1) > MAX_DIST for v in (x['price'], x['sl'])):
             raise ValueError('gia xa bat thuong')
         if d * (x['price'] - x['sl']) <= 0 or d * (o['tp'] - x['price']) <= 0:
@@ -87,6 +91,40 @@ def _close(c, px, t, out):
     return 'CLOSE', None
 
 
+def _turns(c, b, t, interval, last, adv, fav, ev):
+    """Cac vung can cho quay dau, be truoc lon sau. Vung XA NHAT da cham lam chu: xuyen can be thi doi can lon xac nhan. -> True neu xong nen nay."""
+    d, legs, n = c['dir'], c['legs'], len(c['fills'])
+    turns = [x for x in legs[n:] if x['kind'] == 'turn']
+    if n:
+        add = next((x for x in legs[n:] if x['kind'] == 'stop'), None)
+        if d * (adv - c['sl']) <= 0 or d * (fav - c['tp']) >= 0:
+            return False                                    # SL/TP xu ly o duoi
+        if add and d * (fav - add['price']) >= 0:           # da di dung chieu toi muc nhoi: thoi cho can lon
+            c['legs'] = legs[:n] + [x for x in legs[n:] if x['kind'] != 'turn']
+            return False
+    ready = next((x for x in turns if x.get('ok')), None)
+    if not n and not ready and d * (adv - turns[-1]['sl']) <= 0:
+        c.update(status='CANCELLED', outcome='BROKEN', closed_at=t); ev.append(('CANCEL', None)); return True
+    for x in turns:
+        if not x.get('armed') and d * (adv - x['touch']) <= 0:
+            x['armed'] = t
+    lead = next((x for x in reversed(turns) if x.get('armed')), None)
+    if lead and (t + interval) % 900 == 0 and d * (b['c'] - lead['price']) >= 0:
+        lead['ok'] = t
+    if not (lead and lead.get('ok') and last):              # vao theo gia luc nguoi dung nhan duoc tin, khong theo gia dep luc xac nhan
+        return False
+    if d * (b['c'] - lead['sl']) <= 0 or d * (c['tp'] - b['c']) <= 0:
+        if n:
+            return False
+        c.update(status='CANCELLED', outcome='MISSED', closed_at=t); ev.append(('CANCEL', None)); return True
+    passed = turns[:turns.index(lead)]                      # can be bi xuyen ma chua vao: don ty trong vao can lon
+    lead.update(price=b['c'], w=lead['w'] + sum(x['w'] for x in passed))
+    c['legs'] = [x for x in legs if not any(x is p for p in passed)]
+    c['risk'] = worst_loss(d, c['legs'])
+    ev.append(_fill(c, b['c'], t))
+    return True
+
+
 def advance(c, bars, interval=300):
     """Nen da dong, sau luc ra lenh. Trong mot nen: chan nguoc chieu -> SL -> chan thuan chieu -> TP (xau truoc)."""
     ev, d = [], c['dir']
@@ -102,20 +140,8 @@ def advance(c, bars, interval=300):
         lvl = lambda: c['legs'][len(c['fills'])]['price']
         if c['status'] == 'PENDING' and t >= c['valid_until']:
             c.update(status='CANCELLED', outcome='EXPIRED', closed_at=t); ev.append(('CANCEL', None)); break
-        if nxt('turn'):
-            leg = c['legs'][0]
-            if not leg.get('ok') and d * (adv - leg['sl']) <= 0:
-                c.update(status='CANCELLED', outcome='BROKEN', closed_at=t); ev.append(('CANCEL', None)); break
-            if not leg.get('armed') and d * (adv - leg['touch']) <= 0:
-                leg['armed'] = t
-            if leg.get('armed') and (t + interval) % 900 == 0 and d * (b['c'] - leg['price']) >= 0:
-                leg['ok'] = t
-            if leg.get('ok') and b is bars[-1]:         # vao theo gia luc nguoi dung nhan duoc tin, khong theo gia dep luc xac nhan
-                if d * (b['c'] - leg['sl']) <= 0 or d * (c['tp'] - b['c']) <= 0:
-                    c.update(status='CANCELLED', outcome='MISSED', closed_at=t); ev.append(('CANCEL', None)); break
-                leg['price'] = b['c']
-                c['risk'] = worst_loss(d, c['legs'])
-                ev.append(_fill(c, b['c'], t)); break
+        if nxt('turn') and _turns(c, b, t, interval, b is bars[-1], adv, fav, ev):
+            break
         fresh = not c['fills']
         if nxt('market'):
             ev.append(_fill(c, b['o'], t))
@@ -157,14 +183,14 @@ def open_message(c):
         kind = {'market': f'{side} ngay', 'limit': f'{side} LIMIT', 'stop': f'{side} STOP', 'turn': ''}[x['kind']]
         if x['kind'] == 'turn':
             up = c['dir'] < 0
-            rows.append(f"{i}. {side} khi quay đầu: giá {'lên' if up else 'xuống'} tới <b>{x['touch']:,.1f}</b>, rồi nến 15 phút đóng "
+            rows.append(f"{i}. {side} khi quay đầu ở cản{(' bé' if i == 1 else ' lớn') if sum(y['kind'] == 'turn' for y in c['legs']) > 1 else ''}: giá {'lên' if up else 'xuống'} tới <b>{x['touch']:,.1f}</b>, rồi nến 15 phút đóng "
                         f"{'dưới' if up else 'trên'} <b>{x['price']:,.1f}</b> · {x['w'] / 10:.2f} lot · SL <b>{x['sl']:,.1f}</b>\n   Chưa đặt lệnh trên sàn, chờ bot báo xác nhận.")
             continue
         rows.append(f"{i}. {kind} <b>{x['price']:,.1f}</b> · {x['w'] / 10:.2f} lot · SL {'' if i == 1 else 'tất cả về '}<b>{x['sl']:,.1f}</b>")
     cut = [f"{w} {c[k]:,.0f}" for k, w in (('cancel_below', 'dưới'), ('cancel_above', 'trên')) if c.get(k)]
     return (f"{icon} <b>{side} VÀNG</b> · AI phán đoán · MÔ PHỎNG\n\n" + '\n'.join(rows) + '\n\n'
             f"TP tất cả: <b>{c['tp']:,.1f}</b>\nLỗ tối đa dự kiến: ${c['risk'] * 10:,.0f}\n"
-            f"Chỉ vào lần sau khi lần trước đã khớp. Bỏ lệnh nếu chưa khớp trước {sw._vn(c['valid_until'])}"
+            f"{'Xuyên thẳng cản bé thì dồn phần đó sang cản lớn. Vào cản bé rồi giá chạy luôn thì bỏ cản lớn, chỉ nhồi.' if sum(y['kind'] == 'turn' for y in c['legs']) > 1 else 'Chỉ vào lần sau khi lần trước đã khớp.'} Bỏ lệnh nếu chưa khớp trước {sw._vn(c['valid_until'])}"
             f"{' hoặc giá đi ' + ' / '.join(cut) + ' trước' if cut else ''}.\n\n"
             '<b>Vì sao:</b>\n' + '\n'.join('• ' + w for w in c['why']) +
             (f"\n\n<b>Tôi sai khi:</b> {c['change_mind']}" if c['change_mind'] else ''))
@@ -173,8 +199,9 @@ def open_message(c):
 def fill_message(c, x):
     side = _side(c)[1]
     left = len(c['legs']) - x['n']
-    turn = x['n'] == 1 and c['legs'][0]['kind'] == 'turn'
-    return (f"✅ <b>Đã quay đầu, vào {side} ngay</b> quanh {x['price']:,.1f} · {c['legs'][0]['w'] / 10:.2f} lot (mô phỏng)\nSL <b>{x['sl']:,.1f}</b>. TP <b>{c['tp']:,.1f}</b>." if turn else f"➕ <b>{side} đã khớp lần {x['n']}</b> tại {x['price']:,.1f}\nSL tất cả: <b>{x['sl']:,.1f}</b>. TP {c['tp']:,.1f}."
+    leg = c['legs'][x['n'] - 1]
+    turn = leg['kind'] == 'turn'
+    return (f"✅ <b>Đã quay đầu, {'thêm' if x['n'] > 1 else 'vào'} {side} ngay</b> quanh {x['price']:,.1f} · {leg['w'] / 10:.2f} lot (mô phỏng)\nSL tất cả <b>{x['sl']:,.1f}</b>. TP <b>{c['tp']:,.1f}</b>." if turn else f"➕ <b>{side} đã khớp lần {x['n']}</b> tại {x['price']:,.1f}\nSL tất cả: <b>{x['sl']:,.1f}</b>. TP {c['tp']:,.1f}."
             + (f"\nCòn {left} lần vào." if left else ''))
 
 

@@ -41,6 +41,14 @@ class Watch(unittest.TestCase):
         c = {**C, 'legs': [{**leg, 'armed': 1}]}
         self.assertIsNone(w.hit(c, 3615, 3612, 100)); self.assertIn('xác nhận', w.hit(c, 3605, 3612, 100))
 
+    def test_zone_marks(self):
+        a, b = dict(kind='turn', touch=3610, price=3604, w=.2, sl=3650), dict(kind='turn', touch=3625, price=3617, w=.3, sl=3650)
+        add = dict(kind='stop', price=3580, w=.3, sl=3630)
+        c = {**C, 'sl': 3650, 'legs': [{**a, 'armed': 1}, b, add]}
+        self.assertIn('xác nhận', w.hit(c, 3604, 3612, 100)); self.assertIn('mép vùng', w.hit(c, 3625, 3612, 100)); self.assertIsNone(w.hit(c, 3612, 3612, 100))
+        c = {**c, 'status': 'OPEN', 'fills': [{'price': 3602}]}
+        self.assertIsNone(w.hit(c, 3600, 3602, 100)); self.assertIn('nhồi', w.hit(c, 3579, 3602, 100))
+
     def test_move_and_own_marks(self):
         self.assertIn('-20', w.hit(None, 3600, 3620, 20)); self.assertIn('mốc AI', w.hit(None, 3590, 3595, 20, below=3591)); self.assertIsNone(w.hit(None, 3600, 3605, 20))
 

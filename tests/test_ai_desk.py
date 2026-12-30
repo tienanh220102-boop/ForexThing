@@ -64,7 +64,7 @@ class AiDesk(unittest.TestCase):
         ev = ad.advance(c, [bar(5, 3607, 3609, 3602, 3603), bar(6, 3603, 3604, 3598, 3599)])
         self.assertEqual([(k, x['price'], x['sl']) for k, x in ev], [('FILL', 3599, 3640)])                            # gia luc bot thay, khong phai 3603
         self.assertAlmostEqual(c['risk'], .5 * 41)
-        self.assertIn('vào SELL ngay', ad.fill_message(c, ev[0][1])); self.assertIn('khi quay đầu: giá lên tới', ad.open_message(c))
+        self.assertIn('vào SELL ngay', ad.fill_message(c, ev[0][1])); self.assertIn('khi quay đầu ở cản: giá lên tới', ad.open_message(c))
         ad.advance(c, [bar(7, 3599, 3600, 3568, 3569), bar(8, 3569, 3570, 3500, 3505)])
         self.assertEqual((c['outcome'], len(c['fills'])), ('TP', 2))
 
@@ -78,6 +78,42 @@ class AiDesk(unittest.TestCase):
         for price in (3615, 3612):
             with self.assertRaises(ValueError):
                 ad.build(self.turn(), price, T0)
+
+    def zones(self, **kw):
+        return order(tp=3508, cancel_below=3522, legs=[dict(kind='turn', touch=3610, price=3604, w=.2, sl=3650), dict(kind='turn', touch=3625, price=3617, w=.3, sl=3650),
+                                                       dict(kind='stop', price=3580, w=.3, sl=3630)], **kw)
+
+    def test_zones_small_then_large_then_add(self):
+        c = ad.build(self.zones(), 3600, T0)
+        self.assertIn('cản bé', ad.open_message(c)); self.assertIn('cản lớn', ad.open_message(c))
+        ev = ad.advance(c, [bar(0, 3600, 3612, 3599, 3611), bar(1, 3611, 3612, 3604, 3605), bar(2, 3605, 3606, 3600, 3602)])
+        self.assertEqual([(x['price'], len(c['legs'])) for _, x in ev], [(3602, 3)])
+        self.assertEqual(ad.advance(c, [bar(3, 3602, 3626, 3601, 3624), bar(4, 3624, 3628, 3618, 3620), bar(5, 3620, 3621, 3617, 3618)]), [])   # toi can lon, chua xac nhan
+        ev = ad.advance(c, [bar(6, 3618, 3619, 3615, 3616), bar(7, 3616, 3617, 3612, 3614), bar(8, 3614, 3615, 3610, 3612)])
+        self.assertEqual(ev[0][1]['price'], 3612); self.assertIn('thêm SELL ngay', ad.fill_message(c, ev[0][1]))
+        ad.advance(c, [bar(9, 3612, 3613, 3578, 3579)])
+        self.assertEqual(([f['w'] for f in c['fills']], c['sl']), ([.2, .3, .3], 3630))
+
+    def test_zones_small_filled_then_price_runs_skips_large(self):
+        c = ad.build(self.zones(), 3600, T0)
+        ad.advance(c, [bar(0, 3600, 3612, 3599, 3611), bar(1, 3611, 3612, 3604, 3605), bar(2, 3605, 3606, 3600, 3602)])
+        ad.advance(c, [bar(3, 3602, 3603, 3578, 3579)])
+        self.assertEqual(([f['price'] for f in c['fills']], c['sl']), ([3602, 3580], 3630))
+        ad.advance(c, [bar(4, 3579, 3631, 3578, 3629)])
+        self.assertEqual((c['status'], c['outcome']), ('CLOSED', 'SL'))
+
+    def test_zones_small_blown_through_puts_all_weight_on_large(self):
+        c = ad.build(self.zones(), 3600, T0)
+        self.assertEqual(ad.advance(c, [bar(0, 3600, 3626, 3599, 3624), bar(1, 3624, 3625, 3619, 3620), bar(2, 3620, 3621, 3618, 3619)]), [])
+        ad.advance(c, [bar(3, 3619, 3620, 3616, 3616), bar(4, 3616, 3617, 3614, 3615), bar(5, 3615, 3616, 3613, 3614)])
+        self.assertEqual([(f['price'], round(f['w'], 3)) for f in c['fills']], [(3614, .5)]); self.assertEqual(len(c['legs']), 2)
+        self.assertAlmostEqual(c['risk'], .5 * 16 + .3 * 50)
+
+    def test_zones_order_and_sl_are_checked(self):
+        for bad in (dict(touch=3608), dict(sl=3624)):
+            o = self.zones(); o['legs'][1].update(bad); o['legs'][0]['sl'] = o['legs'][1]['sl']
+            with self.assertRaises(ValueError):
+                ad.build(o, 3600, T0)
 
     def test_alert_is_sent_once_and_leaves_live_order_alone(self):
         sent, st = [], {}

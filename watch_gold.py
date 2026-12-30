@@ -29,8 +29,11 @@ def marks(c):
     d, n, out = c['dir'], len(c['fills']), []
     if n < len(c['legs']):
         leg = c['legs'][n]
-        if leg['kind'] == 'turn':
-            out.append((leg['price'], d > 0, 'mốc xác nhận quay đầu') if leg.get('armed') else (leg['touch'], d < 0, 'mép vùng cản'))
+        turns = [x for x in c['legs'][n:] if x['kind'] == 'turn']
+        if turns:
+            armed = [x for x in turns if x.get('armed')]
+            out += [(x['touch'], d < 0, 'mép vùng cản') for x in turns if not x.get('armed')] + [(x['price'], d > 0, 'mốc xác nhận quay đầu') for x in armed[-1:]]
+            out += [(x['price'], d > 0, 'mức nhồi') for x in c['legs'][n:] if n and x['kind'] == 'stop'][:1]
         else:
             out.append((leg['price'], (d > 0) == (leg['kind'] == 'stop'), f'mức vào lần {n + 1}'))
     if n:
