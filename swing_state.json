@@ -77,7 +77,7 @@
  ],
  "outbox": [],
  "error": null,
- "updated_at": 1798652288.4711883,
+ "updated_at": 1798652742.085299,
  "stats": {
   "n": 1,
   "wins": 0,
@@ -481,13 +481,13 @@
     "ref": 3545,
     "hours": 1,
     "last_hour": 499625,
-    "last_t": 1798651800,
+    "last_t": 1798652400,
     "status": "OPEN",
     "message_id": 1088,
     "next": [],
     "slack": 0.1,
     "opened_at": 1798651500,
-    "best": 3516.29515,
+    "best": 3515.92715,
     "worst": 3520.32515,
     "outcome": null,
     "exit": null,
@@ -1286,7 +1286,7 @@
  },
  "last_day": 20817,
  "news": {
-  "at": 1798652288.4711883,
+  "at": 1798652742.085299,
   "trending_yahoo": [
    "BB",
    "CRWD",
@@ -1306,6 +1306,16 @@
   ],
   "tin": [
    [
+    "00:39 31/12",
+    "CNBC",
+    "Restaurant bankruptcies hit record high in 2026"
+   ],
+   [
+    "00:35 31/12",
+    "BBC",
+    "Analysis: Rubio and Vance navigate 2028 tightrope after Cuba attack"
+   ],
+   [
     "00:24 31/12",
     "BBC",
     "Judi Dench pays tribute to 'remarkable' adoption rights campaigner Philomena Lee"
@@ -1314,6 +1324,11 @@
     "00:22 31/12",
     "BBC",
     "Car leaves path of destruction in Colorado craft store crash"
+   ],
+   [
+    "00:15 31/12",
+    "Al Jazeera",
+    "Aston Villa vs Liverpool LIVE: Premier League"
    ],
    [
     "00:09 31/12",
@@ -1334,6 +1349,11 @@
     "00:02 31/12",
     "Yahoo hàng hoá",
     "European Equities Higher in Wednesday Trading; Stellantis Sells StarPlus Energy Stake to Samsung SDI"
+   ],
+   [
+    "00:01 31/12",
+    "Yahoo thị trường",
+    "How Stocks and Bitcoin Reacted to Trump’s Ukraine Peace Signal"
    ],
    [
     "00:00 31/12",
@@ -1426,11 +1446,6 @@
     "Russia and Ukraine carry out deadly strikes ahead of new year ceasefire"
    ],
    [
-    "23:25 30/12",
-    "Yahoo thị trường",
-    "Your Arista Gain Now Depends On Beating Forecasts"
-   ],
-   [
     "23:23 30/12",
     "Al Jazeera",
     "South Korean regulator blocks Naver’s $11b purchase of crypto exchange"
@@ -1469,11 +1484,6 @@
     "23:06 30/12",
     "Yahoo hàng hoá",
     "Why Is SoFi Technologies (SOFI) Bringing Tokenized Dollars To Institutions?"
-   ],
-   [
-    "23:05 30/12",
-    "CNBC",
-    "Restaurant bankruptcies hit record high in 2026"
    ],
    [
     "22:56 30/12",
@@ -1516,11 +1526,6 @@
     "Sudan’s FM: Ethiopia has allowed its territory to be used by rebel groups"
    ],
    [
-    "22:11 30/12",
-    "Yahoo hàng hoá",
-    "The Ammunition Boxes in His Nevada Garage Held $7.4 Million in Gold Coins. His Checking Account Held $1,200. When He Died at 69, the Only Heir Was a Cousin Who Worked as a Substitute Teacher"
-   ],
-   [
     "22:08 30/12",
     "Al Jazeera",
     "Indian airline SpiceJet extends flight suspensions as financial woes deepen"
@@ -1544,11 +1549,6 @@
     "21:09 30/12",
     "CNBC",
     "NRG Energy to build $3.2 billion Texas plant under 15-year AI hyperscaler deal"
-   ],
-   [
-    "21:05 30/12",
-    "Al Jazeera",
-    "Tourist bypasses security and parachutes from Tower of Pisa"
    ],
    [
     "20:48 30/12",
@@ -1584,11 +1584,6 @@
     "19:01 30/12",
     "BBC",
     "Six dead during US East Coast storm as West Coast braces for own disruption"
-   ],
-   [
-    "18:56 30/12",
-    "BBC",
-    "Nigerian singer Seyi Vibez wanted by police after concert no-show sparks deadly rampage"
    ],
    [
     "18:43 30/12",
