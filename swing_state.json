@@ -77,7 +77,7 @@
  ],
  "outbox": [],
  "error": null,
- "updated_at": 1798611343.66455,
+ "updated_at": 1798612247.7474287,
  "stats": {
   "n": 1,
   "wins": 0,
@@ -406,7 +406,7 @@
     "ref": 3554.81301,
     "hours": 0,
     "last_hour": null,
-    "last_t": 1798611000,
+    "last_t": 1798611900,
     "status": "PENDING",
     "message_id": 1088
    }
@@ -1200,7 +1200,7 @@
  },
  "last_day": 20817,
  "news": {
-  "at": 1798611343.66455,
+  "at": 1798612247.7474287,
   "trending_yahoo": [
    "OKTA",
    "PANW",
@@ -1220,6 +1220,16 @@
   ],
   "tin": [
    [
+    "13:23 30/12",
+    "CNBC",
+    "Oracle lines up to $15.7 billion from Broadcom for OpenAI chips, report says"
+   ],
+   [
+    "13:20 30/12",
+    "BBC",
+    "Trump suggests Iran could have supplied weaponry to Cuba after US faces criticism at UN"
+   ],
+   [
     "13:07 30/12",
     "CNBC",
     "Trump says patience with 'Cuban dictatorship is not unlimited' as UN chief condemns American strikes"
@@ -1228,6 +1238,21 @@
     "13:06 30/12",
     "CNBC",
     "The boldest bitcoin predictions for 2026 are in — from $25,000 to $150,000"
+   ],
+   [
+    "13:05 30/12",
+    "Al Jazeera",
+    "Residents in India’s Lakshadweep protest as cargo curbs empty shop shelves"
+   ],
+   [
+    "13:05 30/12",
+    "BBC",
+    "'The space mission that's kept me awake at night'"
+   ],
+   [
+    "13:03 30/12",
+    "Al Jazeera",
+    "Google says hackers stole code from Gemini AI models"
    ],
    [
     "13:00 30/12",
@@ -1268,11 +1293,6 @@
     "12:09 30/12",
     "BBC",
     "AI allegations against award-winning Australian writer prompt magazine to remove stories"
-   ],
-   [
-    "12:08 30/12",
-    "BBC",
-    "Trump suggests Iran could have supplied weaponry to Cuba after US faces criticism at UN"
    ],
    [
     "12:07 30/12",
@@ -1430,16 +1450,6 @@
     "The end of the world? Why some experts are worried - and others aren't"
    ],
    [
-    "07:56 30/12",
-    "Al Jazeera",
-    "Muslims in German town to lose prayer space after AfD resolution"
-   ],
-   [
-    "07:45 30/12",
-    "Al Jazeera",
-    "‘Keeps hope alive’: A year of seeking accountability for US foreign policy"
-   ],
-   [
     "07:35 30/12",
     "Yahoo thị trường",
     "U.S. stock futures muted after Wall St ends lower; Fed mins awaited"
@@ -1508,16 +1518,6 @@
     "04:08 30/12",
     "CNBC",
     "Google says attacker stole code of Gemini AI models in cyber breach"
-   ],
-   [
-    "02:26 30/12",
-    "BBC",
-    "Why has the US struck Cuba and what do we know so far?"
-   ],
-   [
-    "23:55 29/12",
-    "CNBC",
-    "Amazon shares are doing something unusual"
    ]
   ],
   "loi": []
