@@ -77,7 +77,7 @@
  ],
  "outbox": [],
  "error": null,
- "updated_at": 1798635658.6016848,
+ "updated_at": 1798636562.530777,
  "stats": {
   "n": 1,
   "wins": 0,
@@ -410,9 +410,9 @@
     ],
     "change_mind": "giá vượt 3.603, tức nhịp giảm từ 3.623 đã bị lấy lại gần hết; hoặc biên bản Fed bớt cứng làm lợi suất và USD giảm mạnh.",
     "ref": 3554.81301,
-    "hours": 6,
-    "last_hour": 499620,
-    "last_t": 1798635300,
+    "hours": 7,
+    "last_hour": 499621,
+    "last_t": 1798636200,
     "status": "OPEN",
     "message_id": 1088,
     "next": [
@@ -435,7 +435,7 @@
     ],
     "slack": 0.1,
     "opened_at": 1798615500,
-    "best": 3527.21244,
+    "best": 3524.72595,
     "worst": 3568.11532
    }
   ],
@@ -1233,25 +1233,50 @@
  },
  "last_day": 20817,
  "news": {
-  "at": 1798635658.6016848,
+  "at": 1798636562.530777,
   "trending_yahoo": [
    "PANW",
-   "CRWD",
    "DIA",
+   "CRWD",
    "OKTA",
    "CSCO",
    "QQQ",
    "SPY",
-   "S",
-   "NET",
-   "FTNT",
    "USO",
-   "ZS",
+   "S",
    "PLTR",
-   "AKAM",
-   "^GSPC"
+   "GLD",
+   "^DJI",
+   "^GSPC",
+   "^GDAXI",
+   "NET"
   ],
   "tin": [
+   [
+    "20:14 30/12",
+    "BBC",
+    "Russia and Ukraine carry out deadly strikes ahead of new year ceasefire"
+   ],
+   [
+    "20:12 30/12",
+    "CNBC",
+    "Trump's Cuba strikes raise stakes for Rubio in 2028"
+   ],
+   [
+    "20:09 30/12",
+    "CNBC",
+    "Stock futures edge higher as Santa rally wavers, traders brace for Fed minutes: Live updates"
+   ],
+   [
+    "20:03 30/12",
+    "BBC",
+    "Judi Dench pays tribute to 'remarkable' adoption rights campaigner Philomena Lee"
+   ],
+   [
+    "19:53 30/12",
+    "Al Jazeera",
+    "How 2027 will be ‘year of the machines’ with fewer jobs for Brits: Report"
+   ],
    [
     "19:52 30/12",
     "Yahoo thị trường",
@@ -1281,11 +1306,6 @@
     "19:34 30/12",
     "Yahoo thị trường",
     "Stock Futures Rise Ahead of Fed Meeting Minutes"
-   ],
-   [
-    "19:30 30/12",
-    "CNBC",
-    "Stock futures edge higher as Santa rally wavers, traders brace for Fed minutes: Live updates"
    ],
    [
     "19:30 30/12",
@@ -1369,11 +1389,6 @@
    ],
    [
     "19:00 30/12",
-    "CNBC",
-    "Trump's Cuba strikes raise stakes for Rubio in 2028"
-   ],
-   [
-    "19:00 30/12",
     "Yahoo hàng hoá",
     "Investors Circle Keeps Goldco Top Gold IRA Company To Start 2027"
    ],
@@ -1426,11 +1441,6 @@
     "18:30 30/12",
     "Yahoo hàng hoá",
     "NEVADA KING REVIEWS 2026 ACHIEVEMENTS AND DISCUSSES 2027 EXPLORATION STRATEGY"
-   ],
-   [
-    "18:29 30/12",
-    "BBC",
-    "Russia and Ukraine carry out deadly strikes ahead of new year ceasefire"
    ],
    [
     "18:28 30/12",
@@ -1501,16 +1511,6 @@
     "17:13 30/12",
     "CNBC",
     "From diamonds to wine, luxury investments are in a downturn — but 'emotional dividends' are paying out"
-   ],
-   [
-    "16:54 30/12",
-    "BBC",
-    "Adoption rights campaigner Philomena Lee dies"
-   ],
-   [
-    "16:16 30/12",
-    "Al Jazeera",
-    "UN warns heavy rain worsening Gaza crisis as tents flood for second day"
    ],
    [
     "15:25 30/12",
