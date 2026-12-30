@@ -77,7 +77,7 @@
  ],
  "outbox": [],
  "error": null,
- "updated_at": 1798654546.667541,
+ "updated_at": 1798655457.5258098,
  "stats": {
   "n": 1,
   "wins": 0,
@@ -481,14 +481,14 @@
     "ref": 3545,
     "hours": 2,
     "last_hour": 499626,
-    "last_t": 1798654200,
+    "last_t": 1798655100,
     "status": "OPEN",
     "message_id": 1088,
     "next": [],
     "slack": 0.1,
     "opened_at": 1798651500,
     "best": 3513.82691,
-    "worst": 3520.6309,
+    "worst": 3522.75472,
     "outcome": null,
     "exit": null,
     "closed_at": null,
@@ -1286,7 +1286,7 @@
  },
  "last_day": 20817,
  "news": {
-  "at": 1798654546.667541,
+  "at": 1798655457.5258098,
   "trending_yahoo": [
    "BB",
    "CRWD",
@@ -1305,6 +1305,51 @@
    "SNAP"
   ],
   "tin": [
+   [
+    "01:24 31/12",
+    "Yahoo hàng hoá",
+    "US Dollar Nudges Higher Against Canada's Loonie on Rate Hike Expectations"
+   ],
+   [
+    "01:23 31/12",
+    "Yahoo thị trường",
+    "Bitcoin is headed for its first back-to-back losing years ever: ' The depths of despair'"
+   ],
+   [
+    "01:23 31/12",
+    "Yahoo thị trường",
+    "Amazon and 4 Other Tech Giants Could Outspend the Rest of the S&P 500 and Still Disappoint Wall Street"
+   ],
+   [
+    "01:20 31/12",
+    "Yahoo thị trường",
+    "If You'd Invested $10,000 in the S&P 500 on the Last Day of 2025, You'd Have $10,980"
+   ],
+   [
+    "01:11 31/12",
+    "Yahoo thị trường",
+    "Stock market factors are converging for a 'sloppier mess' in 2027, strategist warns"
+   ],
+   [
+    "01:10 31/12",
+    "Yahoo thị trường",
+    "Did The Market Get Marvell Stock Right?"
+   ],
+   [
+    "01:09 31/12",
+    "Yahoo hàng hoá",
+    "Exchange-Traded Funds Lower as US Equities Drop After Midday"
+   ],
+   [
+    "01:06 31/12",
+    "Yahoo hàng hoá",
+    "Russian-flagged tankers carry 43% of shadow fleet oil exports - KSE Institute"
+   ],
+   [
+    "01:06 31/12",
+    "Yahoo hàng hoá",
+    "Russia's Urals discount hits record above $42 as crude slips below $50"
+   ],
    [
     "01:02 31/12",
     "CNBC",
@@ -1411,31 +1456,6 @@
     "Switzerland offers to negotiate US-Cuba crisis as European criticism grows"
    ],
    [
-    "23:50 30/12",
-    "Yahoo thị trường",
-    "If a Bear Market Is Coming in 2027, This Was Warren Buffett's Best Investing Advice"
-   ],
-   [
-    "23:40 30/12",
-    "Yahoo thị trường",
-    "Arista Stock Prices In Growth Management Expects To Slow"
-   ],
-   [
-    "23:34 30/12",
-    "Yahoo thị trường",
-    "Accelerating Store Openings Underpin Ross Stores’ (ROST) Growth Trajectory"
-   ],
-   [
-    "23:32 30/12",
-    "Yahoo thị trường",
-    "Vulcan Materials (VMC) Declined Despite EPS Beat as Shipment Growth Lags Expectations"
-   ],
-   [
-    "23:31 30/12",
-    "Yahoo thị trường",
-    "Interest Rate Pressures and Private Equity Dynamics Create Headwind for Brookfield Corporation (BN)"
-   ],
-   [
     "23:28 30/12",
     "Yahoo hàng hoá",
     "EIA: U.S. crude stocks rise, gasoline inventories fall"
@@ -1486,34 +1506,14 @@
     "Cuba 'will not kneel before the empire', President Díaz-Canel says"
    ],
    [
-    "23:08 30/12",
-    "Yahoo hàng hoá",
-    "US Stock Market Santa Rally Hopes Struggle Ahead Of Fed Minutes – Bitcoin Tracks First Gain In 5 Sessions, Oil Falls On High Inventory Build"
-   ],
-   [
-    "23:06 30/12",
-    "Yahoo hàng hoá",
-    "Why Is SoFi Technologies (SOFI) Bringing Tokenized Dollars To Institutions?"
-   ],
-   [
     "22:56 30/12",
     "Al Jazeera",
     "How close is Iraq to gaining control over Iran-aligned Kataib Hezbollah?"
    ],
    [
-    "22:56 30/12",
-    "Yahoo hàng hoá",
-    "US Petroleum Inventories See Major Growth As Year Ends"
-   ],
-   [
     "22:35 30/12",
     "BBC",
     "Bishop says more than 30 Christians beheaded in Mozambique"
-   ],
-   [
-    "22:34 30/12",
-    "Yahoo hàng hoá",
-    "Value per Security"
    ],
    [
     "22:32 30/12",
@@ -1603,7 +1603,7 @@
   ],
   "loi": []
  },
- "shock_check": 1798651884.2891293,
+ "shock_check": 1798655457.5258098,
  "shocks_sent": {
   "BZ=F": "2026-12-30"
  }
