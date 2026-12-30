@@ -77,7 +77,7 @@
  ],
  "outbox": [],
  "error": null,
- "updated_at": 1798599202.037289,
+ "updated_at": 1798599313.421008,
  "stats": {
   "n": 1,
   "wins": 0,
@@ -261,21 +261,20 @@
     "ref": 3563.74683,
     "hours": 0,
     "last_hour": null,
-    "last_t": 1798598700,
+    "last_t": 1798599000,
     "status": "PENDING",
     "message_id": 1081
    }
   ],
   "outbox": [],
-  "seen": "2026-12-29-sell-3580",
+  "seen": "2026-12-30-tin-houthi-a-rap-xe-ut",
   "note": {
-   "at": 1798560417.6982362,
-   "action": "SELL",
+   "at": 1798599313.421008,
+   "action": "ALERT",
    "why": [
-    "Giá vừa thủng đáy đôi 3.567 (22 và 23/12), xuống 3.560. Đỉnh hồi vẫn thấp dần: 3.663, 3.643, hôm nay 3.623.",
-    "Không bán đuổi ở 3.563 vì cuối năm giao dịch mỏng, cú thủng có thể là quét giả. Chờ hồi về 3.580, vùng vừa vỡ; SL trên đỉnh hôm nay. Chỉ nhồi khi thủng 3.546, đáy ngày 26/11.",
-    "Lợi suất Mỹ 10 năm lên quanh 5,1%, USD sát đỉnh 21 tháng, thị trường nghiêng về Fed tăng lãi suất tháng 1. Vụ Mỹ đánh Cuba và các vụ tấn công tàu gần Hormuz chưa kéo được tiền vào vàng.",
-    "Lệnh chờ hết hạn 01:00 ngày 31/12, trước biên bản họp Fed. Nếu đã khớp thì phải xét lại trước giờ đó."
+    "Houthi nói đã đánh cơ sở năng lượng ở Najran, Jazan và một trạm bơm của Aramco phía đông Yanbu. Ả Rập Xê Út chưa xác nhận thiệt hại.",
+    "Giá dầu chưa phản ứng: Brent còn giảm sáng nay vì tồn kho Mỹ tăng mạnh. Vàng vẫn quanh 3.551, USD mạnh lên. Lý do bán chưa đổi.",
+    "Điều sẽ làm tôi xét lại: xác nhận xuất khẩu dầu qua Yanbu bị gián đoạn, hoặc dầu bật mạnh kéo vàng tăng theo."
    ]
   },
   "error": null,
@@ -289,7 +288,8 @@
    "2026-12-28-huy-ban-3662",
    "2026-12-28-sell-3624",
    "2026-12-29-tin-my-danh-cuba",
-   "2026-12-29-sell-3580"
+   "2026-12-29-sell-3580",
+   "2026-12-30-tin-houthi-a-rap-xe-ut"
   ],
   "queued": null,
   "alerts": [
@@ -297,6 +297,11 @@
     "at": 1798540777.672049,
     "id": "2026-12-29-tin-my-danh-cuba",
     "event": "Mỹ không kích Cuba (chiều 28/12 giờ VN)"
+   },
+   {
+    "at": 1798599313.421008,
+    "id": "2026-12-30-tin-houthi-a-rap-xe-ut",
+    "event": "Houthi nói đã đánh cơ sở dầu Ả Rập Xê Út, dọa 7 cảng Biển Đỏ (đêm 29/12)"
    }
   ]
  },
@@ -1043,7 +1048,7 @@
  },
  "last_day": 20817,
  "news": {
-  "at": 1798599202.037289,
+  "at": 1798599313.421008,
   "trending_yahoo": [
    "CBRL",
    "OKTA",
