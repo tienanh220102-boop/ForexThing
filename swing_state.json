@@ -77,7 +77,7 @@
  ],
  "outbox": [],
  "error": null,
- "updated_at": 1798665384.2968204,
+ "updated_at": 1798666251.0096912,
  "stats": {
   "n": 1,
   "wins": 0,
@@ -481,7 +481,7 @@
     "ref": 3545,
     "hours": 5,
     "last_hour": 499629,
-    "last_t": 1798665000,
+    "last_t": 1798665900,
     "status": "OPEN",
     "message_id": 1088,
     "next": [],
@@ -1286,7 +1286,7 @@
  },
  "last_day": 20817,
  "news": {
-  "at": 1798665384.2968204,
+  "at": 1798666251.0096912,
   "trending_yahoo": [
    "BB",
    "PLTR",
@@ -1306,9 +1306,44 @@
   ],
   "tin": [
    [
-    "04:15 31/12",
+    "04:27 31/12",
+    "Yahoo hàng hoá",
+    "TSX Closer: Index Gives Back Prior Session's Gains as Base Metals Lead Declines"
+   ],
+   [
+    "04:26 31/12",
     "CNBC",
     "Dow drops nearly 500 points as tech weakness drags market to a third losing day: Live updates"
+   ],
+   [
+    "04:17 31/12",
+    "CNBC",
+    "Short-term Treasury yields inch lower as investors assess Fed minutes"
+   ],
+   [
+    "04:09 31/12",
+    "Yahoo thị trường",
+    "Australian Stock Market Today: ASX 200 Futures Slip On Higher US Yield Pressure"
+   ],
+   [
+    "04:07 31/12",
+    "Yahoo thị trường",
+    "Sector Update: Energy Stocks Lower in Late Afternoon Trading"
+   ],
+   [
+    "04:07 31/12",
+    "Yahoo hàng hoá",
+    "Precious metals ranked on 2027 potential"
+   ],
+   [
+    "04:06 31/12",
+    "Yahoo thị trường",
+    "Fed Minutes Showed Continued Hawkishness From Policymakers. Stocks Fell For The Third Day in a Row."
+   ],
+   [
+    "04:04 31/12",
+    "Yahoo thị trường",
+    "Super Micro's Backlog Waits on Customer Build-Outs"
    ],
    [
     "04:03 31/12",
@@ -1324,11 +1359,6 @@
     "04:02 31/12",
     "CNBC",
     "Snap agrees to pay up to $500 million in settlement with state AGs over child social media use"
-   ],
-   [
-    "04:01 31/12",
-    "CNBC",
-    "Short-term Treasury yields inch lower as investors assess Fed minutes"
    ],
    [
     "04:00 31/12",
@@ -1426,11 +1456,6 @@
     "Michael Burry Swapped His NVIDIA Calls for Broadcom Last Week. Broadcom Has Climbed 26% in a Month, While NVIDIA Is Falling 3% Today"
    ],
    [
-    "02:49 31/12",
-    "Yahoo thị trường",
-    "Why Ondas Stock Hinges On March Margin Results"
-   ],
-   [
     "02:47 31/12",
     "CNBC",
     "Prediction market traders are split on rate outlook for 2027"
@@ -1444,21 +1469,6 @@
     "02:43 31/12",
     "CNBC",
     "Fed officials see more rate hikes ahead, with some open to bigger moves, minutes show"
-   ],
-   [
-    "02:42 31/12",
-    "Yahoo thị trường",
-    "If the Stock Market Crashes in 2027, Here's the 1 ETF I'm Still Buying"
-   ],
-   [
-    "02:41 31/12",
-    "Yahoo thị trường",
-    "Don’t wait: Buy these stocks before a 10–15% rally"
-   ],
-   [
-    "02:32 31/12",
-    "Yahoo thị trường",
-    "$1,000 in Estée Lauder Grew to Roughly $5,000 by the End of 2021. Five Years Later, It’s Back Down to About $1,500"
    ],
    [
     "02:32 31/12",
@@ -1496,24 +1506,9 @@
     "Long-Term Signal Says 'Buy the Dip' on This Gold Mining Stock"
    ],
    [
-    "02:10 31/12",
-    "Yahoo hàng hoá",
-    "Oil Refiners Poised for 'Above-Midcycle' Profitability in 2027 Amid Supply Disruptions, TPH Says"
-   ],
-   [
     "02:08 31/12",
     "Al Jazeera",
     "Netanyahu denies knowledge of Israel intel-sharing on Iran drones in Cuba"
-   ],
-   [
-    "01:51 31/12",
-    "Yahoo hàng hoá",
-    "Cuba holds 4% of world's cobalt reserves but its main mine stands idle"
-   ],
-   [
-    "01:49 31/12",
-    "Yahoo hàng hoá",
-    "Update: US Equity Indexes Fall as Markets Weigh Diverging Signals From Washington, Havana"
    ],
    [
     "01:49 31/12",
@@ -1603,7 +1598,7 @@
   ],
   "loi": []
  },
- "shock_check": 1798662647.2263227,
+ "shock_check": 1798666251.0096912,
  "shocks_sent": {
   "BZ=F": "2026-12-30"
  }
