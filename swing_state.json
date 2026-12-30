@@ -77,7 +77,7 @@
  ],
  "outbox": [],
  "error": null,
- "updated_at": 1798638342.791332,
+ "updated_at": 1798639257.216809,
  "stats": {
   "n": 1,
   "wins": 0,
@@ -412,7 +412,7 @@
     "ref": 3554.81301,
     "hours": 7,
     "last_hour": 499621,
-    "last_t": 1798638000,
+    "last_t": 1798638900,
     "status": "OPEN",
     "message_id": 1088,
     "next": [
@@ -492,13 +492,6 @@
  },
  "tape": {
   "d1": [
-   [
-    "04:00 19/11",
-    3726.2,
-    3728.3,
-    3723.3,
-    3725.2
-   ],
    [
     "05:00 19/11",
     3724.8,
@@ -706,8 +699,8 @@
     "05:00 30/12",
     3542.9,
     3571.9,
-    3527.2,
-    3528.0
+    3521.4,
+    3536.2
    ]
   ],
   "h4": [
@@ -1002,18 +995,11 @@
     "17:00 30/12",
     3548.6,
     3551.1,
-    3527.2,
-    3528.0
+    3521.4,
+    3536.2
    ]
   ],
   "h1": [
-   [
-    "14:00 29/12",
-    3615.9,
-    3621.1,
-    3611.5,
-    3611.8
-   ],
    [
     "15:00 29/12",
     3612.1,
@@ -1216,10 +1202,17 @@
     3539.3,
     3527.2,
     3528.0
+   ],
+   [
+    "20:00 30/12",
+    3528.4,
+    3540.7,
+    3521.4,
+    3536.2
    ]
   ]
  },
- "tape_at": 1798635658.6016848,
+ "tape_at": 1798639257.216809,
  "ai_error": null,
  "last_view": {
   "at": 1798585254.5130138,
@@ -1233,7 +1226,7 @@
  },
  "last_day": 20817,
  "news": {
-  "at": 1798638342.791332,
+  "at": 1798639257.216809,
   "trending_yahoo": [
    "PANW",
    "DIA",
@@ -1253,14 +1246,59 @@
   ],
   "tin": [
    [
+    "20:55 30/12",
+    "CNBC",
+    "S&P 500 futures edge higher as Santa rally wavers, traders brace for Fed minutes: Live updates"
+   ],
+   [
+    "20:51 30/12",
+    "Al Jazeera",
+    "‘Houthis of the Caribbean’: Could Cuba threaten shipping as the US claims?"
+   ],
+   [
+    "20:50 30/12",
+    "Yahoo thị trường",
+    "If You'd Put $10,000 Into Bitcoin and the S&P 500 5 Years Ago, Only 1 Bet Would Have Grown"
+   ],
+   [
+    "20:49 30/12",
+    "Yahoo thị trường",
+    "Update: US Equity Futures Rise Pre-Bell as Traders Await Fed December Minutes"
+   ],
+   [
+    "20:48 30/12",
+    "CNBC",
+    "Trump's Cuba strikes raise stakes for Rubio in 2028"
+   ],
+   [
+    "20:48 30/12",
+    "CNBC",
+    "Treasury yields edge higher ahead of Fed minutes, as traders weigh a January hike"
+   ],
+   [
+    "20:35 30/12",
+    "Yahoo thị trường",
+    "Buy, Sell Or Hold Lowe's Stock At $220?"
+   ],
+   [
+    "20:35 30/12",
+    "Yahoo hàng hoá",
+    "2 Beaten-Down AI Chip Stocks That Could Help Make You a Fortune"
+   ],
+   [
+    "20:33 30/12",
+    "Yahoo hàng hoá",
+    "He Collected Empty Cans for a Living. But His Secret Investing Habit Made Him a Millionaire"
+   ],
+   [
     "20:33 30/12",
     "CNBC",
     "Oracle lines up to $15.7 billion from Broadcom for OpenAI chips, report says"
    ],
    [
-    "20:28 30/12",
-    "CNBC",
-    "S&P 500 futures edge higher as Santa rally wavers, traders brace for Fed minutes: Live updates"
+    "20:30 30/12",
+    "Yahoo thị trường",
+    "Staples Fund XLP Beat The S&P 500 By $9,100 On $100,000 In A Year. Buy More?"
    ],
    [
     "20:27 30/12",
@@ -1273,9 +1311,44 @@
     "Bombshell court ruling takes down one of crypto’s hottest trades"
    ],
    [
+    "20:25 30/12",
+    "Yahoo thị trường",
+    "Don’t Overweight Technology: Demmert’s 2027 Portfolio Allocation Advice"
+   ],
+   [
     "20:24 30/12",
     "Yahoo hàng hoá",
     "Canada futures flat ahead of Fed minutes; tests TSX’s 12% annual rally"
+   ],
+   [
+    "20:24 30/12",
+    "Yahoo thị trường",
+    "We May Be Witnessing a Historic Rotation Into Healthcare Stocks (and I'm Not Talking About Eli Lilly)"
+   ],
+   [
+    "20:24 30/12",
+    "Yahoo thị trường",
+    "This Is the Largest Stock in the S&P 500 Index With a 5%+ Dividend Yield"
+   ],
+   [
+    "20:21 30/12",
+    "Yahoo thị trường",
+    "HSBC Sets S&P 500 Target of 8,500 for 2027 as Corporate Earnings Growth Expected to Continue"
+   ],
+   [
+    "20:20 30/12",
+    "Yahoo thị trường",
+    "Salesforce Is Down 21% in a Month. What Will It Take to Get CRM Stock Back to $195?"
+   ],
+   [
+    "20:20 30/12",
+    "Yahoo thị trường",
+    "Why Molina Stock Rose While Its Profit Shrank"
+   ],
+   [
+    "20:20 30/12",
+    "Yahoo thị trường",
+    "Why Lululemon's China Growth Isn't Enough For The Stock"
    ],
    [
     "20:15 30/12",
@@ -1293,11 +1366,6 @@
     "Train crashes into SUV stuck on railway tracks in New York"
    ],
    [
-    "20:12 30/12",
-    "CNBC",
-    "Trump's Cuba strikes raise stakes for Rubio in 2028"
-   ],
-   [
     "20:10 30/12",
     "Yahoo thị trường",
     "Your Qualcomm Stock Is Cheaper, Not Safer"
@@ -1309,28 +1377,8 @@
    ],
    [
     "20:10 30/12",
-    "Yahoo thị trường",
+    "Yahoo hàng hoá",
     "Canadian Stock Market Today: TSX Futures Nudge Higher On Hawkish Fed Minutes Watch"
-   ],
-   [
-    "20:09 30/12",
-    "Yahoo thị trường",
-    "US Stock Market Today: S&P 500 Futures Edge Up As Traders Parse Fed Minutes"
-   ],
-   [
-    "20:06 30/12",
-    "Yahoo thị trường",
-    "US Equity Futures Rise Pre-Bell as Traders Await Fed December Minutes"
-   ],
-   [
-    "20:05 30/12",
-    "Yahoo thị trường",
-    "Own IBM? The Price Changed More Than The Company"
-   ],
-   [
-    "20:05 30/12",
-    "Yahoo thị trường",
-    "Is Planet Labs Stock Riskier Than You Think?"
    ],
    [
     "20:03 30/12",
@@ -1338,29 +1386,9 @@
     "Judi Dench pays tribute to 'remarkable' adoption rights campaigner Philomena Lee"
    ],
    [
-    "20:03 30/12",
-    "Yahoo thị trường",
-    "Prediction: Nvidia Will Be Worth This Much by Year-End 2027"
-   ],
-   [
     "20:02 30/12",
     "BBC",
-    "A Ukrainian's double life as a stage director and air defence volunteer"
-   ],
-   [
-    "20:00 30/12",
-    "Yahoo thị trường",
-    "How Low Can D-Wave Stock Go?"
-   ],
-   [
-    "19:55 30/12",
-    "Yahoo thị trường",
-    "ServiceNow Stock Lost About Half As Its Cash Grew"
-   ],
-   [
-    "19:55 30/12",
-    "Yahoo thị trường",
-    "2026 Marked the 50th Anniversary of Vanguard's First Index Fund. Here's Why Investors Should Keep Buying Low-Cost ETFs in 2027."
+    "Watch: Combining life on Kyiv's front line and backstage at the ballet"
    ],
    [
     "19:53 30/12",
@@ -1368,19 +1396,9 @@
     "How 2027 will be ‘year of the machines’ with fewer jobs for Brits: Report"
    ],
    [
-    "19:52 30/12",
-    "Yahoo thị trường",
-    "Premarket movers: Cybersecurity stocks jump; Northrop Grumman, Roper slide"
-   ],
-   [
     "19:51 30/12",
     "BBC",
     "New Dune film to be released in China despite cancellation of premiere"
-   ],
-   [
-    "19:50 30/12",
-    "Yahoo thị trường",
-    "Merck's China Worry Has Faded, Its Vaccine Test Hasn't"
    ],
    [
     "19:49 30/12",
@@ -1391,6 +1409,16 @@
     "19:45 30/12",
     "Yahoo hàng hoá",
     "ExxonMobil's Fuel Profit Isn't All From The Shortage"
+   ],
+   [
+    "19:32 30/12",
+    "Yahoo hàng hoá",
+    "Revival Gold Inc. (TSXV: RVG) Reviews 2026 Accomplishments, Highlighting Project Advancements and Significant Financing"
+   ],
+   [
+    "19:32 30/12",
+    "Yahoo hàng hoá",
+    "Cambria Gold Mines (TSXV: CAMB) Amends Royalty Agreement with Sprott, Extends Buy-Back Option"
    ],
    [
     "19:30 30/12",
@@ -1408,11 +1436,6 @@
     "Cambria Gold Mines Announces Amendment to Sprott Royalty and Issuance of Consideration Shares"
    ],
    [
-    "19:24 30/12",
-    "Yahoo hàng hoá",
-    "US Dollar Rises Early Wednesday Ahead of Chicago PMI, Oil Stocks, FOMC Minutes"
-   ],
-   [
     "19:23 30/12",
     "Al Jazeera",
     "Why is Israel joining UNICEF’s board despite killing 21,000 children?"
@@ -1426,16 +1449,6 @@
     "19:01 30/12",
     "BBC",
     "Six dead during US East Coast storm as West Coast braces for own disruption"
-   ],
-   [
-    "19:01 30/12",
-    "Yahoo hàng hoá",
-    "What’s next for markets? Analyst shares his outlook for stocks, forex, gold"
-   ],
-   [
-    "19:00 30/12",
-    "Yahoo hàng hoá",
-    "Investors Circle Keeps Goldco Top Gold IRA Company To Start 2027"
    ],
    [
     "18:59 30/12",
@@ -1459,11 +1472,6 @@
    ],
    [
     "18:43 30/12",
-    "Yahoo hàng hoá",
-    "Easing Oil Bills, Tech Optimism Lift European Bourses Midday"
-   ],
-   [
-    "18:43 30/12",
     "BBC",
     "What reasons are US leaders giving for Cuba strikes?"
    ],
@@ -1483,11 +1491,6 @@
     "Resident investigated after eight killed in German building collapse"
    ],
    [
-    "18:30 30/12",
-    "Yahoo hàng hoá",
-    "NEVADA KING REVIEWS 2026 ACHIEVEMENTS AND DISCUSSES 2027 EXPLORATION STRATEGY"
-   ],
-   [
     "18:28 30/12",
     "Al Jazeera",
     "Iraq says progress made in al-Zaidi’s talks with Iran-aligned armed group"
@@ -1503,11 +1506,6 @@
     "Bangladesh launches security crackdown after Sheikh Hasina’s failed return"
    ],
    [
-    "17:49 30/12",
-    "Al Jazeera",
-    "Why Iran has warned South Korea over naval operations near Hormuz"
-   ],
-   [
     "17:47 30/12",
     "BBC",
     "Google says cutting-edge AI code stolen in Christmas hack"
@@ -1521,11 +1519,6 @@
     "17:28 30/12",
     "BBC",
     "Co-pilot who survived Nigeria plane crash dies in hospital"
-   ],
-   [
-    "17:15 30/12",
-    "CNBC",
-    "Treasury yields edge higher ahead of Fed minutes, as traders weigh a January hike"
    ],
    [
     "17:13 30/12",
