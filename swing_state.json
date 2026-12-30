@@ -77,7 +77,7 @@
  ],
  "outbox": [],
  "error": null,
- "updated_at": 1798668403.9324384,
+ "updated_at": 1798668946.8556962,
  "stats": {
   "n": 1,
   "wins": 0,
@@ -481,14 +481,14 @@
     "ref": 3545,
     "hours": 6,
     "last_hour": 499630,
-    "last_t": 1798668000,
+    "last_t": 1798668600,
     "status": "OPEN",
     "message_id": 1088,
     "next": [],
     "slack": 0.1,
     "opened_at": 1798651500,
     "best": 3513.82691,
-    "worst": 3537.19359,
+    "worst": 3538.22975,
     "outcome": null,
     "exit": null,
     "closed_at": null,
@@ -1291,25 +1291,30 @@
  },
  "last_day": 20817,
  "news": {
-  "at": 1798668403.9324384,
+  "at": 1798668946.8556962,
   "trending_yahoo": [
    "BB",
    "PLTR",
-   "USO",
    "CRWD",
+   "USO",
    "^GSPC",
+   "RBRK",
    "OKTA",
    "^DJI",
-   "RBRK",
-   "^IXIC",
-   "SNAP",
-   "META",
    "RGC",
-   "AVPT",
    "ABT",
-   "GLD"
+   "SNAP",
+   "LEN",
+   "AVPT",
+   "NET",
+   "TSLA"
   ],
   "tin": [
+   [
+    "04:48 31/12",
+    "Al Jazeera",
+    "Sudan presents UN with evidence of drone attacks from Ethiopia"
+   ],
    [
     "04:47 31/12",
     "Yahoo thị trường",
@@ -1504,11 +1509,6 @@
     "02:17 31/12",
     "BBC",
     "Bonding at Bite Club: The shark attack survivor group you hope to never join"
-   ],
-   [
-    "02:08 31/12",
-    "Al Jazeera",
-    "Netanyahu denies knowledge of Israel intel-sharing on Iran drones in Cuba"
    ],
    [
     "01:49 31/12",
