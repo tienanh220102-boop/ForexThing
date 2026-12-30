@@ -77,7 +77,7 @@
  ],
  "outbox": [],
  "error": null,
- "updated_at": 1798668946.8556962,
+ "updated_at": 1798669847.5597007,
  "stats": {
   "n": 1,
   "wins": 0,
@@ -481,7 +481,7 @@
     "ref": 3545,
     "hours": 6,
     "last_hour": 499630,
-    "last_t": 1798668600,
+    "last_t": 1798669500,
     "status": "OPEN",
     "message_id": 1088,
     "next": [],
@@ -1291,7 +1291,7 @@
  },
  "last_day": 20817,
  "news": {
-  "at": 1798668946.8556962,
+  "at": 1798669847.5597007,
   "trending_yahoo": [
    "BB",
    "PLTR",
@@ -1310,6 +1310,31 @@
    "TSLA"
   ],
   "tin": [
+   [
+    "05:21 31/12",
+    "CNBC",
+    "Snap agrees to pay up to $500 million in settlement with state AGs over child social media use"
+   ],
+   [
+    "05:17 31/12",
+    "Yahoo hàng hoá",
+    "Oil prices rise as trouble returns to the Strait of Hormuz"
+   ],
+   [
+    "05:12 31/12",
+    "Yahoo hàng hoá",
+    "Loonie weakens slightly amid climb in the U.S. dollar after hawkish Fed minutes"
+   ],
+   [
+    "05:12 31/12",
+    "Yahoo thị trường",
+    "Stock Market Today, Dec. 30: IonQ Rises, Defying the Broader Market's Decline"
+   ],
+   [
+    "05:11 31/12",
+    "Yahoo thị trường",
+    "Stock Market Today, Dec. 30: Grab Falls to 12-Month Low on Heavy Trading Volume"
+   ],
    [
     "04:48 31/12",
     "Al Jazeera",
@@ -1401,11 +1426,6 @@
     "‘A sad, sick joke’: Schumer picks pro-Israel Fetterman for top Senate panel"
    ],
    [
-    "04:02 31/12",
-    "CNBC",
-    "Snap agrees to pay up to $500 million in settlement with state AGs over child social media use"
-   ],
-   [
     "04:00 31/12",
     "Al Jazeera",
     "Will the US strike on Cuba bolster China’s claim on Taiwan?"
@@ -1421,13 +1441,8 @@
     "The S&P 500 May Have Cooled Off in Recent Months, but One of Warren Buffett's Favorite Market Indicators Is Still Sending an Ominous Warning to Wall Street"
    ],
    [
-    "03:49 31/12",
-    "Yahoo thị trường",
-    "TeraWulf Sinks 8% as AI Infrastructure and Bitcoin Miners Slide With the Market"
-   ],
-   [
     "03:42 31/12",
-    "Yahoo thị trường",
+    "Yahoo hàng hoá",
     "Sector Update: Energy"
    ],
    [
@@ -1459,16 +1474,6 @@
     "03:00 31/12",
     "Yahoo hàng hoá",
     "BC-OILS"
-   ],
-   [
-    "03:00 31/12",
-    "Yahoo hàng hoá",
-    "BC-Gold-Silver"
-   ],
-   [
-    "03:00 31/12",
-    "Yahoo hàng hoá",
-    "TRIPLE ONE METALS SIGNS DEFINITIVE AGREEMENT TO ACQUIRE 300 MINERAL CLAIMS COVERING 7,500 HECTARES, MORE THAN DOUBLING ITS CALEDONIA BROOK PROJECT IN CENTRAL NEWFOUNDLAND"
    ],
    [
     "02:59 31/12",
@@ -1593,7 +1598,7 @@
   ],
   "loi": []
  },
- "shock_check": 1798666251.0096912,
+ "shock_check": 1798669847.5597007,
  "shocks_sent": {
   "BZ=F": "2026-12-30"
  }
