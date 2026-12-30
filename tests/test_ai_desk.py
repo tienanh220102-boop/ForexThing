@@ -31,7 +31,7 @@ class AiDesk(unittest.TestCase):
         self.assertEqual([k for k, _ in ev], ['FILL', 'FILL', 'CLOSE'])
         self.assertEqual((c['outcome'], c['sl'], c['exit']), ('TP', 3614, 3535))
         self.assertAlmostEqual(c['net_r'], (.4 * 127 + .3 * 69 + .3 * 31) / 24.8, delta=.03)
-        self.assertIn('từ lúc xác nhận hướng, giá đi +105.0 USD', ad.close_message(c, ad.stats({'cycles': [c]})))
+        self.assertIn('ĐÓNG SELL VÀNG 3,535.0', ad.close_message(c, ad.stats({'cycles': [c]})))
 
     def test_first_stop_is_minus_one_r_and_never_adds_before_first_fill(self):
         c = ad.build(order(cancel_below=None), 3640, T0)
@@ -64,7 +64,7 @@ class AiDesk(unittest.TestCase):
         ev = ad.advance(c, [bar(5, 3607, 3609, 3602, 3603), bar(6, 3603, 3604, 3598, 3599)])
         self.assertEqual([(k, x['price'], x['sl']) for k, x in ev], [('FILL', 3599, 3640)])                            # gia luc bot thay, khong phai 3603
         self.assertAlmostEqual(c['risk'], .5 * 41)
-        self.assertIn('vào SELL ngay', ad.fill_message(c, ev[0][1])); self.assertIn('khi quay đầu ở cản: giá lên tới', ad.open_message(c))
+        self.assertIn('vào SELL ngay', ad.fill_message(c, ev[0][1])); self.assertIn('quay đầu ở cản <b>3,612', ad.open_message(c))
         ad.advance(c, [bar(7, 3599, 3600, 3568, 3569), bar(8, 3569, 3570, 3500, 3505)])
         self.assertEqual((c['outcome'], len(c['fills'])), ('TP', 2))
 
@@ -122,7 +122,7 @@ class AiDesk(unittest.TestCase):
     def test_small_zone_has_own_sl_then_large_zone_takes_over(self):
         c = ad.build(self.split(), 3600, T0)
         self.assertAlmostEqual(c['risk'], .3 * 2 + .3 * 26 + .4 * 23)          # can be, nhoi, dinh SL, roi thua tiep can lon
-        self.assertIn('dính SL thì chờ tiếp cản lớn', ad.open_message(c)); self.assertIn('lời/lỗ 4.6', ad.open_message(c))
+        self.assertIn('cản lớn <b>3,625', ad.open_message(c))
         ad.advance(c, [bar(0, 3600, 3612, 3599, 3611), bar(1, 3611, 3612, 3604, 3605), bar(2, 3605, 3606, 3600, 3602)])
         self.assertEqual((c['sl'], [x['kind'] for x in c['legs']], len(c['next'])), (3618, ['turn', 'stop'], 2)); self.assertAlmostEqual(c['risk'], .3 * 4 + .3 * 26)
         self.assertIsNone(ad.next_zone({**c, 'outcome': 'TP'}))
@@ -141,7 +141,7 @@ class AiDesk(unittest.TestCase):
     def test_breakdown_before_zone_enters_instead_of_cancelling(self):
         o = self.split(); o['cancel_below'] = None; o['legs'][2]['sl'] = 3600
         c = ad.build(o, 3600, T0)
-        self.assertIn('không bỏ lệnh', ad.open_message(c))
+        self.assertIn('3. SELL STOP <b>3,580', ad.open_message(c))
         ev = ad.advance(c, [bar(0, 3600, 3601, 3578, 3579)])
         self.assertEqual((ev[0][1]['price'], c['status'], c['sl'], len(c['legs'])), (3580, 'OPEN', 3600, 1)); self.assertAlmostEqual(c['risk'], .3 * 20)
         ad.advance(c, [bar(1, 3579, 3580, 3539, 3541)]); self.assertEqual(c['outcome'], 'TP')
@@ -154,7 +154,7 @@ class AiDesk(unittest.TestCase):
         o = dict(id='u', decided_at=iso(T0 + 900), action='UPDATE', target=c['id'], cancel_below=None, why=['doi vung'],
                  legs=[dict(kind='turn', touch=3608, price=3602, w=.5, sl=3616), dict(kind='stop', price=3580, w=.3, sl=3600)])
         t = ad.update(c, o, [bar(2, 3600, 3601, 3599, 3600)])
-        self.assertIn('vẫn giữ lệnh', t); self.assertEqual((c['status'], c['sl'], c['tp'], c['legs'][0]['touch'], c['cancel_below']), ('PENDING', 3616, 3540, 3608, None))
+        self.assertIsNone(t); self.assertEqual((c['status'], c['sl'], c['tp'], c['legs'][0]['touch'], c['cancel_below']), ('PENDING', 3616, 3540, 3608, None))
         ad.advance(c, [bar(3, 3600, 3601, 3578, 3579)]); self.assertEqual(c['status'], 'OPEN')
         with self.assertRaisesRegex(ValueError, 'da khop'):
             ad.update(c, o, [bar(4, 3579, 3580, 3578, 3579)])
@@ -187,7 +187,7 @@ class AiDesk(unittest.TestCase):
             return ad.build(order(tp=3500, cancel_below=None, legs=[dict(kind='market', w=.4, sl=3620), dict(kind='stop', price=3570, w=.3, sl=3580, close=5, **kw)]), 3600, T0)
         down = [bar(0, 3600, 3601, 3590, 3591), bar(1, 3591, 3592, 3565, 3568)]
         c = make(own=True)
-        self.assertAlmostEqual(c['risk'], .4 * 20 + .3 * 10); self.assertIn('riêng phần này', ad.open_message(c))
+        self.assertAlmostEqual(c['risk'], .4 * 20 + .3 * 10); self.assertIn('SL riêng', ad.open_message(c))
         ev = ad.advance(c, down[:1]) + ad.advance(c, down[1:])
         self.assertEqual((len(c['fills']), c['sl'], c['fills'][1]['sl']), (2, 3620, 3580)); self.assertIn('Lệnh gốc giữ SL <b>3,620.0', ad.fill_message(c, ev[-1][1]))
         ev = ad.advance(c, [bar(2, 3568, 3585, 3567, 3584)])
@@ -202,6 +202,21 @@ class AiDesk(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, 'own'):
             ad.build(order(legs=[dict(kind='market', w=.4, sl=3620, own=True)]), 3600, T0)
 
+    def test_only_level_change_or_flip_is_told(self):
+        upd = lambda **kw: dict(id='u', decided_at=iso(T0 + 900), action='UPDATE', target='x1', why=['bi mat'], **kw)
+        c = ad.build(order(tp=3535, cancel_below=None, legs=[dict(kind='market', w=.4, sl=3640)]), 3600, T0)
+        ad.advance(c, [bar(0, 3600, 3601, 3590, 3591)])
+        t = ad.update(c, upd(tp=3480), [bar(1, 3591, 3592, 3590, 3591)])
+        self.assertIn('đích 3,535 → 3,480', t); self.assertIn('Gồng tiếp', t); self.assertNotIn('bi mat', t)
+        self.assertIn('Chốt sớm hơn', ad.update(c, upd(tp=3520), [bar(2, 3591, 3592, 3590, 3591)]))
+        self.assertIn('SL tất cả về', ad.update(c, upd(sl=3620), [bar(3, 3591, 3592, 3590, 3591)]))
+        ad._close(c, 3590, T0 + 1500, 'AI')
+        now, sent = T0 + 1800, []
+        st = {'ai': {'cycles': [c], 'outbox': [], 'seen': None}}
+        o = order(id='b', action='BUY', decided_at=iso(now), tp=3680, cancel_below=None, legs=[dict(kind='market', w=.4, sl=3560)])
+        ad.step(st, now, lambda *_: [bar(5, 3600, 3601, 3599, 3600)], lambda text, r: sent.append(text) or {'ok': True, 'result': {'message_id': 1}}, o)
+        self.assertIn('ĐỔI HƯỚNG: SELL → BUY', sent[0])
+
     def test_adjust_keeps_touched_zone(self):
         c = ad.build(self.split(), 3600, T0); c['legs'][0]['armed'] = T0
         ad.update(c, dict(id='u', decided_at=iso(T0 + 300), action='UPDATE', target=c['id'], why=['x'], legs=self.split()['legs']), [bar(1, 3600, 3601, 3599, 3600)])
@@ -210,7 +225,7 @@ class AiDesk(unittest.TestCase):
     def test_slack_accepts_near_miss_but_needs_real_pullback(self):
         o = self.split(); o['slack'] = .1; o['cancel_below'] = None; o['legs'][2].update(sl=3600, close=5)
         c = ad.build(o, 3600, T0)                                                   # can be 3604 -> 3610.4; pha day 3580 -> 3584
-        self.assertIn('3,610.4', ad.open_message(c)); self.assertIn('đã lùi ít nhất 6 USD', ad.open_message(c))
+        self.assertAlmostEqual(ad.trigger(c, c['legs'][0]), 3610.4, delta=.01); self.assertIn('Chờ bot báo', ad.open_message(c))
         self.assertEqual(ad.advance(c, [bar(0, 3600, 3611, 3599, 3610), bar(1, 3610, 3611, 3608, 3609), bar(2, 3609, 3610, 3607, 3608)]), [])     # moi lui 3 USD
         ev = ad.advance(c, [bar(2, 3609, 3610, 3607, 3608), bar(3, 3608, 3613, 3607, 3612), bar(4, 3612, 3613, 3606, 3607), bar(5, 3607, 3608, 3605, 3606)])
         self.assertEqual(ev[0][1]['price'], 3606)
@@ -252,7 +267,7 @@ class AiDesk(unittest.TestCase):
         ok[0] = True
         run(0, order()); run(0, order())
         self.assertEqual((len(sent), len(st['ai']['cycles'])), (2, 1))
-        self.assertIn('AI phán đoán', sent[-1][0])
+        self.assertIn('SELL VÀNG', sent[-1][0]); self.assertNotIn('ly do', sent[-1][0]); self.assertNotIn('ĐỔI HƯỚNG', sent[-1][0])
         bars.append(bar(1, 3655, 3663, 3650, 3652)); run(2, order())
         self.assertIn('đã khớp lần 1', sent[-1][0]); self.assertEqual(sent[-1][1], 9)
         run(2, {'id': 'u1', 'action': 'UPDATE', 'target': 'x1', 'sl': 3800, 'why': ['a']})
@@ -260,7 +275,7 @@ class AiDesk(unittest.TestCase):
         run(2, {'id': 'u2', 'action': 'UPDATE', 'target': 'x1', 'sl': 3690, 'why': ['a']})
         self.assertEqual(st['ai']['cycles'][0]['sl'], 3690)
         run(2, {'id': 'u3', 'action': 'UPDATE', 'target': 'x1', 'close': True, 'why': ['a']})
-        self.assertIn('AI quyết định đóng', sent[-1][0])
+        self.assertIn('AI đóng', sent[-1][0])
         n = len(sent); run(2, {'id': 'w1', 'action': 'WAIT', 'why': ['chua ro']})
         self.assertEqual((len(sent), st['ai']['note']['action']), (n, 'WAIT'))
 

@@ -26,6 +26,7 @@ import swing_bot as sw
 from market_data import DataQualityError
 
 ORDER = Path(__file__).resolve().parent / 'ai_order.json'
+LEVEL = .005                                                # dich doi tu 0,5% gia (~18 USD) moi coi la doi cap do, moi bao
 MAX_AGE, MAX_VALID, MAX_DIST = 12 * 3600, 8 * 86400, .06    # chan loi go nham, khong phai luat vao lenh
 
 
@@ -297,30 +298,28 @@ def _side(c):
     return ('🟢', 'BUY') if c['dir'] > 0 else ('🔴', 'SELL')
 
 
-def open_message(c):
+def open_message(c, flip=False):
+    """Ngan gon, khong ly do (user 30/12/2026). Ly do van luu trong c['why']."""
     icon, side = _side(c)
-    rows = []
+    up, rows = c['dir'] < 0, []
+    many = sum(y['kind'] == 'turn' for y in c['legs']) > 1
     for i, x in enumerate(c['legs'], 1):
-        kind = {'market': f'{side} ngay', 'limit': f'{side} LIMIT', 'stop': f'{side} STOP', 'turn': ''}[x['kind']]
         if x['kind'] == 'turn':
-            up = c['dir'] < 0
-            off = f" và đã lùi ít nhất {slack(c, x):.0f} USD từ {'đỉnh' if up else 'đáy'}" if slack(c, x) else ''
-            rows.append(f"{i}. {side} khi quay đầu ở cản{(' bé' if i == 1 else ' lớn') if sum(y['kind'] == 'turn' for y in c['legs']) > 1 else ''}: giá {'lên' if up else 'xuống'} tới <b>{x['touch']:,.1f}</b>, rồi nến {x.get('close', 15)} phút đóng "
-                        f"{'dưới' if up else 'trên'} <b>{trigger(c, x):,.1f}</b>{off} · {x['w'] / 10:.2f} lot · SL <b>{x['sl']:,.1f}</b> · lời/lỗ {rr(c['dir'], x, c['tp']):.1f}\n   {'Giá đã chạm vùng này. ' if x.get('armed') else ''}Chưa đặt lệnh trên sàn, chờ bot báo xác nhận.")
-            continue
-        if x.get('close'):
-            rows.append(f"{i}. {side} khi nến {x['close']} phút đóng {'dưới' if c['dir'] < 0 else 'trên'} <b>{trigger(c, x):,.1f}</b> · {x['w'] / 10:.2f} lot · SL {'' if i == 1 else 'riêng phần này ' if x.get('own') else 'tất cả về '}<b>{x['sl']:,.1f}</b>{', lệnh gốc nếu đã có thì giữ SL cũ' if x.get('own') else ''}\n"
-                        "   Chạm rồi rút lại thì không vào. Chưa đặt lệnh trên sàn, chờ bot báo.")
-            continue
-        rows.append(f"{i}. {kind} <b>{x['price']:,.1f}</b> · {x['w'] / 10:.2f} lot · SL {'' if i == 1 else 'riêng phần này ' if x.get('own') else 'tất cả về '}<b>{x['sl']:,.1f}</b>")
-    cut = [f"{w} {c[k]:,.0f}" for k, w in (('cancel_below', 'dưới'), ('cancel_above', 'trên')) if c.get(k)]
-    return (f"{icon} <b>{side} VÀNG</b> · AI phán đoán · MÔ PHỎNG\n\n" + '\n'.join(rows) + '\n\n'
-            + ('Giá phá mốc cuối trước khi tới cản: vẫn vào theo mốc đó, không bỏ lệnh.\n' if c['legs'][0]['kind'] == 'turn' and c['legs'][-1]['kind'] == 'stop' and not breakout_cancelled(c) else '') +
-            f"TP tất cả: <b>{c['tp']:,.1f}</b>\nLỗ tối đa dự kiến: ${c['risk'] * 10:,.0f}\n"
-            f"{'Xuyên thẳng cản bé thì dồn phần đó sang cản lớn. Vào cản bé mà dính SL thì chờ tiếp cản lớn.' if zones(c['dir'], c['legs'])[1] else 'Xuyên thẳng cản bé thì dồn phần đó sang cản lớn. Vào cản bé rồi giá chạy luôn thì bỏ cản lớn, chỉ nhồi.' if sum(y['kind'] == 'turn' for y in c['legs']) > 1 else 'Chỉ vào lần sau khi lần trước đã khớp.'} Bỏ lệnh nếu chưa khớp trước {sw._vn(c['valid_until'])}"
-            f"{' hoặc giá đi ' + ' / '.join(cut) + ' trước' if cut else ''}.\n\n"
-            '<b>Vì sao:</b>\n' + '\n'.join('• ' + w for w in c['why']) +
-            (f"\n\n<b>Tôi sai khi:</b> {c['change_mind']}" if c['change_mind'] else ''))
+            how = f"quay đầu ở {'cản' if up else 'hỗ trợ'}{(' bé' if i == 1 else ' lớn') if many else ''} <b>{x['touch']:,.0f}</b>"
+        elif x.get('close'):
+            how = f"nến {x['close']} phút đóng {'dưới' if up else 'trên'} <b>{trigger(c, x):,.1f}</b>"
+        else:
+            how = f"{ {'market': 'ngay', 'limit': 'LIMIT', 'stop': 'STOP'}[x['kind']]} <b>{x['price']:,.1f}</b>"
+        rows.append(f"{i}. {side} {how} · {x['w'] / 10:.2f} lot · SL {'riêng ' if x.get('own') else ''}<b>{x['sl']:,.1f}</b>")
+    wait = any(x['kind'] == 'turn' or x.get('close') for x in c['legs'])
+    return ((f"🔄 <b>ĐỔI HƯỚNG: {'BUY' if up else 'SELL'} → {side}</b>\n" if flip else '') + f"{icon} <b>{side} VÀNG</b> · MÔ PHỎNG\n" + '\n'.join(rows)
+            + f"\nTP <b>{c['tp']:,.1f}</b> · lỗ tối đa ${c['risk'] * 10:,.0f} · hạn {sw._vn(c['valid_until'])}" + ('\nChờ bot báo mới vào.' if wait else ''))
+
+
+def target_message(c, old):
+    """Dich doi cap do: xa hon thi gong, gan hon thi chot som."""
+    far = c['dir'] * (c['tp'] - old) > 0
+    return f"🎯 <b>{_side(c)[1]} vàng: đích {old:,.0f} → {c['tp']:,.0f}</b> (mô phỏng). {('Gồng tiếp' if c['fills'] else 'Đích xa hơn') if far else 'Chốt sớm hơn'}, SL <b>{c['sl']:,.1f}</b>."
 
 
 def fill_message(c, x):
@@ -344,14 +343,11 @@ def part_message(c, x):
 
 
 def close_message(c, st):
-    side, d, e = _side(c)[1], c['dir'], c['fills'][0]['price']
-    why = {'SL': 'chạm SL', 'TP': 'chạm TP', 'TIME': 'hết thời gian giữ', 'AI': 'AI quyết định đóng'}[c['outcome']]
+    side = _side(c)[1]
+    why = {'SL': 'chạm SL', 'TP': 'chạm TP', 'TIME': 'hết thời gian giữ', 'AI': 'AI đóng'}[c['outcome']]
     usd = c['net_r'] * c['risk'] * 10
-    return (f"{'✅' if c['net_r'] > 0 else '❌'} <b>KẾT QUẢ {side} VÀNG (mô phỏng): {c['net_r']:+.2f}R</b>, khoảng {'+' if usd > 0 else '-'}${abs(usd):,.0f}\n"
-            f"Đóng vì {why}.\n\nRa lệnh lúc giá {c['ref']:,.1f} ({sw._vn(c['created_at'])}); vào {len(c['fills'])} lần, trung bình {average(c):,.1f}\n"
-            f"Đóng {c['exit']:,.1f} ({sw._vn(c['closed_at'])}): từ lúc xác nhận hướng, giá đi {d * (c['exit'] - c['ref']):+,.1f} USD theo chiều đã chọn\n"
-            f"Thuận nhất {max(0, d * (c['best'] - e)):,.1f} USD, ngược nhất {max(0, -d * (c['worst'] - e)):,.1f} USD\n\n"
-            f"Luỹ kế AI: {st['n']} lệnh, thắng {st['wins']}, tổng {st['total_r']:+.2f}R")
+    return (f"{'✅' if c['net_r'] > 0 else '❌'} <b>ĐÓNG {side} VÀNG {c['exit']:,.1f}</b> ({why}, mô phỏng): khoảng <b>{'+' if usd > 0 else '-'}${abs(usd):,.0f}</b>\n"
+            f"Vào {len(c['fills'])} lần, trung bình {average(c):,.1f}. Luỹ kế: {st['n']} lệnh, thắng {st['wins']}, {st['total_r']:+.2f}R")
 
 
 def cancel_message(c):
@@ -385,8 +381,9 @@ def update(c, o, bars):
             old = next((y for y in c['legs'] if y['kind'] == x['kind'] == 'turn' and y['touch'] == x['touch'] and y.get('armed')), None)
             if old:
                 x.setdefault('armed', old['armed'])
+        old = c['tp']
         c.update({k: n[k] for k in ('legs', 'sl', 'tp', 'risk', 'valid_until', 'hold', 'cancel_below', 'cancel_above', 'why', 'change_mind', 'created_at', 'slack')}, next=[], last_t=None)
-        return '✏️ <b>Chỉnh vùng vào, vẫn giữ lệnh</b>\n' + open_message(c)
+        return target_message(c, old) if abs(c['tp'] / old - 1) >= LEVEL else None      # chinh vung vao: im lang, bot bao luc vao
     if o.get('close'):
         if c['status'] == 'OPEN':
             _close(c, b['c'], b['t'], 'AI')
@@ -402,10 +399,13 @@ def update(c, o, bars):
     if 'tp' in o:
         if d * (o['tp'] - b['c']) <= 0:
             raise ValueError('TP moi sai phia')
-        c['tp'] = o['tp']; say.append(f"TP về <b>{o['tp']:,.1f}</b>")
+        old, c['tp'] = c['tp'], o['tp']
+        if 'sl' not in o and not o.get('drop_adds') and abs(c['tp'] / old - 1) >= LEVEL:
+            return target_message(c, old)
+        say.append(f"TP về <b>{o['tp']:,.1f}</b>")
     if not say:
         raise ValueError('khong co gi de sua')
-    return f"✏️ <b>Sửa lệnh {_side(c)[1]} vàng (mô phỏng)</b>: {', '.join(say)}\n" + '\n'.join('• ' + w for w in o['why'])
+    return f"✏️ <b>Sửa lệnh {_side(c)[1]} vàng (mô phỏng)</b>: {', '.join(say)}"
 
 
 def step(state, now, fetch, send, order):
@@ -449,7 +449,8 @@ def step(state, now, fetch, send, order):
                         raise ValueError('dang co lenh song, phai UPDATE dong truoc')
                     c = build(new, bars[-1]['c'], now)
                     arm(c, bars)
-                    r = send(open_message(c), None)
+                    prev = next((x for x in reversed(ai['cycles']) if x['fills']), None)
+                    r = send(open_message(c, bool(prev and prev['dir'] != c['dir'])), None)
                     if not r.get('ok'):
                         return                              # chua ghi lenh; lan chay sau thu lai
                     c['message_id'] = (r.get('result') or {}).get('message_id')
@@ -491,5 +492,6 @@ if __name__ == '__main__':          # python ai_desk.py -> kiem ai_order.json tr
     if o['action'] == 'ALERT':
         print(alert_message(o, (st['ai']['cycles'] or [None])[-1]))
     if o['action'] == 'UPDATE' and 'legs' in o:         # thu tren ban sao, khong ghi
-        print(update(json.loads(json.dumps(st['ai']['cycles'][-1])), o, [{'t': time.time() - 300, 'o': px, 'h': px, 'l': px, 'c': px}]))
+        c = json.loads(json.dumps(st['ai']['cycles'][-1]))
+        print(update(c, o, [{'t': time.time() - 300, 'o': px, 'h': px, 'l': px, 'c': px}]) or 'KHONG GUI TELEGRAM', open_message(c), sep='\n')
     print('HOP LE', o['id'], o['action'], 'gia tham chieu', px)
