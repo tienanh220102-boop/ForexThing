@@ -77,7 +77,7 @@
  ],
  "outbox": [],
  "error": null,
- "updated_at": 1798648241.5734122,
+ "updated_at": 1798649156.8463626,
  "stats": {
   "n": 1,
   "wins": 0,
@@ -491,7 +491,7 @@
     "ref": 3545,
     "hours": 0,
     "last_hour": null,
-    "last_t": 1798647900,
+    "last_t": 1798648800,
     "status": "PENDING",
     "message_id": 1088,
     "next": [],
@@ -1296,7 +1296,7 @@
  },
  "last_day": 20817,
  "news": {
-  "at": 1798648241.5734122,
+  "at": 1798649156.8463626,
   "trending_yahoo": [
    "PANW",
    "PLTR",
@@ -1316,9 +1316,49 @@
   ],
   "tin": [
    [
+    "23:44 30/12",
+    "CNBC",
+    "Stocks fall for a third day as SpaceX pressures tech trade; Wall Street awaits Fed minutes: Live updates"
+   ],
+   [
+    "23:32 30/12",
+    "Yahoo thị trường",
+    "Vulcan Materials (VMC) Declined Despite EPS Beat as Shipment Growth Lags Expectations"
+   ],
+   [
+    "23:31 30/12",
+    "Yahoo thị trường",
+    "Interest Rate Pressures and Private Equity Dynamics Create Headwind for Brookfield Corporation (BN)"
+   ],
+   [
+    "23:30 30/12",
+    "Yahoo thị trường",
+    "Hormel Is The Second Highest-Yielding Dividend Aristocrat: Here’s What $5,000 Invested 10 Years Ago Is Worth Now"
+   ],
+   [
+    "23:29 30/12",
+    "Yahoo thị trường",
+    "Upgraded Full-Year Guidance Signals Post-Destocking Rebound for Zebra Technologies (ZBRA)"
+   ],
+   [
+    "23:28 30/12",
+    "Yahoo hàng hoá",
+    "EIA: U.S. crude stocks rise, gasoline inventories fall"
+   ],
+   [
+    "23:27 30/12",
+    "Yahoo thị trường",
+    "Costco’s Hot Dog Combo Still Costs $1.50, but $1,000 in the Stock a Decade Ago Has Grown to More Than $7,000"
+   ],
+   [
     "23:27 30/12",
     "BBC",
     "Boss of Gucci owner apologises after saying they 'milk' big spenders like cows"
+   ],
+   [
+    "23:27 30/12",
+    "Yahoo hàng hoá",
+    "Amgen (AMGN) Rose on Record Q2 Results and Guidance Raise"
    ],
    [
     "23:26 30/12",
@@ -1336,19 +1376,34 @@
     "South Korean regulator blocks Naver’s $11b purchase of crypto exchange"
    ],
    [
+    "23:22 30/12",
+    "Yahoo hàng hoá",
+    "Home Depot (HD) Detracted in Q3 Amid Frozen Housing Market Conditions"
+   ],
+   [
+    "23:20 30/12",
+    "Yahoo hàng hoá",
+    "Rising Interest Rates Weighed on WEC Energy Group’s (WEC) Performance"
+   ],
+   [
+    "23:18 30/12",
+    "Yahoo hàng hoá",
+    "Company-Specific Catalysts Drive Chevron Corp. (CVX) Outperformance"
+   ],
+   [
     "23:18 30/12",
     "CNBC",
     "Kering CEO de Meo apologizes after calling Gucci's top clients 'crazies'"
    ],
    [
     "23:12 30/12",
-    "BBC",
-    "Cuba 'will not kneel before the empire', President Díaz-Canel says"
+    "Yahoo thị trường",
+    "Okta Stock Is Having the Best Year in Its History, Up 180%"
    ],
    [
-    "23:09 30/12",
-    "CNBC",
-    "Stocks fall as traders brace for Fed minutes: Live updates"
+    "23:12 30/12",
+    "BBC",
+    "Cuba 'will not kneel before the empire', President Díaz-Canel says"
    ],
    [
     "23:08 30/12",
@@ -1359,6 +1414,11 @@
     "23:07 30/12",
     "Yahoo thị trường",
     "Grab Holdings (GRAB): Significant Insider Buys and $900M Capital Return Plan Support Bullish Thesis"
+   ],
+   [
+    "23:06 30/12",
+    "Yahoo hàng hoá",
+    "Why Is SoFi Technologies (SOFI) Bringing Tokenized Dollars To Institutions?"
    ],
    [
     "23:05 30/12",
@@ -1391,19 +1451,9 @@
     "Is the Recent Share Price Decline Creating an Opportunity in Abbott Laboratories (ABT)?"
    ],
    [
-    "22:36 30/12",
-    "Yahoo thị trường",
-    "Sandisk Was the Second-Best S&P 500 Performer in 2026. Can It Be the Best in 2027?"
-   ],
-   [
     "22:35 30/12",
     "BBC",
     "Bishop says more than 30 Christians beheaded in Mozambique"
-   ],
-   [
-    "22:34 30/12",
-    "Yahoo thị trường",
-    "NYSE Market Strategist Eric Criscuolo on Sectors He’s Focusing on Entering 2027"
    ],
    [
     "22:34 30/12",
@@ -1431,29 +1481,14 @@
     "Sudan’s FM: Ethiopia has allowed its territory to be used by rebel groups"
    ],
    [
-    "22:21 30/12",
-    "Yahoo thị trường",
-    "Prediction: Trump's Attacks On Cuba Won't Crash the S&P 500. But They Could Give Rise to This 1 Big Risk."
-   ],
-   [
     "22:11 30/12",
     "Yahoo hàng hoá",
     "The Ammunition Boxes in His Nevada Garage Held $7.4 Million in Gold Coins. His Checking Account Held $1,200. When He Died at 69, the Only Heir Was a Cousin Who Worked as a Substitute Teacher"
    ],
    [
-    "22:09 30/12",
-    "Yahoo thị trường",
-    "The S&P 500 just formed a death cross. History says don't freak out."
-   ],
-   [
     "22:08 30/12",
     "Al Jazeera",
     "Indian airline SpiceJet extends flight suspensions as financial woes deepen"
-   ],
-   [
-    "22:05 30/12",
-    "Yahoo thị trường",
-    "Wall Street's year-end momentum loss, Cyber risks afoot, Meta's AI Chief in hot water"
    ],
    [
     "22:02 30/12",
@@ -1472,43 +1507,8 @@
    ],
    [
     "22:00 30/12",
-    "Yahoo hàng hoá",
-    "BC-Crude Oil Futures"
-   ],
-   [
-    "22:00 30/12",
     "Al Jazeera",
     "Expedition to Chernobyl: A Cultural Journey into the Exclusion Zone"
-   ],
-   [
-    "21:54 30/12",
-    "Yahoo hàng hoá",
-    "Crude Oil Prices Today: What’s Driving WTI and What Investors Should Watch Next"
-   ],
-   [
-    "21:53 30/12",
-    "Yahoo hàng hoá",
-    "Silver price today, Wednesday, December 30, 2026: Silver continues to lose momentum as year-end nears"
-   ],
-   [
-    "21:50 30/12",
-    "Yahoo thị trường",
-    "Stock Market Today: Dow, S&P 500, and Nasdaq in Focus This Morning"
-   ],
-   [
-    "21:46 30/12",
-    "Yahoo hàng hoá",
-    "Year-End Trading Remains Quiet"
-   ],
-   [
-    "21:40 30/12",
-    "Yahoo hàng hoá",
-    "Gold price today, Wednesday, December 30, 2026: Gold prices dip below $3,600 on strong dollar, Fed expectations"
-   ],
-   [
-    "21:40 30/12",
-    "Yahoo hàng hoá",
-    "$1 Million In XLV Or GLD Became About $3 Million In Ten Years"
    ],
    [
     "21:26 30/12",
