@@ -77,7 +77,7 @@
  ],
  "outbox": [],
  "error": null,
- "updated_at": 1798614944.790379,
+ "updated_at": 1798615411.413158,
  "stats": {
   "n": 1,
   "wins": 0,
@@ -363,7 +363,7 @@
    {
     "id": "2026-12-30-sell-hai-can-sl-rieng",
     "dir": -1,
-    "created_at": 1798614187.0,
+    "created_at": 1798615346.0,
     "valid_until": 1798729200.0,
     "legs": [
      {
@@ -373,7 +373,7 @@
       "w": 0.4,
       "sl": 3584,
       "close": 15,
-      "armed": 1798611000
+      "armed": 1798611900
      },
      {
       "kind": "turn",
@@ -388,8 +388,7 @@
       "price": 3531,
       "w": 0.3,
       "sl": 3545,
-      "close": 5,
-      "ok": false
+      "close": 5
      }
     ],
     "fills": [],
@@ -400,28 +399,29 @@
     "cancel_below": null,
     "cancel_above": null,
     "why": [
-     "Phá đáy phải có nến đóng dưới 3.531 mới bán, chạm rồi rút lại không tính. Dùng nến 5 phút vì cuối năm giao dịch mỏng, lại sắp có biên bản Fed, giá dễ chạy nhanh.",
-     "Giá đang trong cản 3.567–3.582: chờ nến 15 phút đóng dưới 3.562. Nếu cản này hỏng thì còn cản lớn hơn 3.592–3.599.",
+     "Không đòi đóng nến đúng mốc nữa: chấp nhận lệch 10% quãng đường tới TP. Cản 3.567 đã bị đẩy xuống từ đỉnh khoảng 3.572, các đỉnh sau thấp dần.",
+     "Phá đáy: nến 5 phút vì cuối năm giao dịch mỏng, lại sắp có biên bản Fed.",
      "TP 3.508 nằm ngay trên đáy ngày 20/11 là 3.504."
     ],
     "change_mind": "giá vượt 3.603, tức nhịp giảm từ 3.623 đã bị lấy lại gần hết; hoặc biên bản Fed bớt cứng làm lợi suất và USD giảm mạnh.",
     "ref": 3554.81301,
     "hours": 0,
     "last_hour": null,
-    "last_t": 1798614600,
+    "last_t": null,
     "status": "PENDING",
     "message_id": 1088,
-    "next": []
+    "next": [],
+    "slack": 0.1
    }
   ],
   "outbox": [],
-  "seen": "2026-12-30-pha-day-cho-dong-nen",
+  "seen": "2026-12-30-chap-nhan-lech-10",
   "note": {
-   "at": 1798614224.0104113,
+   "at": 1798615411.413158,
    "action": "UPDATE",
    "why": [
-    "Phá đáy phải có nến đóng dưới 3.531 mới bán, chạm rồi rút lại không tính. Dùng nến 5 phút vì cuối năm giao dịch mỏng, lại sắp có biên bản Fed, giá dễ chạy nhanh.",
-    "Giá đang trong cản 3.567–3.582: chờ nến 15 phút đóng dưới 3.562. Nếu cản này hỏng thì còn cản lớn hơn 3.592–3.599.",
+    "Không đòi đóng nến đúng mốc nữa: chấp nhận lệch 10% quãng đường tới TP. Cản 3.567 đã bị đẩy xuống từ đỉnh khoảng 3.572, các đỉnh sau thấp dần.",
+    "Phá đáy: nến 5 phút vì cuối năm giao dịch mỏng, lại sắp có biên bản Fed.",
     "TP 3.508 nằm ngay trên đáy ngày 20/11 là 3.504."
    ]
   },
@@ -445,7 +445,8 @@
    "2026-12-30-doi-sl-rieng-tung-can",
    "2026-12-30-sell-hai-can-sl-rieng",
    "2026-12-30-chinh-vung-vao-pha-day",
-   "2026-12-30-pha-day-cho-dong-nen"
+   "2026-12-30-pha-day-cho-dong-nen",
+   "2026-12-30-chap-nhan-lech-10"
   ],
   "queued": null,
   "alerts": [
@@ -1204,7 +1205,7 @@
  },
  "last_day": 20817,
  "news": {
-  "at": 1798614944.790379,
+  "at": 1798615411.413158,
   "trending_yahoo": [
    "OKTA",
    "PANW",
@@ -1224,9 +1225,19 @@
   ],
   "tin": [
    [
+    "14:13 30/12",
+    "Yahoo hàng hoá",
+    "Bitcoin slips as Treasury yields top 5%, ETF outflows return"
+   ],
+   [
     "14:09 30/12",
     "BBC",
     "AI allegations against award-winning Australian writer prompt magazine to remove stories"
+   ],
+   [
+    "13:56 30/12",
+    "Al Jazeera",
+    "New Zealand denied historic Test series win over Australia by rain"
    ],
    [
     "13:44 30/12",
@@ -1429,11 +1440,6 @@
     "XOM Stock Heads For Best Year Since 2022 — Why This Analyst Cut Its Price Target"
    ],
    [
-    "09:19 30/12",
-    "Al Jazeera",
-    "Nigerian presidential candidate pledges to restore fuel subsidies"
-   ],
-   [
     "09:11 30/12",
     "Yahoo hàng hoá",
     "3 US Healthcare Stocks Built For A Strong Dollar"
@@ -1447,11 +1453,6 @@
     "09:07 30/12",
     "BBC",
     "Eleven-year-old becomes Mongolia's top Buddhist leader"
-   ],
-   [
-    "08:51 30/12",
-    "Yahoo hàng hoá",
-    "Gold edges higher after two-session slide; Fed minutes in focus"
    ],
    [
     "08:33 30/12",
