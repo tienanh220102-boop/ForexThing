@@ -33,7 +33,7 @@ def marks(c):
         if turns:
             armed = [x for x in turns if x.get('armed')]
             out += [(x['touch'], d < 0, 'mép vùng cản') for x in turns if not x.get('armed')] + [(x['price'], d > 0, 'mốc xác nhận quay đầu') for x in armed[-1:]]
-            out += [(x['price'], d > 0, 'mức nhồi') for x in c['legs'][n:] if n and x['kind'] == 'stop'][:1]
+            out += [(x['price'], d > 0, 'mức nhồi/phá mốc') for x in c['legs'][n:] if (n or not c.get('cancel_above' if d > 0 else 'cancel_below')) and x['kind'] == 'stop'][:1]
         else:
             out.append((leg['price'], (d > 0) == (leg['kind'] == 'stop'), f'mức vào lần {n + 1}'))
     if n:

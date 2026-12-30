@@ -10,6 +10,8 @@ ai_order.json:
            # SL can be dat TRUOC can lon = hai lenh rieng: can be dinh SL nho thi tu chuyen sang cho can lon
   "tp", "valid_until", "hold_hours", "cancel_below"|"cancel_above"}  # huy neu cham moc nay ma chua khop
  ALERT: {"event": tin lon, "why": [tac dong toi vang, lenh giu hay doi]}: chi bao Telegram, khong dung vao lenh.
+ UPDATE lenh CHUA khop: {"target", "legs": [...], "tp"?, "valid_until"?, "cancel_below"?, "why"}: chinh vung vao, giu nguyen lenh. DUNG CACH NAY thay vi dong roi ra lenh moi.
+ Khong dat cancel_below (SELL) / cancel_above (BUY): gia pha moc "stop" truoc khi toi can thi vao luon.
  UPDATE: {"target": id lenh, "sl"?, "tp"?, "close"?: true}. SL chi duoc siet, khong duoc noi.
 Moc gio: ISO co mui gio. Gia do AI chon theo tinh huong; o day khong co cong thuc nao sinh ra gia.
 """
@@ -89,6 +91,10 @@ def build(o, price, now):
         sl = x['sl']
         if x['kind'] in ('limit', 'stop') and (d * (price - x['price']) > 0) != (x['kind'] == 'limit') and i == 0:
             raise ValueError('limit/stop sai phia so voi gia hien tai')
+    if turns and not o.get('cancel_above' if d > 0 else 'cancel_below'):
+        for x in legs:
+            if x['kind'] == 'stop' and rr(d, x, o['tp']) < 1.5:
+                raise ValueError(f"vao khi pha day/dinh: loi chi {rr(d, x, o['tp']):.1f} lan lo")
     if abs(o['tp'] / price - 1) > MAX_DIST * 2 or not o.get('why'):
         raise ValueError('TP xa bat thuong hoac thieu ly do')
     return {'id': o['id'], 'dir': d, 'created_at': now, 'valid_until': until, 'legs': legs, 'fills': [], 'sl': legs[0]['sl'],
@@ -116,12 +122,20 @@ def _close(c, px, t, out):
     return 'CLOSE', None
 
 
+def breakout_cancelled(c):
+    return c.get('cancel_above' if c['dir'] > 0 else 'cancel_below')
+
+
 def _turns(c, b, t, interval, last, adv, fav, ev):
     """Cac vung can cho quay dau, be truoc lon sau. Vung XA NHAT da cham lam chu: xuyen can be thi doi can lon xac nhan. -> True neu xong nen nay."""
     d, legs, n = c['dir'], c['legs'], len(c['fills'])
     turns = [x for x in legs[n:] if x['kind'] == 'turn']
+    add = next((x for x in legs[n:] if x['kind'] == 'stop'), None)
+    if not n and add and not breakout_cancelled(c) and d * (fav - add['price']) >= 0:
+        c['legs'] = [x for x in legs if x['kind'] != 'turn']    # pha day/dinh truoc khi hoi toi can: muc nhoi thanh lan vao dau, khong huy
+        c['risk'] = worst_loss(d, c['legs'])
+        return False
     if n:
-        add = next((x for x in legs[n:] if x['kind'] == 'stop'), None)
         if d * (adv - c['sl']) <= 0 or d * (fav - c['tp']) >= 0:
             return False                                    # SL/TP xu ly o duoi
         if add and d * (fav - add['price']) >= 0:           # da di dung chieu toi muc nhoi: thoi cho can lon
@@ -246,6 +260,7 @@ def open_message(c):
         rows.append(f"{i}. {kind} <b>{x['price']:,.1f}</b> · {x['w'] / 10:.2f} lot · SL {'' if i == 1 else 'tất cả về '}<b>{x['sl']:,.1f}</b>")
     cut = [f"{w} {c[k]:,.0f}" for k, w in (('cancel_below', 'dưới'), ('cancel_above', 'trên')) if c.get(k)]
     return (f"{icon} <b>{side} VÀNG</b> · AI phán đoán · MÔ PHỎNG\n\n" + '\n'.join(rows) + '\n\n'
+            + ('Giá phá mốc STOP trước khi tới cản: vào luôn theo lệnh STOP, không bỏ lệnh.\n' if c['legs'][0]['kind'] == 'turn' and c['legs'][-1]['kind'] == 'stop' and not breakout_cancelled(c) else '') +
             f"TP tất cả: <b>{c['tp']:,.1f}</b>\nLỗ tối đa dự kiến: ${c['risk'] * 10:,.0f}\n"
             f"{'Xuyên thẳng cản bé thì dồn phần đó sang cản lớn. Vào cản bé mà dính SL thì chờ tiếp cản lớn.' if zones(c['dir'], c['legs'])[1] else 'Xuyên thẳng cản bé thì dồn phần đó sang cản lớn. Vào cản bé rồi giá chạy luôn thì bỏ cản lớn, chỉ nhồi.' if sum(y['kind'] == 'turn' for y in c['legs']) > 1 else 'Chỉ vào lần sau khi lần trước đã khớp.'} Bỏ lệnh nếu chưa khớp trước {sw._vn(c['valid_until'])}"
             f"{' hoặc giá đi ' + ' / '.join(cut) + ' trước' if cut else ''}.\n\n"
@@ -294,6 +309,14 @@ def stats(ai):
 def update(c, o, bars):
     """AI sua lenh dang song -> tin nhan."""
     b, d, say = bars[-1], c['dir'], []
+    if 'legs' in o and not o.get('close'):              # chinh vung vao cua lenh CHUA khop, giu nguyen lenh
+        if c['status'] != 'PENDING':
+            raise ValueError('lenh da khop, khong doi duoc cac lan vao')
+        n = build({'action': 'BUY' if d > 0 else 'SELL', 'tp': c['tp'], 'valid_until': datetime.fromtimestamp(c['valid_until']).astimezone().isoformat(), 'hold_hours': c['hold'],
+                   'change_mind': c['change_mind'], **{k: v for k, v in o.items() if k not in ('action', 'target')}, 'id': c['id']}, b['c'], _ts(o['decided_at']))
+        arm(n, bars)
+        c.update({k: n[k] for k in ('legs', 'sl', 'tp', 'risk', 'valid_until', 'hold', 'cancel_below', 'cancel_above', 'why', 'change_mind', 'created_at')}, next=[], last_t=None)
+        return '✏️ <b>Chỉnh vùng vào, vẫn giữ lệnh</b>\n' + open_message(c)
     if o.get('close'):
         if c['status'] == 'OPEN':
             _close(c, b['c'], b['t'], 'AI')
@@ -397,4 +420,6 @@ if __name__ == '__main__':          # python ai_desk.py -> kiem ai_order.json tr
         print(open_message(build(o, px, time.time())))
     if o['action'] == 'ALERT':
         print(alert_message(o, (st['ai']['cycles'] or [None])[-1]))
+    if o['action'] == 'UPDATE' and 'legs' in o:         # thu tren ban sao, khong ghi
+        print(update(json.loads(json.dumps(st['ai']['cycles'][-1])), o, [{'t': time.time() - 300, 'o': px, 'h': px, 'l': px, 'c': px}]))
     print('HOP LE', o['id'], o['action'], 'gia tham chieu', px)

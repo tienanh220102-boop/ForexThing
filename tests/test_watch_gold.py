@@ -49,6 +49,10 @@ class Watch(unittest.TestCase):
         c = {**c, 'status': 'OPEN', 'fills': [{'price': 3602}]}
         self.assertIsNone(w.hit(c, 3600, 3602, 100)); self.assertIn('nhồi', w.hit(c, 3579, 3602, 100))
 
+    def test_pending_breakout_mark(self):
+        legs = [dict(kind='turn', touch=3610, price=3604, w=.2, sl=3650), dict(kind='stop', price=3580, w=.3, sl=3630)]
+        self.assertIn('phá mốc', w.hit({**C, 'cancel_below': None, 'legs': legs}, 3579, 3600, 100))
+
     def test_move_and_own_marks(self):
         self.assertIn('-20', w.hit(None, 3600, 3620, 20)); self.assertIn('mốc AI', w.hit(None, 3590, 3595, 20, below=3591)); self.assertIsNone(w.hit(None, 3600, 3605, 20))
 

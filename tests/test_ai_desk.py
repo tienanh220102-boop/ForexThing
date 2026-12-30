@@ -138,6 +138,27 @@ class AiDesk(unittest.TestCase):
         c = ad.build(o, 3600, T0); ad.arm(c, [bar(-2, 3600, 3611, 3599, 3605)]); self.assertTrue(c['legs'][0]['armed'])
         c = ad.build(o, 3600, T0); ad.arm(c, [bar(-2, 3600, 3609, 3599, 3605)]); self.assertNotIn('armed', c['legs'][0])
 
+    def test_breakdown_before_zone_enters_instead_of_cancelling(self):
+        o = self.split(); o['cancel_below'] = None; o['legs'][2]['sl'] = 3600
+        c = ad.build(o, 3600, T0)
+        self.assertIn('không bỏ lệnh', ad.open_message(c))
+        ev = ad.advance(c, [bar(0, 3600, 3601, 3578, 3579)])
+        self.assertEqual((ev[0][1]['price'], c['status'], c['sl'], len(c['legs'])), (3580, 'OPEN', 3600, 1)); self.assertAlmostEqual(c['risk'], .3 * 20)
+        ad.advance(c, [bar(1, 3579, 3580, 3539, 3541)]); self.assertEqual(c['outcome'], 'TP')
+        o['legs'][2]['sl'] = 3612
+        with self.assertRaisesRegex(ValueError, 'pha day'):
+            ad.build(o, 3600, T0)
+
+    def test_pending_order_is_adjusted_in_place(self):
+        c = ad.build(self.split(), 3600, T0)
+        o = dict(id='u', decided_at=iso(T0 + 900), action='UPDATE', target=c['id'], cancel_below=None, why=['doi vung'],
+                 legs=[dict(kind='turn', touch=3608, price=3602, w=.5, sl=3616), dict(kind='stop', price=3580, w=.3, sl=3600)])
+        t = ad.update(c, o, [bar(2, 3600, 3601, 3599, 3600)])
+        self.assertIn('vẫn giữ lệnh', t); self.assertEqual((c['status'], c['sl'], c['tp'], c['legs'][0]['touch'], c['cancel_below']), ('PENDING', 3616, 3540, 3608, None))
+        ad.advance(c, [bar(3, 3600, 3601, 3578, 3579)]); self.assertEqual(c['status'], 'OPEN')
+        with self.assertRaisesRegex(ValueError, 'da khop'):
+            ad.update(c, o, [bar(4, 3579, 3580, 3578, 3579)])
+
     def test_bad_reward_is_refused_and_late_confirm_not_chased(self):
         o = self.split(); o['legs'][0]['sl'] = 3650; o['legs'][1]['sl'] = 3650
         with self.assertRaisesRegex(ValueError, 'SL qua xa'):
