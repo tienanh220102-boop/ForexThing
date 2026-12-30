@@ -77,7 +77,7 @@
  ],
  "outbox": [],
  "error": null,
- "updated_at": 1798639257.216809,
+ "updated_at": 1798640145.511615,
  "stats": {
   "n": 1,
   "wins": 0,
@@ -410,10 +410,10 @@
     ],
     "change_mind": "giá vượt 3.603, tức nhịp giảm từ 3.623 đã bị lấy lại gần hết; hoặc biên bản Fed bớt cứng làm lợi suất và USD giảm mạnh.",
     "ref": 3554.81301,
-    "hours": 7,
-    "last_hour": 499621,
-    "last_t": 1798638900,
-    "status": "OPEN",
+    "hours": 8,
+    "last_hour": 499622,
+    "last_t": 1798639200,
+    "status": "CLOSED",
     "message_id": 1088,
     "next": [
      {
@@ -436,7 +436,63 @@
     "slack": 0.1,
     "opened_at": 1798615500,
     "best": 3521.38519,
-    "worst": 3568.11532
+    "worst": 3568.11532,
+    "outcome": "SL",
+    "exit": 3545,
+    "closed_at": 1798639200,
+    "net_r": 0.3018690882480466
+   },
+   {
+    "id": "2026-12-30-sell-hai-can-sl-rieng-can-lon",
+    "dir": -1,
+    "created_at": 1798639200,
+    "valid_until": 1798729200.0,
+    "legs": [
+     {
+      "kind": "turn",
+      "touch": 3592,
+      "price": 3584,
+      "w": 0.3,
+      "sl": 3603,
+      "close": 15
+     },
+     {
+      "kind": "stop",
+      "price": 3531,
+      "w": 0.3,
+      "sl": 3545,
+      "close": 5,
+      "ok": false
+     }
+    ],
+    "fills": [],
+    "sl": 3603,
+    "tp": 3508,
+    "risk": 5.7,
+    "hold": 60,
+    "cancel_below": null,
+    "cancel_above": null,
+    "why": [
+     "Không đòi đóng nến đúng mốc nữa: chấp nhận lệch 10% quãng đường tới TP. Cản 3.567 đã bị đẩy xuống từ đỉnh khoảng 3.572, các đỉnh sau thấp dần.",
+     "Phá đáy: nến 5 phút vì cuối năm giao dịch mỏng, lại sắp có biên bản Fed.",
+     "TP 3.508 nằm ngay trên đáy ngày 20/11 là 3.504."
+    ],
+    "change_mind": "giá vượt 3.603, tức nhịp giảm từ 3.623 đã bị lấy lại gần hết; hoặc biên bản Fed bớt cứng làm lợi suất và USD giảm mạnh.",
+    "ref": 3545,
+    "hours": 0,
+    "last_hour": null,
+    "last_t": null,
+    "status": "PENDING",
+    "message_id": 1088,
+    "next": [],
+    "slack": 0.1,
+    "opened_at": null,
+    "best": null,
+    "worst": null,
+    "outcome": null,
+    "exit": null,
+    "closed_at": null,
+    "net_r": null
    }
   ],
   "outbox": [],
@@ -452,9 +508,9 @@
   },
   "error": null,
   "stats": {
-   "n": 0,
-   "wins": 0,
-   "total_r": 0
+   "n": 1,
+   "wins": 1,
+   "total_r": 0.3018690882480466
   },
   "done": [
    "2026-12-25-sell-hoi",
@@ -1226,34 +1282,34 @@
  },
  "last_day": 20817,
  "news": {
-  "at": 1798639257.216809,
+  "at": 1798640145.511615,
   "trending_yahoo": [
-   "PANW",
    "DIA",
-   "CRWD",
+   "PANW",
    "OKTA",
-   "CSCO",
-   "QQQ",
+   "CRWD",
    "SPY",
-   "USO",
-   "S",
-   "PLTR",
-   "GLD",
-   "^DJI",
-   "^GSPC",
+   "QQQ",
+   "CSCO",
    "^GDAXI",
-   "NET"
+   "USO",
+   "GLD",
+   "BB",
+   "^DJI",
+   "PLTR",
+   "S",
+   "RBRK"
   ],
   "tin": [
+   [
+    "21:09 30/12",
+    "CNBC",
+    "NRG Energy to build $3.2 billion Texas plant under 15-year AI hyperscaler deal"
+   ],
    [
     "20:55 30/12",
     "CNBC",
     "S&P 500 futures edge higher as Santa rally wavers, traders brace for Fed minutes: Live updates"
-   ],
-   [
-    "20:51 30/12",
-    "Al Jazeera",
-    "‘Houthis of the Caribbean’: Could Cuba threaten shipping as the US claims?"
    ],
    [
     "20:50 30/12",
@@ -1349,11 +1405,6 @@
     "20:20 30/12",
     "Yahoo thị trường",
     "Why Lululemon's China Growth Isn't Enough For The Stock"
-   ],
-   [
-    "20:15 30/12",
-    "CNBC",
-    "NRG Energy to build $3.2 billion Texas plant under 15-year AI hyperscaler deal"
    ],
    [
     "20:14 30/12",
@@ -1504,6 +1555,11 @@
     "17:53 30/12",
     "Al Jazeera",
     "Bangladesh launches security crackdown after Sheikh Hasina’s failed return"
+   ],
+   [
+    "17:49 30/12",
+    "Al Jazeera",
+    "Why Iran has warned South Korea over naval operations near Hormuz"
    ],
    [
     "17:47 30/12",
