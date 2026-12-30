@@ -77,7 +77,7 @@
  ],
  "outbox": [],
  "error": null,
- "updated_at": 1798662647.2263227,
+ "updated_at": 1798663542.8463447,
  "stats": {
   "n": 1,
   "wins": 0,
@@ -481,7 +481,7 @@
     "ref": 3545,
     "hours": 4,
     "last_hour": 499628,
-    "last_t": 1798662300,
+    "last_t": 1798663200,
     "status": "OPEN",
     "message_id": 1088,
     "next": [],
@@ -1286,7 +1286,7 @@
  },
  "last_day": 20817,
  "news": {
-  "at": 1798662647.2263227,
+  "at": 1798663542.8463447,
   "trending_yahoo": [
    "BB",
    "CRWD",
@@ -1306,19 +1306,39 @@
   ],
   "tin": [
    [
-    "03:26 31/12",
+    "03:35 31/12",
+    "CNBC",
+    "Stocks fall for third day on tech weakness; Dow slides nearly 500 points: Live updates"
+   ],
+   [
+    "03:33 31/12",
     "CNBC",
     "Snap agrees to pay up to $500 million in settlement with state AGs over child social media use"
    ],
    [
-    "03:19 31/12",
-    "CNBC",
-    "Stocks fall for third day on tech weakness; Dow slides 500 points: Live updates"
+    "03:26 31/12",
+    "Al Jazeera",
+    "New Ukraine peace talks possible in January, Kremlin says"
+   ],
+   [
+    "03:21 31/12",
+    "Yahoo thị trường",
+    "Update: US Equity Indexes Slump Following Hawkish Fed Meeting Minutes"
+   ],
+   [
+    "03:20 31/12",
+    "Yahoo thị trường",
+    "The S&P 500 and Dow Are Flirting With a Correction. 3 Blue Chip Stocks Built for Times Like These."
    ],
    [
     "03:12 31/12",
     "CNBC",
     "Short-term Treasury yields inch lower as investors assess Fed minutes"
+   ],
+   [
+    "03:11 31/12",
+    "Yahoo thị trường",
+    "What Changed For Rigetti Stock, And What Did Not?"
    ],
    [
     "03:00 31/12",
@@ -1451,18 +1471,13 @@
     "Trump says the US made billions in Venezuela. Is Cuba next?"
    ],
    [
-    "01:53 31/12",
-    "Yahoo thị trường",
-    "Oklo Is Down 5% Today and 73% This Year as NuScale and Other Nuclear Stocks Slide. Can OKLO Stock Hit $25 by 2027?"
-   ],
-   [
     "01:51 31/12",
     "Yahoo hàng hoá",
     "Cuba holds 4% of world's cobalt reserves but its main mine stands idle"
    ],
    [
     "01:49 31/12",
-    "Yahoo thị trường",
+    "Yahoo hàng hoá",
     "Update: US Equity Indexes Fall as Markets Weigh Diverging Signals From Washington, Havana"
    ],
    [
@@ -1472,7 +1487,7 @@
    ],
    [
     "01:44 31/12",
-    "Yahoo thị trường",
+    "Yahoo hàng hoá",
     "Sector Update: Energy Stocks Decline in Afternoon Trading"
    ],
    [
@@ -1554,11 +1569,6 @@
     "23:27 30/12",
     "BBC",
     "Boss of Gucci owner apologises after saying they 'milk' big spenders like cows"
-   ],
-   [
-    "23:23 30/12",
-    "Al Jazeera",
-    "South Korean regulator blocks Naver’s $11b purchase of crypto exchange"
    ],
    [
     "23:18 30/12",
