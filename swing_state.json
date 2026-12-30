@@ -77,7 +77,7 @@
  ],
  "outbox": [],
  "error": null,
- "updated_at": 1798655457.5258098,
+ "updated_at": 1798656351.7321696,
  "stats": {
   "n": 1,
   "wins": 0,
@@ -481,14 +481,14 @@
     "ref": 3545,
     "hours": 2,
     "last_hour": 499626,
-    "last_t": 1798655100,
+    "last_t": 1798656000,
     "status": "OPEN",
     "message_id": 1088,
     "next": [],
     "slack": 0.1,
     "opened_at": 1798651500,
     "best": 3513.82691,
-    "worst": 3522.75472,
+    "worst": 3528.73669,
     "outcome": null,
     "exit": null,
     "closed_at": null,
@@ -1286,7 +1286,7 @@
  },
  "last_day": 20817,
  "news": {
-  "at": 1798655457.5258098,
+  "at": 1798656351.7321696,
   "trending_yahoo": [
    "BB",
    "CRWD",
@@ -1306,6 +1306,26 @@
   ],
   "tin": [
    [
+    "01:33 31/12",
+    "BBC",
+    "Ukrainians hope for respite ahead of new year ceasefire"
+   ],
+   [
+    "01:32 31/12",
+    "CNBC",
+    "Snap agrees to pay up to $500 million in settlement with state AGs over child social media use"
+   ],
+   [
+    "01:28 31/12",
+    "Yahoo thị trường",
+    "Could 2027 be the year for industrials and pharma stocks?"
+   ],
+   [
+    "01:25 31/12",
+    "Yahoo thị trường",
+    "Equities Fall Intraday as Markets Await Fed Minutes"
+   ],
+   [
     "01:24 31/12",
     "Yahoo hàng hoá",
     "US Dollar Nudges Higher Against Canada's Loonie on Rate Hike Expectations"
@@ -1323,12 +1343,17 @@
    [
     "01:20 31/12",
     "Yahoo thị trường",
+    "Southern's Data Center Growth Faces Dilution Risk"
+   ],
+   [
+    "01:20 31/12",
+    "Yahoo thị trường",
     "If You'd Invested $10,000 in the S&P 500 on the Last Day of 2025, You'd Have $10,980"
    ],
    [
-    "01:11 31/12",
+    "01:17 31/12",
     "Yahoo thị trường",
-    "Stock market factors are converging for a 'sloppier mess' in 2027, strategist warns"
+    "Cleveland-Cliffs Stock Jumped 36% in 10 Days as the CEO’s Son Takes the Top Job"
    ],
    [
     "01:10 31/12",
@@ -1421,18 +1446,13 @@
     "Aston Villa vs Liverpool LIVE: Premier League"
    ],
    [
-    "00:09 31/12",
-    "Yahoo thị trường",
-    "Charles River Laboratories International (CRL), What Is Driving The Attention Now?"
-   ],
-   [
     "00:02 31/12",
     "Yahoo hàng hoá",
     "European Equities Higher in Wednesday Trading; Stellantis Sells StarPlus Energy Stake to Samsung SDI"
    ],
    [
     "00:01 31/12",
-    "Yahoo thị trường",
+    "Yahoo hàng hoá",
     "How Stocks and Bitcoin Reacted to Trump’s Ukraine Peace Signal"
    ],
    [
@@ -1444,11 +1464,6 @@
     "23:57 30/12",
     "Al Jazeera",
     "Cuban president says US claims of drone threat ‘completely ridiculous’"
-   ],
-   [
-    "23:55 30/12",
-    "Yahoo thị trường",
-    "Bulgaria's stock market beat Wall Street: How did the rest of Europe fare in 2026?"
    ],
    [
     "23:51 30/12",
@@ -1469,11 +1484,6 @@
     "23:27 30/12",
     "Yahoo hàng hoá",
     "Amgen (AMGN) Rose on Record Q2 Results and Guidance Raise"
-   ],
-   [
-    "23:26 30/12",
-    "CNBC",
-    "Snap agrees to pay up to $500 million in settlement with state AGs over child social media use"
    ],
    [
     "23:23 30/12",
@@ -1579,11 +1589,6 @@
     "19:51 30/12",
     "BBC",
     "New Dune film to be released in China despite cancellation of premiere"
-   ],
-   [
-    "19:01 30/12",
-    "BBC",
-    "Six dead during US East Coast storm as West Coast braces for own disruption"
    ],
    [
     "18:43 30/12",
