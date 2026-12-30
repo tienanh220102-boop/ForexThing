@@ -16,11 +16,11 @@ import hot_news
 import swing_bot as sw
 
 PRICE = 'https://api.gold-api.com/price/XAU'
-STATE = 'https://raw.githubusercontent.com/tienanh220102-boop/ForexThing/main/swing_state.json'
+STATE = 'https://api.github.com/repos/tienanh220102-boop/ForexThing/contents/swing_state.json?ref=main'     # ban raw bi luu dem 5 phut, doc nham lenh cu
 
 
 def get(url):
-    with urllib.request.urlopen(urllib.request.Request(url, headers={'User-Agent': 'Mozilla/5.0'}), timeout=15) as r:
+    with urllib.request.urlopen(urllib.request.Request(url, headers={'User-Agent': 'Mozilla/5.0', 'Accept': 'application/vnd.github.raw, application/json'}), timeout=15) as r:
         return json.loads(r.read())
 
 
