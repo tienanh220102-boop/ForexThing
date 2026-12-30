@@ -77,7 +77,7 @@
  ],
  "outbox": [],
  "error": null,
- "updated_at": 1798626653.5759196,
+ "updated_at": 1798627543.9221833,
  "stats": {
   "n": 1,
   "wins": 0,
@@ -407,7 +407,7 @@
     "ref": 3554.81301,
     "hours": 4,
     "last_hour": 499618,
-    "last_t": 1798626300,
+    "last_t": 1798627200,
     "status": "OPEN",
     "message_id": 1088,
     "next": [
@@ -1228,7 +1228,7 @@
  },
  "last_day": 20817,
  "news": {
-  "at": 1798626653.5759196,
+  "at": 1798627543.9221833,
   "trending_yahoo": [
    "PANW",
    "OKTA",
@@ -1247,6 +1247,26 @@
    "AKAM"
   ],
   "tin": [
+   [
+    "17:31 30/12",
+    "CNBC",
+    "Claude Desktop privacy backlash tests Anthropic’s safety pitch"
+   ],
+   [
+    "17:28 30/12",
+    "BBC",
+    "Co-pilot who survived Nigeria plane crash dies in hospital"
+   ],
+   [
+    "17:26 30/12",
+    "Yahoo thị trường",
+    "SCHD Beat the S&P 500 in 2026. Can It Do It Again in 2027?"
+   ],
+   [
+    "17:26 30/12",
+    "Yahoo thị trường",
+    "Prediction: A $1,000 Investment in AMD Stock Will Be Worth This Much in 5 Years"
+   ],
    [
     "17:15 30/12",
     "Al Jazeera",
@@ -1483,16 +1503,6 @@
     "China's stock market is headed for its worst year since 2022. Here’s what to expect in 2027"
    ],
    [
-    "11:37 30/12",
-    "CNBC",
-    "Claude Desktop privacy backlash tests Anthropic’s safety pitch"
-   ],
-   [
-    "10:47 30/12",
-    "Yahoo thị trường",
-    "Dow, S&P 500, Nasdaq Futures Recover Overnight Ahead Of Fed December Minutes — PANW, RBLX, AAPL, FTNT In Focus"
-   ],
-   [
     "10:43 30/12",
     "BBC",
     "Google says cutting-edge AI code stolen in Christmas hack"
@@ -1503,11 +1513,6 @@
     "'Rig and die': Nigeria's controversial social media slogan against voter fraud"
    ],
    [
-    "10:31 30/12",
-    "Yahoo thị trường",
-    "Jim Cramer Sees Weeks of ‘Purgatory’ for Stocks After Death Cross Hits S&P 500 and Dow"
-   ],
-   [
     "09:28 30/12",
     "BBC",
     "Four dead after storms in US northeast as West Coast braces for severe weather"
@@ -1516,11 +1521,6 @@
     "09:07 30/12",
     "BBC",
     "Eleven-year-old becomes Mongolia's top Buddhist leader"
-   ],
-   [
-    "08:40 30/12",
-    "BBC",
-    "India's biggest corporate feuds that went public in 2026"
    ],
    [
     "06:03 30/12",
