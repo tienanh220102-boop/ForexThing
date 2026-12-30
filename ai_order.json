@@ -1,11 +1,20 @@
 {
- "id": "2026-12-31-tin-ngung-ban-nga-ukraine",
- "decided_at": "2026-12-31T05:05:58+07:00",
- "action": "ALERT",
- "event": "Ngừng bắn Nga–Ukraine 48 giờ dịp năm mới có hiệu lực từ 04:01 31/12 giờ VN, Mỹ làm trung gian",
+ "id": "2026-12-31-sell-hoi-3555-3568",
+ "decided_at": "2026-12-31T06:20:00+07:00",
+ "action": "SELL",
+ "slack": 0.1,
+ "legs": [
+  {"kind": "turn", "touch": 3555, "price": 3547, "w": 0.2, "sl": 3590, "close": 15},
+  {"kind": "turn", "touch": 3568, "price": 3560, "w": 0.3, "sl": 3590, "close": 15}
+ ],
+ "tp": 3480,
+ "valid_until": "2027-01-05T22:00:00+07:00",
+ "cancel_below": null,
+ "cancel_above": null,
  "why": [
-  "Bớt nhu cầu trú ẩn, hơi bất lợi cho vàng. Đây là đợt tạm ngừng ngắn đã báo trước, nên tác động có thể nhỏ.",
-  "Biên bản Fed lúc 02:00 cứng: gần như mọi quan chức thấy cần tăng lãi suất thêm. Vàng chỉ hồi tới 3.537 rồi về quanh 3.526, chưa vượt SL 3.540.",
-  "Giữ lệnh bán vì hướng giảm chưa đổi. Rủi ro ngược: giá chưa phá đáy 3.514 dù biên bản cứng, và Mỹ có thể đánh Cuba tiếp."
- ]
+  "Hướng vẫn giảm: đỉnh hồi thấp dần 3.663, 3.623, 3.572; biên bản Fed cứng, USD tăng. Đích 1–3 ngày 3.480.",
+  "Bán đáy 3.518 vừa dính SL 3.540 vì SL quá sát trong lúc thanh khoản mỏng đầu phiên. Lần này chờ hồi lên cản, SL chung 3.590 ngoài cả hai vùng.",
+  "Biên bản cứng mà giá chưa phá 3.514, sát đáy 3.504 ngày 20/11, nên không bán đuổi ở đáy."
+ ],
+ "change_mind": "Giá vượt 3.590 là sai hướng. Nến 15 phút đóng dưới 3.504 thì xem lại đích thấp hơn và ra lệnh theo phá đáy."
 }
