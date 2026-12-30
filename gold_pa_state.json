@@ -2833,9 +2833,9 @@
   },
   "data_health": {
     "ok": true,
-    "ts": 1798637444.4084177,
+    "ts": 1798638341.3591678,
     "source": "twelvedata:XAU/USD",
-    "latest_bar_t": 1798637340
+    "latest_bar_t": 1798638240
   },
   "monitor": {
     "n": 5,
@@ -3217,7 +3217,7 @@
   "calendar_snapshot": {
     "status": "VERIFIED",
     "source": "https://nfs.faireconomy.media/ff_calendar_thisweek.json",
-    "fetched_at": 1798636560.904724,
+    "fetched_at": 1798638341.363558,
     "coverage_start": 1798347600.0,
     "coverage_end": 1798952400.0,
     "coverage_basis": "thisweek export contract; America/New_York week, not event min/max",
@@ -3456,7 +3456,7 @@
   "calendar_health": {
     "status": "PASS",
     "reason": "verified_no_blocking_event",
-    "checked_at": 1798637444.411638,
+    "checked_at": 1798638341.494171,
     "source": "https://nfs.faireconomy.media/ff_calendar_thisweek.json"
   },
   "portfolio": {
@@ -221169,7 +221169,7 @@
         },
         "remaining": 1.0,
         "realized_r": 0.0,
-        "mfe_r": 1.752111823533428,
+        "mfe_r": 1.762305238119975,
         "mae_r": 0.4068003528503694,
         "events": [
           {
@@ -221179,7 +221179,7 @@
           }
         ],
         "purpose": "counterfactual from first_seen; baseline 6h limit; ignores admission filters; never sent",
-        "last_bar_t": 1798637340,
+        "last_bar_t": 1798638240,
         "initial_risk": 23.306223639110613,
         "active_sl": 3585.764093639111,
         "filled_ts": 1798560420,
@@ -222690,7 +222690,7 @@
         },
         "remaining": 1.0,
         "realized_r": 0.0,
-        "mfe_r": 1.1106691719344157,
+        "mfe_r": 1.1294611725423935,
         "mae_r": 0.0,
         "events": [
           {
@@ -222700,7 +222700,7 @@
           }
         ],
         "purpose": "counterfactual from first_seen; baseline 6h limit; ignores admission filters; never sent",
-        "last_bar_t": 1798637340,
+        "last_bar_t": 1798638240,
         "initial_risk": 12.642081327912365,
         "active_sl": 3548.3060113279125,
         "filled_ts": 1798632960,
@@ -223062,7 +223062,7 @@
         },
         "remaining": 1.0,
         "realized_r": 0.0,
-        "mfe_r": 0.26431095215077205,
+        "mfe_r": 0.2790372173220844,
         "mae_r": 0.2953912626145664,
         "events": [
           {
@@ -223072,7 +223072,7 @@
           }
         ],
         "purpose": "counterfactual from first_seen; baseline 6h limit; ignores admission filters; never sent",
-        "last_bar_t": 1798637340,
+        "last_bar_t": 1798638240,
         "initial_risk": 16.132399983061077,
         "active_sl": 3542.0191299830612,
         "filled_ts": 1798636620,
@@ -223091,10 +223091,6 @@
     "last_reason": "EXECUTION_DATA_REJECTED M1 feed is stale",
     "alerted": false,
     "recent": [
-      [
-        1798551048.991312,
-        0
-      ],
       [
         1798551942.862527,
         0
@@ -223550,15 +223546,19 @@
       [
         1798637444.129388,
         0
+      ],
+      [
+        1798638341.142822,
+        0
       ]
     ]
   },
   "pa_report": {
-    "generated_at": 1798637444.41736,
+    "generated_at": 1798638341.502011,
     "week": {
       "label": "Tuần 26/12 - 30/12/2026",
       "start": 1798243200.0,
-      "end": 1798637444.41736,
+      "end": 1798638341.502011,
       "stats": {
         "issued": 0,
         "filled": 0,
@@ -223655,7 +223655,7 @@
     "month": {
       "label": "Tháng 12/2026",
       "start": 1796058000.0,
-      "end": 1798637444.41736,
+      "end": 1798638341.502011,
       "stats": {
         "issued": 0,
         "filled": 0,
@@ -223752,7 +223752,7 @@
     "all": {
       "label": "Từ khi bắt đầu sổ lệnh v2",
       "start": 0,
-      "end": 1798637444.41736,
+      "end": 1798638341.502011,
       "stats": {
         "issued": 9,
         "filled": 5,

@@ -77,7 +77,7 @@
  ],
  "outbox": [],
  "error": null,
- "updated_at": 1798637445.5101628,
+ "updated_at": 1798638342.791332,
  "stats": {
   "n": 1,
   "wins": 0,
@@ -412,7 +412,7 @@
     "ref": 3554.81301,
     "hours": 7,
     "last_hour": 499621,
-    "last_t": 1798637100,
+    "last_t": 1798638000,
     "status": "OPEN",
     "message_id": 1088,
     "next": [
@@ -435,7 +435,7 @@
     ],
     "slack": 0.1,
     "opened_at": 1798615500,
-    "best": 3521.62276,
+    "best": 3521.38519,
     "worst": 3568.11532
    }
   ],
@@ -1233,7 +1233,7 @@
  },
  "last_day": 20817,
  "news": {
-  "at": 1798637445.5101628,
+  "at": 1798638342.791332,
   "trending_yahoo": [
    "PANW",
    "DIA",
@@ -1252,6 +1252,11 @@
    "NET"
   ],
   "tin": [
+   [
+    "20:33 30/12",
+    "CNBC",
+    "Oracle lines up to $15.7 billion from Broadcom for OpenAI chips, report says"
+   ],
    [
     "20:28 30/12",
     "CNBC",
@@ -1283,6 +1288,11 @@
     "Russia and Ukraine carry out deadly strikes ahead of new year ceasefire"
    ],
    [
+    "20:13 30/12",
+    "Al Jazeera",
+    "Train crashes into SUV stuck on railway tracks in New York"
+   ],
+   [
     "20:12 30/12",
     "CNBC",
     "Trump's Cuba strikes raise stakes for Rubio in 2028"
@@ -1291,6 +1301,11 @@
     "20:10 30/12",
     "Yahoo thị trường",
     "Your Qualcomm Stock Is Cheaper, Not Safer"
+   ],
+   [
+    "20:10 30/12",
+    "Al Jazeera",
+    "Santos goalkeeper Diogenes dies aged 25 after speedboat accident in Brazil"
    ],
    [
     "20:10 30/12",
@@ -1358,6 +1373,11 @@
     "Premarket movers: Cybersecurity stocks jump; Northrop Grumman, Roper slide"
    ],
    [
+    "19:51 30/12",
+    "BBC",
+    "New Dune film to be released in China despite cancellation of premiere"
+   ],
+   [
     "19:50 30/12",
     "Yahoo thị trường",
     "Merck's China Worry Has Faded, Its Vaccine Test Hasn't"
@@ -1371,11 +1391,6 @@
     "19:45 30/12",
     "Yahoo hàng hoá",
     "ExxonMobil's Fuel Profit Isn't All From The Shortage"
-   ],
-   [
-    "19:42 30/12",
-    "Al Jazeera",
-    "Santos goalkeeper Diogenes missing after speedboat accident in Brazil"
    ],
    [
     "19:30 30/12",
@@ -1509,11 +1524,6 @@
    ],
    [
     "17:15 30/12",
-    "Al Jazeera",
-    "Amsterdam protesters condemn US military strikes on Cuba"
-   ],
-   [
-    "17:15 30/12",
     "CNBC",
     "Treasury yields edge higher ahead of Fed minutes, as traders weigh a January hike"
    ],
@@ -1521,11 +1531,6 @@
     "17:13 30/12",
     "CNBC",
     "From diamonds to wine, luxury investments are in a downturn — but 'emotional dividends' are paying out"
-   ],
-   [
-    "15:25 30/12",
-    "BBC",
-    "South Korea set to end year with no foreign adoptions, for first time in 70 years"
    ],
    [
     "14:50 30/12",
@@ -1536,11 +1541,6 @@
     "13:44 30/12",
     "CNBC",
     "The boldest bitcoin predictions for 2027 are in — from $25,000 to $150,000"
-   ],
-   [
-    "13:23 30/12",
-    "CNBC",
-    "Oracle lines up to $15.7 billion from Broadcom for OpenAI chips, report says"
    ]
   ],
   "loi": []
