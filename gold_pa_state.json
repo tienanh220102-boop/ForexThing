@@ -2833,9 +2833,9 @@
   },
   "data_health": {
     "ok": true,
-    "ts": 1798620338.6496744,
+    "ts": 1798621250.4631906,
     "source": "twelvedata:XAU/USD",
-    "latest_bar_t": 1798620240
+    "latest_bar_t": 1798621080
   },
   "monitor": {
     "n": 5,
@@ -3217,7 +3217,7 @@
   "calendar_snapshot": {
     "status": "VERIFIED",
     "source": "https://nfs.faireconomy.media/ff_calendar_thisweek.json",
-    "fetched_at": 1798619448.329523,
+    "fetched_at": 1798621250.466532,
     "coverage_start": 1798347600.0,
     "coverage_end": 1798952400.0,
     "coverage_basis": "thisweek export contract; America/New_York week, not event min/max",
@@ -3456,7 +3456,7 @@
   "calendar_health": {
     "status": "PASS",
     "reason": "verified_no_blocking_event",
-    "checked_at": 1798620338.653534,
+    "checked_at": 1798621250.655705,
     "source": "https://nfs.faireconomy.media/ff_calendar_thisweek.json"
   },
   "portfolio": {
@@ -221179,7 +221179,7 @@
           }
         ],
         "purpose": "counterfactual from first_seen; baseline 6h limit; ignores admission filters; never sent",
-        "last_bar_t": 1798620240,
+        "last_bar_t": 1798621080,
         "initial_risk": 23.306223639110613,
         "active_sl": 3585.764093639111,
         "filled_ts": 1798560420,
@@ -222348,10 +222348,6 @@
     "alerted": false,
     "recent": [
       [
-        1798534849.952955,
-        0
-      ],
-      [
         1798535742.555771,
         0
       ],
@@ -222802,15 +222798,19 @@
       [
         1798620338.34078,
         0
+      ],
+      [
+        1798621250.233088,
+        0
       ]
     ]
   },
   "pa_report": {
-    "generated_at": 1798620338.660201,
+    "generated_at": 1798621250.662345,
     "week": {
       "label": "Tuần 26/12 - 30/12/2026",
       "start": 1798243200.0,
-      "end": 1798620338.660201,
+      "end": 1798621250.662345,
       "stats": {
         "issued": 0,
         "filled": 0,
@@ -222907,7 +222907,7 @@
     "month": {
       "label": "Tháng 12/2026",
       "start": 1796058000.0,
-      "end": 1798620338.660201,
+      "end": 1798621250.662345,
       "stats": {
         "issued": 0,
         "filled": 0,
@@ -223004,7 +223004,7 @@
     "all": {
       "label": "Từ khi bắt đầu sổ lệnh v2",
       "start": 0,
-      "end": 1798620338.660201,
+      "end": 1798621250.662345,
       "stats": {
         "issued": 9,
         "filled": 5,
