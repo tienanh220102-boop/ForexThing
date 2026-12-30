@@ -77,7 +77,7 @@
  ],
  "outbox": [],
  "error": null,
- "updated_at": 1798607741.8919132,
+ "updated_at": 1798608649.311643,
  "stats": {
   "n": 1,
   "wins": 0,
@@ -405,7 +405,7 @@
     "ref": 3554.81301,
     "hours": 0,
     "last_hour": null,
-    "last_t": 1798607400,
+    "last_t": 1798608300,
     "status": "PENDING",
     "message_id": 1088
    }
@@ -1199,7 +1199,7 @@
  },
  "last_day": 20817,
  "news": {
-  "at": 1798607741.8919132,
+  "at": 1798608649.311643,
   "trending_yahoo": [
    "OKTA",
    "PANW",
@@ -1237,6 +1237,11 @@
     "12:00 30/12",
     "Yahoo hàng hoá",
     "Asian FX: Yen nears intervention levels as dollar heads for decade-best year"
+   ],
+   [
+    "11:59 30/12",
+    "Al Jazeera",
+    "North Korea stole record $7bn in crypto in 2026, Seoul spy agency says"
    ],
    [
     "11:51 30/12",
@@ -1432,11 +1437,6 @@
     "06:53 30/12",
     "Yahoo thị trường",
     "Why Fortinet Stock Was Up Today"
-   ],
-   [
-    "06:52 30/12",
-    "Al Jazeera",
-    "Manchester City draw at Everton to stumble in Premier League title race"
    ],
    [
     "06:47 30/12",
