@@ -77,7 +77,7 @@
  ],
  "outbox": [],
  "error": null,
- "updated_at": 1798658677.4133544,
+ "updated_at": 1798659050.2284405,
  "stats": {
   "n": 1,
   "wins": 0,
@@ -481,7 +481,7 @@
     "ref": 3545,
     "hours": 3,
     "last_hour": 499627,
-    "last_t": 1798658100,
+    "last_t": 1798658700,
     "status": "OPEN",
     "message_id": 1088,
     "next": [],
@@ -1286,7 +1286,7 @@
  },
  "last_day": 20817,
  "news": {
-  "at": 1798658677.4133544,
+  "at": 1798659050.2284405,
   "trending_yahoo": [
    "BB",
    "USO",
@@ -1306,7 +1306,12 @@
   ],
   "tin": [
    [
-    "02:24 31/12",
+    "02:30 31/12",
+    "CNBC",
+    "Fed officials see more rate hikes ahead, with some open to bigger moves, minutes show"
+   ],
+   [
+    "02:25 31/12",
     "CNBC",
     "Stocks fall for third day on tech weakness; Dow slides 500 points: Live updates"
    ],
@@ -1316,19 +1321,39 @@
     "Treasury yields inch lower as investors assess Fed minutes"
    ],
    [
-    "02:22 31/12",
-    "CNBC",
-    "Fed officials see more rate hikes ahead, with some open to bigger moves, minutes show"
-   ],
-   [
     "02:20 31/12",
     "CNBC",
     "Snap agrees to pay up to $500 million in settlement with state AGs over child social media use"
    ],
    [
+    "02:19 31/12",
+    "Yahoo hàng hoá",
+    "Wall Street Expects Gold, Silver To Recover After Crashing To Multi-Year Lows — Why Fed Rate Hike Breather Could Be The Key"
+   ],
+   [
+    "02:19 31/12",
+    "Yahoo thị trường",
+    "This Fund Manager Says UBER, LYFT Are Being ‘Disrupted’ Amid Rise In Autonomous Driving"
+   ],
+   [
+    "02:17 31/12",
+    "BBC",
+    "Bonding at Bite Club: The shark attack survivor group you hope to never join"
+   ],
+   [
+    "02:15 31/12",
+    "Yahoo hàng hoá",
+    "Long-Term Signal Says 'Buy the Dip' on This Gold Mining Stock"
+   ],
+   [
     "02:10 31/12",
     "Yahoo hàng hoá",
     "Oil Refiners Poised for 'Above-Midcycle' Profitability in 2027 Amid Supply Disruptions, TPH Says"
+   ],
+   [
+    "02:08 31/12",
+    "Al Jazeera",
+    "Netanyahu denies knowledge of Israel intel-sharing on Iran drones in Cuba"
    ],
    [
     "02:02 31/12",
@@ -1411,11 +1436,6 @@
     "If You'd Invested $10,000 in the S&P 500 on the Last Day of 2025, You'd Have $10,980"
    ],
    [
-    "01:17 31/12",
-    "Yahoo thị trường",
-    "Cleveland-Cliffs Stock Jumped 36% in 10 Days as the CEO’s Son Takes the Top Job"
-   ],
-   [
     "01:09 31/12",
     "BBC",
     "California reels from another winter storm as New Year's parade faces uncertainty"
@@ -1434,11 +1454,6 @@
     "01:06 31/12",
     "Yahoo hàng hoá",
     "Russia's Urals discount hits record above $42 as crude slips below $50"
-   ],
-   [
-    "01:02 31/12",
-    "BBC",
-    "Snapchat owner agrees to pay up to $500m in US child safety settlement"
    ],
    [
     "00:50 31/12",
@@ -1481,11 +1496,6 @@
     "European Equities Higher in Wednesday Trading; Stellantis Sells StarPlus Energy Stake to Samsung SDI"
    ],
    [
-    "00:01 31/12",
-    "Yahoo hàng hoá",
-    "How Stocks and Bitcoin Reacted to Trump’s Ukraine Peace Signal"
-   ],
-   [
     "00:00 31/12",
     "Al Jazeera",
     "Record crises, eroding rules: Is the world becoming more unstable?"
@@ -1504,11 +1514,6 @@
     "23:35 30/12",
     "CNBC",
     "How Trump is wielding Venezuela's oil to push for regime change in Cuba"
-   ],
-   [
-    "23:28 30/12",
-    "Yahoo hàng hoá",
-    "EIA: U.S. crude stocks rise, gasoline inventories fall"
    ],
    [
     "23:27 30/12",
@@ -1561,11 +1566,6 @@
     "Indian airline SpiceJet extends flight suspensions as financial woes deepen"
    ],
    [
-    "22:02 30/12",
-    "Al Jazeera",
-    "Germany questions legality of US strikes on Cuba"
-   ],
-   [
     "21:09 30/12",
     "CNBC",
     "NRG Energy to build $3.2 billion Texas plant under 15-year AI hyperscaler deal"
@@ -1598,7 +1598,7 @@
   ],
   "loi": []
  },
- "shock_check": 1798655457.5258098,
+ "shock_check": 1798659050.2284405,
  "shocks_sent": {
   "BZ=F": "2026-12-30"
  }
