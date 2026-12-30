@@ -77,7 +77,7 @@
  ],
  "outbox": [],
  "error": null,
- "updated_at": 1798598748.8093214,
+ "updated_at": 1798599202.037289,
  "stats": {
   "n": 1,
   "wins": 0,
@@ -261,7 +261,7 @@
     "ref": 3563.74683,
     "hours": 0,
     "last_hour": null,
-    "last_t": 1798598400,
+    "last_t": 1798598700,
     "status": "PENDING",
     "message_id": 1081
    }
@@ -1043,7 +1043,7 @@
  },
  "last_day": 20817,
  "news": {
-  "at": 1798598748.8093214,
+  "at": 1798599202.037289,
   "trending_yahoo": [
    "CBRL",
    "OKTA",
@@ -1062,6 +1062,11 @@
    "BEP"
   ],
   "tin": [
+   [
+    "09:46 30/12",
+    "CNBC",
+    "Stock futures flat as Santa rally wavers, traders brace for Fed minutes: Live updates"
+   ],
    [
     "09:28 30/12",
     "BBC",
@@ -1101,11 +1106,6 @@
     "08:51 30/12",
     "Yahoo hàng hoá",
     "Gold holds losses as investors await Fed minutes amid rate-hike concerns"
-   ],
-   [
-    "08:48 30/12",
-    "CNBC",
-    "Stock futures flat as Santa rally wavers, traders brace for Fed minutes: Live updates"
    ],
    [
     "08:46 30/12",
@@ -1195,7 +1195,7 @@
    [
     "07:00 30/12",
     "Al Jazeera",
-    "Iran war live: Trump says Tehran ‘desperate’ for deal; Yemen fighting rages"
+    "Iran war live: Trump says US ‘not fighting very much, just hanging around’"
    ],
    [
     "06:59 30/12",
