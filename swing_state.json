@@ -77,7 +77,7 @@
  ],
  "outbox": [],
  "error": null,
- "updated_at": 1798597740.8731134,
+ "updated_at": 1798597842.5976677,
  "stats": {
   "n": 1,
   "wins": 0,
@@ -261,7 +261,7 @@
     "ref": 3563.74683,
     "hours": 0,
     "last_hour": null,
-    "last_t": 1798597200,
+    "last_t": 1798597500,
     "status": "PENDING",
     "message_id": 1081
    }
@@ -1043,7 +1043,7 @@
  },
  "last_day": 20817,
  "news": {
-  "at": 1798597740.8731134,
+  "at": 1798597842.5976677,
   "trending_yahoo": [
    "CBRL",
    "OKTA",
@@ -1066,21 +1066,6 @@
     "09:28 30/12",
     "BBC",
     "Four dead after storms in US northeast as West Coast braces for severe weather"
-   ],
-   [
-    "09:19 30/12",
-    "Al Jazeera",
-    "Nigerian presidential candidate pledges to restore fuel subsidies"
-   ],
-   [
-    "09:11 30/12",
-    "Yahoo hàng hoá",
-    "3 US Healthcare Stocks Built For A Strong Dollar"
-   ],
-   [
-    "09:10 30/12",
-    "Yahoo hàng hoá",
-    "Valero Energy (VLO) Leans On Complex Refineries, Is It Still Undervalued?"
    ],
    [
     "09:07 30/12",
@@ -1291,6 +1276,21 @@
     "06:00 30/12",
     "Yahoo hàng hoá",
     "Why India Just Joined Trump’s Secretive 100-Year Venezuela Oil Power Play"
+   ],
+   [
+    "05:20 30/12",
+    "Yahoo hàng hoá",
+    "Baru Gold Corp. (TSX-V:BARU) Settles Debt Through Share Issuance"
+   ],
+   [
+    "05:15 30/12",
+    "Yahoo hàng hoá",
+    "Here's Why AngloGold Ashanti (AU) Fell More Than Broader Market"
+   ],
+   [
+    "04:44 30/12",
+    "Al Jazeera",
+    "Could Havana invoke Cuba’s ‘War of the Whole People’ doctrine?"
    ],
    [
     "04:34 30/12",
