@@ -77,7 +77,7 @@
  ],
  "outbox": [],
  "error": null,
- "updated_at": 1798642967.3959882,
+ "updated_at": 1798643760.5448494,
  "stats": {
   "n": 1,
   "wins": 0,
@@ -469,7 +469,8 @@
       "price": 3517,
       "w": 0.3,
       "sl": 3540,
-      "close": 15
+      "close": 15,
+      "ok": false
      }
     ],
     "fills": [],
@@ -489,7 +490,7 @@
     "ref": 3545,
     "hours": 0,
     "last_hour": null,
-    "last_t": null,
+    "last_t": 1798643400,
     "status": "PENDING",
     "message_id": 1088,
     "next": [],
@@ -1292,34 +1293,79 @@
  },
  "last_day": 20817,
  "news": {
-  "at": 1798642967.3959882,
+  "at": 1798643760.5448494,
   "trending_yahoo": [
-   "DIA",
    "PANW",
+   "PLTR",
+   "DIA",
    "OKTA",
    "CRWD",
-   "SPY",
-   "QQQ",
-   "CSCO",
-   "^GDAXI",
-   "USO",
-   "GLD",
    "BB",
-   "^DJI",
-   "PLTR",
+   "ABT",
+   "USO",
+   "CSCO",
+   "RBRK",
+   "NET",
    "S",
-   "RBRK"
+   "SPY",
+   "GLD",
+   "QQQ"
   ],
   "tin": [
+   [
+    "22:10 30/12",
+    "BBC",
+    "Boss of Gucci owner apologises after saying they 'milk' big spenders like cows"
+   ],
+   [
+    "22:09 30/12",
+    "Yahoo thị trường",
+    "The S&P 500 just formed a death cross. History says don't freak out."
+   ],
+   [
+    "22:08 30/12",
+    "Al Jazeera",
+    "Indian airline SpiceJet extends flight suspensions as financial woes deepen"
+   ],
+   [
+    "22:02 30/12",
+    "Al Jazeera",
+    "Germany questions legality of US strikes on Cuba"
+   ],
+   [
+    "22:01 30/12",
+    "BBC",
+    "Bishop says more than 30 Christians beheaded in Mozambique"
+   ],
+   [
+    "22:00 30/12",
+    "Yahoo hàng hoá",
+    "Before You Sign a Gold IRA Agreement, Read These 5 Clauses"
+   ],
+   [
+    "22:00 30/12",
+    "Yahoo hàng hoá",
+    "BC-Gold Futures"
+   ],
+   [
+    "22:00 30/12",
+    "Yahoo hàng hoá",
+    "BC-Crude Oil Futures"
+   ],
+   [
+    "22:00 30/12",
+    "Al Jazeera",
+    "Expedition to Chernobyl: A Cultural Journey into the Exclusion Zone"
+   ],
    [
     "21:58 30/12",
     "CNBC",
     "Stocks seesaw as traders brace for Fed minutes: Live updates"
    ],
    [
-    "21:53 30/12",
-    "BBC",
-    "Boss of Gucci owner apologises after saying they 'milk' big spenders like cows"
+    "21:54 30/12",
+    "Yahoo hàng hoá",
+    "Crude Oil Prices Today: What’s Driving WTI and What Investors Should Watch Next"
    ],
    [
     "21:53 30/12",
@@ -1335,6 +1381,11 @@
     "21:46 30/12",
     "Yahoo thị trường",
     "This Key Market Metric Just Flipped Green"
+   ],
+   [
+    "21:42 30/12",
+    "CNBC",
+    "Restaurant bankruptcies hit record high in 2026"
    ],
    [
     "21:40 30/12",
@@ -1423,8 +1474,8 @@
    ],
    [
     "21:00 30/12",
-    "Yahoo hàng hoá",
-    "Kurv Announces Ticker Changes for Kurv Technology Titans Select ETF and Kurv Gold Enhanced Income ETF"
+    "Yahoo thị trường",
+    "Best Momentum Stocks to Buy for December 30th"
    ],
    [
     "20:59 30/12",
@@ -1460,26 +1511,6 @@
     "20:48 30/12",
     "CNBC",
     "Treasury yields edge higher ahead of Fed minutes, as traders weigh a January hike"
-   ],
-   [
-    "20:48 30/12",
-    "Yahoo thị trường",
-    "Stock Market Today: S&P 500, Nasdaq Futures Rise After Two Days of Losses as Traders Await Fed Meeting Minutes"
-   ],
-   [
-    "20:45 30/12",
-    "Yahoo hàng hoá",
-    "Are Current Oil Prices Still Favorable for EOG Resources' Operations?"
-   ],
-   [
-    "20:42 30/12",
-    "Yahoo hàng hoá",
-    "3 Oil Stocks to Watch as Investors Weigh Crude Price Risks for 2027"
-   ],
-   [
-    "20:41 30/12",
-    "Yahoo thị trường",
-    "T-Bills Now Pay About What SPYD Does: Switch?"
    ],
    [
     "20:33 30/12",
@@ -1527,21 +1558,6 @@
     "New Dune film to be released in China despite cancellation of premiere"
    ],
    [
-    "19:49 30/12",
-    "Al Jazeera",
-    "German police suspect Leverkusen explosion that killed eight was deliberate"
-   ],
-   [
-    "19:23 30/12",
-    "Al Jazeera",
-    "Why is Israel joining UNICEF’s board despite killing 21,000 children?"
-   ],
-   [
-    "19:18 30/12",
-    "Al Jazeera",
-    "Tensions flare in Beirut as Hezbollah supporters block major roads"
-   ],
-   [
     "19:01 30/12",
     "BBC",
     "Six dead during US East Coast storm as West Coast braces for own disruption"
@@ -1587,11 +1603,6 @@
     "Claude Desktop privacy backlash tests Anthropic’s safety pitch"
    ],
    [
-    "17:28 30/12",
-    "BBC",
-    "Co-pilot who survived Nigeria plane crash dies in hospital"
-   ],
-   [
     "17:13 30/12",
     "CNBC",
     "From diamonds to wine, luxury investments are in a downturn — but 'emotional dividends' are paying out"
@@ -1600,11 +1611,6 @@
     "14:50 30/12",
     "CNBC",
     "Asian bank cyberattacks led to $20 million in unauthorized transfers. Customers could face longer waits"
-   ],
-   [
-    "13:44 30/12",
-    "CNBC",
-    "The boldest bitcoin predictions for 2027 are in — from $25,000 to $150,000"
    ]
   ],
   "loi": []
