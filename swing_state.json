@@ -77,7 +77,7 @@
  ],
  "outbox": [],
  "error": null,
- "updated_at": 1798604143.7477565,
+ "updated_at": 1798605066.9933908,
  "stats": {
   "n": 1,
   "wins": 0,
@@ -304,7 +304,7 @@
     "ref": 3552.74028,
     "hours": 0,
     "last_hour": null,
-    "last_t": 1798603800,
+    "last_t": 1798604700,
     "status": "PENDING",
     "message_id": 1084
    }
@@ -1094,7 +1094,7 @@
  },
  "last_day": 20817,
  "news": {
-  "at": 1798604143.7477565,
+  "at": 1798605066.9933908,
   "trending_yahoo": [
    "OKTA",
    "PANW",

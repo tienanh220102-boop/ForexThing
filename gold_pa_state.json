@@ -2833,9 +2833,9 @@
   },
   "data_health": {
     "ok": true,
-    "ts": 1798604142.0522876,
+    "ts": 1798605065.3366947,
     "source": "twelvedata:XAU/USD",
-    "latest_bar_t": 1798604040
+    "latest_bar_t": 1798604940
   },
   "monitor": {
     "n": 5,
@@ -3217,7 +3217,7 @@
   "calendar_snapshot": {
     "status": "VERIFIED",
     "source": "https://nfs.faireconomy.media/ff_calendar_thisweek.json",
-    "fetched_at": 1798603252.5797,
+    "fetched_at": 1798605065.340478,
     "coverage_start": 1798347600.0,
     "coverage_end": 1798952400.0,
     "coverage_basis": "thisweek export contract; America/New_York week, not event min/max",
@@ -3456,7 +3456,7 @@
   "calendar_health": {
     "status": "PASS",
     "reason": "verified_no_blocking_event",
-    "checked_at": 1798604142.055915,
+    "checked_at": 1798605065.383719,
     "source": "https://nfs.faireconomy.media/ff_calendar_thisweek.json"
   },
   "portfolio": {
@@ -221179,7 +221179,7 @@
           }
         ],
         "purpose": "counterfactual from first_seen; baseline 6h limit; ignores admission filters; never sent",
-        "last_bar_t": 1798604040,
+        "last_bar_t": 1798604940,
         "initial_risk": 23.306223639110613,
         "active_sl": 3585.764093639111,
         "filled_ts": 1798560420,
@@ -221551,7 +221551,7 @@
           }
         ],
         "purpose": "counterfactual from first_seen; baseline 6h limit; ignores admission filters; never sent",
-        "last_bar_t": 1798604040,
+        "last_bar_t": 1798604940,
         "initial_risk": 13.18418280241076,
         "active_sl": 3570.751192802411,
         "filled_ts": 1798564560,
@@ -221923,7 +221923,7 @@
           }
         ],
         "purpose": "counterfactual from first_seen; baseline 6h limit; ignores admission filters; never sent",
-        "last_bar_t": 1798604040,
+        "last_bar_t": 1798604940,
         "initial_risk": 13.575645459381576,
         "active_sl": 3565.2958754593815,
         "filled_ts": 1798568160,
@@ -222325,10 +222325,6 @@
     "last_reason": "EXECUTION_DATA_REJECTED M1 feed is stale",
     "alerted": false,
     "recent": [
-      [
-        1798518641.176067,
-        0
-      ],
       [
         1798519560.012507,
         0
@@ -222744,15 +222740,19 @@
       [
         1798604141.617618,
         0
+      ],
+      [
+        1798605064.853016,
+        0
       ]
     ]
   },
   "pa_report": {
-    "generated_at": 1798604142.062075,
+    "generated_at": 1798605065.389572,
     "week": {
       "label": "Tuần 26/12 - 30/12/2026",
       "start": 1798243200.0,
-      "end": 1798604142.062075,
+      "end": 1798605065.389572,
       "stats": {
         "issued": 0,
         "filled": 0,
@@ -222849,7 +222849,7 @@
     "month": {
       "label": "Tháng 12/2026",
       "start": 1796058000.0,
-      "end": 1798604142.062075,
+      "end": 1798605065.389572,
       "stats": {
         "issued": 0,
         "filled": 0,
@@ -222946,7 +222946,7 @@
     "all": {
       "label": "Từ khi bắt đầu sổ lệnh v2",
       "start": 0,
-      "end": 1798604142.062075,
+      "end": 1798605065.389572,
       "stats": {
         "issued": 9,
         "filled": 5,
