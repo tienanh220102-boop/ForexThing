@@ -77,7 +77,7 @@
  ],
  "outbox": [],
  "error": null,
- "updated_at": 1798606556.6568096,
+ "updated_at": 1798606865.014876,
  "stats": {
   "n": 1,
   "wins": 0,
@@ -1199,7 +1199,7 @@
  },
  "last_day": 20817,
  "news": {
-  "at": 1798606556.6568096,
+  "at": 1798606865.014876,
   "trending_yahoo": [
    "OKTA",
    "PANW",
