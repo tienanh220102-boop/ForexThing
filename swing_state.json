@@ -77,7 +77,7 @@
  ],
  "outbox": [],
  "error": null,
- "updated_at": 1798667145.8732138,
+ "updated_at": 1798668069.5768096,
  "stats": {
   "n": 1,
   "wins": 0,
@@ -481,7 +481,7 @@
     "ref": 3545,
     "hours": 5,
     "last_hour": 499629,
-    "last_t": 1798666800,
+    "last_t": 1798667700,
     "status": "OPEN",
     "message_id": 1088,
     "next": [],
@@ -553,9 +553,9 @@
  "tape": {
   "d1": [
    [
-    "12:00 19/11",
-    3723.2,
-    3743.4,
+    "13:00 19/11",
+    3740.5,
+    3742.8,
     3621.0,
     3625.0
    ],
@@ -760,7 +760,7 @@
     3542.9,
     3571.9,
     3513.8,
-    3521.1
+    3526.1
    ]
   ],
   "h4": [
@@ -1056,17 +1056,10 @@
     3515.6,
     3537.2,
     3515.0,
-    3521.1
+    3526.1
    ]
   ],
   "h1": [
-   [
-    "22:00 29/12",
-    3576.1,
-    3582.6,
-    3560.4,
-    3562.6
-   ],
    [
     "23:00 29/12",
     3563.2,
@@ -1269,10 +1262,17 @@
     3530.2,
     3518.6,
     3521.1
+   ],
+   [
+    "04:00 31/12",
+    3521.4,
+    3527.2,
+    3519.9,
+    3526.1
    ]
   ]
  },
- "tape_at": 1798664452.5724912,
+ "tape_at": 1798668069.5768096,
  "ai_error": null,
  "last_view": {
   "at": 1798585254.5130138,
@@ -1286,7 +1286,7 @@
  },
  "last_day": 20817,
  "news": {
-  "at": 1798667145.8732138,
+  "at": 1798668069.5768096,
   "trending_yahoo": [
    "BB",
    "PLTR",
@@ -1306,14 +1306,49 @@
   ],
   "tin": [
    [
+    "04:47 31/12",
+    "Yahoo thị trường",
+    "Update: US Equity Indexes Slump Third Day Following Hawkish Fed Meeting Minutes"
+   ],
+   [
+    "04:42 31/12",
+    "Yahoo thị trường",
+    "How major US stock indexes fared Wednesday 12/30/2026"
+   ],
+   [
+    "04:35 31/12",
+    "Yahoo thị trường",
+    "Update: Wall Street Extends Pullback Following Fed Minutes"
+   ],
+   [
     "04:35 31/12",
     "CNBC",
     "Dow drops nearly 500 points as tech weakness drags market to a third losing day"
    ],
    [
+    "04:35 31/12",
+    "Yahoo thị trường",
+    "Longtime fund manager offers blunt market opinion for 2027"
+   ],
+   [
+    "04:29 31/12",
+    "Yahoo hàng hoá",
+    "US Equity Indexes End Lower as Fed Minutes Signal Further Rate Increases"
+   ],
+   [
     "04:27 31/12",
     "Yahoo hàng hoá",
     "TSX Closer: Index Gives Back Prior Session's Gains as Base Metals Lead Declines"
+   ],
+   [
+    "04:24 31/12",
+    "Yahoo thị trường",
+    "US Stocks Fall For Third Day as Tech Drops on Mounting AI Worry"
+   ],
+   [
+    "04:24 31/12",
+    "Yahoo hàng hoá",
+    "Latest drop in US stocks dims 'Santa Claus rally' hopes"
    ],
    [
     "04:17 31/12",
@@ -1406,29 +1441,9 @@
     "Greece to enforce social media ban for under-15s from January 1"
    ],
    [
-    "03:35 31/12",
-    "Yahoo thị trường",
-    "The S&P 500 Is Ending 2026 5% Below Its Record. Should You Sell Before 2027?"
-   ],
-   [
     "03:26 31/12",
     "Al Jazeera",
     "New Ukraine peace talks possible in January, Kremlin says"
-   ],
-   [
-    "03:21 31/12",
-    "Yahoo thị trường",
-    "Update: US Equity Indexes Slump Following Hawkish Fed Meeting Minutes"
-   ],
-   [
-    "03:20 31/12",
-    "Yahoo thị trường",
-    "The S&P 500 and Dow Are Flirting With a Correction. 3 Blue Chip Stocks Built for Times Like These."
-   ],
-   [
-    "03:11 31/12",
-    "Yahoo thị trường",
-    "What Changed For Rigetti Stock, And What Did Not?"
    ],
    [
     "03:00 31/12",
@@ -1451,19 +1466,9 @@
     "In Lebanon’s capital, one crisis bleeds into the next"
    ],
    [
-    "02:56 31/12",
-    "Yahoo thị trường",
-    "Michael Burry Swapped His NVIDIA Calls for Broadcom Last Week. Broadcom Has Climbed 26% in a Month, While NVIDIA Is Falling 3% Today"
-   ],
-   [
     "02:47 31/12",
     "CNBC",
     "Prediction market traders are split on rate outlook for 2027"
-   ],
-   [
-    "02:46 31/12",
-    "Yahoo hàng hoá",
-    "Variable rates have the edge — for now"
    ],
    [
     "02:43 31/12",
@@ -1476,11 +1481,6 @@
     "Jerusalem Daily: Israel joins UNICEF after killing children in Gaza"
    ],
    [
-    "02:29 31/12",
-    "Yahoo hàng hoá",
-    "Occidental Cut $10.4B in Debt. What Comes Next?"
-   ],
-   [
     "02:21 31/12",
     "Al Jazeera",
     "Trump’s proposed Somalia remittance ban threatens a vital lifeline"
@@ -1491,19 +1491,9 @@
     "Snap agrees to pay up to $500m over teen safety and usage limits"
    ],
    [
-    "02:19 31/12",
-    "Yahoo hàng hoá",
-    "Wall Street Expects Gold, Silver To Recover After Crashing To Multi-Year Lows — Why Fed Rate Hike Breather Could Be The Key"
-   ],
-   [
     "02:17 31/12",
     "BBC",
     "Bonding at Bite Club: The shark attack survivor group you hope to never join"
-   ],
-   [
-    "02:15 31/12",
-    "Yahoo hàng hoá",
-    "Long-Term Signal Says 'Buy the Dip' on This Gold Mining Stock"
    ],
    [
     "02:08 31/12",
