@@ -77,7 +77,7 @@
  ],
  "outbox": [],
  "error": null,
- "updated_at": 1798602337.598797,
+ "updated_at": 1798603254.5295026,
  "stats": {
   "n": 1,
   "wins": 0,
@@ -304,7 +304,7 @@
     "ref": 3552.74028,
     "hours": 0,
     "last_hour": null,
-    "last_t": 1798602000,
+    "last_t": 1798602900,
     "status": "PENDING",
     "message_id": 1084
    }
@@ -354,8 +354,8 @@
  "tape": {
   "d1": [
    [
-    "18:00 18/11",
-    3771.0,
+    "19:00 18/11",
+    3763.5,
     3789.1,
     3719.2,
     3725.2
@@ -568,7 +568,7 @@
     3542.9,
     3557.5,
     3533.0,
-    3554.4
+    3549.7
    ]
   ],
   "h4": [
@@ -862,19 +862,12 @@
    [
     "09:00 30/12",
     3554.2,
-    3554.5,
+    3555.3,
     3545.2,
-    3554.4
+    3549.7
    ]
   ],
   "h1": [
-   [
-    "04:00 29/12",
-    3593.3,
-    3596.3,
-    3592.8,
-    3594.3
-   ],
    [
     "05:00 29/12",
     3594.3,
@@ -1077,10 +1070,17 @@
     3554.5,
     3545.2,
     3554.4
+   ],
+   [
+    "10:00 30/12",
+    3554.1,
+    3555.3,
+    3547.9,
+    3549.7
    ]
   ]
  },
- "tape_at": 1798599649.3698714,
+ "tape_at": 1798603254.5295026,
  "ai_error": null,
  "last_view": {
   "at": 1798585254.5130138,
@@ -1094,7 +1094,7 @@
  },
  "last_day": 20817,
  "news": {
-  "at": 1798602337.598797,
+  "at": 1798603254.5295026,
   "trending_yahoo": [
    "OKTA",
    "CBRL",
@@ -1113,6 +1113,16 @@
    "BEP"
   ],
   "tin": [
+   [
+    "10:52 30/12",
+    "CNBC",
+    "Trump says patience with 'Cuban dictatorship is not unlimited' as UN condemns American strikes"
+   ],
+   [
+    "10:47 30/12",
+    "Yahoo thị trường",
+    "Dow, S&P 500, Nasdaq Futures Recover Overnight Ahead Of Fed December Minutes — PANW, RBLX, AAPL, FTNT In Focus"
+   ],
    [
     "10:43 30/12",
     "BBC",
@@ -1137,11 +1147,6 @@
     "10:11 30/12",
     "Yahoo thị trường",
     "Prediction: The Semiconductor ETF Will Close Out 2027 Near This Price After 4 Straight Years of Beating the S&P 500"
-   ],
-   [
-    "10:07 30/12",
-    "CNBC",
-    "Trump says patience with 'Cuban dictatorship is not unlimited' as UN condemns American strikes"
    ],
    [
     "09:59 30/12",
@@ -1347,11 +1352,6 @@
     "06:12 30/12",
     "Yahoo thị trường",
     "Stock Market Today, Dec. 29: IonQ Jumps on S&P MidCap 400 Inclusion"
-   ],
-   [
-    "06:09 30/12",
-    "Yahoo thị trường",
-    "Small-cap financials screen: Pathward leads on value and buybacks"
    ],
    [
     "06:03 30/12",
