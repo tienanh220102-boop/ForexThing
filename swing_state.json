@@ -77,7 +77,7 @@
  ],
  "outbox": [],
  "error": null,
- "updated_at": 1798627543.9221833,
+ "updated_at": 1798628453.765612,
  "stats": {
   "n": 1,
   "wins": 0,
@@ -407,7 +407,7 @@
     "ref": 3554.81301,
     "hours": 4,
     "last_hour": 499618,
-    "last_t": 1798627200,
+    "last_t": 1798628100,
     "status": "OPEN",
     "message_id": 1088,
     "next": [
@@ -430,7 +430,7 @@
     ],
     "slack": 0.1,
     "opened_at": 1798615500,
-    "best": 3545.72209,
+    "best": 3543.33499,
     "worst": 3568.11532
    }
   ],
@@ -488,9 +488,9 @@
  "tape": {
   "d1": [
    [
-    "01:00 19/11",
-    3734.1,
-    3743.2,
+    "02:00 19/11",
+    3737.6,
+    3738.6,
     3719.2,
     3725.2
    ],
@@ -702,17 +702,10 @@
     3542.9,
     3571.9,
     3533.0,
-    3548.4
+    3544.9
    ]
   ],
   "h4": [
-   [
-    "17:00 21/12",
-    3651.6,
-    3651.6,
-    3625.1,
-    3628.4
-   ],
    [
     "21:00 21/12",
     3628.0,
@@ -999,16 +992,16 @@
     3571.9,
     3547.6,
     3548.4
+   ],
+   [
+    "17:00 30/12",
+    3548.6,
+    3551.1,
+    3543.3,
+    3544.9
    ]
   ],
   "h1": [
-   [
-    "11:00 29/12",
-    3611.1,
-    3616.8,
-    3603.6,
-    3607.0
-   ],
    [
     "12:00 29/12",
     3606.6,
@@ -1211,10 +1204,17 @@
     3556.7,
     3547.6,
     3548.4
+   ],
+   [
+    "17:00 30/12",
+    3548.6,
+    3551.1,
+    3543.3,
+    3544.9
    ]
   ]
  },
- "tape_at": 1798624854.169538,
+ "tape_at": 1798628453.765612,
  "ai_error": null,
  "last_view": {
   "at": 1798585254.5130138,
@@ -1228,7 +1228,7 @@
  },
  "last_day": 20817,
  "news": {
-  "at": 1798627543.9221833,
+  "at": 1798628453.765612,
   "trending_yahoo": [
    "PANW",
    "OKTA",
@@ -1247,6 +1247,31 @@
    "AKAM"
   ],
   "tin": [
+   [
+    "17:58 30/12",
+    "CNBC",
+    "Trump saw Israeli intelligence suggesting Cuba threat: Reuters"
+   ],
+   [
+    "17:54 30/12",
+    "Yahoo hàng hoá",
+    "Crude Oil, Tech Auto Outlook Lift Asian Stock Marlets"
+   ],
+   [
+    "17:50 30/12",
+    "Yahoo thị trường",
+    "Can the S&P 500 Rally Without a Rate Cut in 2027? The Case For and Against"
+   ],
+   [
+    "17:49 30/12",
+    "Al Jazeera",
+    "Why Iran has warned South Korea over naval operations near Hormuz"
+   ],
+   [
+    "17:47 30/12",
+    "BBC",
+    "Google says cutting-edge AI code stolen in Christmas hack"
+   ],
    [
     "17:31 30/12",
     "CNBC",
@@ -1276,6 +1301,11 @@
     "17:15 30/12",
     "CNBC",
     "Treasury yields edge higher ahead of Fed minutes, as traders weigh a January hike"
+   ],
+   [
+    "17:14 30/12",
+    "Yahoo thị trường",
+    "Will the Santa Claus rally show up for Wall Street this year?"
    ],
    [
     "17:13 30/12",
@@ -1393,11 +1423,6 @@
     "Turkiye says Russian-made S-400 missile systems have left the country"
    ],
    [
-    "14:59 30/12",
-    "Al Jazeera",
-    "Israel considers 427 new settlement homes in occupied West Bank"
-   ],
-   [
     "14:53 30/12",
     "Yahoo hàng hoá",
     "Hochschild delays Monte do Carmo investment decision to H2 2027"
@@ -1444,7 +1469,7 @@
    ],
    [
     "14:08 30/12",
-    "Yahoo thị trường",
+    "Yahoo hàng hoá",
     "UK Stock Market Today: FTSE 100 Futures Edge Higher As Fed Minutes Loom"
    ],
    [
@@ -1461,11 +1486,6 @@
     "13:23 30/12",
     "CNBC",
     "Oracle lines up to $15.7 billion from Broadcom for OpenAI chips, report says"
-   ],
-   [
-    "13:20 30/12",
-    "Yahoo thị trường",
-    "Prediction: $10,000 Invested in Nvidia Stock Will Be Worth This Much by the End of 2027"
    ],
    [
     "13:10 30/12",
@@ -1493,19 +1513,9 @@
     "Singapore charges man with assaulting elderly stall owner who patted his daughter's head"
    ],
    [
-    "12:00 30/12",
-    "Yahoo hàng hoá",
-    "Asian FX: Yen nears intervention levels as dollar heads for decade-best year"
-   ],
-   [
     "11:51 30/12",
     "CNBC",
     "China's stock market is headed for its worst year since 2022. Here’s what to expect in 2027"
-   ],
-   [
-    "10:43 30/12",
-    "BBC",
-    "Google says cutting-edge AI code stolen in Christmas hack"
    ],
    [
     "10:31 30/12",
@@ -1526,11 +1536,6 @@
     "06:03 30/12",
     "CNBC",
     "Wednesday's big stock stories: What’s likely to move the market in the next trading session"
-   ],
-   [
-    "05:58 30/12",
-    "CNBC",
-    "Trump was briefed on Israeli intelligence asserting a Cuba drone threat: Reuters"
    ],
    [
     "04:53 30/12",
