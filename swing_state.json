@@ -77,7 +77,7 @@
  ],
  "outbox": [],
  "error": null,
- "updated_at": 1798643760.5448494,
+ "updated_at": 1798644288.5516164,
  "stats": {
   "n": 1,
   "wins": 0,
@@ -445,7 +445,7 @@
    {
     "id": "2026-12-30-sell-hai-can-sl-rieng-can-lon",
     "dir": -1,
-    "created_at": 1798642914.0,
+    "created_at": 1798644245.0,
     "valid_until": 1798729200.0,
     "legs": [
      {
@@ -470,27 +470,26 @@
       "w": 0.3,
       "sl": 3540,
       "close": 15,
-      "ok": false
+      "own": true
      }
     ],
     "fills": [],
     "sl": 3579,
     "tp": 3480,
-    "risk": 13.299999999999999,
+    "risk": 26.5,
     "hold": 60,
     "cancel_below": null,
     "cancel_above": null,
     "why": [
-     "Lệnh trước chốt ở 3.545 vì giá xuống 3.521 rồi bật mạnh. Đáy mới là 3.521 nên mốc phá đáy cũ 3.531 không còn dùng được.",
+     "Từ nay phần nhồi có SL riêng. Phần nhồi bị cắt thì lệnh gốc vẫn giữ SL cũ, không bị kéo ra theo.",
      "Đỉnh trong ngày 3.567–3.572 cũng là đáy cũ đã vỡ: chờ giá hồi lên đó rồi quay đầu mới bán, SL ngay trên đỉnh.",
-     "Phá đáy dùng nến 15 phút, vì lần nhồi bằng nến 5 phút vừa bị quét.",
-     "TP 3.480: thủng 3.504 (đáy 20/11) thì phía dưới trống tới 3.426."
+     "Đáy mới là 3.521: nến 15 phút đóng dưới đó mới tính là phá đáy."
     ],
     "change_mind": "giá vượt 3.603, hoặc biên bản Fed lúc 2:00 bớt cứng làm lợi suất và USD giảm mạnh.",
     "ref": 3545,
     "hours": 0,
     "last_hour": null,
-    "last_t": 1798643400,
+    "last_t": null,
     "status": "PENDING",
     "message_id": 1088,
     "next": [],
@@ -505,15 +504,14 @@
    }
   ],
   "outbox": [],
-  "seen": "2026-12-30-chinh-theo-day-moi-3521",
+  "seen": "2026-12-30-nhoi-sl-rieng",
   "note": {
-   "at": 1798642967.3959882,
+   "at": 1798644288.5516164,
    "action": "UPDATE",
    "why": [
-    "Lệnh trước chốt ở 3.545 vì giá xuống 3.521 rồi bật mạnh. Đáy mới là 3.521 nên mốc phá đáy cũ 3.531 không còn dùng được.",
+    "Từ nay phần nhồi có SL riêng. Phần nhồi bị cắt thì lệnh gốc vẫn giữ SL cũ, không bị kéo ra theo.",
     "Đỉnh trong ngày 3.567–3.572 cũng là đáy cũ đã vỡ: chờ giá hồi lên đó rồi quay đầu mới bán, SL ngay trên đỉnh.",
-    "Phá đáy dùng nến 15 phút, vì lần nhồi bằng nến 5 phút vừa bị quét.",
-    "TP 3.480: thủng 3.504 (đáy 20/11) thì phía dưới trống tới 3.426."
+    "Đáy mới là 3.521: nến 15 phút đóng dưới đó mới tính là phá đáy."
    ]
   },
   "error": null,
@@ -538,7 +536,8 @@
    "2026-12-30-chinh-vung-vao-pha-day",
    "2026-12-30-pha-day-cho-dong-nen",
    "2026-12-30-chap-nhan-lech-10",
-   "2026-12-30-chinh-theo-day-moi-3521"
+   "2026-12-30-chinh-theo-day-moi-3521",
+   "2026-12-30-nhoi-sl-rieng"
   ],
   "queued": null,
   "alerts": [
@@ -1293,7 +1292,7 @@
  },
  "last_day": 20817,
  "news": {
-  "at": 1798643760.5448494,
+  "at": 1798644288.5516164,
   "trending_yahoo": [
    "PANW",
    "PLTR",
@@ -1312,6 +1311,16 @@
    "QQQ"
   ],
   "tin": [
+   [
+    "22:17 30/12",
+    "CNBC",
+    "Stocks seesaw as traders brace for Fed minutes: Live updates"
+   ],
+   [
+    "22:11 30/12",
+    "Yahoo hàng hoá",
+    "The Ammunition Boxes in His Nevada Garage Held $7.4 Million in Gold Coins. His Checking Account Held $1,200. When He Died at 69, the Only Heir Was a Cousin Who Worked as a Substitute Teacher"
+   ],
    [
     "22:10 30/12",
     "BBC",
@@ -1356,11 +1365,6 @@
     "22:00 30/12",
     "Al Jazeera",
     "Expedition to Chernobyl: A Cultural Journey into the Exclusion Zone"
-   ],
-   [
-    "21:58 30/12",
-    "CNBC",
-    "Stocks seesaw as traders brace for Fed minutes: Live updates"
    ],
    [
     "21:54 30/12",
@@ -1443,6 +1447,11 @@
     "$500,000 In The S&P 500: All At Once Or Over 12 Months?"
    ],
    [
+    "21:10 30/12",
+    "Yahoo thị trường",
+    "Capstone Stock Down Nearly 97% in a Year: Should You Buy the Dip?"
+   ],
+   [
     "21:09 30/12",
     "CNBC",
     "NRG Energy to build $3.2 billion Texas plant under 15-year AI hyperscaler deal"
@@ -1468,11 +1477,6 @@
     "Which countries support US aggression towards Cuba, and why?"
    ],
    [
-    "21:01 30/12",
-    "Yahoo hàng hoá",
-    "Locus Bio-Energy Reports Widening Oil Production Gains at 18 Months in Delaware Basin Trial"
-   ],
-   [
     "21:00 30/12",
     "Yahoo thị trường",
     "Best Momentum Stocks to Buy for December 30th"
@@ -1496,11 +1500,6 @@
     "20:50 30/12",
     "Yahoo thị trường",
     "If You'd Put $10,000 Into Bitcoin and the S&P 500 5 Years Ago, Only 1 Bet Would Have Grown"
-   ],
-   [
-    "20:49 30/12",
-    "Yahoo thị trường",
-    "Update: US Equity Futures Rise Pre-Bell as Traders Await Fed December Minutes"
    ],
    [
     "20:48 30/12",
