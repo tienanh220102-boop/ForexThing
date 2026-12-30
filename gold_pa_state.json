@@ -2833,9 +2833,9 @@
   },
   "data_health": {
     "ok": true,
-    "ts": 1798636560.9009628,
+    "ts": 1798637444.4084177,
     "source": "twelvedata:XAU/USD",
-    "latest_bar_t": 1798636440
+    "latest_bar_t": 1798637340
   },
   "monitor": {
     "n": 5,
@@ -3195,8 +3195,7 @@
           "TIMEOUT": 1,
           "NOFILL": 4,
           "AMBIGUOUS": 1,
-          "OPEN": 2,
-          "PENDING": 1
+          "OPEN": 3
         },
         "later_accepted": 0
       },
@@ -3457,7 +3456,7 @@
   "calendar_health": {
     "status": "PASS",
     "reason": "verified_no_blocking_event",
-    "checked_at": 1798636560.975284,
+    "checked_at": 1798637444.411638,
     "source": "https://nfs.faireconomy.media/ff_calendar_thisweek.json"
   },
   "portfolio": {
@@ -221170,7 +221169,7 @@
         },
         "remaining": 1.0,
         "realized_r": 0.0,
-        "mfe_r": 1.618963268535771,
+        "mfe_r": 1.752111823533428,
         "mae_r": 0.4068003528503694,
         "events": [
           {
@@ -221180,7 +221179,7 @@
           }
         ],
         "purpose": "counterfactual from first_seen; baseline 6h limit; ignores admission filters; never sent",
-        "last_bar_t": 1798636440,
+        "last_bar_t": 1798637340,
         "initial_risk": 23.306223639110613,
         "active_sl": 3585.764093639111,
         "filled_ts": 1798560420,
@@ -222691,7 +222690,7 @@
         },
         "remaining": 1.0,
         "realized_r": 0.0,
-        "mfe_r": 0.865204052741716,
+        "mfe_r": 1.1106691719344157,
         "mae_r": 0.0,
         "events": [
           {
@@ -222701,7 +222700,7 @@
           }
         ],
         "purpose": "counterfactual from first_seen; baseline 6h limit; ignores admission filters; never sent",
-        "last_bar_t": 1798636440,
+        "last_bar_t": 1798637340,
         "initial_risk": 12.642081327912365,
         "active_sl": 3548.3060113279125,
         "filled_ts": 1798632960,
@@ -223032,7 +223031,7 @@
       "shadow": {
         "setup": "breakout",
         "dir": "SELL",
-        "entry": 3526.11383,
+        "entry": 3525.88673,
         "sl": 3542.0191299830612,
         "tp1": 3501.639031989837,
         "tp2": 3478.3979300508154,
@@ -223050,7 +223049,7 @@
         "source": "twelvedata:XAU/USD",
         "entry_type": "market",
         "entry_ref": 3526.11383,
-        "status": "PENDING",
+        "status": "OPEN",
         "policy": "tp1_full",
         "cost_price": 0.4,
         "not_before": 1798636620,
@@ -223063,12 +223062,23 @@
         },
         "remaining": 1.0,
         "realized_r": 0.0,
-        "mfe_r": 0.0,
-        "mae_r": 0.0,
-        "events": [],
-        "purpose": "counterfactual from first_seen; baseline 6h limit; ignores admission filters; never sent"
+        "mfe_r": 0.26431095215077205,
+        "mae_r": 0.2953912626145664,
+        "events": [
+          {
+            "type": "FILL",
+            "ts": 1798636620,
+            "price": 3525.88673
+          }
+        ],
+        "purpose": "counterfactual from first_seen; baseline 6h limit; ignores admission filters; never sent",
+        "last_bar_t": 1798637340,
+        "initial_risk": 16.132399983061077,
+        "active_sl": 3542.0191299830612,
+        "filled_ts": 1798636620,
+        "timeout_at": 1799068620
       },
-      "evaluation": "PENDING"
+      "evaluation": "OPEN"
     }
   ],
   "momentum": {
@@ -223536,15 +223546,19 @@
       [
         1798636560.360853,
         0
+      ],
+      [
+        1798637444.129388,
+        0
       ]
     ]
   },
   "pa_report": {
-    "generated_at": 1798636560.983858,
+    "generated_at": 1798637444.41736,
     "week": {
       "label": "Tuần 26/12 - 30/12/2026",
       "start": 1798243200.0,
-      "end": 1798636560.983858,
+      "end": 1798637444.41736,
       "stats": {
         "issued": 0,
         "filled": 0,
@@ -223641,7 +223655,7 @@
     "month": {
       "label": "Tháng 12/2026",
       "start": 1796058000.0,
-      "end": 1798636560.983858,
+      "end": 1798637444.41736,
       "stats": {
         "issued": 0,
         "filled": 0,
@@ -223738,7 +223752,7 @@
     "all": {
       "label": "Từ khi bắt đầu sổ lệnh v2",
       "start": 0,
-      "end": 1798636560.983858,
+      "end": 1798637444.41736,
       "stats": {
         "issued": 9,
         "filled": 5,
