@@ -77,7 +77,7 @@
  ],
  "outbox": [],
  "error": null,
- "updated_at": 1798644647.78412,
+ "updated_at": 1798645543.04999,
  "stats": {
   "n": 1,
   "wins": 0,
@@ -470,7 +470,8 @@
       "w": 0.2,
       "sl": 3540,
       "close": 15,
-      "own": true
+      "own": true,
+      "ok": false
      }
     ],
     "fills": [],
@@ -490,7 +491,7 @@
     "ref": 3545,
     "hours": 0,
     "last_hour": null,
-    "last_t": null,
+    "last_t": 1798645200,
     "status": "PENDING",
     "message_id": 1088,
     "next": [],
@@ -1295,7 +1296,7 @@
  },
  "last_day": 20817,
  "news": {
-  "at": 1798644647.78412,
+  "at": 1798645543.04999,
   "trending_yahoo": [
    "PANW",
    "PLTR",
@@ -1314,6 +1315,31 @@
    "QQQ"
   ],
   "tin": [
+   [
+    "22:35 30/12",
+    "BBC",
+    "Bishop says more than 30 Christians beheaded in Mozambique"
+   ],
+   [
+    "22:34 30/12",
+    "Yahoo hàng hoá",
+    "Value per Security"
+   ],
+   [
+    "22:32 30/12",
+    "BBC",
+    "Meta AI boss apologises for using slur and calling humans 'stupid' in leaked audio"
+   ],
+   [
+    "22:28 30/12",
+    "Yahoo hàng hoá",
+    "Buy-Back of Securities"
+   ],
+   [
+    "22:21 30/12",
+    "Yahoo thị trường",
+    "Prediction: Trump's Attacks On Cuba Won't Crash the S&P 500. But They Could Give Rise to This 1 Big Risk."
+   ],
    [
     "22:17 30/12",
     "CNBC",
@@ -1343,11 +1369,6 @@
     "22:02 30/12",
     "Al Jazeera",
     "Germany questions legality of US strikes on Cuba"
-   ],
-   [
-    "22:01 30/12",
-    "BBC",
-    "Bishop says more than 30 Christians beheaded in Mozambique"
    ],
    [
     "22:00 30/12",
@@ -1396,6 +1417,11 @@
    ],
    [
     "21:40 30/12",
+    "Yahoo thị trường",
+    "XPeng Is Down 6% in a Week. What Will It Take to Get XPEV Stock Back to $10?"
+   ],
+   [
+    "21:40 30/12",
     "Yahoo hàng hoá",
     "Gold price today, Wednesday, December 30, 2026: Gold prices dip below $3,600 on strong dollar, Fed expectations"
    ],
@@ -1415,14 +1441,14 @@
     "Gold price today Dec. 30, 2026: Live spot rate and historical chart"
    ],
    [
-    "21:26 30/12",
-    "Al Jazeera",
-    "Trump’s tariffs have been ‘abject failure’ in achieving any goals: Experts"
+    "21:28 30/12",
+    "Yahoo thị trường",
+    "LQDA Stock Surges 122.5% in Three Months: More Room to Grow?"
    ],
    [
     "21:26 30/12",
-    "Yahoo hàng hoá",
-    "Sector Update: Energy Stocks Decline Premarket Wednesday"
+    "Al Jazeera",
+    "Trump’s tariffs have been ‘abject failure’ in achieving any goals: Experts"
    ],
    [
     "21:25 30/12",
@@ -1430,14 +1456,14 @@
     "Is Boeing Stock Still Worth Holding? $100,000 Became $79,000"
    ],
    [
-    "21:22 30/12",
-    "Yahoo hàng hoá",
-    "ExxonMobil Is Up 35% in a Year. TD Cowen Sees Another 16%"
+    "21:20 30/12",
+    "Yahoo thị trường",
+    "In a record year for inflows, who were 2026's biggest ETF winners?"
    ],
    [
     "21:20 30/12",
     "Yahoo thị trường",
-    "In a record year for inflows, who were 2026's biggest ETF winners?"
+    "Crocs' Growth Efforts Gain Traction: Can Momentum Continue in 2027?"
    ],
    [
     "21:15 30/12",
@@ -1465,24 +1491,9 @@
     "Tourist bypasses security and parachutes from Tower of Pisa"
    ],
    [
-    "21:05 30/12",
-    "Yahoo thị trường",
-    "$1 Million In SPY Since 2003: Held, $11.8M. Sold After Weak Januaries, $4.3M"
-   ],
-   [
-    "21:03 30/12",
-    "Yahoo thị trường",
-    "The S&P 500 Is Adding a New AI Infrastructure Stock. Here’s What to Know Before Investing"
-   ],
-   [
     "21:02 30/12",
     "Al Jazeera",
     "Which countries support US aggression towards Cuba, and why?"
-   ],
-   [
-    "21:00 30/12",
-    "Yahoo thị trường",
-    "Best Momentum Stocks to Buy for December 30th"
    ],
    [
     "20:59 30/12",
@@ -1498,11 +1509,6 @@
     "20:51 30/12",
     "Al Jazeera",
     "‘Houthis of the Caribbean’: Could Cuba threaten shipping as the US claims?"
-   ],
-   [
-    "20:50 30/12",
-    "Yahoo thị trường",
-    "If You'd Put $10,000 Into Bitcoin and the S&P 500 5 Years Ago, Only 1 Bet Would Have Grown"
    ],
    [
     "20:48 30/12",
@@ -1593,11 +1599,6 @@
     "17:58 30/12",
     "CNBC",
     "Trump saw Israeli intelligence suggesting Cuba threat: Reuters"
-   ],
-   [
-    "17:47 30/12",
-    "BBC",
-    "Google says cutting-edge AI code stolen in Christmas hack"
    ],
    [
     "17:31 30/12",
