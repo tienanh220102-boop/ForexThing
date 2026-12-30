@@ -279,6 +279,14 @@ def main():
         if (interval, n) not in cache:
             cache[interval, n] = fetch_bars(interval, n)
         return cache[interval, n]
+    try:                                            # tin nong cho AI doc; hong thi giu ban cu, khong anh huong lenh
+        import hot_news
+        fresh = hot_news.collect(now)
+        if fresh['tin']:
+            state['news'] = fresh
+        print(f"[TIN] {len(fresh['tin'])} tieu de, loi={fresh['loi']}")
+    except Exception as e:                          # noqa: BLE001
+        print(f'[TIN] loi: {type(e).__name__}')
     import ai_desk
     try:
         ai_desk.step(state, now, fetch, send, ai_desk.read_order())

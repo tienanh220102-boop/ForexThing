@@ -83,7 +83,7 @@ def prompt(state, ai, now, why, m5, tape):
     data = {'gio_VN': datetime.fromtimestamp(now + 25200, timezone.utc).strftime('%A %d/%m/%Y %H:%M'), 'ly_do_goi': why, 'gia_hien_tai': m5[-1]['c'],
             'lenh_dang_song': {k: c.get(k) for k in keep} if c else None, 'lai_lo_tam_tinh_R': round(ai_desk.net_r(c, m5[-1]['c'], now), 2) if c and c['fills'] else None,
             'lenh_da_xong': done, 'thanh_tich': ai.get('stats'), 'nhan_dinh_truoc': (ai.get('brain') or {}).get('log', [])[-5:],
-            'loi_lan_truoc': ai.get('error'), 'vi_mo': state.get('macro_lines'),
+            'loi_lan_truoc': ai.get('error'), 'vi_mo': state.get('macro_lines'), 'tin_nong': (state.get('news') or {}).get('tin', [])[:40],
             'nen_M5_[gio,mo,cao,thap,dong]': [[sw._vn(x['t']), x['o'], x['h'], x['l'], x['c']] for x in m5[-36:]], 'nen': tape}
     return json.dumps(data, ensure_ascii=False)
 
