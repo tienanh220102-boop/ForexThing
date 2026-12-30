@@ -77,7 +77,7 @@
  ],
  "outbox": [],
  "error": null,
- "updated_at": 1798605986.1756399,
+ "updated_at": 1798606050.560753,
  "stats": {
   "n": 1,
   "wins": 0,
@@ -309,15 +309,66 @@
     "message_id": 1084,
     "outcome": "AI",
     "closed_at": 1798605600
+   },
+   {
+    "id": "2026-12-30-sell-can-be-3554-lon-3567",
+    "dir": -1,
+    "created_at": 1798606050.560753,
+    "valid_until": 1798653600.0,
+    "legs": [
+     {
+      "kind": "turn",
+      "touch": 3554,
+      "price": 3548,
+      "w": 0.2,
+      "sl": 3594
+     },
+     {
+      "kind": "turn",
+      "touch": 3567,
+      "price": 3559,
+      "w": 0.3,
+      "sl": 3594
+     },
+     {
+      "kind": "stop",
+      "price": 3531,
+      "w": 0.3,
+      "sl": 3572
+     }
+    ],
+    "fills": [],
+    "sl": 3594,
+    "tp": 3508,
+    "risk": 21.0,
+    "hold": 60,
+    "cancel_below": 3522,
+    "cancel_above": null,
+    "why": [
+     "Cản bé 3.554–3.558: sáng nay giá lên vùng này ba lần đều bị đẩy xuống, chưa vượt được 3.558. Vào nhỏ vì SL còn xa.",
+     "Cản lớn 3.567–3.582: đáy đôi ngày 22 và 23/12 vừa vỡ. Vào lớn hơn nếu giá lên tới và quay đầu.",
+     "SL trên 3.592, đỉnh lúc 21:00 hôm qua ngay trước cú rơi. Nhồi khi thủng đáy sáng nay 3.533.",
+     "Hướng vẫn giảm: đỉnh hồi thấp dần 3.663, 3.643, 3.623; lợi suất Mỹ 10 năm trên 5%, USD mạnh. Lệnh chờ hết hạn 01:00, trước biên bản Fed; nếu đã vào thì phải xét lại trước giờ đó."
+    ],
+    "change_mind": "giá vượt 3.594, tức cú thủng đáy đôi là giả; hoặc dầu bật mạnh vì xuất khẩu Ả Rập Xê Út hay Hormuz bị gián đoạn mà vàng tăng theo.",
+    "ref": 3549.66595,
+    "hours": 0,
+    "last_hour": null,
+    "last_t": null,
+    "status": "PENDING",
+    "message_id": 1086
    }
   ],
   "outbox": [],
-  "seen": "2026-12-30-doi-sang-can-be-lon",
+  "seen": "2026-12-30-sell-can-be-3554-lon-3567",
   "note": {
-   "at": 1798605986.1756399,
-   "action": "UPDATE",
+   "at": 1798606050.560753,
+   "action": "SELL",
    "why": [
-    "Đổi cách vào: thêm cản bé phía dưới, không chỉ chờ cản lớn 3.567. Hướng vẫn là giảm."
+    "Cản bé 3.554–3.558: sáng nay giá lên vùng này ba lần đều bị đẩy xuống, chưa vượt được 3.558. Vào nhỏ vì SL còn xa.",
+    "Cản lớn 3.567–3.582: đáy đôi ngày 22 và 23/12 vừa vỡ. Vào lớn hơn nếu giá lên tới và quay đầu.",
+    "SL trên 3.592, đỉnh lúc 21:00 hôm qua ngay trước cú rơi. Nhồi khi thủng đáy sáng nay 3.533.",
+    "Hướng vẫn giảm: đỉnh hồi thấp dần 3.663, 3.643, 3.623; lợi suất Mỹ 10 năm trên 5%, USD mạnh. Lệnh chờ hết hạn 01:00, trước biên bản Fed; nếu đã vào thì phải xét lại trước giờ đó."
    ]
   },
   "error": null,
@@ -335,7 +386,8 @@
    "2026-12-30-tin-houthi-a-rap-xe-ut",
    "2026-12-30-bo-sell-3580",
    "2026-12-30-sell-quay-dau-3567",
-   "2026-12-30-doi-sang-can-be-lon"
+   "2026-12-30-doi-sang-can-be-lon",
+   "2026-12-30-sell-can-be-3554-lon-3567"
   ],
   "queued": null,
   "alerts": [
@@ -1094,7 +1146,7 @@
  },
  "last_day": 20817,
  "news": {
-  "at": 1798605986.1756399,
+  "at": 1798606050.560753,
   "trending_yahoo": [
    "OKTA",
    "PANW",
