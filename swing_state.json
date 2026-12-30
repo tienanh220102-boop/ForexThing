@@ -77,7 +77,7 @@
  ],
  "outbox": [],
  "error": null,
- "updated_at": 1798666251.0096912,
+ "updated_at": 1798667145.8732138,
  "stats": {
   "n": 1,
   "wins": 0,
@@ -481,7 +481,7 @@
     "ref": 3545,
     "hours": 5,
     "last_hour": 499629,
-    "last_t": 1798665900,
+    "last_t": 1798666800,
     "status": "OPEN",
     "message_id": 1088,
     "next": [],
@@ -1286,7 +1286,7 @@
  },
  "last_day": 20817,
  "news": {
-  "at": 1798666251.0096912,
+  "at": 1798667145.8732138,
   "trending_yahoo": [
    "BB",
    "PLTR",
@@ -1306,14 +1306,14 @@
   ],
   "tin": [
    [
+    "04:35 31/12",
+    "CNBC",
+    "Dow drops nearly 500 points as tech weakness drags market to a third losing day"
+   ],
+   [
     "04:27 31/12",
     "Yahoo hàng hoá",
     "TSX Closer: Index Gives Back Prior Session's Gains as Base Metals Lead Declines"
-   ],
-   [
-    "04:26 31/12",
-    "CNBC",
-    "Dow drops nearly 500 points as tech weakness drags market to a third losing day: Live updates"
    ],
    [
     "04:17 31/12",
