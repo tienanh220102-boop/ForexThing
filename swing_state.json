@@ -77,7 +77,7 @@
  ],
  "outbox": [],
  "error": null,
- "updated_at": 1798622154.919111,
+ "updated_at": 1798623045.199404,
  "stats": {
   "n": 1,
   "wins": 0,
@@ -407,7 +407,7 @@
     "ref": 3554.81301,
     "hours": 3,
     "last_hour": 499617,
-    "last_t": 1798621800,
+    "last_t": 1798622700,
     "status": "OPEN",
     "message_id": 1088,
     "next": [
@@ -430,7 +430,7 @@
     ],
     "slack": 0.1,
     "opened_at": 1798615500,
-    "best": 3552.07838,
+    "best": 3549.38898,
     "worst": 3568.11532
    }
   ],
@@ -1225,7 +1225,7 @@
  },
  "last_day": 20817,
  "news": {
-  "at": 1798622154.919111,
+  "at": 1798623045.199404,
   "trending_yahoo": [
    "OKTA",
    "PANW",
@@ -1244,6 +1244,41 @@
    "USO"
   ],
   "tin": [
+   [
+    "16:22 30/12",
+    "Yahoo thị trường",
+    "Berkshire Hathaway Stock Is on Pace for Its 11th Straight Winning Year. Can It Win Again in 2027?"
+   ],
+   [
+    "16:16 30/12",
+    "Yahoo thị trường",
+    "DAL And RCL Crushed Travel Peers In 2026 – How Delta Airlines And Royal Caribbean Outran Energy Shock"
+   ],
+   [
+    "16:16 30/12",
+    "Al Jazeera",
+    "UN warns heavy rain worsening Gaza crisis as tents flood for second day"
+   ],
+   [
+    "16:10 30/12",
+    "Al Jazeera",
+    "Russian attacks on Ukraine kill at least one, trap miners underground"
+   ],
+   [
+    "16:00 30/12",
+    "Al Jazeera",
+    "Mongolia names 11-year-old boy as its highest Buddhist leader"
+   ],
+   [
+    "16:00 30/12",
+    "Al Jazeera",
+    "From Saddam to Khamenei, the US has learned little about regime change"
+   ],
+   [
+    "15:56 30/12",
+    "Al Jazeera",
+    "Photos: Freezing rains, sewage worsen Gaza’s displacement camp crisis"
+   ],
    [
     "15:43 30/12",
     "Al Jazeera",
@@ -1268,6 +1303,11 @@
     "15:23 30/12",
     "Al Jazeera",
     "Andreeva wins in South Korea as tennis stars balance burnout and big money"
+   ],
+   [
+    "15:22 30/12",
+    "Yahoo thị trường",
+    "Stock Market News for Dec 30, 2026"
    ],
    [
     "15:09 30/12",
@@ -1325,29 +1365,9 @@
     "Orosur Mining unearths new gold potential at Limonero prospect"
    ],
    [
-    "14:29 30/12",
-    "Al Jazeera",
-    "As a crypto millionaire eyes its coast, Nevis debates its future"
-   ],
-   [
-    "14:24 30/12",
-    "Al Jazeera",
-    "Between blueberries and a ‘ceasefire’: A year of fighting for life in Gaza"
-   ],
-   [
-    "14:20 30/12",
-    "Al Jazeera",
-    "Peru deploys helicopters to rescue people amid record El Nino rains"
-   ],
-   [
     "14:20 30/12",
     "Yahoo hàng hoá",
     "Hochschild Mining delays decision on $400mln Brazilian gold project"
-   ],
-   [
-    "14:19 30/12",
-    "Al Jazeera",
-    "Vikings lead traditional torchlight procession in Scotland"
    ],
    [
     "14:15 30/12",
@@ -1368,11 +1388,6 @@
     "14:08 30/12",
     "Yahoo thị trường",
     "UK Stock Market Today: FTSE 100 Futures Edge Higher As Fed Minutes Loom"
-   ],
-   [
-    "13:56 30/12",
-    "Al Jazeera",
-    "New Zealand denied historic Test series win over Australia by rain"
    ],
    [
     "13:44 30/12",
@@ -1422,7 +1437,7 @@
    [
     "12:10 30/12",
     "Yahoo hàng hoá",
-    "Asian shares are mixed after a pullback in major tech stocks drags Wall St lower"
+    "World shares are mixed after a pullback in major tech stocks drags Wall St lower"
    ],
    [
     "12:07 30/12",
@@ -1510,21 +1525,6 @@
     "Why Brink's Stock Topped the Market on Tuesday"
    ],
    [
-    "06:53 30/12",
-    "Yahoo thị trường",
-    "Why Fortinet Stock Was Up Today"
-   ],
-   [
-    "06:47 30/12",
-    "Yahoo thị trường",
-    "Nordson Stock Has One Thing Left To Prove"
-   ],
-   [
-    "06:40 30/12",
-    "Yahoo thị trường",
-    "Stock Market Today, Dec. 29: Nasdaq Slides as Micron Leads Tech Sell-Off and Treasury Yields Rise"
-   ],
-   [
     "06:03 30/12",
     "CNBC",
     "Wednesday's big stock stories: What’s likely to move the market in the next trading session"
@@ -1542,6 +1542,6 @@
   ],
   "loi": []
  },
- "shock_check": 1798619449.7744865,
+ "shock_check": 1798623045.199404,
  "shocks_sent": {}
 }
