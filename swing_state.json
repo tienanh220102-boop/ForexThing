@@ -77,7 +77,7 @@
  ],
  "outbox": [],
  "error": null,
- "updated_at": 1798630256.4973419,
+ "updated_at": 1798631143.3272865,
  "stats": {
   "n": 1,
   "wins": 0,
@@ -407,7 +407,7 @@
     "ref": 3554.81301,
     "hours": 5,
     "last_hour": 499619,
-    "last_t": 1798629900,
+    "last_t": 1798630800,
     "status": "OPEN",
     "message_id": 1088,
     "next": [
@@ -430,7 +430,7 @@
     ],
     "slack": 0.1,
     "opened_at": 1798615500,
-    "best": 3540.70035,
+    "best": 3539.07135,
     "worst": 3568.11532
    }
   ],
@@ -1228,7 +1228,7 @@
  },
  "last_day": 20817,
  "news": {
-  "at": 1798630256.4973419,
+  "at": 1798631143.3272865,
   "trending_yahoo": [
    "PANW",
    "CRWD",
@@ -1247,6 +1247,36 @@
    "AKAM"
   ],
   "tin": [
+   [
+    "18:33 30/12",
+    "Al Jazeera",
+    "Fan violence halts football game in Mogadishu"
+   ],
+   [
+    "18:30 30/12",
+    "Yahoo hàng hoá",
+    "NEVADA KING REVIEWS 2026 ACHIEVEMENTS AND DISCUSSES 2027 EXPLORATION STRATEGY"
+   ],
+   [
+    "18:29 30/12",
+    "BBC",
+    "Russia and Ukraine carry out deadly strikes ahead of new year ceasefire"
+   ],
+   [
+    "18:28 30/12",
+    "Al Jazeera",
+    "Iraq says progress made in al-Zaidi’s talks with Iran-aligned armed group"
+   ],
+   [
+    "18:24 30/12",
+    "Yahoo thị trường",
+    "If You Have $100 a Month to Invest, Here's the No. 1 ETF I'd Start With"
+   ],
+   [
+    "18:24 30/12",
+    "Yahoo thị trường",
+    "4 Financial Stocks to Buy That Haven't Had a Losing Year Since 2022"
+   ],
    [
     "18:20 30/12",
     "Yahoo thị trường",
@@ -1373,16 +1403,6 @@
     "Fed minutes, AI financing and cyberattacks - what’s moving markets"
    ],
    [
-    "16:26 30/12",
-    "Yahoo thị trường",
-    "Buckle Up! Here's How Many Fed Rate Hikes the FOMC, Investors, and Polymarket Are Forecasting in 2027."
-   ],
-   [
-    "16:22 30/12",
-    "Yahoo thị trường",
-    "Berkshire Hathaway Stock Is on Pace for Its 11th Straight Winning Year. Can It Win Again in 2027?"
-   ],
-   [
     "16:16 30/12",
     "Al Jazeera",
     "UN warns heavy rain worsening Gaza crisis as tents flood for second day"
@@ -1421,16 +1441,6 @@
     "15:23 30/12",
     "Al Jazeera",
     "Andreeva wins in South Korea as tennis stars balance burnout and big money"
-   ],
-   [
-    "15:09 30/12",
-    "Al Jazeera",
-    "In 2026, everyone could block and no one could build"
-   ],
-   [
-    "15:07 30/12",
-    "Al Jazeera",
-    "Dune to show in China after premiere cancelled over Dalai Lama row"
    ],
    [
     "14:53 30/12",
@@ -1478,11 +1488,6 @@
     "AI allegations against award-winning Australian writer prompt magazine to remove stories"
    ],
    [
-    "14:08 30/12",
-    "Yahoo hàng hoá",
-    "UK Stock Market Today: FTSE 100 Futures Edge Higher As Fed Minutes Loom"
-   ],
-   [
     "13:44 30/12",
     "CNBC",
     "The boldest bitcoin predictions for 2027 are in — from $25,000 to $150,000"
@@ -1521,11 +1526,6 @@
     "09:28 30/12",
     "BBC",
     "Four dead after storms in US northeast as West Coast braces for severe weather"
-   ],
-   [
-    "09:07 30/12",
-    "BBC",
-    "Eleven-year-old becomes Mongolia's top Buddhist leader"
    ],
    [
     "06:03 30/12",
