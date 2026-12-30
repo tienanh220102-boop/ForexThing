@@ -21,7 +21,7 @@ Không sửa code, không bật tiền thật, không bịa số. Không chứng
 
 ## Canh liên tục trong phiên Claude (máy phải bật)
 
-`python watch_gold.py --below <mốc> --above <mốc> --minutes <phút>` chạy nền; có chuyện thì in một dòng rồi thoát. Khi được gọi dậy:
+`python watch_gold.py --below <mốc> --above <mốc> --minutes <phút>` chạy nền; có chuyện thì in một dòng rồi thoát. Máy canh soi cả tin nóng: hai nguồn trở lên cùng đưa tin mới về một bên thì gọi dậy; tin lớn thật thì gửi `ALERT`. Khi được gọi dậy:
 1. Đọc lại giá, tin mới nếu cần, và lệnh đang sống. Không sửa chỉ vì giá nhúc nhích.
 2. Trước mức nhồi, hỏi: giá thủng thật hay chỉ quét qua rồi bật lại? Không tin thì `UPDATE` với `drop_adds`. Lệnh nhồi luôn đặt sẵn tại sàn nên không phụ thuộc vào việc phiên này có đang chạy.
 3. Muốn đổi thì làm bước 5–6 ở trên; giữ nguyên thì không nhắn Telegram.

@@ -1,14 +1,17 @@
 """Canh gia lien tuc trong phien Claude: soi 30 giay/lan, co chuyen thi in MOT dong roi thoat de goi AI day phan doan. Khong gui lenh.
+Soi ca tin nong 5 phut/lan: hai nguon tro len cung dua tin moi ve mot ben (chien su, Fed, dau) thi goi AI.
 
 python watch_gold.py [--below GIA] [--above GIA] [--move 20] [--minutes 60]
 Moc lay tu lenh dang song trong swing_state.json tren GitHub, nen doi lenh la moc tu doi theo.
 """
 import argparse
 import json
+import re
 import time
 import urllib.request
 from datetime import datetime
 
+import hot_news
 import swing_bot as sw
 
 PRICE = 'https://api.gold-api.com/price/XAU'
@@ -42,6 +45,22 @@ def hit(c, px, start, move, below=None, above=None):
     return f'đi {px - start:+.0f} USD từ lúc bắt đầu canh' if abs(px - start) >= move else None
 
 
+EVENT = re.compile(r'attack|str(?:ike|uck)|missile|invad|invasion|ceasefire|truce|blockad|nuclear|\bwar\b|retaliat|assassinat|emergency|default|collapse|rate (?:hike|cut)', re.I)
+ACTORS = {k: re.compile(v, re.I) for k, v in {
+    'Iran/Hormuz': r'iran|tehran|hormuz', 'Houthi/Ả Rập Xê Út': r'houthi|yemen|saudi|aramco|red sea', 'Israel': r'israel|gaza|lebanon', 'Cuba': r'cuba|havana',
+    'Nga–Ukraine': r'russia|ukrain|putin|zelensk|nato', 'Trung Quốc–Đài Loan': r'china|taiwan|beijing', 'Fed': r'\bfed\b|federal reserve|powell',
+    'dầu/OPEC': r'\bopec|oil', 'ngân hàng/nợ': r'\bbanks?\b|treasury|debt'}.items()}
+
+
+def news_hit(rows, known):
+    """rows = hot_news 'tin'; known = tieu de da thay luc bat dau canh -> cau goi AI, hoac None."""
+    for actor, who in ACTORS.items():
+        got = [(src.split()[0], title) for _, src, title in rows if title not in known and EVENT.search(title) and who.search(title)]
+        if len({s for s, _ in got}) >= 2:
+            return f'tin mới về {actor} từ nhiều nguồn: ' + ' | '.join(f'{s}: {x}' for s, x in got[:4])
+    return None
+
+
 def sig(c):
     return c and (c['id'], c['status'], len(c['fills']), c['sl'], c['tp'])
 
@@ -53,7 +72,8 @@ def main():
     a = p.parse_args()
     t0 = ok = time.time()
     cur = first = start = px = None
-    read = 0
+    read = read_news = 0
+    known = None
     say = lambda why: print(f"[CANH VANG] {sw._vn(time.time())} giá {px:,.1f}: {why}" if px else f'[CANH VANG] {why}', flush=True)
     while True:
         now = time.time()
@@ -76,6 +96,12 @@ def main():
                     return say(why)
         except (OSError, ValueError, KeyError):
             pass
+        if now - read_news > 300:
+            read_news, rows = now, hot_news.collect(now)['tin']     # nguon hong da duoc nuot ben trong
+            if known is None:
+                known = {r[2] for r in rows} or None
+            elif why := news_hit(rows, known):
+                return say(why)
         if now - ok > 600:
             return say('mất nguồn giá quá 10 phút, KHÔNG còn canh được')
         if now - t0 > a.minutes * 60:

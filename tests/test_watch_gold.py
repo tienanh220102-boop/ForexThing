@@ -27,6 +27,13 @@ class Watch(unittest.TestCase):
         b = {**OPEN, 'dir': 1, 'sl': 3560, 'tp': 3700, 'legs': [dict(kind='limit', price=3600), dict(kind='stop', price=3650)]}
         self.assertIsNone(w.hit(b, 3620, 3620, 200)); self.assertIn('vào lần 2', w.hit(b, 3650, 3620, 200)); self.assertIn('SL', w.hit(b, 3560, 3620, 200))
 
+    def test_news_needs_two_sources_and_unseen_titles(self):
+        a, b = ['09:00', 'CNBC', 'US strikes Iran sites'], ['09:05', 'BBC', 'Iran vows retaliation after attack']
+        y = ['09:06', 'Yahoo hàng hoá', 'Oil jumps on Iran war'], ['09:07', 'Yahoo thị trường', 'Stocks fall on Iran war']
+        self.assertIn('Iran/Hormuz', w.news_hit([a, b], set()))
+        self.assertIsNone(w.news_hit([a], set())); self.assertIsNone(w.news_hit([a, b], {a[2]})); self.assertIsNone(w.news_hit([*y], set()))
+        self.assertIsNone(w.news_hit([['1', 'BBC', 'Iran wins football game'], ['2', 'CNBC', 'Iran film award']], set()))
+
     def test_move_and_own_marks(self):
         self.assertIn('-20', w.hit(None, 3600, 3620, 20)); self.assertIn('mốc AI', w.hit(None, 3590, 3595, 20, below=3591)); self.assertIsNone(w.hit(None, 3600, 3605, 20))
 
