@@ -77,7 +77,7 @@
  ],
  "outbox": [],
  "error": null,
- "updated_at": 1798634743.2975717,
+ "updated_at": 1798635658.6016848,
  "stats": {
   "n": 1,
   "wins": 0,
@@ -412,7 +412,7 @@
     "ref": 3554.81301,
     "hours": 6,
     "last_hour": 499620,
-    "last_t": 1798634400,
+    "last_t": 1798635300,
     "status": "OPEN",
     "message_id": 1088,
     "next": [
@@ -435,7 +435,7 @@
     ],
     "slack": 0.1,
     "opened_at": 1798615500,
-    "best": 3527.71016,
+    "best": 3527.21244,
     "worst": 3568.11532
    }
   ],
@@ -493,10 +493,10 @@
  "tape": {
   "d1": [
    [
-    "03:00 19/11",
-    3723.4,
-    3732.7,
-    3720.5,
+    "04:00 19/11",
+    3726.2,
+    3728.3,
+    3723.3,
     3725.2
    ],
    [
@@ -706,8 +706,8 @@
     "05:00 30/12",
     3542.9,
     3571.9,
-    3532.4,
-    3532.6
+    3527.2,
+    3528.0
    ]
   ],
   "h4": [
@@ -1002,18 +1002,11 @@
     "17:00 30/12",
     3548.6,
     3551.1,
-    3532.4,
-    3532.6
+    3527.2,
+    3528.0
    ]
   ],
   "h1": [
-   [
-    "13:00 29/12",
-    3613.7,
-    3619.1,
-    3613.0,
-    3616.2
-   ],
    [
     "14:00 29/12",
     3615.9,
@@ -1216,10 +1209,17 @@
     3545.6,
     3532.4,
     3532.6
+   ],
+   [
+    "19:00 30/12",
+    3532.9,
+    3539.3,
+    3527.2,
+    3528.0
    ]
   ]
  },
- "tape_at": 1798632058.0278618,
+ "tape_at": 1798635658.6016848,
  "ai_error": null,
  "last_view": {
   "at": 1798585254.5130138,
@@ -1233,7 +1233,7 @@
  },
  "last_day": 20817,
  "news": {
-  "at": 1798634743.2975717,
+  "at": 1798635658.6016848,
   "trending_yahoo": [
    "PANW",
    "CRWD",
@@ -1253,6 +1253,26 @@
   ],
   "tin": [
    [
+    "19:52 30/12",
+    "Yahoo thị trường",
+    "Premarket movers: Cybersecurity stocks jump; Northrop Grumman, Roper slide"
+   ],
+   [
+    "19:49 30/12",
+    "Al Jazeera",
+    "German police suspect Leverkusen explosion that killed eight was deliberate"
+   ],
+   [
+    "19:42 30/12",
+    "Al Jazeera",
+    "Santos goalkeeper Diogenes missing after speedboat accident in Brazil"
+   ],
+   [
+    "19:40 30/12",
+    "Yahoo thị trường",
+    "Could You Have Seen INSW Stock's Run Coming?"
+   ],
+   [
     "19:35 30/12",
     "Yahoo thị trường",
     "Stock market today: Dow, S&P 500, Nasdaq futures edge higher, keeping Santa Claus rally in view"
@@ -1266,6 +1286,16 @@
     "19:30 30/12",
     "CNBC",
     "Stock futures edge higher as Santa rally wavers, traders brace for Fed minutes: Live updates"
+   ],
+   [
+    "19:30 30/12",
+    "Yahoo thị trường",
+    "Is Verizon Stock Increasing Your Market Risk?"
+   ],
+   [
+    "19:30 30/12",
+    "Yahoo thị trường",
+    "What Could GD Stock Be Worth In Three Years?"
    ],
    [
     "19:30 30/12",
@@ -1339,11 +1369,6 @@
    ],
    [
     "19:00 30/12",
-    "Yahoo thị trường",
-    "Joby Stock Could Fall Further If The Market Turns"
-   ],
-   [
-    "19:00 30/12",
     "CNBC",
     "Trump's Cuba strikes raise stakes for Rubio in 2028"
    ],
@@ -1363,19 +1388,9 @@
     "Nigerian singer Seyi Vibez wanted by police after concert no-show sparks deadly rampage"
    ],
    [
-    "18:55 30/12",
-    "Yahoo thị trường",
-    "Can DTE Energy Stock Jump 40% After Its Run?"
-   ],
-   [
     "18:51 30/12",
     "Al Jazeera",
     "UAE orders trial of flydubai co-pilot for attempted murder and hijacking"
-   ],
-   [
-    "18:50 30/12",
-    "Yahoo thị trường",
-    "What Next For Astera Labs Stock After The Drop?"
    ],
    [
     "18:50 30/12",
@@ -1401,11 +1416,6 @@
     "18:33 30/12",
     "Al Jazeera",
     "Fan violence halts football game in Mogadishu"
-   ],
-   [
-    "18:33 30/12",
-    "Yahoo thị trường",
-    "Should You Add Charles River Stock to Your Portfolio Now?"
    ],
    [
     "18:30 30/12",
@@ -1501,16 +1511,6 @@
     "16:16 30/12",
     "Al Jazeera",
     "UN warns heavy rain worsening Gaza crisis as tents flood for second day"
-   ],
-   [
-    "16:10 30/12",
-    "Al Jazeera",
-    "Russian attacks on Ukraine kill at least one person, trap miners underground"
-   ],
-   [
-    "16:00 30/12",
-    "Al Jazeera",
-    "Mongolia names 11-year-old boy as its highest Buddhist leader"
    ],
    [
     "15:25 30/12",
