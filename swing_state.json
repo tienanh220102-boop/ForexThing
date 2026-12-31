@@ -73,11 +73,74 @@
    "exit": 3631.69741,
    "closed_at": 1798419600,
    "net_r": -0.10644727674514039
+  },
+  {
+   "id": 1798758079,
+   "dir": -1,
+   "opened_at": 1798758079.6791472,
+   "entry": 3575.86141,
+   "atr": 68.86544500000001,
+   "ema50": 3770.6816726352145,
+   "levels": [
+    3575.86141,
+    3509.26446,
+    3495.491371
+   ],
+   "fills": [
+    3575.86141
+   ],
+   "adds": {},
+   "filled": 1,
+   "sl": 3679.1595775,
+   "tp": 3403.6977975,
+   "risk": 41.31926700000001,
+   "best": 3575.86141,
+   "worst": 3575.86141,
+   "hours": 0,
+   "last_hour": null,
+   "last_t": null,
+   "status": "OPEN",
+   "macro": {
+    "usd": 107.4489974975586,
+    "usd_5d": 1.0143787939417281,
+    "oil": 90.26000213623047,
+    "oil_5d": -0.4302254639643843,
+    "usd_20d": 2.488555180085439,
+    "usd_day": "2026-12-31",
+    "vix": 17.690000534057617,
+    "vix_day": "2026-12-31",
+    "oil_corr": -0.20175990558215762,
+    "ry": 2.9,
+    "ry_5d_bp": 4.0000000000000036,
+    "y2": 4.83,
+    "y2_20d_bp": -0.9999999999999787,
+    "y10": 5.06,
+    "y10_20d_bp": 0.0,
+    "tp": 0.8966,
+    "tp_20d_bp": 5.469999999999997,
+    "tic": {
+     "month": "2026-10",
+     "cn": -12.299,
+     "jp": 11.365,
+     "all": -13.334
+    },
+    "spr": 255.741,
+    "spr_4w": -14.717000000000013,
+    "spr_date": "2026-12-25",
+    "com": 428.269,
+    "com_4w": 6.074999999999989,
+    "gpr_pct": 30.136986301369863,
+    "gpr_date": "2026-12-28",
+    "bias": -1,
+    "errors": []
+   },
+   "why": "USD tăng 2.5% trong 20 phiên, cùng ủng hộ SELL",
+   "message_id": null
   }
  ],
  "outbox": [],
  "error": null,
- "updated_at": 1798757149.136059,
+ "updated_at": 1798758079.6791472,
  "stats": {
   "n": 1,
   "wins": 0,
@@ -85,12 +148,21 @@
  },
  "mode": "paper",
  "macro": {
-  "ry": 2.89,
-  "ry_5d_bp": 2.0000000000000018,
-  "y2": 4.85,
-  "y2_20d_bp": 10.999999999999943,
-  "y10": 5.07,
-  "y10_20d_bp": 14.000000000000057,
+  "usd": 107.4489974975586,
+  "usd_5d": 1.0143787939417281,
+  "oil": 90.26000213623047,
+  "oil_5d": -0.4302254639643843,
+  "usd_20d": 2.488555180085439,
+  "usd_day": "2026-12-31",
+  "vix": 17.690000534057617,
+  "vix_day": "2026-12-31",
+  "oil_corr": -0.20175990558215762,
+  "ry": 2.9,
+  "ry_5d_bp": 4.0000000000000036,
+  "y2": 4.83,
+  "y2_20d_bp": -0.9999999999999787,
+  "y10": 5.06,
+  "y10_20d_bp": 0.0,
   "tp": 0.8966,
   "tp_20d_bp": 5.469999999999997,
   "tic": {
@@ -106,21 +178,23 @@
   "com_4w": 6.074999999999989,
   "gpr_pct": 30.136986301369863,
   "gpr_date": "2026-12-28",
-  "errors": [
-   "px"
-  ]
+  "bias": -1,
+  "errors": []
  },
  "macro_at": 1798698650.6442852,
  "macro_lines": [
-  "• Lần xét lệnh 06:01 31/12: Đứng ngoài: giá chưa hồi ngược xu hướng",
-  "• Lãi suất thực Mỹ 10 năm 2.89% (+2 điểm cơ bản / 5 phiên)",
-  "• Lợi suất Mỹ 2 năm 4.85% (+11 điểm / 20 phiên), 10 năm 5.07% (+14)",
+  "• Lần xét lệnh 06:01 01/01: USD tăng 2.5% trong 20 phiên, cùng ủng hộ SELL",
+  "• USD 107.4 (+1.0% / 5 phiên, +2.5% / 20 phiên)",
+  "• VIX 17.7: chưa hoảng loạn",
+  "• Lãi suất thực Mỹ 10 năm 2.90% (+4 điểm cơ bản / 5 phiên)",
+  "• Lợi suất Mỹ 2 năm 4.83% (-1 điểm / 20 phiên), 10 năm 5.06% (+0)",
   "• Phần bù rủi ro nợ dài hạn 0.90% (+5 điểm / 20 phiên)",
   "• Mua bán ròng trái phiếu Mỹ tháng 10/2026 (tỷ USD): nước ngoài -13, Trung Quốc -12, Nhật +11",
+  "• Brent 90.3 USD (-0.4% / 5 phiên), dầu và vàng gần đây ngược chiều",
   "• Kho dầu chiến lược Mỹ 256 triệu thùng (-14.7 / 4 tuần): đang xả kho, số đến 25/12",
   "• Kho dầu thương mại Mỹ 428 triệu thùng (+6.1 / 4 tuần)",
   "• Tin chiến sự, địa chính trị: mức thường trong năm qua (số đến 28/12)",
-  "Chưa đủ số liệu để đánh giá USD và lãi suất."
+  "USD và lãi suất thực cùng tăng: nền bất lợi cho vàng."
  ],
  "ai": {
   "cycles": [
@@ -577,7 +651,7 @@
     "ref": 3568.73281,
     "hours": 0,
     "last_hour": null,
-    "last_t": 1798756800,
+    "last_t": 1798757700,
     "status": "PENDING",
     "message_id": 1110
    }
@@ -1377,18 +1451,18 @@
  "tape_at": 1798755342.8455684,
  "ai_error": null,
  "last_view": {
-  "at": 1798671698.1018097,
-  "dir": 0,
-  "atr": 69.76279142857145,
-  "ema50": 3778.597783763182,
-  "close": 3526.11852,
-  "price": 3542.99314,
-  "ok": false,
-  "why": "Đứng ngoài: giá chưa hồi ngược xu hướng"
+  "at": 1798758079.6791472,
+  "dir": -1,
+  "atr": 68.86544500000001,
+  "ema50": 3770.6816726352145,
+  "close": 3576.73695,
+  "price": 3575.86141,
+  "ok": true,
+  "why": "USD tăng 2.5% trong 20 phiên, cùng ủng hộ SELL"
  },
- "last_day": 20818,
+ "last_day": 20819,
  "news": {
-  "at": 1798757149.136059,
+  "at": 1798758079.6791472,
   "trending_yahoo": [
    "^GSPC",
    "WNW",
@@ -1408,9 +1482,29 @@
   ],
   "tin": [
    [
+    "05:58 01/01",
+    "CNBC",
+    "Trump taps EPA boss Lee Zeldin for acting UN ambassador"
+   ],
+   [
+    "05:53 01/01",
+    "Yahoo thị trường",
+    "Your S&P 500 Index Fund Doesn't Own SpaceX or Anthropic. Here's My Estimate of the Cost So Far on Every $10,000."
+   ],
+   [
     "05:42 01/01",
     "CNBC",
     "Trump hikes Canada auto tariffs to 35%"
+   ],
+   [
+    "05:39 01/01",
+    "Yahoo thị trường",
+    "Stock Market Today, Dec. 31: Nvidia Ends 2026 Down Amid AI Chip Probe Fallout"
+   ],
+   [
+    "05:27 01/01",
+    "Al Jazeera",
+    "Trump taps EPA chief Lee Zeldin as acting US ambassador to United Nations"
    ],
    [
     "05:14 01/01",
@@ -1480,12 +1574,22 @@
    [
     "04:45 01/01",
     "Yahoo thị trường",
-    "S&P 500 Ends 2026 With Weekly, Monthly Drops; Finishes Year Higher"
+    "Why Bristol Myers Squibb (BMY) Dipped More Than Broader Market Today"
    ],
    [
-    "04:44 01/01",
+    "04:45 01/01",
     "Yahoo thị trường",
-    "Spread-Your-Bets Investing Again Trails Stocks in Volatile Year"
+    "Walt Disney (DIS) Falls More Steeply Than Broader Market: What Investors Need to Know"
+   ],
+   [
+    "04:45 01/01",
+    "Yahoo thị trường",
+    "Eaton (ETN) Registers a Bigger Fall Than the Market: Important Facts to Note"
+   ],
+   [
+    "04:45 01/01",
+    "Yahoo thị trường",
+    "Chipotle Mexican Grill (CMG) Declines More Than Market: Some Information for Investors"
    ],
    [
     "04:43 01/01",
@@ -1494,23 +1598,8 @@
    ],
    [
     "04:29 01/01",
-    "Yahoo thị trường",
-    "The stock market was supposed to soar in 2026. What went wrong?"
-   ],
-   [
-    "04:29 01/01",
-    "Yahoo thị trường",
+    "Yahoo hàng hoá",
     "Update: US Equity Indexes Fall as Trade Tensions Escalate, Middle East Risks Resurface"
-   ],
-   [
-    "04:24 01/01",
-    "Yahoo thị trường",
-    "US Equity Indexes End Lower This Week as Geopolitical Risks, Rate Concerns Mount"
-   ],
-   [
-    "04:18 01/01",
-    "CNBC",
-    "Trump taps EPA boss Lee Zeldin for acting UN ambassador"
    ],
    [
     "04:18 01/01",
@@ -1544,7 +1633,7 @@
    ],
    [
     "04:07 01/01",
-    "Yahoo thị trường",
+    "Yahoo hàng hoá",
     "Prospects of Renewed Attacks on Iran Are Rising. Oil Jumped and Stocks Fell to Close the Year."
    ],
    [
@@ -1621,11 +1710,6 @@
     "02:18 01/01",
     "Al Jazeera",
     "In rare move, Trump administration continues TPS legal status for Ukraine"
-   ],
-   [
-    "02:05 01/01",
-    "Al Jazeera",
-    "FCC approves second US data centre project in space"
    ],
    [
     "01:59 01/01",
