@@ -77,7 +77,7 @@
  ],
  "outbox": [],
  "error": null,
- "updated_at": 1798722938.3886917,
+ "updated_at": 1798723853.9519498,
  "stats": {
   "n": 1,
   "wins": 0,
@@ -523,7 +523,7 @@
     "ref": 3523.16605,
     "hours": 10,
     "last_hour": 499645,
-    "last_t": 1798722600,
+    "last_t": 1798723500,
     "status": "OPEN",
     "message_id": 1105,
     "next": [],
@@ -1342,7 +1342,7 @@
  },
  "last_day": 20818,
  "news": {
-  "at": 1798722938.3886917,
+  "at": 1798723853.9519498,
   "trending_yahoo": [
    "FCX",
    "MSTR",
@@ -1362,14 +1362,69 @@
   ],
   "tin": [
    [
+    "20:29 31/12",
+    "BBC",
+    "At least 31 dead and dozens missing after avalanche buries Kashmir village"
+   ],
+   [
+    "20:24 31/12",
+    "Yahoo thị trường",
+    "Exchange-Traded Funds, Equity Futures Lower Pre-Bell Thursday Amid Oil Surge"
+   ],
+   [
+    "20:18 31/12",
+    "Yahoo thị trường",
+    "Your money in 2027: What top banks expect for Europe's stock markets"
+   ],
+   [
+    "20:16 31/12",
+    "Yahoo thị trường",
+    "Stock Futures Decline Ahead of Final Trading Session of 2026"
+   ],
+   [
     "20:11 31/12",
     "CNBC",
     "Copper prices surge as Trump puts 15% tariff on refined product"
    ],
    [
+    "20:08 31/12",
+    "Yahoo thị trường",
+    "US Equity Futures Decline Pre-Bell Amid Trade, War Worries"
+   ],
+   [
+    "20:07 31/12",
+    "Yahoo thị trường",
+    "US Stock Market Today: S&P 500 Futures Slip As Higher Yields Pressure Valuations"
+   ],
+   [
+    "20:03 31/12",
+    "Yahoo hàng hoá",
+    "This Energy Company Is Walking Away From Oil Logistics and Betting on Water. Is It Worth Investing In?"
+   ],
+   [
     "20:02 31/12",
     "CNBC",
     "Oil prices jump 6% on report Trump is weighing major new strikes on Iran, heads for biggest annual gain in 5 years"
+   ],
+   [
+    "20:00 31/12",
+    "Yahoo hàng hoá",
+    "The tiny islands hoping for an oil boom from Rosebank"
+   ],
+   [
+    "19:59 31/12",
+    "Al Jazeera",
+    "Yemeni parties demand UN action after Houthi attack kills two in Taiz"
+   ],
+   [
+    "19:55 31/12",
+    "Yahoo thị trường",
+    "Is Hims & Hers' Next Big Thing Already Here?"
+   ],
+   [
+    "19:50 31/12",
+    "Yahoo hàng hoá",
+    "Why PAAS Looks On Sale After A 54% Drop"
    ],
    [
     "19:50 31/12",
@@ -1422,6 +1477,11 @@
     "Breaking down the dollar’s future as the world’s leading currency"
    ],
    [
+    "19:23 31/12",
+    "Yahoo hàng hoá",
+    "5 Energy Stocks That Stood Out With Dividend Hikes in 2026"
+   ],
+   [
     "19:20 31/12",
     "Yahoo thị trường",
     "Why Has Target Stock Gone Up So Much?"
@@ -1432,44 +1492,14 @@
     "Oil Prices Jump After Trump Reportedly Considers New Wave Of Strikes On Iran – Brent, WTI On Track For Biggest Annual Gain In 5 Years"
    ],
    [
-    "19:13 31/12",
+    "19:20 31/12",
     "Yahoo thị trường",
-    "Blame Goldman and Caterpillar for the Dow Losing 50,000"
+    "Beyond Earth: 5 Space ETFs to Consider Heading Into 2027"
    ],
    [
     "19:12 31/12",
     "Al Jazeera",
     "Tehran says scientists assassinated: Israel’s history of killings in Iran"
-   ],
-   [
-    "19:00 31/12",
-    "Yahoo thị trường",
-    "Should You Trim Or Add To Your Applied Digital Position?"
-   ],
-   [
-    "18:55 31/12",
-    "Yahoo thị trường",
-    "You Didn't Miss Clear Signs Before AppLovin's Run"
-   ],
-   [
-    "18:55 31/12",
-    "Yahoo thị trường",
-    "How Much More Could You Lose In Coinbase Stock?"
-   ],
-   [
-    "18:50 31/12",
-    "Yahoo thị trường",
-    "Netskope's Run Rewarded Patience More Than Foresight"
-   ],
-   [
-    "18:45 31/12",
-    "Yahoo thị trường",
-    "Walt Disney Has Modest Upside Left After Its Run"
-   ],
-   [
-    "18:34 31/12",
-    "Yahoo thị trường",
-    "This ETF Trounced the S&P 500 in 2026 -- and Could Do It Again in 2027"
    ],
    [
     "18:31 31/12",
@@ -1497,11 +1527,6 @@
     "Wall Street's last test of 2026"
    ],
    [
-    "18:19 31/12",
-    "BBC",
-    "At least 28 dead and dozens missing after avalanche buries Kashmir village"
-   ],
-   [
     "18:18 31/12",
     "Al Jazeera",
     "From the Castros to President Diaz-Canel: Who holds power in Cuba?"
@@ -1510,16 +1535,6 @@
     "18:15 31/12",
     "Yahoo hàng hoá",
     "Oil Prices, Treasury Yields Pressure Wall Street Pre-Bell; Asia Off, Europe Flat"
-   ],
-   [
-    "18:13 31/12",
-    "Yahoo hàng hoá",
-    "Oil prices surge on Iran worries, stocks struggle at year-end"
-   ],
-   [
-    "18:09 31/12",
-    "Yahoo hàng hoá",
-    "Gold Price Today on December 31, 2026"
    ],
    [
     "18:08 31/12",
@@ -1532,24 +1547,9 @@
     "What happened to the year of peacemaking?"
    ],
    [
-    "18:00 31/12",
-    "Yahoo hàng hoá",
-    "6 predictions for 2027: Volatility, Fed woes, OpenAI booming, and more"
-   ],
-   [
     "17:52 31/12",
     "BBC",
     "Al Jazeera cameraman killed in drone strike on hotel in Sudan"
-   ],
-   [
-    "17:48 31/12",
-    "Yahoo hàng hoá",
-    "The green gold of Mediterranean terroirs: why cook with PDO or PGI olive oils?"
-   ],
-   [
-    "17:39 31/12",
-    "Yahoo hàng hoá",
-    "Higher Crude Prices Cap Asian Stock Markets in Thinned Trading"
    ],
    [
     "17:38 31/12",
@@ -1572,11 +1572,6 @@
     "Nigerian singer surrenders to police after concert no-show sparks deadly rampage"
    ],
    [
-    "17:22 31/12",
-    "Yahoo hàng hoá",
-    "Sterling today: Pound heads for worst year since 2022 as dollar dominates"
-   ],
-   [
     "17:17 31/12",
     "CNBC",
     "Trump signs legislation to ban Chinese cars through at least 2042"
@@ -1595,11 +1590,6 @@
     "16:56 31/12",
     "Al Jazeera",
     "What’s next for the global economy in 2027?"
-   ],
-   [
-    "16:51 31/12",
-    "Al Jazeera",
-    "Palestinians hope 2027 finally brings peace after years of Israel’s war"
    ],
    [
     "15:59 31/12",
