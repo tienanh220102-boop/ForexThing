@@ -77,7 +77,7 @@
  ],
  "outbox": [],
  "error": null,
- "updated_at": 1798735551.1516547,
+ "updated_at": 1798736452.280568,
  "stats": {
   "n": 1,
   "wins": 0,
@@ -577,7 +577,7 @@
     "ref": 3568.73281,
     "hours": 0,
     "last_hour": null,
-    "last_t": 1798735200,
+    "last_t": 1798736100,
     "status": "PENDING",
     "message_id": 1110
    }
@@ -1388,7 +1388,7 @@
  },
  "last_day": 20818,
  "news": {
-  "at": 1798735551.1516547,
+  "at": 1798736452.280568,
   "trending_yahoo": [
    "FCX",
    "ANT",
@@ -1408,9 +1408,69 @@
   ],
   "tin": [
    [
+    "23:59 31/12",
+    "CNBC",
+    "China rehearsed keeping U.S. forces out of a Taiwan conflict, Pentagon says"
+   ],
+   [
+    "23:59 31/12",
+    "CNBC",
+    "Copper prices surge as Trump puts 15% tariff on refined product"
+   ],
+   [
+    "23:52 31/12",
+    "CNBC",
+    "Oil prices jump 6% on report Trump is weighing major new strikes on Iran, heads for biggest annual gain in 5 years"
+   ],
+   [
+    "23:51 31/12",
+    "Yahoo hàng hoá",
+    "Allenhouse Metals Launches Gold-to-Silver Ratio Accumulation Strategy"
+   ],
+   [
     "23:41 31/12",
     "CNBC",
     "Houthis deploy mines at oil chokepoint in southern Red Sea, Saudi military says"
+   ],
+   [
+    "23:40 31/12",
+    "Yahoo thị trường",
+    "Snap Stock's Real Test Is Its February Ad Sales"
+   ],
+   [
+    "23:37 31/12",
+    "Yahoo thị trường",
+    "Can the S&P 500 (SPX) Hit 8,800 in 2027? Here’s Why Evercore Sees Growth Stocks and NVDA Leading"
+   ],
+   [
+    "23:35 31/12",
+    "Yahoo thị trường",
+    "Why Applied Digital's Real Test Is In January"
+   ],
+   [
+    "23:33 31/12",
+    "Al Jazeera",
+    "Across the border in Costa Rica, exiled dissidents fear Nicaragua’s reach"
+   ],
+   [
+    "23:31 31/12",
+    "Yahoo thị trường",
+    "Update: US Equity Indexes Fall in Midday Trading Amid Renewed Middle East Tensions"
+   ],
+   [
+    "23:29 31/12",
+    "Yahoo hàng hoá",
+    "Oil prices rise 6% — hitting $89 a barrel as Trump weighs more strikes in Iran"
+   ],
+   [
+    "23:25 31/12",
+    "Yahoo hàng hoá",
+    "Will gas prices rise? Oil jumps on Iran tensions"
+   ],
+   [
+    "23:25 31/12",
+    "Yahoo hàng hoá",
+    "Rising Dollar Threatens Philip Morris's Reported Sales"
    ],
    [
     "23:24 31/12",
@@ -1428,6 +1488,11 @@
     "Top Midday Stories: Trump Signs China Vehicle Ban, Imposes 15% Tariff on Copper Imports; Anthropic Targeted by Hackers"
    ],
    [
+    "23:20 31/12",
+    "Yahoo thị trường",
+    "eBay Stock Could Fall Further If The Market Turns"
+   ],
+   [
     "23:19 31/12",
     "Yahoo hàng hoá",
     "BP and ConocoPhillips to rejoin U.S. West Coast oil lobby group"
@@ -1441,6 +1506,16 @@
     "23:10 31/12",
     "Yahoo thị trường",
     "The Stock Nobody Expected Just Delivered Wall Street's Biggest 2026 Rally"
+   ],
+   [
+    "23:10 31/12",
+    "Yahoo thị trường",
+    "You Missed Moderna's Cheap Price, Not Its Proof"
+   ],
+   [
+    "23:10 31/12",
+    "Yahoo thị trường",
+    "What Are IBM Stock Bears Missing?"
    ],
    [
     "23:07 31/12",
@@ -1468,44 +1543,14 @@
     "What Sent AvePoint Stock Higher?"
    ],
    [
-    "22:50 31/12",
-    "Yahoo thị trường",
-    "What Next For Netskope Stock After The Jump?"
-   ],
-   [
-    "22:50 31/12",
-    "Yahoo thị trường",
-    "Is Now The Right Time For Eli Lilly Stock?"
-   ],
-   [
     "22:49 31/12",
     "Al Jazeera",
     "MSF France president calls Israel’s UNICEF board seat ‘unacceptable’"
    ],
    [
-    "22:45 31/12",
-    "Yahoo thị trường",
-    "Wall Street sees S&P 500 rising in 2027 — but it's split on how high it can go"
-   ],
-   [
-    "22:45 31/12",
-    "Yahoo thị trường",
-    "Your 'Safe' NRG Stock Now Falls With Nvidia"
-   ],
-   [
-    "22:45 31/12",
-    "Yahoo thị trường",
-    "Why SentinelOne's Losses Matter More Than Its Jump"
-   ],
-   [
     "22:44 31/12",
     "Al Jazeera",
     "Palestinian-American detained by Israel on hunger strike, says family"
-   ],
-   [
-    "22:42 31/12",
-    "Yahoo thị trường",
-    "Tesla Stock Has Fallen 16% From Its High. History Offers a Warning for 2027"
    ],
    [
     "22:36 31/12",
@@ -1518,19 +1563,9 @@
     "S&P/TSX Composite Index Flat in Choppy Mid-Morning Trade As Base Metal Shares Surge"
    ],
    [
-    "22:34 31/12",
-    "Yahoo thị trường",
-    "Tematica Research’s Chris Versace Reveals S&P 500 Prediction for 2027"
-   ],
-   [
     "22:16 31/12",
     "BBC",
     "Why has the US banned Chinese cars?"
-   ],
-   [
-    "22:12 31/12",
-    "CNBC",
-    "Oil prices jump 6% on report Trump is weighing major new strikes on Iran, heads for biggest annual gain in 5 years"
    ],
    [
     "22:12 31/12",
@@ -1548,31 +1583,6 @@
     "Oil Price Risk Puts EOG Resources Stock And Energy Peers Back In Focus"
    ],
    [
-    "22:05 31/12",
-    "Yahoo hàng hoá",
-    "Markets wrap up trading year, restaurant bankruptcies surge in 2026"
-   ],
-   [
-    "22:04 31/12",
-    "Yahoo hàng hoá",
-    "Russell 2000 Today: What Small-Cap Investors Need to Know This Morning"
-   ],
-   [
-    "22:02 31/12",
-    "Yahoo hàng hoá",
-    "Stock Market Today: Dow, S&P 500, and Nasdaq in Focus This Morning"
-   ],
-   [
-    "22:00 31/12",
-    "Yahoo hàng hoá",
-    "Gold or Bitcoin? The Crisis Hedge Debate Through the Eyes of a 70-Year-Old"
-   ],
-   [
-    "22:00 31/12",
-    "Yahoo hàng hoá",
-    "BC-Gold Futures"
-   ],
-   [
     "21:55 31/12",
     "BBC",
     "Russia and Ukraine swap hundreds more prisoners as new year ceasefire under way"
@@ -1586,11 +1596,6 @@
     "21:42 31/12",
     "CNBC",
     "10-year Treasury yield jumps above 5.1% as oil rallies on Iran report"
-   ],
-   [
-    "21:38 31/12",
-    "CNBC",
-    "China rehearsed keeping U.S. forces out of a Taiwan conflict, Pentagon says"
    ],
    [
     "20:55 31/12",
@@ -1621,16 +1626,6 @@
     "20:28 31/12",
     "Al Jazeera",
     "Protests rock Indian city over ‘AI-generated exam paper’"
-   ],
-   [
-    "20:19 31/12",
-    "Al Jazeera",
-    "‘I just want it to end’: Cubans reflect on the US strikes in Havana"
-   ],
-   [
-    "20:11 31/12",
-    "CNBC",
-    "Copper prices surge as Trump puts 15% tariff on refined product"
    ],
    [
     "19:33 31/12",
