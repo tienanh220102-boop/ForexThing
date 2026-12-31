@@ -77,7 +77,7 @@
  ],
  "outbox": [],
  "error": null,
- "updated_at": 1798686099.267132,
+ "updated_at": 1798686734.2674105,
  "stats": {
   "n": 1,
   "wins": 0,
@@ -516,7 +516,8 @@
       "price": 3560,
       "w": 0.3,
       "sl": 3590,
-      "close": 15
+      "close": 15,
+      "armed": 1798686000
      }
     ],
     "fills": [],
@@ -535,7 +536,7 @@
     "ref": 3523.16605,
     "hours": 0,
     "last_hour": null,
-    "last_t": 1798685700,
+    "last_t": 1798686300,
     "status": "PENDING",
     "message_id": 1105,
     "next": []
@@ -1346,23 +1347,23 @@
  },
  "last_day": 20818,
  "news": {
-  "at": 1798686099.267132,
+  "at": 1798686734.2674105,
   "trending_yahoo": [
    "BTC-USD",
    "MSTR",
    "BB",
    "PLTR",
    "CRWD",
-   "ETH-USD",
-   "IBIT",
    "BMNR",
+   "ETH-USD",
    "RBRK",
+   "IBIT",
    "COIN",
+   "RGC",
+   "NET",
    "CRCL",
    "ASST",
-   "HOOD",
-   "ANT",
-   "ABT"
+   "HOOD"
   ],
   "tin": [
    [
