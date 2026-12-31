@@ -29998,3 +29998,6 @@
 2026-12-31 06:30:52 UTC 
 1 Failed download:
 2026-12-31 06:30:52 UTC ['BZ=F']: OperationalError('database is locked')
+2026-12-31 08:01:05 UTC 
+1 Failed download:
+2026-12-31 08:01:05 UTC ['^VIX']: OperationalError('database is locked')
