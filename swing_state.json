@@ -95,10 +95,10 @@
    "tp": 3403.6977975,
    "risk": 41.31926700000001,
    "best": 3575.84164,
-   "worst": 3576.05273,
+   "worst": 3576.05581,
    "hours": 1,
    "last_hour": 499655,
-   "last_t": 1798758600,
+   "last_t": 1798759500,
    "status": "OPEN",
    "macro": {
     "usd": 107.4489974975586,
@@ -140,7 +140,7 @@
  ],
  "outbox": [],
  "error": null,
- "updated_at": 1798758942.5328887,
+ "updated_at": 1798759842.8195422,
  "stats": {
   "n": 1,
   "wins": 0,
@@ -651,7 +651,7 @@
     "ref": 3568.73281,
     "hours": 0,
     "last_hour": null,
-    "last_t": 1798758600,
+    "last_t": 1798759500,
     "status": "PENDING",
     "message_id": 1110
    }
@@ -1469,7 +1469,7 @@
  },
  "last_day": 20819,
  "news": {
-  "at": 1798758942.5328887,
+  "at": 1798759842.8195422,
   "trending_yahoo": [
    "WNW",
    "^GSPC",
@@ -1489,6 +1489,16 @@
   ],
   "tin": [
    [
+    "06:26 01/01",
+    "BBC",
+    "Trump raises US auto tariffs on Canada in trade war escalation"
+   ],
+   [
+    "06:22 01/01",
+    "CNBC",
+    "Trump hikes Canada auto tariffs to 35%"
+   ],
+   [
     "05:58 01/01",
     "CNBC",
     "Trump taps EPA boss Lee Zeldin for acting UN ambassador"
@@ -1497,11 +1507,6 @@
     "05:53 01/01",
     "Yahoo thị trường",
     "Your S&P 500 Index Fund Doesn't Own SpaceX or Anthropic. Here's My Estimate of the Cost So Far on Every $10,000."
-   ],
-   [
-    "05:42 01/01",
-    "CNBC",
-    "Trump hikes Canada auto tariffs to 35%"
    ],
    [
     "05:39 01/01",
@@ -1777,11 +1782,6 @@
     "19:27 31/12",
     "CNBC",
     "Bombshell court ruling takes down one of crypto’s hottest trades"
-   ],
-   [
-    "18:08 31/12",
-    "BBC",
-    "Tour bus crashes in Turkey, killing 23 and injuring 25"
    ]
   ],
   "loi": []
