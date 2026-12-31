@@ -77,7 +77,7 @@
  ],
  "outbox": [],
  "error": null,
- "updated_at": 1798704064.476115,
+ "updated_at": 1798704939.487085,
  "stats": {
   "n": 1,
   "wins": 0,
@@ -521,9 +521,9 @@
     ],
     "change_mind": "Giá vượt 3.590 là sai hướng. Bật mạnh ở 3.500 hoặc 3.480 kèm USD, lợi suất giảm thì chốt sớm.",
     "ref": 3523.16605,
-    "hours": 4,
-    "last_hour": 499639,
-    "last_t": 1798703700,
+    "hours": 5,
+    "last_hour": 499640,
+    "last_t": 1798704600,
     "status": "OPEN",
     "message_id": 1105,
     "next": [],
@@ -1337,7 +1337,7 @@
  },
  "last_day": 20818,
  "news": {
-  "at": 1798704064.476115,
+  "at": 1798704939.487085,
   "trending_yahoo": [
    "BTC-USD",
    "MSTR",
@@ -1347,15 +1347,30 @@
    "^BSESN",
    "RBRK",
    "HG=F",
-   "BMNR",
-   "SLV",
-   "SCCO",
-   "COPX",
    "IBIT",
-   "ETH-USD",
-   "SPY"
+   "SLV",
+   "BMNR",
+   "SPY",
+   "KER.PA",
+   "COPX",
+   "SCCO"
   ],
   "tin": [
+   [
+    "15:05 31/12",
+    "CNBC",
+    "Stock futures fall as traders limp into final trading day of 2026: Live updates"
+   ],
+   [
+    "15:02 31/12",
+    "Yahoo thị trường",
+    "Wall Street Wrap: Analysts Back SPCX, SHOP and ANT– GEV, PANW, PEP Draw Downgrades"
+   ],
+   [
+    "14:46 31/12",
+    "Al Jazeera",
+    "Heaviest snowfall in decades kills at least 25 people in Kashmir"
+   ],
    [
     "14:24 31/12",
     "Al Jazeera",
@@ -1447,11 +1462,6 @@
     "Cuba is no Venezuela"
    ],
    [
-    "13:24 31/12",
-    "Al Jazeera",
-    "Brazil’s president dismisses US claims about Cuba’s drone programme"
-   ],
-   [
     "13:00 31/12",
     "CNBC",
     "Booming pharma stocks face a testing year of cheaper GLP-1s, cancer trials, and patent cliffs"
@@ -1470,11 +1480,6 @@
     "12:24 31/12",
     "Yahoo thị trường",
     "Schwab's Dividend ETF Is Beating the S&P 500 by Its Widest Annual Margin Ever. Here's Which One I Expect to Win in 2027."
-   ],
-   [
-    "12:21 31/12",
-    "CNBC",
-    "Stock futures inch lower as traders limp into final trading day of 2026: Live updates"
    ],
    [
     "12:07 31/12",
@@ -1580,11 +1585,6 @@
     "07:40 31/12",
     "CNBC",
     "Judge rejects Google, Meta, TikTok bid to block California youth social media law"
-   ],
-   [
-    "07:37 31/12",
-    "Yahoo thị trường",
-    "Why Rubrik Stock Crushed the Market on Wednesday"
    ],
    [
     "07:37 31/12",
