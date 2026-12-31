@@ -77,7 +77,7 @@
  ],
  "outbox": [],
  "error": null,
- "updated_at": 1798710200.979817,
+ "updated_at": 1798711249.4565985,
  "stats": {
   "n": 1,
   "wins": 0,
@@ -523,7 +523,7 @@
     "ref": 3523.16605,
     "hours": 6,
     "last_hour": 499641,
-    "last_t": 1798709700,
+    "last_t": 1798710900,
     "status": "OPEN",
     "message_id": 1105,
     "next": [],
@@ -602,9 +602,9 @@
  "tape": {
   "d1": [
    [
-    "00:00 20/11",
-    3685.7,
-    3690.3,
+    "01:00 20/11",
+    3680.5,
+    3686.9,
     3621.0,
     3625.0
    ],
@@ -816,7 +816,7 @@
     3526.3,
     3578.3,
     3509.3,
-    3558.6
+    3565.4
    ]
   ],
   "h4": [
@@ -1110,19 +1110,12 @@
    [
     "13:00 31/12",
     3569.7,
-    3573.1,
+    3574.5,
     3555.7,
-    3558.6
+    3565.4
    ]
   ],
   "h1": [
-   [
-    "10:00 30/12",
-    3554.1,
-    3555.3,
-    3547.9,
-    3549.7
-   ],
    [
     "11:00 30/12",
     3550.1,
@@ -1325,10 +1318,17 @@
     3567.1,
     3555.7,
     3558.6
+   ],
+   [
+    "16:00 31/12",
+    3558.2,
+    3574.5,
+    3556.5,
+    3565.4
    ]
   ]
  },
- "tape_at": 1798707656.2714348,
+ "tape_at": 1798711249.4565985,
  "ai_error": null,
  "last_view": {
   "at": 1798671698.1018097,
@@ -1342,7 +1342,7 @@
  },
  "last_day": 20818,
  "news": {
-  "at": 1798710200.979817,
+  "at": 1798711249.4565985,
   "trending_yahoo": [
    "BTC-USD",
    "PLTR",
@@ -1370,6 +1370,11 @@
     "16:22 31/12",
     "Yahoo thị trường",
     "Is a Reckoning Coming for the Second-Priciest Stock Market in 2027? History Couldn't Be Any Clearer."
+   ],
+   [
+    "16:14 31/12",
+    "Al Jazeera",
+    "Guatemala receives final US deportees as 73,000 return in 2026"
    ],
    [
     "16:10 31/12",
@@ -1495,11 +1500,6 @@
     "14:08 31/12",
     "Yahoo thị trường",
     "UK Stock Market Today: FTSE 100 Futures Nudge Higher On Oil Driven Inflation Worries"
-   ],
-   [
-    "14:07 31/12",
-    "Al Jazeera",
-    "Shamans in Peru urge peace, warn of natural disasters in 2027"
    ],
    [
     "13:58 31/12",
@@ -1659,7 +1659,7 @@
   ],
   "loi": []
  },
- "shock_check": 1798707656.2714348,
+ "shock_check": 1798711249.4565985,
  "shocks_sent": {
   "BZ=F": "2026-12-30"
  }
