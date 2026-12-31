@@ -1,10 +1,22 @@
 {
- "id": "2026-12-31-tin-my-can-nhac-danh-iran",
- "decided_at": "2026-12-31T16:42:26+07:00",
- "action": "ALERT",
- "event": "NYT: ông Trump đang cân nhắc đánh lớn vào Iran trở lại, chưa quyết định",
+ "id": "2026-12-31-sell-hoi-3608",
+ "decided_at": "2026-12-31T23:06:38+07:00",
+ "action": "SELL",
+ "slack": 0.03,
+ "hold_hours": 120,
+ "legs": [
+  {"kind": "turn", "touch": 3608, "price": 3600, "w": 0.35, "sl": 3634, "close": 15},
+  {"kind": "stop", "price": 3507, "w": 0.2, "sl": 3540, "close": 15, "own": true}
+ ],
+ "tp": 3430,
+ "valid_until": "2027-01-04T21:30:00+07:00",
+ "cancel_below": null,
+ "cancel_above": null,
  "why": [
-  "Dầu Brent tăng gần 4%, lợi suất Mỹ 10 năm có lúc vượt 5,1%. Vàng chưa bật theo, vẫn quanh 3.570.",
-  "Nếu Mỹ đánh thật, vàng có thể giật mạnh cả hai chiều: mua trú ẩn đẩy lên, dầu và lợi suất kéo xuống."
- ]
+  "Lệnh bán 3.568 đã dính SL 3.590. Giá đang quanh 3.571, giữa vùng 3.509–3.623, nên không vào ngay.",
+  "Đỉnh hồi trên D1 vẫn thấp dần: 3.663, 3.643, 3.623. Chờ bán khi giá lên vùng 3.608–3.623 rồi quay đầu; hoặc khi nến 15 phút đóng thủng đáy hôm nay 3.509.",
+  "Lợi suất Mỹ 10 năm trên 5,1%, USD gần đỉnh 22 tháng, biên bản Fed nghiêng về tăng lãi suất tiếp: vẫn ép vàng.",
+  "Khối lượng nhỏ: vàng vẫn hồi dù dầu tăng 6% và lợi suất tăng, có thể đang có mua trú ẩn. Thị trường nghỉ 1/1 tới sáng 4/1, tin Mỹ đánh Iran có thể tạo khoảng trống giá; nếu đã khớp thì xét lại trước giờ nghỉ."
+ ],
+ "change_mind": "Giá vượt 3.634, tức chuỗi đỉnh thấp dần bị phá; hoặc Mỹ đánh Iran mà vàng tăng mạnh cùng dầu. Khi đó thôi bán, xét chiều mua."
 }
