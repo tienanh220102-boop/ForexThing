@@ -77,7 +77,7 @@
  ],
  "outbox": [],
  "error": null,
- "updated_at": 1798733743.828701,
+ "updated_at": 1798734647.7673042,
  "stats": {
   "n": 1,
   "wins": 0,
@@ -577,7 +577,7 @@
     "ref": 3568.73281,
     "hours": 0,
     "last_hour": null,
-    "last_t": 1798733400,
+    "last_t": 1798734300,
     "status": "PENDING",
     "message_id": 1110
    }
@@ -1388,7 +1388,7 @@
  },
  "last_day": 20818,
  "news": {
-  "at": 1798733743.828701,
+  "at": 1798734647.7673042,
   "trending_yahoo": [
    "FCX",
    "ANT",
@@ -1407,6 +1407,76 @@
    "SPCE"
   ],
   "tin": [
+   [
+    "23:24 31/12",
+    "Yahoo thị trường",
+    "Wall Street Bets on a Strong 2027 Despite Cracks in the AI Boom"
+   ],
+   [
+    "23:24 31/12",
+    "Yahoo hàng hoá",
+    "Bitcoin gets some year-end relief after a historically brutal 2026"
+   ],
+   [
+    "23:23 31/12",
+    "Yahoo hàng hoá",
+    "Top Midday Stories: Trump Signs China Vehicle Ban, Imposes 15% Tariff on Copper Imports; Anthropic Targeted by Hackers"
+   ],
+   [
+    "23:20 31/12",
+    "CNBC",
+    "Houthis deploy mines at oil chokepoint in southern Red Sea, Saudi military says"
+   ],
+   [
+    "23:19 31/12",
+    "Yahoo hàng hoá",
+    "BP and ConocoPhillips to rejoin U.S. West Coast oil lobby group"
+   ],
+   [
+    "23:12 31/12",
+    "Al Jazeera",
+    "Al Jazeera staff honour colleague killed in Sudan drone strike"
+   ],
+   [
+    "23:10 31/12",
+    "Yahoo thị trường",
+    "The Stock Nobody Expected Just Delivered Wall Street's Biggest 2026 Rally"
+   ],
+   [
+    "23:07 31/12",
+    "Yahoo thị trường",
+    "PPL (PPL) Slips As Valuation Debate Builds, Is The Stock Cheap Or Pricey?"
+   ],
+   [
+    "23:05 31/12",
+    "Al Jazeera",
+    "Russia, Ukraine accuse each other of truce breaches, swap 700 prisoners"
+   ],
+   [
+    "23:05 31/12",
+    "Yahoo thị trường",
+    "Exxon Stock At $162: America's Oil Reserve Is At A Record Low. Buy?"
+   ],
+   [
+    "23:03 31/12",
+    "Al Jazeera",
+    "700 prisoners freed in final Russia-Ukraine exchange of 2026"
+   ],
+   [
+    "22:55 31/12",
+    "Yahoo thị trường",
+    "What Sent AvePoint Stock Higher?"
+   ],
+   [
+    "22:50 31/12",
+    "Yahoo thị trường",
+    "What Next For Netskope Stock After The Jump?"
+   ],
+   [
+    "22:50 31/12",
+    "Yahoo thị trường",
+    "Is Now The Right Time For Eli Lilly Stock?"
+   ],
    [
     "22:49 31/12",
     "Al Jazeera",
@@ -1448,14 +1518,14 @@
     "S&P/TSX Composite Index Flat in Choppy Mid-Morning Trade As Base Metal Shares Surge"
    ],
    [
+    "22:34 31/12",
+    "Yahoo thị trường",
+    "Tematica Research’s Chris Versace Reveals S&P 500 Prediction for 2027"
+   ],
+   [
     "22:16 31/12",
     "BBC",
     "Why has the US banned Chinese cars?"
-   ],
-   [
-    "22:14 31/12",
-    "Yahoo thị trường",
-    "Bitcoin (BTC-USD) Today: What the Cryptocurrency’s Latest Rally Tells Investors They Should Watch Next"
    ],
    [
     "22:12 31/12",
@@ -1469,11 +1539,6 @@
    ],
    [
     "22:11 31/12",
-    "Yahoo thị trường",
-    "The Fund Modestly Trimmed Alphabet (GOOG) Weight While Retaining Core Key Holding Status"
-   ],
-   [
-    "22:11 31/12",
     "Yahoo hàng hoá",
     "Gold Prices Today: What The Precious Metal’s Latest Move Is Telling Investors"
    ],
@@ -1483,39 +1548,14 @@
     "Oil Price Risk Puts EOG Resources Stock And Energy Peers Back In Focus"
    ],
    [
-    "22:08 31/12",
-    "Yahoo thị trường",
-    "Here’s What Positions GE HealthCare (GEHC) for Strong Growth"
-   ],
-   [
-    "22:07 31/12",
-    "Yahoo thị trường",
-    "Aging Population Tailwinds and AI Life-Expectancy Potential Anchor Boston Scientific’s (BSX) Growth Thesis"
-   ],
-   [
     "22:05 31/12",
-    "Yahoo thị trường",
-    "The S&P 500's P/E fell this year, but there's no stock clearance sale"
-   ],
-   [
-    "22:05 31/12",
-    "Yahoo thị trường",
+    "Yahoo hàng hoá",
     "Markets wrap up trading year, restaurant bankruptcies surge in 2026"
-   ],
-   [
-    "22:05 31/12",
-    "Yahoo thị trường",
-    "Borr Drilling (BORR): Cash Flow Resilience and Insider Buying Reaffirm Bullish Fundamental Case"
    ],
    [
     "22:04 31/12",
     "Yahoo hàng hoá",
     "Russell 2000 Today: What Small-Cap Investors Need to Know This Morning"
-   ],
-   [
-    "22:04 31/12",
-    "Yahoo thị trường",
-    "Two Record Streaks Are Sending a Crucial Signal for Bitcoin in 2027"
    ],
    [
     "22:02 31/12",
@@ -1531,21 +1571,6 @@
     "22:00 31/12",
     "Yahoo hàng hoá",
     "BC-Gold Futures"
-   ],
-   [
-    "22:00 31/12",
-    "Yahoo hàng hoá",
-    "European Equities Mixed in Thursday Trading Amid Higher Oil Prices; BP, TotalEnergies' Wind Projects Facing Delays"
-   ],
-   [
-    "22:00 31/12",
-    "Yahoo hàng hoá",
-    "BC-Crude Oil Futures"
-   ],
-   [
-    "21:58 31/12",
-    "Yahoo hàng hoá",
-    "Amazon is outperforming its hyperscaler rivals: 3 things to watch in 2027"
    ],
    [
     "21:55 31/12",
@@ -1608,29 +1633,14 @@
     "Copper prices surge as Trump puts 15% tariff on refined product"
    ],
    [
-    "19:59 31/12",
-    "Al Jazeera",
-    "Yemeni parties demand UN action after Houthi attack kills two in Taiz"
-   ],
-   [
     "19:33 31/12",
     "BBC",
     "Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes"
    ],
    [
-    "19:29 31/12",
-    "Al Jazeera",
-    "Turkish football fans set to unite at New Year’s march for Gaza in Istanbul"
-   ],
-   [
     "19:27 31/12",
     "CNBC",
     "Bombshell court ruling takes down one of crypto’s hottest trades"
-   ],
-   [
-    "19:12 31/12",
-    "Al Jazeera",
-    "Tehran says scientists assassinated: Israel’s history of killings in Iran"
    ],
    [
     "18:22 31/12",
@@ -1696,11 +1706,6 @@
     "09:42 31/12",
     "CNBC",
     "China's factory activity contracts for a third straight month"
-   ],
-   [
-    "07:24 31/12",
-    "CNBC",
-    "Inside India newsletter: Gold’s worst drop since 2013 puts India’s booming loan industry at risk"
    ]
   ],
   "loi": []
