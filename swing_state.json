@@ -77,7 +77,7 @@
  ],
  "outbox": [],
  "error": null,
- "updated_at": 1798709442.3040416,
+ "updated_at": 1798710096.1862612,
  "stats": {
   "n": 1,
   "wins": 0,
@@ -523,7 +523,7 @@
     "ref": 3523.16605,
     "hours": 6,
     "last_hour": 499641,
-    "last_t": 1798709100,
+    "last_t": 1798709700,
     "status": "OPEN",
     "message_id": 1105,
     "next": [],
@@ -1337,7 +1337,7 @@
  },
  "last_day": 20818,
  "news": {
-  "at": 1798709442.3040416,
+  "at": 1798710096.1862612,
   "trending_yahoo": [
    "BTC-USD",
    "PLTR",
@@ -1357,9 +1357,19 @@
   ],
   "tin": [
    [
-    "16:29 31/12",
+    "16:34 31/12",
     "BBC",
     "Dozens feared dead after avalanche buries Kashmir village"
+   ],
+   [
+    "16:10 31/12",
+    "Yahoo thị trường",
+    "Donald Trump Is About to Enter the Third Year of His Second Term. Here's What 76 Years of Stock Market History Suggests Will Happen Next."
+   ],
+   [
+    "16:07 31/12",
+    "Yahoo hàng hoá",
+    "IAMGOLD (TSX:IMG) Stock May Be Below Fair Value After Gold Project Stake"
    ],
    [
     "16:03 31/12",
@@ -1394,7 +1404,7 @@
    [
     "15:35 31/12",
     "BBC",
-    "Exhausted Cubans want lives to improve but question whether US strikes will help"
+    "Cubans tell BBC in Havana they want lives to improve but question whether US strikes will help"
    ],
    [
     "15:30 31/12",
@@ -1602,19 +1612,9 @@
     "Bishop says more than 30 Christians beheaded in Mozambique"
    ],
    [
-    "08:10 31/12",
-    "Yahoo hàng hoá",
-    "Eldorado Gold (TSX:ELD) Stock Gets Fair Value Trim As Analysts Turn More Measured"
-   ],
-   [
     "08:04 31/12",
     "Yahoo thị trường",
     "Cipher Digital Is No Longer Just A Bitcoin Miner"
-   ],
-   [
-    "08:02 31/12",
-    "Yahoo thị trường",
-    "U.S. stock futures tick down after Wall Street’s third straight decline"
    ],
    [
     "07:40 31/12",
