@@ -77,7 +77,7 @@
  ],
  "outbox": [],
  "error": null,
- "updated_at": 1798717543.0494988,
+ "updated_at": 1798718444.630943,
  "stats": {
   "n": 1,
   "wins": 0,
@@ -523,7 +523,7 @@
     "ref": 3523.16605,
     "hours": 8,
     "last_hour": 499643,
-    "last_t": 1798717200,
+    "last_t": 1798718100,
     "status": "OPEN",
     "message_id": 1105,
     "next": [],
@@ -602,9 +602,9 @@
  "tape": {
   "d1": [
    [
-    "02:00 20/11",
-    3680.0,
-    3681.5,
+    "03:00 20/11",
+    3667.1,
+    3673.2,
     3621.0,
     3625.0
    ],
@@ -816,7 +816,7 @@
     3526.3,
     3578.3,
     3509.3,
-    3548.9
+    3558.2
    ]
   ],
   "h4": [
@@ -1112,17 +1112,10 @@
     3565.5,
     3565.8,
     3548.7,
-    3548.9
+    3558.2
    ]
   ],
   "h1": [
-   [
-    "12:00 30/12",
-    3554.7,
-    3567.7,
-    3553.7,
-    3566.0
-   ],
    [
     "13:00 30/12",
     3565.6,
@@ -1325,10 +1318,17 @@
     3565.8,
     3548.7,
     3548.9
+   ],
+   [
+    "18:00 31/12",
+    3549.0,
+    3563.0,
+    3549.0,
+    3558.2
    ]
   ]
  },
- "tape_at": 1798714864.079317,
+ "tape_at": 1798718444.630943,
  "ai_error": null,
  "last_view": {
   "at": 1798671698.1018097,
@@ -1342,7 +1342,7 @@
  },
  "last_day": 20818,
  "news": {
-  "at": 1798717543.0494988,
+  "at": 1798718444.630943,
   "trending_yahoo": [
    "FCX",
    "MSTR",
@@ -1362,14 +1362,14 @@
   ],
   "tin": [
    [
-    "18:29 31/12",
-    "Al Jazeera",
-    "Turkiye expects return to F-35 programme after removal of S-400s"
+    "18:34 31/12",
+    "Yahoo thị trường",
+    "This ETF Trounced the S&P 500 in 2026 -- and Could Do It Again in 2027"
    ],
    [
-    "18:28 31/12",
-    "Al Jazeera",
-    "Man kills 9-year-old Roma girl in Hungary after alleged racist threats"
+    "18:30 31/12",
+    "Yahoo thị trường",
+    "Warren Buffett was known for beating the S&P 500 for years — but since 2009, he actually lagged the index"
    ],
    [
     "18:26 31/12",
@@ -1382,19 +1382,29 @@
     "Russia and Ukraine swap hundreds more prisoners as new year ceasefire appears to hold"
    ],
    [
+    "18:23 31/12",
+    "Yahoo thị trường",
+    "Hecla Mining Stock Is Riskier Than Its Fall Suggests"
+   ],
+   [
+    "18:23 31/12",
+    "Yahoo thị trường",
+    "Accenture Stock Rallied. What Changed, And What Did Not?"
+   ],
+   [
     "18:22 31/12",
     "CNBC",
     "Wall Street's last test of 2026"
    ],
    [
+    "18:20 31/12",
+    "Yahoo thị trường",
+    "Value Stocks Outperformed in 2026. Recent History Is Clear About What Happens Next in 2027."
+   ],
+   [
     "18:19 31/12",
     "BBC",
     "At least 28 dead and dozens missing after avalanche buries Kashmir village"
-   ],
-   [
-    "18:18 31/12",
-    "Al Jazeera",
-    "From the Castros to President Diaz-Canel: Who holds power in Cuba?"
    ],
    [
     "18:15 31/12",
@@ -1482,11 +1492,6 @@
     "Judge rejects Google, Meta, TikTok bid to block California youth social media law"
    ],
    [
-    "17:27 31/12",
-    "Yahoo thị trường",
-    "These 2 S&P 500 ETFs Could Be Better Buys Than VOO Heading Into 2027"
-   ],
-   [
     "17:26 31/12",
     "BBC",
     "Nigerian singer surrenders to police after concert no-show sparks deadly rampage"
@@ -1532,19 +1537,9 @@
     "At least 4,400 died or missing at sea in 2026, UN Refugee Agency says"
    ],
    [
-    "16:22 31/12",
-    "Yahoo thị trường",
-    "Is a Reckoning Coming for the Second-Priciest Stock Market in 2027? History Couldn't Be Any Clearer."
-   ],
-   [
     "16:14 31/12",
     "Al Jazeera",
     "Guatemala receives final US deportees as 73,000 return in 2026"
-   ],
-   [
-    "16:10 31/12",
-    "Yahoo thị trường",
-    "Donald Trump Is About to Enter the Third Year of His Second Term. Here's What 76 Years of Stock Market History Suggests Will Happen Next."
    ],
    [
     "16:07 31/12",
@@ -1572,19 +1567,24 @@
     "Nativo Resources jumps as first cash lands for Peruvian gold plant"
    ],
    [
+    "15:39 31/12",
+    "Al Jazeera",
+    "Oil prices spike after reports Trump considering new strikes on Iran"
+   ],
+   [
+    "15:36 31/12",
+    "Al Jazeera",
+    "Hezbollah protesters block roads near Lebanon’s central bank"
+   ],
+   [
     "15:35 31/12",
     "BBC",
     "Cubans tell BBC in Havana they want lives to improve but question whether US strikes will help"
    ],
    [
-    "15:02 31/12",
-    "Yahoo thị trường",
-    "Wall Street Wrap: Analysts Back SPCX, SHOP and ANT– GEV, PANW, PEP Draw Downgrades"
-   ],
-   [
-    "14:55 31/12",
-    "Yahoo thị trường",
-    "Nvidia, Micron and Others Are “About Two-Thirds of the Expected Earnings Growth” in the S&P 500, per Dan Nathan"
+    "15:30 31/12",
+    "Al Jazeera",
+    "Dozens killed after tour bus plunges down slope in Turkiye"
    ],
    [
     "14:24 31/12",
@@ -1654,7 +1654,7 @@
   ],
   "loi": []
  },
- "shock_check": 1798714864.079317,
+ "shock_check": 1798718444.630943,
  "shocks_sent": {
   "BZ=F": "2026-12-30"
  }
