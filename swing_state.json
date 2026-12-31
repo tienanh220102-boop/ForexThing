@@ -77,7 +77,7 @@
  ],
  "outbox": [],
  "error": null,
- "updated_at": 1798729244.644373,
+ "updated_at": 1798730153.9891548,
  "stats": {
   "n": 1,
   "wins": 0,
@@ -606,9 +606,9 @@
  "tape": {
   "d1": [
    [
-    "06:00 20/11",
-    3628.4,
-    3636.2,
+    "07:00 20/11",
+    3604.5,
+    3625.6,
     3504.0,
     3533.3
    ],
@@ -811,19 +811,12 @@
    [
     "05:00 31/12",
     3526.3,
-    3578.3,
+    3591.2,
     3509.3,
-    3570.5
+    3573.5
    ]
   ],
   "h4": [
-   [
-    "21:00 22/12",
-    3584.3,
-    3620.7,
-    3584.3,
-    3586.9
-   ],
    [
     "01:00 23/12",
     3587.3,
@@ -1110,16 +1103,16 @@
     3573.0,
     3548.7,
     3570.5
+   ],
+   [
+    "21:00 31/12",
+    3571.2,
+    3591.2,
+    3569.3,
+    3573.5
    ]
   ],
   "h1": [
-   [
-    "15:00 30/12",
-    3561.4,
-    3568.1,
-    3553.3,
-    3553.4
-   ],
    [
     "16:00 30/12",
     3553.7,
@@ -1322,10 +1315,17 @@
     3573.0,
     3551.0,
     3570.5
+   ],
+   [
+    "21:00 31/12",
+    3571.2,
+    3591.2,
+    3569.3,
+    3573.5
    ]
   ]
  },
- "tape_at": 1798726536.6239204,
+ "tape_at": 1798730153.9891548,
  "ai_error": null,
  "last_view": {
   "at": 1798671698.1018097,
@@ -1339,25 +1339,85 @@
  },
  "last_day": 20818,
  "news": {
-  "at": 1798729244.644373,
+  "at": 1798730153.9891548,
   "trending_yahoo": [
    "FCX",
-   "MSTR",
-   "BTC-USD",
-   "SCCO",
    "TGB",
-   "PLTR",
+   "MSTR",
+   "SCCO",
+   "BTC-USD",
+   "SLV",
+   "^GSPC",
+   "^TNX",
+   "SPCE",
+   "^DJI",
    "COPX",
    "HBM",
-   "HG=F",
    "IBIT",
-   "CL=F",
-   "NQ=F",
-   "BB",
-   "CRCL",
-   "COIN"
+   "HG=F",
+   "TONX"
   ],
   "tin": [
+   [
+    "22:12 31/12",
+    "CNBC",
+    "Oil prices jump 6% on report Trump is weighing major new strikes on Iran, heads for biggest annual gain in 5 years"
+   ],
+   [
+    "22:08 31/12",
+    "Yahoo thị trường",
+    "Here’s What Positions GE HealthCare (GEHC) for Strong Growth"
+   ],
+   [
+    "22:07 31/12",
+    "Yahoo thị trường",
+    "Aging Population Tailwinds and AI Life-Expectancy Potential Anchor Boston Scientific’s (BSX) Growth Thesis"
+   ],
+   [
+    "22:05 31/12",
+    "Yahoo thị trường",
+    "The S&P 500's P/E fell this year, but there's no stock clearance sale"
+   ],
+   [
+    "22:05 31/12",
+    "Yahoo thị trường",
+    "Borr Drilling (BORR): Cash Flow Resilience and Insider Buying Reaffirm Bullish Fundamental Case"
+   ],
+   [
+    "22:04 31/12",
+    "Yahoo hàng hoá",
+    "Russell 2000 Today: What Small-Cap Investors Need to Know This Morning"
+   ],
+   [
+    "22:02 31/12",
+    "Yahoo thị trường",
+    "Stock Market Today: Dow, S&P 500, and Nasdaq in Focus This Morning"
+   ],
+   [
+    "22:00 31/12",
+    "Yahoo hàng hoá",
+    "Gold or Bitcoin? The Crisis Hedge Debate Through the Eyes of a 70-Year-Old"
+   ],
+   [
+    "22:00 31/12",
+    "Yahoo hàng hoá",
+    "BC-Gold Futures"
+   ],
+   [
+    "22:00 31/12",
+    "Yahoo hàng hoá",
+    "European Equities Mixed in Thursday Trading Amid Higher Oil Prices; BP, TotalEnergies' Wind Projects Facing Delays"
+   ],
+   [
+    "22:00 31/12",
+    "Yahoo hàng hoá",
+    "BC-Crude Oil Futures"
+   ],
+   [
+    "21:58 31/12",
+    "Yahoo hàng hoá",
+    "Amazon is outperforming its hyperscaler rivals: 3 things to watch in 2027"
+   ],
    [
     "21:55 31/12",
     "BBC",
@@ -1419,6 +1479,11 @@
     "Sector Update: Energy Stocks Mostly Higher Pre-Bell Thursday"
    ],
    [
+    "21:08 31/12",
+    "Yahoo thị trường",
+    "Geopolitical Strains Lower Pre-Markets on New Year's Eve"
+   ],
+   [
     "21:00 31/12",
     "Yahoo thị trường",
     "Wall Street set to finish challenging December on a cautious note"
@@ -1439,49 +1504,14 @@
     "Update: US Equity Futures Decline Pre-Bell Amid Trade, War Worries"
    ],
    [
-    "20:55 31/12",
-    "Yahoo thị trường",
-    "The S&P 500 Isn't as Passive as Most Investors Think. Here's What Happens Behind the Scenes."
-   ],
-   [
-    "20:50 31/12",
-    "Yahoo hàng hoá",
-    "Warren Buffett's 68-Foot Gold Cube Is Still the Best Argument Against Gold"
-   ],
-   [
     "20:48 31/12",
     "Al Jazeera",
     "Iraq to Sudan: 27 Al Jazeera journalists killed since 1996"
    ],
    [
-    "20:45 31/12",
-    "Yahoo thị trường",
-    "Investors Urged to Go Beyond AI Trade in 2027 as Hawkish Monetary Policy Likely to Undermine Consumers"
-   ],
-   [
-    "20:43 31/12",
-    "Yahoo hàng hoá",
-    "Oil prices climb as Trump weighs new strikes on Iran"
-   ],
-   [
     "20:42 31/12",
     "Al Jazeera",
     "Why was JD Vance missing when Trump announced the Cuba strikes?"
-   ],
-   [
-    "20:38 31/12",
-    "Yahoo thị trường",
-    "JEPI Paid About $162,700 on $500,000 Over Four Years. SPYI Paid About $264,100, and Its Shares Grew More Too"
-   ],
-   [
-    "20:36 31/12",
-    "Yahoo hàng hoá",
-    "Russia's battered refineries can no longer cover their own petrol demand"
-   ],
-   [
-    "20:31 31/12",
-    "Yahoo thị trường",
-    "Did SentinelOne Change As Much As Its Stock?"
    ],
    [
     "20:29 31/12",
@@ -1499,26 +1529,6 @@
     "Protests rock Indian city over ‘AI-generated exam paper’"
    ],
    [
-    "20:28 31/12",
-    "Yahoo hàng hoá",
-    "Canada futures flat on New Year’s Eve, caps 11.4% annual gain"
-   ],
-   [
-    "20:26 31/12",
-    "Yahoo thị trường",
-    "BTIG Strategist Jonathan Krinsky Expects S&P 500 to Decline Towards 6,600 Before Establishing a Market Bottom"
-   ],
-   [
-    "20:26 31/12",
-    "Yahoo hàng hoá",
-    "Cheaper Oil Is a Gift to Airlines. Here’s How Much United Airlines Stands to Gain."
-   ],
-   [
-    "20:25 31/12",
-    "Yahoo thị trường",
-    "Own QXO Stock? Its Deals Haven't Paid You Yet"
-   ],
-   [
     "20:19 31/12",
     "Al Jazeera",
     "‘I just want it to end’: Cubans reflect on the US strikes in Havana"
@@ -1527,11 +1537,6 @@
     "20:11 31/12",
     "CNBC",
     "Copper prices surge as Trump puts 15% tariff on refined product"
-   ],
-   [
-    "20:02 31/12",
-    "CNBC",
-    "Oil prices jump 6% on report Trump is weighing major new strikes on Iran, heads for biggest annual gain in 5 years"
    ],
    [
     "19:59 31/12",
