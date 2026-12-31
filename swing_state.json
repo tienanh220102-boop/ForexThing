@@ -77,7 +77,7 @@
  ],
  "outbox": [],
  "error": null,
- "updated_at": 1798743441.5852747,
+ "updated_at": 1798743652.2090101,
  "stats": {
   "n": 1,
   "wins": 0,
@@ -577,7 +577,7 @@
     "ref": 3568.73281,
     "hours": 0,
     "last_hour": null,
-    "last_t": 1798743000,
+    "last_t": 1798743300,
     "status": "PENDING",
     "message_id": 1110
    }
@@ -1388,7 +1388,7 @@
  },
  "last_day": 20818,
  "news": {
-  "at": 1798743441.5852747,
+  "at": 1798743652.2090101,
   "trending_yahoo": [
    "FCX",
    "ANT",
@@ -1408,9 +1408,19 @@
   ],
   "tin": [
    [
+    "01:59 01/01",
+    "BBC",
+    "California's Rose Parade postponed for first time ever over relentless storm"
+   ],
+   [
     "01:43 01/01",
     "CNBC",
     "Dow tumbles 500 points during final session, S&P 500's 2026 gain cut to less than 6%: Live updates"
+   ],
+   [
+    "01:38 01/01",
+    "Yahoo thị trường",
+    "The Company Behind Your Credit Score Is 2026’s Worst S&P 500 Stock. It Still Turned $1,000 Into More Than $4,500 in a Decade"
    ],
    [
     "01:35 01/01",
@@ -1568,11 +1578,6 @@
     "Oil prices jump 6% on report Trump is weighing major new strikes on Iran, heads for biggest annual gain in 5 years"
    ],
    [
-    "23:40 31/12",
-    "Yahoo thị trường",
-    "Snap Stock's Real Test Is Its February Ad Sales"
-   ],
-   [
     "23:33 31/12",
     "Al Jazeera",
     "Across the border in Costa Rica, exiled dissidents fear Nicaragua’s reach"
@@ -1606,11 +1611,6 @@
     "21:55 31/12",
     "BBC",
     "Russia and Ukraine swap hundreds more prisoners as new year ceasefire under way"
-   ],
-   [
-    "21:48 31/12",
-    "BBC",
-    "California's Rose Parade postponed for first time ever over relentless storm"
    ],
    [
     "19:33 31/12",
