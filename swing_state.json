@@ -77,7 +77,7 @@
  ],
  "outbox": [],
  "error": null,
- "updated_at": 1798719340.3756588,
+ "updated_at": 1798721137.2822604,
  "stats": {
   "n": 1,
   "wins": 0,
@@ -523,7 +523,7 @@
     "ref": 3523.16605,
     "hours": 9,
     "last_hour": 499644,
-    "last_t": 1798719000,
+    "last_t": 1798720800,
     "status": "OPEN",
     "message_id": 1105,
     "next": [],
@@ -1342,7 +1342,7 @@
  },
  "last_day": 20818,
  "news": {
-  "at": 1798719340.3756588,
+  "at": 1798721137.2822604,
   "trending_yahoo": [
    "FCX",
    "MSTR",
@@ -1361,6 +1361,66 @@
    "CL=F"
   ],
   "tin": [
+   [
+    "19:36 31/12",
+    "Yahoo thị trường",
+    "Stock market today: Dow, S&P 500, Nasdaq futures fall ahead of final trading day of the year, oil jumps"
+   ],
+   [
+    "19:32 31/12",
+    "Yahoo hàng hoá",
+    "US Dollar Rises Early Thursday Ahead of Jobless Claims, Natural Gas Stocks"
+   ],
+   [
+    "19:30 31/12",
+    "Yahoo thị trường",
+    "Premarket movers: Copper miners, cybersecurity stocks rally in 2026 final session"
+   ],
+   [
+    "19:30 31/12",
+    "Yahoo hàng hoá",
+    "Monument Non-Binding Indicative Proposal to Acquire Odyssey’s 80% Interest in the Tuckanarra Gold Project for A$50.0 million"
+   ],
+   [
+    "19:29 31/12",
+    "Al Jazeera",
+    "Turkish football fans set to unite at New Year’s march for Gaza in Istanbul"
+   ],
+   [
+    "19:27 31/12",
+    "CNBC",
+    "Bombshell court ruling takes down one of crypto’s hottest trades"
+   ],
+   [
+    "19:26 31/12",
+    "Yahoo hàng hoá",
+    "Breaking down the dollar’s future as the world’s leading currency"
+   ],
+   [
+    "19:20 31/12",
+    "Yahoo thị trường",
+    "Why Has Target Stock Gone Up So Much?"
+   ],
+   [
+    "19:20 31/12",
+    "Yahoo hàng hoá",
+    "Oil Prices Jump After Trump Reportedly Considers New Wave Of Strikes On Iran – Brent, WTI On Track For Biggest Annual Gain In 5 Years"
+   ],
+   [
+    "19:13 31/12",
+    "Yahoo thị trường",
+    "Blame Goldman and Caterpillar for the Dow Losing 50,000"
+   ],
+   [
+    "19:12 31/12",
+    "Al Jazeera",
+    "Tehran says scientists assassinated: Israel’s history of killings in Iran"
+   ],
+   [
+    "19:00 31/12",
+    "Yahoo thị trường",
+    "Should You Trim Or Add To Your Applied Digital Position?"
+   ],
    [
     "18:55 31/12",
     "Yahoo thị trường",
@@ -1417,24 +1477,9 @@
     "Russia and Ukraine swap hundreds more prisoners as new year ceasefire appears to hold"
    ],
    [
-    "18:23 31/12",
-    "Yahoo thị trường",
-    "Hecla Mining Stock Is Riskier Than Its Fall Suggests"
-   ],
-   [
-    "18:23 31/12",
-    "Yahoo thị trường",
-    "Accenture Stock Rallied. What Changed, And What Did Not?"
-   ],
-   [
     "18:22 31/12",
     "CNBC",
     "Wall Street's last test of 2026"
-   ],
-   [
-    "18:20 31/12",
-    "Yahoo thị trường",
-    "Value Stocks Outperformed in 2026. Recent History Is Clear About What Happens Next in 2027."
    ],
    [
     "18:19 31/12",
@@ -1448,18 +1493,13 @@
    ],
    [
     "18:15 31/12",
-    "Yahoo thị trường",
+    "Yahoo hàng hoá",
     "Oil Prices, Treasury Yields Pressure Wall Street Pre-Bell; Asia Off, Europe Flat"
    ],
    [
     "18:13 31/12",
     "Yahoo hàng hoá",
     "Oil prices surge on Iran worries, stocks struggle at year-end"
-   ],
-   [
-    "18:13 31/12",
-    "Yahoo thị trường",
-    "7 Stocks to Buy for 2027"
    ],
    [
     "18:09 31/12",
@@ -1532,11 +1572,6 @@
     "Trump signs legislation to ban Chinese cars through at least 2042"
    ],
    [
-    "17:16 31/12",
-    "Yahoo hàng hoá",
-    "Bitcoin Heads Into 2027 Facing Its First Back-To-Back Annual Losses — Why This Year Was So Brutal"
-   ],
-   [
     "17:11 31/12",
     "BBC",
     "UK woman trafficked to Epstein ranch, New Mexico investigation alleges"
@@ -1557,44 +1592,14 @@
     "Palestinians hope 2027 finally brings peace after years of Israel’s war"
    ],
    [
-    "16:50 31/12",
-    "Al Jazeera",
-    "At least 4,400 died or missing at sea in 2026, UN Refugee Agency says"
-   ],
-   [
-    "16:14 31/12",
-    "Al Jazeera",
-    "Guatemala receives final US deportees as 73,000 return in 2026"
-   ],
-   [
-    "16:07 31/12",
-    "Yahoo hàng hoá",
-    "IAMGOLD (TSX:IMG) Stock May Be Below Fair Value After Gold Project Stake"
-   ],
-   [
-    "16:02 31/12",
-    "Yahoo hàng hoá",
-    "FTSE 100 today: Stocks flat as Glencore leads miners; sixth yearly gain eyed"
-   ],
-   [
     "15:59 31/12",
     "CNBC",
     "10-year Treasury yield jumps above 5.1% as oil rallies on Iran report"
    ],
    [
-    "15:54 31/12",
-    "Yahoo hàng hoá",
-    "Nativo Resources jumps as first cash lands for Peruvian gold plant"
-   ],
-   [
     "15:35 31/12",
     "BBC",
     "Cubans tell BBC in Havana they want lives to improve but question whether US strikes will help"
-   ],
-   [
-    "14:24 31/12",
-    "Yahoo hàng hoá",
-    "Company News for Dec 31, 2026"
    ],
    [
     "14:20 31/12",
@@ -1650,11 +1655,6 @@
     "06:13 31/12",
     "CNBC",
     "This tiny Asian country is set to be the first to fly tourists in air taxis"
-   ],
-   [
-    "05:21 31/12",
-    "CNBC",
-    "Snap agrees to pay up to $500 million in settlement with state AGs over child social media use"
    ]
   ],
   "loi": []
