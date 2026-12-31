@@ -77,7 +77,7 @@
  ],
  "outbox": [],
  "error": null,
- "updated_at": 1798718444.630943,
+ "updated_at": 1798719340.3756588,
  "stats": {
   "n": 1,
   "wins": 0,
@@ -521,9 +521,9 @@
     ],
     "change_mind": "Giá vượt 3.590 là sai hướng. Bật mạnh ở 3.500 hoặc 3.480 kèm USD, lợi suất giảm thì chốt sớm.",
     "ref": 3523.16605,
-    "hours": 8,
-    "last_hour": 499643,
-    "last_t": 1798718100,
+    "hours": 9,
+    "last_hour": 499644,
+    "last_t": 1798719000,
     "status": "OPEN",
     "message_id": 1105,
     "next": [],
@@ -1342,34 +1342,69 @@
  },
  "last_day": 20818,
  "news": {
-  "at": 1798718444.630943,
+  "at": 1798719340.3756588,
   "trending_yahoo": [
    "FCX",
    "MSTR",
-   "BTC-USD",
    "BB",
+   "BTC-USD",
    "PLTR",
-   "SPY",
-   "SCCO",
-   "AVPT",
-   "COPX",
    "RBRK",
-   "^DJI",
-   "JLHL",
-   "CL=F",
-   "CRCL",
-   "IBIT"
+   "SCCO",
+   "IBIT",
+   "TGB",
+   "COPX",
+   "SPY",
+   "HG=F",
+   "HBM",
+   "ABT",
+   "CL=F"
   ],
   "tin": [
+   [
+    "18:55 31/12",
+    "Yahoo thị trường",
+    "You Didn't Miss Clear Signs Before AppLovin's Run"
+   ],
+   [
+    "18:55 31/12",
+    "Yahoo thị trường",
+    "How Much More Could You Lose In Coinbase Stock?"
+   ],
+   [
+    "18:50 31/12",
+    "Yahoo thị trường",
+    "Netskope's Run Rewarded Patience More Than Foresight"
+   ],
+   [
+    "18:45 31/12",
+    "Yahoo thị trường",
+    "Walt Disney Has Modest Upside Left After Its Run"
+   ],
    [
     "18:34 31/12",
     "Yahoo thị trường",
     "This ETF Trounced the S&P 500 in 2026 -- and Could Do It Again in 2027"
    ],
    [
+    "18:31 31/12",
+    "Al Jazeera",
+    "Mohamed Salah Avenue: Mayor defends call to rename street after footballer"
+   ],
+   [
     "18:30 31/12",
     "Yahoo thị trường",
     "Warren Buffett was known for beating the S&P 500 for years — but since 2009, he actually lagged the index"
+   ],
+   [
+    "18:29 31/12",
+    "Al Jazeera",
+    "Turkiye expects return to F-35 programme after removal of S-400s"
+   ],
+   [
+    "18:28 31/12",
+    "Al Jazeera",
+    "Man kills 9-year-old Roma girl in Hungary after alleged racist threats"
    ],
    [
     "18:26 31/12",
@@ -1407,6 +1442,11 @@
     "At least 28 dead and dozens missing after avalanche buries Kashmir village"
    ],
    [
+    "18:18 31/12",
+    "Al Jazeera",
+    "From the Castros to President Diaz-Canel: Who holds power in Cuba?"
+   ],
+   [
     "18:15 31/12",
     "Yahoo thị trường",
     "Oil Prices, Treasury Yields Pressure Wall Street Pre-Bell; Asia Off, Europe Flat"
@@ -1432,28 +1472,13 @@
     "Tour bus crashes in Turkey, killing 23 and injuring 25"
    ],
    [
-    "18:07 31/12",
-    "Yahoo thị trường",
-    "Evercore Sees S&P 500 Surging 18% to 8,800 in 2027 -- Nvidia Could Lead the Rally"
-   ],
-   [
     "18:01 31/12",
     "Al Jazeera",
     "What happened to the year of peacemaking?"
    ],
    [
     "18:00 31/12",
-    "Yahoo thị trường",
-    "Can Tesla Stock Fall 40%?"
-   ],
-   [
-    "18:00 31/12",
-    "Yahoo thị trường",
-    "Nvidia lost the stock market crown. History says that usually ends in a rebound: Chart of the Day"
-   ],
-   [
-    "18:00 31/12",
-    "Yahoo thị trường",
+    "Yahoo hàng hoá",
     "6 predictions for 2027: Volatility, Fed woes, OpenAI booming, and more"
    ],
    [
@@ -1547,11 +1572,6 @@
     "IAMGOLD (TSX:IMG) Stock May Be Below Fair Value After Gold Project Stake"
    ],
    [
-    "16:03 31/12",
-    "Al Jazeera",
-    "LIVE: At least 65 people dead as avalanche hits India-administered Kashmir"
-   ],
-   [
     "16:02 31/12",
     "Yahoo hàng hoá",
     "FTSE 100 today: Stocks flat as Glencore leads miners; sixth yearly gain eyed"
@@ -1567,24 +1587,9 @@
     "Nativo Resources jumps as first cash lands for Peruvian gold plant"
    ],
    [
-    "15:39 31/12",
-    "Al Jazeera",
-    "Oil prices spike after reports Trump considering new strikes on Iran"
-   ],
-   [
-    "15:36 31/12",
-    "Al Jazeera",
-    "Hezbollah protesters block roads near Lebanon’s central bank"
-   ],
-   [
     "15:35 31/12",
     "BBC",
     "Cubans tell BBC in Havana they want lives to improve but question whether US strikes will help"
-   ],
-   [
-    "15:30 31/12",
-    "Al Jazeera",
-    "Dozens killed after tour bus plunges down slope in Turkiye"
    ],
    [
     "14:24 31/12",
