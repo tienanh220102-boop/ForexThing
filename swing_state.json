@@ -77,7 +77,7 @@
  ],
  "outbox": [],
  "error": null,
- "updated_at": 1798712142.001522,
+ "updated_at": 1798713059.6564608,
  "stats": {
   "n": 1,
   "wins": 0,
@@ -523,12 +523,12 @@
     "ref": 3523.16605,
     "hours": 7,
     "last_hour": 499642,
-    "last_t": 1798711800,
+    "last_t": 1798712700,
     "status": "OPEN",
     "message_id": 1105,
     "next": [],
     "opened_at": 1798689300,
-    "best": 3555.71895,
+    "best": 3551.13636,
     "worst": 3578.32964
    }
   ],
@@ -1342,7 +1342,7 @@
  },
  "last_day": 20818,
  "news": {
-  "at": 1798712142.001522,
+  "at": 1798713059.6564608,
   "trending_yahoo": [
    "FCX",
    "BTC-USD",
@@ -1361,6 +1361,31 @@
    "CRCL"
   ],
   "tin": [
+   [
+    "17:26 31/12",
+    "BBC",
+    "Nigerian singer surrenders to police after concert no-show sparks deadly rampage"
+   ],
+   [
+    "17:23 31/12",
+    "CNBC",
+    "Judge rejects Google, Meta, TikTok bid to block California youth social media law"
+   ],
+   [
+    "17:21 31/12",
+    "BBC",
+    "Al Jazeera cameraman killed in drone strike on hotel in Sudan"
+   ],
+   [
+    "17:17 31/12",
+    "CNBC",
+    "Trump signs legislation to ban Chinese cars through at least 2042"
+   ],
+   [
+    "17:11 31/12",
+    "BBC",
+    "UK woman trafficked to Epstein ranch, New Mexico investigation alleges"
+   ],
    [
     "16:56 31/12",
     "Al Jazeera",
@@ -1409,7 +1434,7 @@
    [
     "16:03 31/12",
     "Al Jazeera",
-    "LIVE: About 60 feared dead as avalanche hits India-administered Kashmir"
+    "LIVE: At least 28 people dead as avalanche hits India-administered Kashmir"
    ],
    [
     "15:59 31/12",
@@ -1445,11 +1470,6 @@
     "15:30 31/12",
     "Al Jazeera",
     "Dozens killed after tour bus plunges down slope in Turkiye"
-   ],
-   [
-    "15:27 31/12",
-    "BBC",
-    "Nigerian singer Seyi Vibez apologises to fans after concert no-show sparks deadly rampage"
    ],
    [
     "15:06 31/12",
@@ -1517,11 +1537,6 @@
     "Former Liberia vice-president ordered back to prison over drug charges"
    ],
    [
-    "13:32 31/12",
-    "BBC",
-    "Al Jazeera cameraman killed in drone strike on hotel in Sudan"
-   ],
-   [
     "13:00 31/12",
     "CNBC",
     "Booming pharma stocks face a testing year of cheaper GLP-1s, cancer trials, and patent cliffs"
@@ -1540,11 +1555,6 @@
     "12:24 31/12",
     "Yahoo thị trường",
     "Schwab's Dividend ETF Is Beating the S&P 500 by Its Widest Annual Margin Ever. Here's Which One I Expect to Win in 2027."
-   ],
-   [
-    "12:07 31/12",
-    "CNBC",
-    "Trump signs legislation to ban Chinese cars through at least 2042"
    ],
    [
     "10:41 31/12",
@@ -1622,11 +1632,6 @@
     "Bishop says more than 30 Christians beheaded in Mozambique"
    ],
    [
-    "07:40 31/12",
-    "CNBC",
-    "Judge rejects Google, Meta, TikTok bid to block California youth social media law"
-   ],
-   [
     "07:24 31/12",
     "CNBC",
     "Inside India newsletter: Gold’s worst drop since 2013 puts India’s booming loan industry at risk"
@@ -1650,11 +1655,6 @@
     "04:17 31/12",
     "CNBC",
     "Short-term Treasury yields inch lower as investors assess Fed minutes"
-   ],
-   [
-    "02:59 31/12",
-    "BBC",
-    "Watch: On the ground in Cuba after US strikes"
    ]
   ],
   "loi": []
