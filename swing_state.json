@@ -77,7 +77,7 @@
  ],
  "outbox": [],
  "error": null,
- "updated_at": 1798701353.4748924,
+ "updated_at": 1798702246.663719,
  "stats": {
   "n": 1,
   "wins": 0,
@@ -523,7 +523,7 @@
     "ref": 3523.16605,
     "hours": 4,
     "last_hour": 499639,
-    "last_t": 1798701000,
+    "last_t": 1798701900,
     "status": "OPEN",
     "message_id": 1105,
     "next": [],
@@ -1337,7 +1337,7 @@
  },
  "last_day": 20818,
  "news": {
-  "at": 1798701353.4748924,
+  "at": 1798702246.663719,
   "trending_yahoo": [
    "BTC-USD",
    "MSTR",
@@ -1357,6 +1357,36 @@
   ],
   "tin": [
    [
+    "14:23 31/12",
+    "Yahoo hàng hoá",
+    "Asian stocks mostly drop as rollercoaster year comes to an end"
+   ],
+   [
+    "14:20 31/12",
+    "BBC",
+    "Trump signs legislation to ban Chinese cars from US market"
+   ],
+   [
+    "14:17 31/12",
+    "Al Jazeera",
+    "Bus crash in eastern Turkiye kills at least 23 people, injures 25"
+   ],
+   [
+    "14:14 31/12",
+    "Al Jazeera",
+    "On the streets of Sudan, hopes of unity fade as war barrels into 2027"
+   ],
+   [
+    "14:10 31/12",
+    "Al Jazeera",
+    "Man United end year on a high as confidence returns with back-to-back wins"
+   ],
+   [
+    "14:07 31/12",
+    "Al Jazeera",
+    "Shamans in Peru urge peace, warn of natural disasters in 2027"
+   ],
+   [
     "13:58 31/12",
     "Yahoo hàng hoá",
     "McEwen Still Aims to Double Gold Output by 2030"
@@ -1374,7 +1404,7 @@
    [
     "13:49 31/12",
     "BBC",
-    "New year ceasefire between Russia and Ukraine appears to hold"
+    "New year ceasefire between Russia and Ukraine appears to be holding"
    ],
    [
     "13:48 31/12",
@@ -1417,11 +1447,6 @@
     "Booming pharma stocks face a testing year of cheaper GLP-1s, cancer trials, and patent cliffs"
    ],
    [
-    "12:52 31/12",
-    "Al Jazeera",
-    "AI in 2027: What experts and investment banks predict"
-   ],
-   [
     "12:39 31/12",
     "CNBC",
     "China rehearsed keeping U.S. forces out of a Taiwan conflict, Pentagon says"
@@ -1430,11 +1455,6 @@
     "12:35 31/12",
     "Yahoo hàng hoá",
     "Asian currencies mixed as dollar eyes best year since 2015; yen nears intervention"
-   ],
-   [
-    "12:26 31/12",
-    "BBC",
-    "Trump signs legislation to ban Chinese cars from US market"
    ],
    [
     "12:24 31/12",
@@ -1447,24 +1467,9 @@
     "Stock futures inch lower as traders limp into final trading day of 2026: Live updates"
    ],
    [
-    "12:17 31/12",
-    "Al Jazeera",
-    "Brazilian footballer Diogenes dies in speedboat accident"
-   ],
-   [
-    "12:07 31/12",
-    "Al Jazeera",
-    "Inside the US exit from UNESCO and the $757m left unpaid"
-   ],
-   [
     "12:07 31/12",
     "CNBC",
     "Trump signs legislation to ban Chinese cars through at least 2042"
-   ],
-   [
-    "11:54 31/12",
-    "Al Jazeera",
-    "Antonio Guterres bids farewell as the UN Secretary-General"
    ],
    [
     "10:41 31/12",
@@ -1610,11 +1615,6 @@
     "06:13 31/12",
     "CNBC",
     "This tiny Asian country is set to be the first to fly tourists in air taxis"
-   ],
-   [
-    "06:10 31/12",
-    "Yahoo hàng hoá",
-    "Wheat Firms Late into the Wednesday Close"
    ],
    [
     "05:21 31/12",
