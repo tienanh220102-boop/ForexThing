@@ -77,7 +77,7 @@
  ],
  "outbox": [],
  "error": null,
- "updated_at": 1798738245.3895326,
+ "updated_at": 1798739140.802063,
  "stats": {
   "n": 1,
   "wins": 0,
@@ -577,7 +577,7 @@
     "ref": 3568.73281,
     "hours": 0,
     "last_hour": null,
-    "last_t": 1798737900,
+    "last_t": 1798738800,
     "status": "PENDING",
     "message_id": 1110
    }
@@ -1388,7 +1388,7 @@
  },
  "last_day": 20818,
  "news": {
-  "at": 1798738245.3895326,
+  "at": 1798739140.802063,
   "trending_yahoo": [
    "FCX",
    "ANT",
@@ -1402,20 +1402,25 @@
    "^DJI",
    "WNW",
    "MSTR",
+   "COPR",
    "QQQ",
-   "HBM",
-   "WEN"
+   "HBM"
   ],
   "tin": [
    [
-    "00:19 01/01",
+    "00:37 01/01",
     "CNBC",
-    "10-year Treasury yield jumps above 5.1% as oil rallies on Iran report"
+    "Hassett says cyber risks have dropped even as NSA urges faster security upgrades"
+   ],
+   [
+    "00:33 01/01",
+    "CNBC",
+    "Dow tumbles 500 points during final session, S&P 500's 2026 gain cut to less than 6%: Live updates"
    ],
    [
     "00:19 01/01",
     "CNBC",
-    "Dow tumbles 500 points during final session, S&P 500's 2026 gain cut to less than 6%: Live updates"
+    "10-year Treasury yield jumps above 5.1% as oil rallies on Iran report"
    ],
    [
     "00:19 01/01",
@@ -1496,11 +1501,6 @@
     "23:31 31/12",
     "Yahoo thị trường",
     "Update: US Equity Indexes Fall in Midday Trading Amid Renewed Middle East Tensions"
-   ],
-   [
-    "23:30 31/12",
-    "CNBC",
-    "Hassett says cyber risks have dropped even as NSA urges faster security upgrades"
    ],
    [
     "23:29 31/12",
