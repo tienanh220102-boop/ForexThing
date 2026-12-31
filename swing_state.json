@@ -77,7 +77,7 @@
  ],
  "outbox": [],
  "error": null,
- "updated_at": 1798721137.2822604,
+ "updated_at": 1798722050.1014333,
  "stats": {
   "n": 1,
   "wins": 0,
@@ -523,7 +523,7 @@
     "ref": 3523.16605,
     "hours": 9,
     "last_hour": 499644,
-    "last_t": 1798720800,
+    "last_t": 1798721700,
     "status": "OPEN",
     "message_id": 1105,
     "next": [],
@@ -602,9 +602,9 @@
  "tape": {
   "d1": [
    [
-    "03:00 20/11",
-    3667.1,
-    3673.2,
+    "04:00 20/11",
+    3659.9,
+    3662.3,
     3621.0,
     3625.0
    ],
@@ -816,7 +816,7 @@
     3526.3,
     3578.3,
     3509.3,
-    3558.2
+    3553.4
    ]
   ],
   "h4": [
@@ -1112,17 +1112,10 @@
     3565.5,
     3565.8,
     3548.7,
-    3558.2
+    3553.4
    ]
   ],
   "h1": [
-   [
-    "13:00 30/12",
-    3565.6,
-    3571.9,
-    3564.7,
-    3567.8
-   ],
    [
     "14:00 30/12",
     3567.7,
@@ -1325,10 +1318,17 @@
     3563.0,
     3549.0,
     3558.2
+   ],
+   [
+    "19:00 31/12",
+    3557.9,
+    3558.8,
+    3551.6,
+    3553.4
    ]
   ]
  },
- "tape_at": 1798718444.630943,
+ "tape_at": 1798722050.1014333,
  "ai_error": null,
  "last_view": {
   "at": 1798671698.1018097,
@@ -1342,7 +1342,7 @@
  },
  "last_day": 20818,
  "news": {
-  "at": 1798721137.2822604,
+  "at": 1798722050.1014333,
   "trending_yahoo": [
    "FCX",
    "MSTR",
@@ -1362,9 +1362,29 @@
   ],
   "tin": [
    [
+    "19:52 31/12",
+    "CNBC",
+    "Copper prices surge as Trump puts 15% tariff on refined product"
+   ],
+   [
+    "19:50 31/12",
+    "Yahoo thị trường",
+    "Breakfast News: What to Expect in 2027"
+   ],
+   [
+    "19:39 31/12",
+    "Yahoo thị trường",
+    "Google AI Breach Echoes SolarWinds. Here’s What Cybersecurity Stocks Did in the Year After."
+   ],
+   [
     "19:36 31/12",
     "Yahoo thị trường",
     "Stock market today: Dow, S&P 500, Nasdaq futures fall ahead of final trading day of the year, oil jumps"
+   ],
+   [
+    "19:33 31/12",
+    "BBC",
+    "Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes"
    ],
    [
     "19:32 31/12",
@@ -1452,11 +1472,6 @@
     "Mohamed Salah Avenue: Mayor defends call to rename street after footballer"
    ],
    [
-    "18:30 31/12",
-    "Yahoo thị trường",
-    "Warren Buffett was known for beating the S&P 500 for years — but since 2009, he actually lagged the index"
-   ],
-   [
     "18:29 31/12",
     "Al Jazeera",
     "Turkiye expects return to F-35 programme after removal of S-400s"
@@ -1465,11 +1480,6 @@
     "18:28 31/12",
     "Al Jazeera",
     "Man kills 9-year-old Roma girl in Hungary after alleged racist threats"
-   ],
-   [
-    "18:26 31/12",
-    "Yahoo thị trường",
-    "Citi’s 2027 U.S. equity strategy outlook: Where macro meets micro"
    ],
    [
     "18:25 31/12",
@@ -1642,24 +1652,14 @@
     "Woolworths says cyber-attack cost the Australian supermarket giant $647m"
    ],
    [
-    "08:16 31/12",
-    "BBC",
-    "Bishop says more than 30 Christians beheaded in Mozambique"
-   ],
-   [
     "07:24 31/12",
     "CNBC",
     "Inside India newsletter: Gold’s worst drop since 2013 puts India’s booming loan industry at risk"
-   ],
-   [
-    "06:13 31/12",
-    "CNBC",
-    "This tiny Asian country is set to be the first to fly tourists in air taxis"
    ]
   ],
   "loi": []
  },
- "shock_check": 1798718444.630943,
+ "shock_check": 1798722050.1014333,
  "shocks_sent": {
   "BZ=F": "2026-12-30"
  }
