@@ -77,7 +77,7 @@
  ],
  "outbox": [],
  "error": null,
- "updated_at": 1798733241.5496042,
+ "updated_at": 1798733271.0333688,
  "stats": {
   "n": 1,
   "wins": 0,
@@ -1374,7 +1374,7 @@
   ]
  },
  "tape_at": 1798730153.9891548,
- "ai_error": null,
+ "ai_error": "nguon khong tra nen (code=429)",
  "last_view": {
   "at": 1798671698.1018097,
   "dir": 0,
@@ -1387,7 +1387,7 @@
  },
  "last_day": 20818,
  "news": {
-  "at": 1798733241.5496042,
+  "at": 1798733271.0333688,
   "trending_yahoo": [
    "FCX",
    "TGB",
@@ -1430,11 +1430,6 @@
     "22:45 31/12",
     "Yahoo thị trường",
     "Why SentinelOne's Losses Matter More Than Its Jump"
-   ],
-   [
-    "22:44 31/12",
-    "Al Jazeera",
-    "Palestinian-American detained by Israel on hunger strike, says family"
    ],
    [
     "22:42 31/12",
@@ -1630,6 +1625,21 @@
     "19:27 31/12",
     "CNBC",
     "Bombshell court ruling takes down one of crypto’s hottest trades"
+   ],
+   [
+    "19:12 31/12",
+    "Al Jazeera",
+    "Tehran says scientists assassinated: Israel’s history of killings in Iran"
+   ],
+   [
+    "18:31 31/12",
+    "Al Jazeera",
+    "Mohamed Salah Avenue: Mayor defends call to rename street after footballer"
+   ],
+   [
+    "18:29 31/12",
+    "Al Jazeera",
+    "Turkiye expects return to F-35 programme after removal of S-400s"
    ],
    [
     "18:22 31/12",
