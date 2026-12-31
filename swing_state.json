@@ -77,7 +77,7 @@
  ],
  "outbox": [],
  "error": null,
- "updated_at": 1798753540.372287,
+ "updated_at": 1798754494.7188685,
  "stats": {
   "n": 1,
   "wins": 0,
@@ -577,7 +577,7 @@
     "ref": 3568.73281,
     "hours": 0,
     "last_hour": null,
-    "last_t": 1798753200,
+    "last_t": 1798754100,
     "status": "PENDING",
     "message_id": 1110
    }
@@ -1388,7 +1388,7 @@
  },
  "last_day": 20818,
  "news": {
-  "at": 1798753540.372287,
+  "at": 1798754494.7188685,
   "trending_yahoo": [
    "FCX",
    "WNW",
@@ -1408,6 +1408,26 @@
   ],
   "tin": [
    [
+    "04:49 01/01",
+    "Yahoo thị trường",
+    "Stock Market Today, Dec. 31: Dow, S&P 500, and Nasdaq Tumble as Oil Surges and Copper Tariffs Shake Wall Street on 2026's Final Trading Day"
+   ],
+   [
+    "04:47 01/01",
+    "Yahoo hàng hoá",
+    "Stocks end tumultuous year on a low note, oil surges on Iran war fears"
+   ],
+   [
+    "04:47 01/01",
+    "Yahoo hàng hoá",
+    "TSX Closer: Index Ends 2026 With 11% Annual Gain Despite Weakness in Final Trading Session"
+   ],
+   [
+    "04:45 01/01",
+    "Yahoo thị trường",
+    "S&P 500 Ends 2026 With Weekly, Monthly Drops; Finishes Year Higher"
+   ],
+   [
     "04:43 01/01",
     "CNBC",
     "Stocks end 2026 on 4-day losing streak, cutting S&P 500's gain for the year to 6%"
@@ -1426,6 +1446,16 @@
     "04:24 01/01",
     "Yahoo thị trường",
     "US Equity Indexes End Lower This Week as Geopolitical Risks, Rate Concerns Mount"
+   ],
+   [
+    "04:18 01/01",
+    "CNBC",
+    "Trump taps EPA boss Lee Zeldin for acting UN ambassador"
+   ],
+   [
+    "04:18 01/01",
+    "CNBC",
+    "FAA strikes deal for potential stake in AI firm Air Space Intelligence"
    ],
    [
     "04:17 01/01",
@@ -1558,34 +1588,9 @@
     "Thai devotees embrace symbolic rebirth inside coffins for 2027"
    ],
    [
-    "02:53 01/01",
-    "Yahoo thị trường",
-    "Applied Optoelectronics Falls 4% as It Sets a Shareholder Vote to Raise Its Authorized Share Count, Extending a 31% Monthly Slide"
-   ],
-   [
-    "02:51 01/01",
-    "Yahoo thị trường",
-    "Cathie Wood Holds Rocket Lab in Three ARK Funds. Today It’s Dropping 4% as Space Stocks Retreat, Leaving It Down 26% for 2026"
-   ],
-   [
     "02:42 01/01",
     "Al Jazeera",
     "Cuba opposition leader released after 57-hour detention, NGO says"
-   ],
-   [
-    "02:32 01/01",
-    "Yahoo hàng hoá",
-    "Gold's Record Rally Turns Into Its Worst Year Since 2013"
-   ],
-   [
-    "02:31 01/01",
-    "Yahoo hàng hoá",
-    "In 2026, geopolitics took a front seat for investors"
-   ],
-   [
-    "02:26 01/01",
-    "Yahoo hàng hoá",
-    "JetBlue and Frontier plunge over 11% as oil’s surge hits airline and cruise stocks"
    ],
    [
     "02:25 01/01",
@@ -1673,19 +1678,9 @@
     "Al Jazeera cameraman killed in drone strike on hotel in Sudan"
    ],
    [
-    "17:33 31/12",
-    "CNBC",
-    "Judge rejects Google, Meta, TikTok bid to block California youth social media law"
-   ],
-   [
     "17:26 31/12",
     "BBC",
     "Nigerian singer surrenders to police after concert no-show sparks deadly rampage"
-   ],
-   [
-    "17:17 31/12",
-    "CNBC",
-    "Trump signs legislation to ban Chinese cars through at least 2042"
    ]
   ],
   "loi": []
