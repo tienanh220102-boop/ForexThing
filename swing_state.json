@@ -77,7 +77,7 @@
  ],
  "outbox": [],
  "error": null,
- "updated_at": 1798748140.4812331,
+ "updated_at": 1798749046.0323632,
  "stats": {
   "n": 1,
   "wins": 0,
@@ -577,7 +577,7 @@
     "ref": 3568.73281,
     "hours": 0,
     "last_hour": null,
-    "last_t": 1798747800,
+    "last_t": 1798748700,
     "status": "PENDING",
     "message_id": 1110
    }
@@ -1388,7 +1388,7 @@
  },
  "last_day": 20818,
  "news": {
-  "at": 1798748140.4812331,
+  "at": 1798749046.0323632,
   "trending_yahoo": [
    "FCX",
    "WNW",
@@ -1408,6 +1408,11 @@
   ],
   "tin": [
    [
+    "03:15 01/01",
+    "BBC",
+    "Russia and Ukraine swap hundreds more prisoners as new year ceasefire under way"
+   ],
+   [
     "03:14 01/01",
     "Al Jazeera",
     "Cities across the world are welcoming 2027"
@@ -1418,14 +1423,29 @@
     "Oil prices post biggest annual gain in 5 years as Trump weighs renewed Iran strikes"
    ],
    [
-    "03:05 01/01",
-    "BBC",
-    "Russia and Ukraine swap hundreds more prisoners as new year ceasefire under way"
-   ],
-   [
     "03:01 01/01",
     "CNBC",
     "10-year Treasury yield jumps above 5.1% as oil rallies on Iran report"
+   ],
+   [
+    "03:00 01/01",
+    "Yahoo thị trường",
+    "How the Mag 7 became the Lag 7 in 2026"
+   ],
+   [
+    "03:00 01/01",
+    "Yahoo thị trường",
+    "Sector Update: Energy Stocks Mixed Late Afternoon"
+   ],
+   [
+    "03:00 01/01",
+    "Yahoo hàng hoá",
+    "BC-OILS"
+   ],
+   [
+    "03:00 01/01",
+    "Yahoo hàng hoá",
+    "BC-Gold-Silver"
    ],
    [
     "02:57 01/01",
@@ -1436,6 +1456,16 @@
     "02:53 01/01",
     "Al Jazeera",
     "Thai devotees embrace symbolic rebirth inside coffins for 2027"
+   ],
+   [
+    "02:53 01/01",
+    "Yahoo thị trường",
+    "Applied Optoelectronics Falls 4% as It Sets a Shareholder Vote to Raise Its Authorized Share Count, Extending a 31% Monthly Slide"
+   ],
+   [
+    "02:51 01/01",
+    "Yahoo thị trường",
+    "Cathie Wood Holds Rocket Lab in Three ARK Funds. Today It’s Dropping 4% as Space Stocks Retreat, Leaving It Down 26% for 2026"
    ],
    [
     "02:42 01/01",
@@ -1518,19 +1548,14 @@
     "The Company Behind Your Credit Score Is 2026’s Worst S&P 500 Stock. It Still Turned $1,000 Into More Than $4,500 in a Decade"
    ],
    [
+    "01:38 01/01",
+    "Yahoo hàng hoá",
+    "Big investing ideas for 2027 & inflation will be the biggest headache for the new year"
+   ],
+   [
     "01:35 01/01",
     "Yahoo thị trường",
     "Update: Equities Fall Intraday; Oil Jumps Amid Reports Trump Mulls Iran Strikes"
-   ],
-   [
-    "01:35 01/01",
-    "Yahoo thị trường",
-    "Investing in the Stock Market in 2027? Make This Move First."
-   ],
-   [
-    "01:32 01/01",
-    "Yahoo thị trường",
-    "Berkshire Is Beating the S&P 500 by 23 Points Since September"
    ],
    [
     "01:30 01/01",
@@ -1539,7 +1564,7 @@
    ],
    [
     "01:25 01/01",
-    "Yahoo thị trường",
+    "Yahoo hàng hoá",
     "Sector Update: Energy Stocks Edge Lower Thursday Afternoon"
    ],
    [
@@ -1564,7 +1589,7 @@
    ],
    [
     "01:02 01/01",
-    "Yahoo thị trường",
+    "Yahoo hàng hoá",
     "This Boring Dollar Fund Beat the S&P 500 in 2026"
    ],
    [
@@ -1573,29 +1598,9 @@
     "World welcomes 2027 with fireworks, music and traditional ceremonies"
    ],
    [
-    "00:57 01/01",
-    "Yahoo hàng hoá",
-    "Sector Update: Energy"
-   ],
-   [
     "00:53 01/01",
     "BBC",
     "At least 31 dead and dozens missing after avalanche buries Kashmir village"
-   ],
-   [
-    "00:49 01/01",
-    "Yahoo hàng hoá",
-    "Oil Prices Surge as Trump Reportedly Considers Major Strikes Against Iran"
-   ],
-   [
-    "00:49 01/01",
-    "Yahoo hàng hoá",
-    "Update: US Equity Indexes Fall as Oil Prices Surge on Geopolitical Concerns"
-   ],
-   [
-    "00:49 01/01",
-    "Yahoo hàng hoá",
-    "For About 30 Years, He Picked Cans and Bottles Out of the Trash in Sweden and Read the Business Papers at the Library for Free. When He Died at 60, He Left $1.4 Million, Including 124 Gold Bars"
    ],
    [
     "00:37 01/01",
