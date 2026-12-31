@@ -77,7 +77,7 @@
  ],
  "outbox": [],
  "error": null,
- "updated_at": 1798678852.2463496,
+ "updated_at": 1798679745.1810431,
  "stats": {
   "n": 1,
   "wins": 0,
@@ -534,7 +534,7 @@
     "ref": 3523.16605,
     "hours": 0,
     "last_hour": null,
-    "last_t": 1798678500,
+    "last_t": 1798679400,
     "status": "PENDING",
     "message_id": 1105
    }
@@ -1343,29 +1343,34 @@
  },
  "last_day": 20818,
  "news": {
-  "at": 1798678852.2463496,
+  "at": 1798679745.1810431,
   "trending_yahoo": [
-   "BB",
-   "CRWD",
    "BTC-USD",
-   "PLTR",
+   "BB",
    "MSTR",
-   "RBRK",
-   "USO",
-   "ABT",
-   "SNAP",
+   "PLTR",
+   "CRWD",
+   "ETH-USD",
    "IBIT",
-   "RGC",
-   "CRH",
+   "RBRK",
+   "BMNR",
    "NET",
-   "AVPT",
-   "KER.PA"
+   "SNAP",
+   "CRCL",
+   "ASST",
+   "COIN",
+   "ABT"
   ],
   "tin": [
    [
-    "08:00 31/12",
+    "08:09 31/12",
     "BBC",
-    "Organisers halt Rose Parade as California pummelled by relentless storm"
+    "California's Rose Parade postponed for first time ever over relentless storm"
+   ],
+   [
+    "07:45 31/12",
+    "Al Jazeera",
+    "Israeli drone strikes Syrian passenger bus in north Lebanon"
    ],
    [
     "07:44 31/12",
@@ -1576,11 +1581,6 @@
     "04:00 31/12",
     "Al Jazeera",
     "Will the US strike on Cuba bolster China’s claim on Taiwan?"
-   ],
-   [
-    "03:55 31/12",
-    "Al Jazeera",
-    "Lawmakers call on Israel to release Palestinian US citizen Hatem Mohtaseb"
    ],
    [
     "02:59 31/12",
