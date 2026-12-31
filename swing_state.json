@@ -77,7 +77,7 @@
  ],
  "outbox": [],
  "error": null,
- "updated_at": 1798684293.804059,
+ "updated_at": 1798685145.0103183,
  "stats": {
   "n": 1,
   "wins": 0,
@@ -534,7 +534,7 @@
     "ref": 3523.16605,
     "hours": 0,
     "last_hour": null,
-    "last_t": 1798683900,
+    "last_t": 1798684800,
     "status": "PENDING",
     "message_id": 1105,
     "next": []
@@ -1345,7 +1345,7 @@
  },
  "last_day": 20818,
  "news": {
-  "at": 1798684293.804059,
+  "at": 1798685145.0103183,
   "trending_yahoo": [
    "BTC-USD",
    "MSTR",
@@ -1365,6 +1365,16 @@
   ],
   "tin": [
    [
+    "09:42 31/12",
+    "CNBC",
+    "China's factory activity contracts for a third straight month"
+   ],
+   [
+    "09:35 31/12",
+    "Yahoo hàng hoá",
+    "Gold heads for 4th monthly loss on hawkish Fed outlook, set for annual drop"
+   ],
+   [
     "09:19 31/12",
     "BBC",
     "California's Rose Parade postponed for first time ever over relentless storm"
@@ -1373,11 +1383,6 @@
     "09:08 31/12",
     "Yahoo hàng hoá",
     "3 European Bank Stocks With Rate Tailwinds Investors Should Watch"
-   ],
-   [
-    "09:05 31/12",
-    "CNBC",
-    "China's factory activity contracts for a third straight month"
    ],
    [
     "08:56 31/12",
@@ -1447,7 +1452,7 @@
    [
     "07:40 31/12",
     "Al Jazeera",
-    "Al Jazeera cameraman killed in drone strike on hotel in eastern Sudan"
+    "Al Jazeera cameraman Eltayib Hassan killed in drone attack in Sudan"
    ],
    [
     "07:40 31/12",
@@ -1583,11 +1588,6 @@
     "04:42 31/12",
     "Yahoo hàng hoá",
     "How major US stock indexes fared Wednesday 12/30/2026"
-   ],
-   [
-    "04:29 31/12",
-    "Yahoo hàng hoá",
-    "US Equity Indexes End Lower as Fed Minutes Signal Further Rate Increases"
    ],
    [
     "04:17 31/12",
