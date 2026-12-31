@@ -77,7 +77,7 @@
  ],
  "outbox": [],
  "error": null,
- "updated_at": 1798697736.4484878,
+ "updated_at": 1798698650.6442852,
  "stats": {
   "n": 1,
   "wins": 0,
@@ -85,15 +85,6 @@
  },
  "mode": "paper",
  "macro": {
-  "usd": 106.95800018310547,
-  "usd_5d": 0.7991702647028198,
-  "oil": 85.44000244140625,
-  "oil_5d": -9.00958354312814,
-  "usd_20d": 2.1371265625614644,
-  "usd_day": "2026-12-30",
-  "vix": 16.81999969482422,
-  "vix_day": "2026-12-30",
-  "oil_corr": -0.19636626363455653,
   "ry": 2.89,
   "ry_5d_bp": 2.0000000000000018,
   "y2": 4.85,
@@ -115,23 +106,21 @@
   "com_4w": 6.074999999999989,
   "gpr_pct": 30.136986301369863,
   "gpr_date": "2026-12-28",
-  "bias": 0,
-  "errors": []
+  "errors": [
+   "px"
+  ]
  },
- "macro_at": 1798625742.2739406,
+ "macro_at": 1798698650.6442852,
  "macro_lines": [
   "• Lần xét lệnh 06:01 31/12: Đứng ngoài: giá chưa hồi ngược xu hướng",
-  "• USD 107.0 (+0.8% / 5 phiên, +2.1% / 20 phiên)",
-  "• VIX 16.8: chưa hoảng loạn",
   "• Lãi suất thực Mỹ 10 năm 2.89% (+2 điểm cơ bản / 5 phiên)",
   "• Lợi suất Mỹ 2 năm 4.85% (+11 điểm / 20 phiên), 10 năm 5.07% (+14)",
   "• Phần bù rủi ro nợ dài hạn 0.90% (+5 điểm / 20 phiên)",
   "• Mua bán ròng trái phiếu Mỹ tháng 10/2026 (tỷ USD): nước ngoài -13, Trung Quốc -12, Nhật +11",
-  "• Brent 85.4 USD (-9.0% / 5 phiên), gần đây ít liên quan tới vàng",
   "• Kho dầu chiến lược Mỹ 256 triệu thùng (-14.7 / 4 tuần): đang xả kho, số đến 25/12",
   "• Kho dầu thương mại Mỹ 428 triệu thùng (+6.1 / 4 tuần)",
   "• Tin chiến sự, địa chính trị: mức thường trong năm qua (số đến 28/12)",
-  "USD và lãi suất thực chưa cùng chiều: nền chưa rõ."
+  "Chưa đủ số liệu để đánh giá USD và lãi suất."
  ],
  "ai": {
   "cycles": [
@@ -534,7 +523,7 @@
     "ref": 3523.16605,
     "hours": 3,
     "last_hour": 499638,
-    "last_t": 1798697400,
+    "last_t": 1798698300,
     "status": "OPEN",
     "message_id": 1105,
     "next": [],
@@ -1348,7 +1337,7 @@
  },
  "last_day": 20818,
  "news": {
-  "at": 1798697736.4484878,
+  "at": 1798698650.6442852,
   "trending_yahoo": [
    "BTC-USD",
    "MSTR",
@@ -1368,9 +1357,19 @@
   ],
   "tin": [
    [
+    "13:01 31/12",
+    "Al Jazeera",
+    "Lando Norris, Olympic champions recognised in UK’s New Year Honours list"
+   ],
+   [
     "13:00 31/12",
     "CNBC",
     "Booming pharma stocks face a testing year of cheaper GLP-1s, cancer trials, and patent cliffs"
+   ],
+   [
+    "12:52 31/12",
+    "Al Jazeera",
+    "AI in 2027: What experts and investment banks predict"
    ],
    [
     "12:45 31/12",
@@ -1488,11 +1487,6 @@
     "New report sheds light on Epstein abuses at Zorro Ranch in New Mexico"
    ],
    [
-    "09:25 31/12",
-    "Al Jazeera",
-    "Russia-Ukraine brief ceasefire takes effect after prisoner swap"
-   ],
-   [
     "09:19 31/12",
     "BBC",
     "California's Rose Parade postponed for first time ever over relentless storm"
@@ -1523,11 +1517,6 @@
     "Oil prices jump 4% as Houthi threats and Iran strike risk revive supply fears"
    ],
    [
-    "08:25 31/12",
-    "Al Jazeera",
-    "UN calls for ‘urgent action’ over Cuba opposition leader’s detention"
-   ],
-   [
     "08:21 31/12",
     "Yahoo thị trường",
     "Is The Stock Market Open On New Year’s Eve? Here Are NYSE, Nasdaq Trading Hours Heading Into 2027"
@@ -1555,7 +1544,7 @@
    [
     "08:02 31/12",
     "Yahoo thị trường",
-    "U.S. stock futures steady after Wall Street’s third straight decline"
+    "U.S. stock futures tick down after Wall Street’s third straight decline"
    ],
    [
     "08:01 31/12",
