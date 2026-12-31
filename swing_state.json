@@ -77,7 +77,7 @@
  ],
  "outbox": [],
  "error": null,
- "updated_at": 1798756243.074482,
+ "updated_at": 1798757149.136059,
  "stats": {
   "n": 1,
   "wins": 0,
@@ -577,7 +577,7 @@
     "ref": 3568.73281,
     "hours": 0,
     "last_hour": null,
-    "last_t": 1798755900,
+    "last_t": 1798756800,
     "status": "PENDING",
     "message_id": 1110
    }
@@ -1388,7 +1388,7 @@
  },
  "last_day": 20818,
  "news": {
-  "at": 1798756243.074482,
+  "at": 1798757149.136059,
   "trending_yahoo": [
    "^GSPC",
    "WNW",
@@ -1408,14 +1408,29 @@
   ],
   "tin": [
    [
+    "05:42 01/01",
+    "CNBC",
+    "Trump hikes Canada auto tariffs to 35%"
+   ],
+   [
+    "05:14 01/01",
+    "Yahoo hàng hoá",
+    "Crypto Market Today, Dec. 31: Bitcoin's Rally Fizzles as Prices Slip Below $50,000. Can Crypto Rebound in 2027?"
+   ],
+   [
     "05:06 01/01",
     "Yahoo thị trường",
     "How major US stock indexes fared Thursday 12/31/2026"
    ],
    [
-    "05:06 01/01",
-    "CNBC",
-    "Trump hikes Canada auto tariffs to 35%"
+    "05:05 01/01",
+    "Yahoo hàng hoá",
+    "Shipping Route Disruptions Might Change The Case For Investing In Nordic American Tankers Stock"
+   ],
+   [
+    "05:03 01/01",
+    "Yahoo thị trường",
+    "Stock Market Today, Dec. 31: BlackBerry Stock Slips Today After a 12% Surge. Can Its Massive 2026 Rally Continue?"
    ],
    [
     "05:01 01/01",
@@ -1460,7 +1475,17 @@
    [
     "04:45 01/01",
     "Yahoo thị trường",
+    "Stocks Slide as Oil Surges on Fresh War Worries"
+   ],
+   [
+    "04:45 01/01",
+    "Yahoo thị trường",
     "S&P 500 Ends 2026 With Weekly, Monthly Drops; Finishes Year Higher"
+   ],
+   [
+    "04:44 01/01",
+    "Yahoo thị trường",
+    "Spread-Your-Bets Investing Again Trails Stocks in Volatile Year"
    ],
    [
     "04:43 01/01",
@@ -1528,16 +1553,6 @@
     "No Santa and a death cross: 2027 trading kicks off next week on tough footing"
    ],
    [
-    "04:03 01/01",
-    "Yahoo thị trường",
-    "A Sobering New Year’s Toast: $1,000 in the Maker of Jack Daniel’s Five Years Ago Is Worth Less Than $500"
-   ],
-   [
-    "04:02 01/01",
-    "Yahoo thị trường",
-    "He Moves His $1.1 Million 401(k) to Cash at 62 After the S&P 500 Flashes a “Death Cross.” That Same Move Last Time Meant Walking Away From $333,000 in a Single Year"
-   ],
-   [
     "03:56 01/01",
     "Al Jazeera",
     "Lula excludes former environment minister from new cabinet"
@@ -1568,11 +1583,6 @@
     "Gurez avalanche in Kashmir region reported days after it struck"
    ],
    [
-    "03:26 01/01",
-    "Yahoo thị trường",
-    "Update: US Equity Indexes Fall Amid Oil Price Surge, China Trade Tensions Over Vehicle Ban"
-   ],
-   [
     "03:15 01/01",
     "BBC",
     "Russia and Ukraine exchange more prisoners as new year ceasefire holds despite claims of violations"
@@ -1583,19 +1593,9 @@
     "Cities across the world are welcoming 2027"
    ],
    [
-    "03:10 01/01",
-    "Yahoo hàng hoá",
-    "AI Boom Or Bust? Plan $1 Million For Both"
-   ],
-   [
     "03:07 01/01",
     "CNBC",
     "Oil prices post biggest annual gain in 5 years as Trump weighs renewed Iran strikes"
-   ],
-   [
-    "03:00 01/01",
-    "Yahoo hàng hoá",
-    "Sector Update: Energy Stocks Mixed Late Afternoon"
    ],
    [
     "02:53 01/01",
