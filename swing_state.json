@@ -77,7 +77,7 @@
  ],
  "outbox": [],
  "error": null,
- "updated_at": 1798682452.0939343,
+ "updated_at": 1798682528.538298,
  "stats": {
   "n": 1,
   "wins": 0,
@@ -1343,7 +1343,7 @@
  },
  "last_day": 20818,
  "news": {
-  "at": 1798682452.0939343,
+  "at": 1798682528.538298,
   "trending_yahoo": [
    "BTC-USD",
    "BB",
@@ -1363,6 +1363,11 @@
   ],
   "tin": [
    [
+    "09:01 31/12",
+    "CNBC",
+    "China's factory activity contracts for a third straight month"
+   ],
+   [
     "08:56 31/12",
     "CNBC",
     "Stock futures are flat as traders limp into final trading day of 2026: Live updates"
@@ -1371,11 +1376,6 @@
     "08:46 31/12",
     "Yahoo thị trường",
     "Why Akamai Technologies Stock Was a Winner on Wednesday"
-   ],
-   [
-    "08:38 31/12",
-    "CNBC",
-    "China's factory activity contracts for a third straight month"
    ],
    [
     "08:34 31/12",
@@ -1451,11 +1451,6 @@
     "07:37 31/12",
     "Yahoo hàng hoá",
     "Oil royalty company unveils $250 million buyback after major overhaul"
-   ],
-   [
-    "07:30 31/12",
-    "Al Jazeera",
-    "California hit with record breaking storm, impacting millions"
    ],
    [
     "07:24 31/12",
@@ -1596,6 +1591,11 @@
     "04:02 31/12",
     "Al Jazeera",
     "‘A sad, sick joke’: Schumer picks pro-Israel Fetterman for top Senate panel"
+   ],
+   [
+    "04:00 31/12",
+    "Al Jazeera",
+    "Will the US strike on Cuba bolster China’s claim on Taiwan?"
    ],
    [
     "02:59 31/12",
