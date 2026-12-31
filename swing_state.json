@@ -77,7 +77,7 @@
  ],
  "outbox": [],
  "error": null,
- "updated_at": 1798744543.7906616,
+ "updated_at": 1798745436.6154468,
  "stats": {
   "n": 1,
   "wins": 0,
@@ -577,7 +577,7 @@
     "ref": 3568.73281,
     "hours": 0,
     "last_hour": null,
-    "last_t": 1798744200,
+    "last_t": 1798745100,
     "status": "PENDING",
     "message_id": 1110
    }
@@ -1388,7 +1388,7 @@
  },
  "last_day": 20818,
  "news": {
-  "at": 1798744543.7906616,
+  "at": 1798745436.6154468,
   "trending_yahoo": [
    "FCX",
    "ANT",
@@ -1408,6 +1408,21 @@
   ],
   "tin": [
    [
+    "02:24 01/01",
+    "Al Jazeera",
+    "Could the war in Sudan spread beyond its borders?"
+   ],
+   [
+    "02:18 01/01",
+    "Al Jazeera",
+    "In rare move, Trump administration continues TPS legal status for Ukraine"
+   ],
+   [
+    "02:16 01/01",
+    "CNBC",
+    "Dow tumbles 500 points during final session, S&P 500's 2026 gain cut to less than 6%: Live updates"
+   ],
+   [
     "02:09 01/01",
     "Yahoo thị trường",
     "Datadog stock hit after a reported breach, as hackers come for the cybersecurity watchdogs"
@@ -1418,6 +1433,11 @@
     "FCC approves second US data centre project in space"
    ],
    [
+    "02:05 01/01",
+    "CNBC",
+    "No Santa and a death cross: 2027 trading kicks off next week on tough footing"
+   ],
+   [
     "02:02 01/01",
     "Yahoo thị trường",
     "Big Tech’s $1.2 Trillion Spending Bill for 2027 Beats the Rest of the S&P 500 Put Together"
@@ -1426,11 +1446,6 @@
     "01:59 01/01",
     "BBC",
     "California's Rose Parade postponed for first time ever over relentless storm"
-   ],
-   [
-    "01:43 01/01",
-    "CNBC",
-    "Dow tumbles 500 points during final session, S&P 500's 2026 gain cut to less than 6%: Live updates"
    ],
    [
     "01:38 01/01",
@@ -1598,16 +1613,6 @@
     "Al Jazeera staff honour colleague killed in Sudan drone strike"
    ],
    [
-    "23:05 31/12",
-    "Al Jazeera",
-    "Russia, Ukraine accuse each other of truce breaches, swap 700 prisoners"
-   ],
-   [
-    "23:03 31/12",
-    "Al Jazeera",
-    "700 prisoners freed in final Russia-Ukraine exchange of 2026"
-   ],
-   [
     "22:16 31/12",
     "BBC",
     "Why has the US banned Chinese cars?"
@@ -1676,11 +1681,6 @@
     "13:00 31/12",
     "CNBC",
     "Booming pharma stocks face a testing year of cheaper GLP-1s, cancer trials, and patent cliffs"
-   ],
-   [
-    "10:26 31/12",
-    "CNBC",
-    "Crypto hack losses more than tripled to a record high in 2026 with overall theft at $10 billion"
    ]
   ],
   "loi": []
