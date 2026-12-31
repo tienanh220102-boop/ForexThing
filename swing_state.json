@@ -77,7 +77,7 @@
  ],
  "outbox": [],
  "error": null,
- "updated_at": 1798730153.9891548,
+ "updated_at": 1798731047.7821581,
  "stats": {
   "n": 1,
   "wins": 0,
@@ -1339,7 +1339,7 @@
  },
  "last_day": 20818,
  "news": {
-  "at": 1798730153.9891548,
+  "at": 1798731047.7821581,
   "trending_yahoo": [
    "FCX",
    "TGB",
@@ -1359,9 +1359,39 @@
   ],
   "tin": [
    [
+    "22:16 31/12",
+    "BBC",
+    "Why has the US banned Chinese cars?"
+   ],
+   [
+    "22:14 31/12",
+    "Yahoo thị trường",
+    "Bitcoin (BTC-USD) Today: What the Cryptocurrency’s Latest Rally Tells Investors They Should Watch Next"
+   ],
+   [
     "22:12 31/12",
     "CNBC",
     "Oil prices jump 6% on report Trump is weighing major new strikes on Iran, heads for biggest annual gain in 5 years"
+   ],
+   [
+    "22:12 31/12",
+    "Yahoo hàng hoá",
+    "Oil Prices Jump 6% After Trump Weighs Restarting Iran Attacks"
+   ],
+   [
+    "22:11 31/12",
+    "Yahoo thị trường",
+    "The Fund Modestly Trimmed Alphabet (GOOG) Weight While Retaining Core Key Holding Status"
+   ],
+   [
+    "22:11 31/12",
+    "Yahoo hàng hoá",
+    "Gold Prices Today: What The Precious Metal’s Latest Move Is Telling Investors"
+   ],
+   [
+    "22:10 31/12",
+    "Yahoo hàng hoá",
+    "Oil Price Risk Puts EOG Resources Stock And Energy Peers Back In Focus"
    ],
    [
     "22:08 31/12",
@@ -1454,11 +1484,6 @@
     "U.S. 10-year yield heads for 1st year-end above 5% since 2001 on Fed pivots"
    ],
    [
-    "21:36 31/12",
-    "Yahoo hàng hoá",
-    "Tanzania central bank explores regulated retail gold market"
-   ],
-   [
     "21:33 31/12",
     "Yahoo thị trường",
     "FTSE 100 beats Wall Street as Nvidia scandal roils tech sector"
@@ -1467,16 +1492,6 @@
     "21:27 31/12",
     "Yahoo thị trường",
     "4 S&P 500 Industrial Dividend Stocks That Struggled in 2026 and Can Rebound in 2027"
-   ],
-   [
-    "21:21 31/12",
-    "Yahoo hàng hoá",
-    "Gold prices today, Thursday, December 31, 2026: Gold prices continue to move lower on the eve of the new year"
-   ],
-   [
-    "21:20 31/12",
-    "Yahoo hàng hoá",
-    "Sector Update: Energy Stocks Mostly Higher Pre-Bell Thursday"
    ],
    [
     "21:08 31/12",
@@ -1489,19 +1504,9 @@
     "Wall Street set to finish challenging December on a cautious note"
    ],
    [
-    "20:56 31/12",
-    "Yahoo thị trường",
-    "The stock market's easy-money era is over, and investors need a new game plan for 2027"
-   ],
-   [
     "20:55 31/12",
     "Al Jazeera",
     "New report on Epstein abuses at his Zorro Ranch: Key takeaways"
-   ],
-   [
-    "20:55 31/12",
-    "Yahoo thị trường",
-    "Update: US Equity Futures Decline Pre-Bell Amid Trade, War Worries"
    ],
    [
     "20:48 31/12",
@@ -1642,11 +1647,6 @@
     "09:42 31/12",
     "CNBC",
     "China's factory activity contracts for a third straight month"
-   ],
-   [
-    "08:52 31/12",
-    "BBC",
-    "Woolworths says cyber-attack cost the Australian supermarket giant $647m"
    ],
    [
     "07:24 31/12",
