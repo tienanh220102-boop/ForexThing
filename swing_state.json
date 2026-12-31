@@ -77,7 +77,7 @@
  ],
  "outbox": [],
  "error": null,
- "updated_at": 1798714864.079317,
+ "updated_at": 1798715740.9473023,
  "stats": {
   "n": 1,
   "wins": 0,
@@ -521,9 +521,9 @@
     ],
     "change_mind": "Giá vượt 3.590 là sai hướng. Bật mạnh ở 3.500 hoặc 3.480 kèm USD, lợi suất giảm thì chốt sớm.",
     "ref": 3523.16605,
-    "hours": 7,
-    "last_hour": 499642,
-    "last_t": 1798714500,
+    "hours": 8,
+    "last_hour": 499643,
+    "last_t": 1798715400,
     "status": "OPEN",
     "message_id": 1105,
     "next": [],
@@ -1342,25 +1342,35 @@
  },
  "last_day": 20818,
  "news": {
-  "at": 1798714864.079317,
+  "at": 1798715740.9473023,
   "trending_yahoo": [
    "FCX",
-   "BTC-USD",
    "MSTR",
+   "BTC-USD",
    "BB",
    "PLTR",
    "SPY",
-   "CL=F",
-   "SLV",
-   "HG=F",
-   "IBIT",
+   "SCCO",
    "AVPT",
    "COPX",
-   "SCCO",
-   "RIO",
-   "CRCL"
+   "RBRK",
+   "^DJI",
+   "JLHL",
+   "CL=F",
+   "CRCL",
+   "IBIT"
   ],
   "tin": [
+   [
+    "18:00 31/12",
+    "Yahoo thị trường",
+    "Nvidia lost the stock market crown. History says that usually ends in a rebound: Chart of the Day"
+   ],
+   [
+    "18:00 31/12",
+    "Yahoo thị trường",
+    "6 predictions for 2027: Volatility, Fed woes, OpenAI booming, and more"
+   ],
    [
     "17:56 31/12",
     "BBC",
@@ -1582,11 +1592,6 @@
     "Schwab's Dividend ETF Is Beating the S&P 500 by Its Widest Annual Margin Ever. Here's Which One I Expect to Win in 2027."
    ],
    [
-    "10:41 31/12",
-    "Yahoo hàng hoá",
-    "DHT Holdings Posts a Record Quarter, Pays $1.45"
-   ],
-   [
     "10:26 31/12",
     "CNBC",
     "Crypto hack losses more than tripled to a record high in 2026 with overall theft at $10 billion"
@@ -1615,16 +1620,6 @@
     "08:52 31/12",
     "BBC",
     "Woolworths says cyber-attack cost the Australian supermarket giant $647m"
-   ],
-   [
-    "08:46 31/12",
-    "Yahoo thị trường",
-    "Why Akamai Technologies Stock Was a Winner on Wednesday"
-   ],
-   [
-    "08:21 31/12",
-    "Yahoo thị trường",
-    "Is The Stock Market Open On New Year’s Eve? Here Are NYSE, Nasdaq Trading Hours Heading Into 2027"
    ],
    [
     "08:16 31/12",
