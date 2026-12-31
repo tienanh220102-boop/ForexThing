@@ -2833,9 +2833,9 @@
   },
   "data_health": {
     "ok": true,
-    "ts": 1798726535.423412,
+    "ts": 1798727443.7475777,
     "source": "twelvedata:XAU/USD",
-    "latest_bar_t": 1798726440
+    "latest_bar_t": 1798727340
   },
   "monitor": {
     "n": 5,
@@ -3184,18 +3184,17 @@
       },
       "MONITOR_REVIEW": {
         "candidates": 239,
-        "shadow_resolved": 179,
-        "shadow_net_r": 7.44196103956951,
-        "shadow_wins": 77,
+        "shadow_resolved": 180,
+        "shadow_net_r": 8.467780067019204,
+        "shadow_wins": 78,
         "evaluations": {
           "SL": 102,
-          "TP1": 76,
+          "TP1": 77,
           "NOT_EVALUABLE": 53,
           "DATA_GAP": 1,
           "TIMEOUT": 1,
           "NOFILL": 4,
-          "AMBIGUOUS": 1,
-          "OPEN": 1
+          "AMBIGUOUS": 1
         },
         "later_accepted": 0
       },
@@ -3217,7 +3216,7 @@
   "calendar_snapshot": {
     "status": "VERIFIED",
     "source": "https://nfs.faireconomy.media/ff_calendar_thisweek.json",
-    "fetched_at": 1798726535.425747,
+    "fetched_at": 1798727443.750457,
     "coverage_start": 1798347600.0,
     "coverage_end": 1798952400.0,
     "coverage_basis": "thisweek export contract; America/New_York week, not event min/max",
@@ -3456,7 +3455,7 @@
   "calendar_health": {
     "status": "PASS",
     "reason": "verified_no_blocking_event",
-    "checked_at": 1798726535.534395,
+    "checked_at": 1798727443.919972,
     "source": "https://nfs.faireconomy.media/ff_calendar_thisweek.json"
   },
   "portfolio": {
@@ -224605,7 +224604,7 @@
         "source": "twelvedata:XAU/USD",
         "entry_type": "market",
         "entry_ref": 3566.36036,
-        "status": "OPEN",
+        "status": "CLOSED",
         "policy": "tp1_full",
         "cost_price": 0.4,
         "not_before": 1798697760,
@@ -224616,25 +224615,36 @@
           "slippage": 0,
           "delay_seconds": 0
         },
-        "remaining": 1.0,
-        "realized_r": 0.0,
-        "mfe_r": 0.8185748911300835,
+        "remaining": 0.0,
+        "realized_r": 1.042581364299453,
+        "mfe_r": 1.0612352795940452,
         "mae_r": 0.7183063636206307,
         "events": [
           {
             "type": "FILL",
             "ts": 1798697760,
             "price": 3565.8523
+          },
+          {
+            "type": "TP1",
+            "ts": 1798727100,
+            "price": 3590.731441223425,
+            "fraction": 1.0
           }
         ],
         "purpose": "counterfactual from first_seen; baseline 6h limit; ignores admission filters; never sent",
-        "last_bar_t": 1798726440,
+        "last_bar_t": 1798727040,
         "initial_risk": 23.863021223424767,
         "active_sl": 3541.9892787765752,
         "filled_ts": 1798697760,
-        "timeout_at": 1799129760
+        "timeout_at": 1799129760,
+        "outcome": "TP1",
+        "closed_ts": 1798727100,
+        "net_r": 1.0258190274496939,
+        "correct": true,
+        "pips": 244.7914
       },
-      "evaluation": "OPEN"
+      "evaluation": "TP1"
     }
   ],
   "momentum": {
@@ -224647,10 +224657,6 @@
     "last_reason": "EXECUTION_DATA_REJECTED M1 feed is stale",
     "alerted": false,
     "recent": [
-      [
-        1798640143.685762,
-        0
-      ],
       [
         1798641056.08195,
         0
@@ -225102,15 +225108,19 @@
       [
         1798726535.158831,
         0
+      ],
+      [
+        1798727443.180583,
+        0
       ]
     ]
   },
   "pa_report": {
-    "generated_at": 1798726535.540482,
+    "generated_at": 1798727443.925423,
     "week": {
       "label": "Tuần 26/12 - 31/12/2026",
       "start": 1798243200.0,
-      "end": 1798726535.540482,
+      "end": 1798727443.925423,
       "stats": {
         "issued": 0,
         "filled": 0,
@@ -225207,7 +225217,7 @@
     "month": {
       "label": "Tháng 12/2026",
       "start": 1796058000.0,
-      "end": 1798726535.540482,
+      "end": 1798727443.925423,
       "stats": {
         "issued": 0,
         "filled": 0,
@@ -225304,7 +225314,7 @@
     "all": {
       "label": "Từ khi bắt đầu sổ lệnh v2",
       "start": 0,
-      "end": 1798726535.540482,
+      "end": 1798727443.925423,
       "stats": {
         "issued": 9,
         "filled": 5,

@@ -77,7 +77,7 @@
  ],
  "outbox": [],
  "error": null,
- "updated_at": 1798726536.6239204,
+ "updated_at": 1798727445.0415547,
  "stats": {
   "n": 1,
   "wins": 0,
@@ -523,13 +523,17 @@
     "ref": 3523.16605,
     "hours": 11,
     "last_hour": 499646,
-    "last_t": 1798726200,
-    "status": "OPEN",
+    "last_t": 1798726800,
+    "status": "CLOSED",
     "message_id": 1105,
     "next": [],
     "opened_at": 1798689300,
     "best": 3548.71134,
-    "worst": 3585.38597
+    "worst": 3587.26512,
+    "outcome": "SL",
+    "exit": 3590,
+    "closed_at": 1798726800,
+    "net_r": -1.0284449587057602
    }
   ],
   "outbox": [],
@@ -544,9 +548,9 @@
   },
   "error": null,
   "stats": {
-   "n": 2,
+   "n": 3,
    "wins": 1,
-   "total_r": -0.7220113916051469
+   "total_r": -1.7504563503109072
   },
   "done": [
    "2026-12-25-sell-hoi",
@@ -1335,7 +1339,7 @@
  },
  "last_day": 20818,
  "news": {
-  "at": 1798726536.6239204,
+  "at": 1798727445.0415547,
   "trending_yahoo": [
    "FCX",
    "MSTR",
@@ -1354,6 +1358,21 @@
    "COIN"
   ],
   "tin": [
+   [
+    "21:21 31/12",
+    "Yahoo hàng hoá",
+    "Gold prices today, Thursday, December 31, 2026: Gold prices continue to move lower on the eve of the new year"
+   ],
+   [
+    "21:20 31/12",
+    "Yahoo hàng hoá",
+    "Sector Update: Energy Stocks Mostly Higher Pre-Bell Thursday"
+   ],
+   [
+    "21:00 31/12",
+    "Yahoo thị trường",
+    "Wall Street set to finish challenging December on a cautious note"
+   ],
    [
     "20:56 31/12",
     "Yahoo thị trường",
@@ -1460,6 +1479,11 @@
     "Exchange-Traded Funds, Equity Futures Lower Pre-Bell Thursday Amid Oil Surge"
    ],
    [
+    "20:24 31/12",
+    "Yahoo thị trường",
+    "Tyson Foods Up 26.4% in 3 Months: How to Play the Stock in 2027?"
+   ],
+   [
     "20:20 31/12",
     "Yahoo thị trường",
     "Investing $1,000 Per Month in 3 ETFs (SPY, VGT, and SCHD) Could Grow to $1 Million in 21 Years. Here's the Math."
@@ -1470,29 +1494,14 @@
     "‘I just want it to end’: Cubans reflect on the US strikes in Havana"
    ],
    [
-    "20:18 31/12",
-    "Yahoo thị trường",
-    "Your money in 2027: What top banks expect for Europe's stock markets"
-   ],
-   [
     "20:17 31/12",
     "Yahoo hàng hoá",
     "Barrick vs. Agnico Eagle: Smart Money Bought Both Miners—Only One Has the Cost Moat for 2027"
    ],
    [
-    "20:16 31/12",
-    "Yahoo thị trường",
-    "Stock Futures Decline Ahead of Final Trading Session of 2026"
-   ],
-   [
     "20:11 31/12",
     "CNBC",
     "Copper prices surge as Trump puts 15% tariff on refined product"
-   ],
-   [
-    "20:10 31/12",
-    "Yahoo hàng hoá",
-    "A Calmer Year Can Still Hurt Barrick Holders"
    ],
    [
     "20:02 31/12",
