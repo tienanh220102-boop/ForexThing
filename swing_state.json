@@ -77,7 +77,7 @@
  ],
  "outbox": [],
  "error": null,
- "updated_at": 1798700451.9865942,
+ "updated_at": 1798701353.4748924,
  "stats": {
   "n": 1,
   "wins": 0,
@@ -521,9 +521,9 @@
     ],
     "change_mind": "Giá vượt 3.590 là sai hướng. Bật mạnh ở 3.500 hoặc 3.480 kèm USD, lợi suất giảm thì chốt sớm.",
     "ref": 3523.16605,
-    "hours": 3,
-    "last_hour": 499638,
-    "last_t": 1798700100,
+    "hours": 4,
+    "last_hour": 499639,
+    "last_t": 1798701000,
     "status": "OPEN",
     "message_id": 1105,
     "next": [],
@@ -1337,29 +1337,54 @@
  },
  "last_day": 20818,
  "news": {
-  "at": 1798700451.9865942,
+  "at": 1798701353.4748924,
   "trending_yahoo": [
    "BTC-USD",
    "MSTR",
    "FCX",
-   "PLTR",
    "BB",
-   "^HSI",
+   "PLTR",
+   "^BSESN",
    "RBRK",
    "HG=F",
-   "IBIT",
-   "^BSESN",
    "BMNR",
+   "SLV",
    "SCCO",
    "COPX",
-   "COIN",
-   "HOOD"
+   "IBIT",
+   "ETH-USD",
+   "SPY"
   ],
   "tin": [
+   [
+    "13:58 31/12",
+    "Yahoo hàng hoá",
+    "McEwen Still Aims to Double Gold Output by 2030"
+   ],
+   [
+    "13:56 31/12",
+    "Al Jazeera",
+    "Cape Verde, Antonelli, Valkyries and more: Top six sports moments of 2026"
+   ],
+   [
+    "13:53 31/12",
+    "Al Jazeera",
+    "Trump signs order banning money transfers to Somalia from or through US"
+   ],
    [
     "13:49 31/12",
     "BBC",
     "New year ceasefire between Russia and Ukraine appears to hold"
+   ],
+   [
+    "13:48 31/12",
+    "Al Jazeera",
+    "Israel killed one Palestinian every six hours in 2026, B’Tselem says"
+   ],
+   [
+    "13:44 31/12",
+    "Al Jazeera",
+    "Why is Palestine uniting football’s fiercest rivals?"
    ],
    [
     "13:35 31/12",
@@ -1442,11 +1467,6 @@
     "Antonio Guterres bids farewell as the UN Secretary-General"
    ],
    [
-    "11:28 31/12",
-    "Al Jazeera",
-    "Starting from nothing: How displaced Yemenis are rebuilding their lives"
-   ],
-   [
     "10:41 31/12",
     "Yahoo hàng hoá",
     "DHT Holdings Posts a Record Quarter, Pays $1.45"
@@ -1463,18 +1483,8 @@
    ],
    [
     "10:05 31/12",
-    "Al Jazeera",
-    "Israeli president condemns racist attacks against Arab minority"
-   ],
-   [
-    "10:05 31/12",
     "Yahoo thị trường",
     "Here's How Fast You Could Get $100,000 With the S&P 500 vs. Cash Savings Accounts"
-   ],
-   [
-    "10:03 31/12",
-    "Al Jazeera",
-    "Guterres praises UNIFIL mission in Lebanon as peacekeepers’ mandate ends"
    ],
    [
     "09:42 31/12",
@@ -1485,11 +1495,6 @@
     "09:35 31/12",
     "Yahoo hàng hoá",
     "Gold heads for 4th monthly loss on hawkish Fed outlook, set for annual drop"
-   ],
-   [
-    "09:33 31/12",
-    "Al Jazeera",
-    "Indonesia’s Papua ‘trapped in spiral of violence’ decades after Dutch rule"
    ],
    [
     "09:19 31/12",
@@ -1610,11 +1615,6 @@
     "06:10 31/12",
     "Yahoo hàng hoá",
     "Wheat Firms Late into the Wednesday Close"
-   ],
-   [
-    "06:10 31/12",
-    "Yahoo hàng hoá",
-    "Soybeans Pull off Lows, with Late Session Meal Strength"
    ],
    [
     "05:21 31/12",
