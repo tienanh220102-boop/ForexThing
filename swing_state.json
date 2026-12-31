@@ -77,7 +77,7 @@
  ],
  "outbox": [],
  "error": null,
- "updated_at": 1798682528.538298,
+ "updated_at": 1798683355.9235194,
  "stats": {
   "n": 1,
   "wins": 0,
@@ -534,7 +534,7 @@
     "ref": 3523.16605,
     "hours": 0,
     "last_hour": null,
-    "last_t": 1798682100,
+    "last_t": 1798683000,
     "status": "PENDING",
     "message_id": 1105
    }
@@ -1343,27 +1343,27 @@
  },
  "last_day": 20818,
  "news": {
-  "at": 1798682528.538298,
+  "at": 1798683355.9235194,
   "trending_yahoo": [
    "BTC-USD",
-   "BB",
    "MSTR",
+   "BB",
    "PLTR",
    "CRWD",
    "ETH-USD",
    "IBIT",
-   "RBRK",
    "BMNR",
-   "NET",
-   "SNAP",
+   "RBRK",
+   "COIN",
    "CRCL",
    "ASST",
-   "COIN",
+   "HOOD",
+   "ANT",
    "ABT"
   ],
   "tin": [
    [
-    "09:01 31/12",
+    "09:05 31/12",
     "CNBC",
     "China's factory activity contracts for a third straight month"
    ],
