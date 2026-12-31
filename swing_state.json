@@ -77,7 +77,7 @@
  ],
  "outbox": [],
  "error": null,
- "updated_at": 1798690562.7904909,
+ "updated_at": 1798691442.6590648,
  "stats": {
   "n": 1,
   "wins": 0,
@@ -534,7 +534,7 @@
     "ref": 3523.16605,
     "hours": 1,
     "last_hour": 499636,
-    "last_t": 1798690200,
+    "last_t": 1798691100,
     "status": "OPEN",
     "message_id": 1105,
     "next": [],
@@ -1348,7 +1348,7 @@
  },
  "last_day": 20818,
  "news": {
-  "at": 1798690562.7904909,
+  "at": 1798691442.6590648,
   "trending_yahoo": [
    "BTC-USD",
    "MSTR",
@@ -1368,7 +1368,7 @@
   ],
   "tin": [
    [
-    "11:05 31/12",
+    "11:26 31/12",
     "CNBC",
     "Stock futures are flat as traders limp into final trading day of 2026: Live updates"
    ],
