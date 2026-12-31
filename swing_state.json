@@ -77,7 +77,7 @@
  ],
  "outbox": [],
  "error": null,
- "updated_at": 1798676141.6343546,
+ "updated_at": 1798677060.4432688,
  "stats": {
   "n": 1,
   "wins": 0,
@@ -534,7 +534,7 @@
     "ref": 3523.16605,
     "hours": 0,
     "last_hour": null,
-    "last_t": 1798675800,
+    "last_t": 1798676700,
     "status": "PENDING",
     "message_id": 1105
    }
@@ -1343,7 +1343,7 @@
  },
  "last_day": 20818,
  "news": {
-  "at": 1798676141.6343546,
+  "at": 1798677060.4432688,
   "trending_yahoo": [
    "BB",
    "CRWD",
@@ -1363,9 +1363,34 @@
   ],
   "tin": [
    [
+    "07:24 31/12",
+    "CNBC",
+    "Inside India newsletter: Gold’s worst drop since 2013 puts India’s booming loan industry at risk"
+   ],
+   [
+    "07:10 31/12",
+    "Yahoo hàng hoá",
+    "Kosmos Energy (KOS) Stock Faces Mixed Analyst Target Changes As Fair Value Edges Lower"
+   ],
+   [
+    "07:06 31/12",
+    "Al Jazeera",
+    "Why does Gadarif matter in Sudan’s war?"
+   ],
+   [
     "07:05 31/12",
     "Yahoo thị trường",
     "4 Financial Stocks to Buy That Rose in 2022 While the Fed Raised Rates 7 Times"
+   ],
+   [
+    "07:00 31/12",
+    "Al Jazeera",
+    "Hong Kong lights up skies with its largest-ever drone show"
+   ],
+   [
+    "07:00 31/12",
+    "Al Jazeera",
+    "Iran war live: More tankers catch fire after hitting Strait of Hormuz mines"
    ],
    [
     "06:59 31/12",
@@ -1518,11 +1543,6 @@
     "Sector Update: Energy Stocks Lower in Late Afternoon Trading"
    ],
    [
-    "04:07 31/12",
-    "Yahoo hàng hoá",
-    "Precious metals ranked on 2027 potential"
-   ],
-   [
     "04:03 31/12",
     "BBC",
     "Second 48-hour ceasefire between Ukraine and Russia takes effect"
@@ -1551,21 +1571,6 @@
     "03:40 31/12",
     "Al Jazeera",
     "Israeli strike in Tripoli marks first attack in northern Lebanon since June"
-   ],
-   [
-    "03:35 31/12",
-    "Al Jazeera",
-    "Greece to enforce social media ban for under-15s from January 1"
-   ],
-   [
-    "03:26 31/12",
-    "Al Jazeera",
-    "New Ukraine peace talks possible in January, Kremlin says"
-   ],
-   [
-    "02:59 31/12",
-    "Al Jazeera",
-    "In Lebanon’s capital, one crisis bleeds into the next"
    ],
    [
     "02:59 31/12",
@@ -1651,11 +1656,6 @@
     "21:09 30/12",
     "CNBC",
     "NRG Energy to build $3.2 billion Texas plant under 15-year AI hyperscaler deal"
-   ],
-   [
-    "20:33 30/12",
-    "CNBC",
-    "Oracle lines up to $15.7 billion from Broadcom for OpenAI chips, report says"
    ]
   ],
   "loi": []
