@@ -77,7 +77,7 @@
  ],
  "outbox": [],
  "error": null,
- "updated_at": 1798681553.1203911,
+ "updated_at": 1798682452.0939343,
  "stats": {
   "n": 1,
   "wins": 0,
@@ -534,7 +534,7 @@
     "ref": 3523.16605,
     "hours": 0,
     "last_hour": null,
-    "last_t": 1798681200,
+    "last_t": 1798682100,
     "status": "PENDING",
     "message_id": 1105
    }
@@ -603,9 +603,9 @@
  "tape": {
   "d1": [
    [
-    "16:00 19/11",
-    3736.8,
-    3741.5,
+    "17:00 19/11",
+    3727.4,
+    3737.5,
     3621.0,
     3625.0
    ],
@@ -816,8 +816,8 @@
     "05:00 31/12",
     3526.3,
     3546.0,
-    3516.5,
-    3520.7
+    3509.3,
+    3530.6
    ]
   ],
   "h4": [
@@ -1112,18 +1112,11 @@
     "05:00 31/12",
     3526.3,
     3546.0,
-    3516.5,
-    3520.7
+    3509.3,
+    3530.6
    ]
   ],
   "h1": [
-   [
-    "02:00 30/12",
-    3547.3,
-    3547.3,
-    3537.4,
-    3542.4
-   ],
    [
     "03:00 30/12",
     3542.4,
@@ -1326,10 +1319,17 @@
     3525.8,
     3517.5,
     3520.7
+   ],
+   [
+    "08:00 31/12",
+    3520.9,
+    3536.6,
+    3509.3,
+    3530.6
    ]
   ]
  },
- "tape_at": 1798678852.2463496,
+ "tape_at": 1798682452.0939343,
  "ai_error": null,
  "last_view": {
   "at": 1798671698.1018097,
@@ -1343,7 +1343,7 @@
  },
  "last_day": 20818,
  "news": {
-  "at": 1798681553.1203911,
+  "at": 1798682452.0939343,
   "trending_yahoo": [
    "BTC-USD",
    "BB",
@@ -1363,14 +1363,34 @@
   ],
   "tin": [
    [
+    "08:56 31/12",
+    "CNBC",
+    "Stock futures are flat as traders limp into final trading day of 2026: Live updates"
+   ],
+   [
+    "08:46 31/12",
+    "Yahoo thị trường",
+    "Why Akamai Technologies Stock Was a Winner on Wednesday"
+   ],
+   [
     "08:38 31/12",
     "CNBC",
     "China's factory activity contracts for a third straight month"
    ],
    [
     "08:34 31/12",
+    "Yahoo hàng hoá",
+    "Brent, WTI set for biggest annual gains since 2021 despite December losses"
+   ],
+   [
+    "08:34 31/12",
     "BBC",
     "California's Rose Parade postponed for first time ever over relentless storm"
+   ],
+   [
+    "08:25 31/12",
+    "Al Jazeera",
+    "UN calls for ‘urgent action’ over Cuba opposition leader’s detention"
    ],
    [
     "08:21 31/12",
@@ -1413,11 +1433,6 @@
     "Israeli drone strikes Syrian passenger bus in north Lebanon"
    ],
    [
-    "07:44 31/12",
-    "CNBC",
-    "Stock futures are flat as traders limp into final trading day of 2026: Live updates"
-   ],
-   [
     "07:40 31/12",
     "Al Jazeera",
     "Al Jazeera cameraman killed in drone strike on hotel in eastern Sudan"
@@ -1436,6 +1451,11 @@
     "07:37 31/12",
     "Yahoo hàng hoá",
     "Oil royalty company unveils $250 million buyback after major overhaul"
+   ],
+   [
+    "07:30 31/12",
+    "Al Jazeera",
+    "California hit with record breaking storm, impacting millions"
    ],
    [
     "07:24 31/12",
@@ -1518,11 +1538,6 @@
     "How are Cubans reacting to the US attack on Havana?"
    ],
    [
-    "05:37 31/12",
-    "Yahoo thị trường",
-    "What Moved SentinelOne Stock On Tuesday?"
-   ],
-   [
     "05:35 31/12",
     "Yahoo hàng hoá",
     "Stock Market Today, Dec. 30: Markets Slide, but Cybersecurity Stocks Gain"
@@ -1568,11 +1583,6 @@
     "TSX Closer: Index Gives Back Prior Session's Gains as Base Metals Lead Declines"
    ],
    [
-    "04:24 31/12",
-    "Yahoo hàng hoá",
-    "US Stocks Fall For Third Day as Tech Drops on Mounting AI Worry"
-   ],
-   [
     "04:17 31/12",
     "CNBC",
     "Short-term Treasury yields inch lower as investors assess Fed minutes"
@@ -1586,16 +1596,6 @@
     "04:02 31/12",
     "Al Jazeera",
     "‘A sad, sick joke’: Schumer picks pro-Israel Fetterman for top Senate panel"
-   ],
-   [
-    "04:00 31/12",
-    "Al Jazeera",
-    "Will the US strike on Cuba bolster China’s claim on Taiwan?"
-   ],
-   [
-    "03:55 31/12",
-    "Al Jazeera",
-    "Lawmakers call on Israel to release Palestinian US citizen Hatem Mohtaseb"
    ],
    [
     "02:59 31/12",
