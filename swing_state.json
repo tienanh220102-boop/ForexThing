@@ -77,7 +77,7 @@
  ],
  "outbox": [],
  "error": null,
- "updated_at": 1798723853.9519498,
+ "updated_at": 1798724744.6162705,
  "stats": {
   "n": 1,
   "wins": 0,
@@ -523,7 +523,7 @@
     "ref": 3523.16605,
     "hours": 10,
     "last_hour": 499645,
-    "last_t": 1798723500,
+    "last_t": 1798724400,
     "status": "OPEN",
     "message_id": 1105,
     "next": [],
@@ -1342,7 +1342,7 @@
  },
  "last_day": 20818,
  "news": {
-  "at": 1798723853.9519498,
+  "at": 1798724744.6162705,
   "trending_yahoo": [
    "FCX",
    "MSTR",
@@ -1370,6 +1370,11 @@
     "20:24 31/12",
     "Yahoo thị trường",
     "Exchange-Traded Funds, Equity Futures Lower Pre-Bell Thursday Amid Oil Surge"
+   ],
+   [
+    "20:19 31/12",
+    "Al Jazeera",
+    "‘I just want it to end’: Cubans reflect on the US strikes in Havana"
    ],
    [
     "20:18 31/12",
@@ -1585,11 +1590,6 @@
     "16:56 31/12",
     "Al Jazeera",
     "Handala rises over Istanbul ahead of New Year’s Day Palestine march"
-   ],
-   [
-    "16:56 31/12",
-    "Al Jazeera",
-    "What’s next for the global economy in 2027?"
    ],
    [
     "15:59 31/12",
