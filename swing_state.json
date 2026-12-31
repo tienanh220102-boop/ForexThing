@@ -77,7 +77,7 @@
  ],
  "outbox": [],
  "error": null,
- "updated_at": 1798711249.4565985,
+ "updated_at": 1798712142.001522,
  "stats": {
   "n": 1,
   "wins": 0,
@@ -521,9 +521,9 @@
     ],
     "change_mind": "Giá vượt 3.590 là sai hướng. Bật mạnh ở 3.500 hoặc 3.480 kèm USD, lợi suất giảm thì chốt sớm.",
     "ref": 3523.16605,
-    "hours": 6,
-    "last_hour": 499641,
-    "last_t": 1798710900,
+    "hours": 7,
+    "last_hour": 499642,
+    "last_t": 1798711800,
     "status": "OPEN",
     "message_id": 1105,
     "next": [],
@@ -1342,25 +1342,45 @@
  },
  "last_day": 20818,
  "news": {
-  "at": 1798711249.4565985,
+  "at": 1798712142.001522,
   "trending_yahoo": [
-   "BTC-USD",
-   "PLTR",
    "FCX",
-   "BB",
+   "BTC-USD",
    "MSTR",
-   "RBRK",
+   "BB",
+   "PLTR",
    "SPY",
+   "CL=F",
+   "SLV",
    "HG=F",
    "IBIT",
-   "CRCL",
-   "SLV",
-   "NET",
-   "CL=F",
+   "AVPT",
+   "COPX",
    "SCCO",
-   "COPX"
+   "RIO",
+   "CRCL"
   ],
   "tin": [
+   [
+    "16:56 31/12",
+    "Al Jazeera",
+    "Handala rises over Istanbul ahead of New Year’s Day Palestine march"
+   ],
+   [
+    "16:56 31/12",
+    "Al Jazeera",
+    "What’s next for the global economy in 2027?"
+   ],
+   [
+    "16:51 31/12",
+    "Al Jazeera",
+    "Palestinians hope 2027 finally brings peace after years of Israel’s war"
+   ],
+   [
+    "16:50 31/12",
+    "Al Jazeera",
+    "At least 4,400 died or missing at sea in 2026, UN Refugee Agency says"
+   ],
    [
     "16:34 31/12",
     "BBC",
@@ -1453,11 +1473,6 @@
    ],
    [
     "14:24 31/12",
-    "Al Jazeera",
-    "Who can hold the US accountable for the Havana strike?"
-   ],
-   [
-    "14:24 31/12",
     "Yahoo hàng hoá",
     "Company News for Dec 31, 2026"
    ],
@@ -1480,21 +1495,6 @@
     "14:20 31/12",
     "Yahoo thị trường",
     "Stock Market News for Dec 31, 2026"
-   ],
-   [
-    "14:17 31/12",
-    "Al Jazeera",
-    "Bus crash in eastern Turkiye kills at least 23 people, injures 25"
-   ],
-   [
-    "14:14 31/12",
-    "Al Jazeera",
-    "On the streets of Sudan, hopes of unity fade as war barrels into 2027"
-   ],
-   [
-    "14:10 31/12",
-    "Al Jazeera",
-    "Man United end year on a high as confidence returns with back-to-back wins"
    ],
    [
     "14:08 31/12",
