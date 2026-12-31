@@ -77,7 +77,7 @@
  ],
  "outbox": [],
  "error": null,
- "updated_at": 1798698650.6442852,
+ "updated_at": 1798699541.0486214,
  "stats": {
   "n": 1,
   "wins": 0,
@@ -523,7 +523,7 @@
     "ref": 3523.16605,
     "hours": 3,
     "last_hour": 499638,
-    "last_t": 1798698300,
+    "last_t": 1798699200,
     "status": "OPEN",
     "message_id": 1105,
     "next": [],
@@ -1337,7 +1337,7 @@
  },
  "last_day": 20818,
  "news": {
-  "at": 1798698650.6442852,
+  "at": 1798699541.0486214,
   "trending_yahoo": [
    "BTC-USD",
    "MSTR",
@@ -1357,6 +1357,16 @@
   ],
   "tin": [
    [
+    "13:32 31/12",
+    "BBC",
+    "Al Jazeera cameraman killed in drone strike on hotel in Sudan"
+   ],
+   [
+    "13:24 31/12",
+    "Al Jazeera",
+    "Brazil’s president dismisses US claims about Cuba’s drone programme"
+   ],
+   [
     "13:01 31/12",
     "Al Jazeera",
     "Lando Norris, Olympic champions recognised in UK’s New Year Honours list"
@@ -1370,11 +1380,6 @@
     "12:52 31/12",
     "Al Jazeera",
     "AI in 2027: What experts and investment banks predict"
-   ],
-   [
-    "12:45 31/12",
-    "Al Jazeera",
-    "Why is Palestine uniting football’s fiercest rivals?"
    ],
    [
     "12:39 31/12",
@@ -1425,11 +1430,6 @@
     "11:28 31/12",
     "Al Jazeera",
     "Starting from nothing: How displaced Yemenis are rebuilding their lives"
-   ],
-   [
-    "11:03 31/12",
-    "BBC",
-    "Al Jazeera cameraman killed in drone strike on hotel in Sudan"
    ],
    [
     "10:41 31/12",
