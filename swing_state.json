@@ -77,7 +77,7 @@
  ],
  "outbox": [],
  "error": null,
- "updated_at": 1798722050.1014333,
+ "updated_at": 1798722938.3886917,
  "stats": {
   "n": 1,
   "wins": 0,
@@ -521,9 +521,9 @@
     ],
     "change_mind": "Giá vượt 3.590 là sai hướng. Bật mạnh ở 3.500 hoặc 3.480 kèm USD, lợi suất giảm thì chốt sớm.",
     "ref": 3523.16605,
-    "hours": 9,
-    "last_hour": 499644,
-    "last_t": 1798721700,
+    "hours": 10,
+    "last_hour": 499645,
+    "last_t": 1798722600,
     "status": "OPEN",
     "message_id": 1105,
     "next": [],
@@ -1342,29 +1342,34 @@
  },
  "last_day": 20818,
  "news": {
-  "at": 1798722050.1014333,
+  "at": 1798722938.3886917,
   "trending_yahoo": [
    "FCX",
    "MSTR",
-   "BB",
    "BTC-USD",
+   "BB",
    "PLTR",
-   "RBRK",
    "SCCO",
-   "IBIT",
    "TGB",
+   "IBIT",
    "COPX",
-   "SPY",
-   "HG=F",
    "HBM",
-   "ABT",
-   "CL=F"
+   "HG=F",
+   "XOM",
+   "NQ=F",
+   "CL=F",
+   "CRCL"
   ],
   "tin": [
    [
-    "19:52 31/12",
+    "20:11 31/12",
     "CNBC",
     "Copper prices surge as Trump puts 15% tariff on refined product"
+   ],
+   [
+    "20:02 31/12",
+    "CNBC",
+    "Oil prices jump 6% on report Trump is weighing major new strikes on Iran, heads for biggest annual gain in 5 years"
    ],
    [
     "19:50 31/12",
@@ -1555,11 +1560,6 @@
     "17:37 31/12",
     "Al Jazeera",
     "Al Jazeera journalist killed in Sudan: Remembering 25 fallen colleagues"
-   ],
-   [
-    "17:34 31/12",
-    "CNBC",
-    "Oil prices jump 6% on report Trump is weighing major new strikes on Iran, heads for biggest annual gain in 5 years"
    ],
    [
     "17:33 31/12",
