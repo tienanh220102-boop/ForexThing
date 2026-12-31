@@ -77,7 +77,7 @@
  ],
  "outbox": [],
  "error": null,
- "updated_at": 1798695054.683203,
+ "updated_at": 1798695944.7126896,
  "stats": {
   "n": 1,
   "wins": 0,
@@ -534,12 +534,12 @@
     "ref": 3523.16605,
     "hours": 2,
     "last_hour": 499637,
-    "last_t": 1798694700,
+    "last_t": 1798695600,
     "status": "OPEN",
     "message_id": 1105,
     "next": [],
     "opened_at": 1798689300,
-    "best": 3564.33057,
+    "best": 3557.70599,
     "worst": 3578.32964
    }
   ],
@@ -1348,7 +1348,7 @@
  },
  "last_day": 20818,
  "news": {
-  "at": 1798695054.683203,
+  "at": 1798695944.7126896,
   "trending_yahoo": [
    "BTC-USD",
    "MSTR",
@@ -1367,6 +1367,11 @@
    "^HSI"
   ],
   "tin": [
+   [
+    "12:39 31/12",
+    "CNBC",
+    "China rehearsed keeping U.S. forces out of a Taiwan conflict, Pentagon says"
+   ],
    [
     "12:26 31/12",
     "BBC",
@@ -1495,7 +1500,7 @@
    [
     "08:34 31/12",
     "Yahoo hàng hoá",
-    "Brent, WTI set for biggest annual gains since 2021 despite December losses"
+    "Oil prices jump 4% as Houthi threats and Iran strike risk revive supply fears"
    ],
    [
     "08:25 31/12",
@@ -1661,11 +1666,6 @@
     "00:50 31/12",
     "BBC",
     "Judi Dench pays tribute to 'remarkable' adoption rights campaigner Philomena Lee"
-   ],
-   [
-    "00:39 31/12",
-    "CNBC",
-    "Restaurant bankruptcies hit record high in 2026"
    ]
   ],
   "loi": []
