@@ -77,7 +77,7 @@
  ],
  "outbox": [],
  "error": null,
- "updated_at": 1798740052.1698177,
+ "updated_at": 1798740932.9964144,
  "stats": {
   "n": 1,
   "wins": 0,
@@ -577,7 +577,7 @@
     "ref": 3568.73281,
     "hours": 0,
     "last_hour": null,
-    "last_t": 1798739700,
+    "last_t": 1798740600,
     "status": "PENDING",
     "message_id": 1110
    }
@@ -655,8 +655,8 @@
  "tape": {
   "d1": [
    [
-    "09:00 20/11",
-    3559.9,
+    "10:00 20/11",
+    3551.4,
     3595.5,
     3504.0,
     3533.3
@@ -862,7 +862,7 @@
     3526.3,
     3593.6,
     3509.3,
-    3577.9
+    3574.8
    ]
   ],
   "h4": [
@@ -1158,17 +1158,10 @@
     3571.2,
     3593.6,
     3565.8,
-    3577.9
+    3574.8
    ]
   ],
   "h1": [
-   [
-    "18:00 30/12",
-    3544.4,
-    3545.6,
-    3532.4,
-    3532.6
-   ],
    [
     "19:00 30/12",
     3532.9,
@@ -1371,10 +1364,17 @@
     3580.9,
     3565.8,
     3577.9
+   ],
+   [
+    "00:00 01/01",
+    3577.7,
+    3581.9,
+    3570.7,
+    3574.8
    ]
   ]
  },
- "tape_at": 1798737348.6158957,
+ "tape_at": 1798740932.9964144,
  "ai_error": null,
  "last_view": {
   "at": 1798671698.1018097,
@@ -1388,25 +1388,40 @@
  },
  "last_day": 20818,
  "news": {
-  "at": 1798740052.1698177,
+  "at": 1798740932.9964144,
   "trending_yahoo": [
    "FCX",
    "ANT",
-   "TGB",
    "^GSPC",
-   "CAVA",
+   "TGB",
    "^IXIC",
-   "SCCO",
-   "BTC-USD",
-   "^TNX",
+   "CAVA",
    "^DJI",
+   "^TNX",
    "WNW",
-   "MSTR",
-   "COPR",
-   "QQQ",
-   "HBM"
+   "SCCO",
+   "CCL",
+   "BTC-USD",
+   "MRP",
+   "NCLH",
+   "VOO"
   ],
   "tin": [
+   [
+    "01:04 01/01",
+    "CNBC",
+    "Dow tumbles 600 points during final session, S&P 500's 2026 gain cut to less than 6%: Live updates"
+   ],
+   [
+    "00:57 01/01",
+    "Yahoo thị trường",
+    "Sector Update: Energy"
+   ],
+   [
+    "00:55 01/01",
+    "Yahoo thị trường",
+    "The Stock Market Just Did Something Unprecedented at the End of 2026, and History Says It's Clear What Comes Next for Stocks in 2027"
+   ],
    [
     "00:53 01/01",
     "BBC",
@@ -1423,6 +1438,16 @@
     "Update: US Equity Indexes Fall as Oil Prices Surge on Geopolitical Concerns"
    ],
    [
+    "00:49 01/01",
+    "Yahoo hàng hoá",
+    "For About 30 Years, He Picked Cans and Bottles Out of the Trash in Sweden and Read the Business Papers at the Library for Free. When He Died at 60, He Left $1.4 Million, Including 124 Gold Bars"
+   ],
+   [
+    "00:47 01/01",
+    "Yahoo thị trường",
+    "If You Bought $1,000 of Facebook Stock in 2016 and Never Sold, Here’s What You’d Have Today"
+   ],
+   [
     "00:39 01/01",
     "Yahoo thị trường",
     "Stock Market Midday, Dec. 31: Markets Slide as Headwinds Mount, Copper Stocks Gain"
@@ -1431,11 +1456,6 @@
     "00:37 01/01",
     "CNBC",
     "Hassett says cyber risks have dropped even as NSA urges faster security upgrades"
-   ],
-   [
-    "00:33 01/01",
-    "CNBC",
-    "Dow tumbles 500 points during final session, S&P 500's 2026 gain cut to less than 6%: Live updates"
    ],
    [
     "00:24 01/01",
@@ -1533,16 +1553,6 @@
     "Update: US Equity Indexes Fall in Midday Trading Amid Renewed Middle East Tensions"
    ],
    [
-    "23:29 31/12",
-    "Yahoo hàng hoá",
-    "Oil prices rise 6% — hitting $89 a barrel as Trump weighs more strikes in Iran"
-   ],
-   [
-    "23:25 31/12",
-    "Yahoo hàng hoá",
-    "Will gas prices rise? Oil jumps on Iran tensions"
-   ],
-   [
     "23:24 31/12",
     "Yahoo thị trường",
     "Wall Street Bets on a Strong 2027 Despite Cracks in the AI Boom"
@@ -1556,21 +1566,6 @@
     "23:12 31/12",
     "Al Jazeera",
     "Al Jazeera staff honour colleague killed in Sudan drone strike"
-   ],
-   [
-    "23:10 31/12",
-    "Yahoo thị trường",
-    "The Stock Nobody Expected Just Delivered Wall Street's Biggest 2026 Rally"
-   ],
-   [
-    "23:10 31/12",
-    "Yahoo thị trường",
-    "You Missed Moderna's Cheap Price, Not Its Proof"
-   ],
-   [
-    "23:10 31/12",
-    "Yahoo thị trường",
-    "What Are IBM Stock Bears Missing?"
    ],
    [
     "23:05 31/12",
