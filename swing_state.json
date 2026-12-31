@@ -77,7 +77,7 @@
  ],
  "outbox": [],
  "error": null,
- "updated_at": 1798745436.6154468,
+ "updated_at": 1798746337.335985,
  "stats": {
   "n": 1,
   "wins": 0,
@@ -577,7 +577,7 @@
     "ref": 3568.73281,
     "hours": 0,
     "last_hour": null,
-    "last_t": 1798745100,
+    "last_t": 1798746000,
     "status": "PENDING",
     "message_id": 1110
    }
@@ -1388,7 +1388,7 @@
  },
  "last_day": 20818,
  "news": {
-  "at": 1798745436.6154468,
+  "at": 1798746337.335985,
   "trending_yahoo": [
    "FCX",
    "ANT",
@@ -1408,6 +1408,11 @@
   ],
   "tin": [
    [
+    "02:25 01/01",
+    "Al Jazeera",
+    "‘Nothing changed’ in Israeli violations of Palestinian rights in 2026: UN"
+   ],
+   [
     "02:24 01/01",
     "Al Jazeera",
     "Could the war in Sudan spread beyond its borders?"
@@ -1426,6 +1431,11 @@
     "02:09 01/01",
     "Yahoo thị trường",
     "Datadog stock hit after a reported breach, as hackers come for the cybersecurity watchdogs"
+   ],
+   [
+    "02:07 01/01",
+    "Yahoo thị trường",
+    "The Stock Market Repeats a Pattern Not Seen in 27 Years. History Says This Could Come Next."
    ],
    [
     "02:05 01/01",
@@ -1538,11 +1548,6 @@
     "For About 30 Years, He Picked Cans and Bottles Out of the Trash in Sweden and Read the Business Papers at the Library for Free. When He Died at 60, He Left $1.4 Million, Including 124 Gold Bars"
    ],
    [
-    "00:47 01/01",
-    "Yahoo thị trường",
-    "If You Bought $1,000 of Facebook Stock in 2016 and Never Sold, Here’s What You’d Have Today"
-   ],
-   [
     "00:39 01/01",
     "Yahoo hàng hoá",
     "Stock Market Midday, Dec. 31: Markets Slide as Headwinds Mount, Copper Stocks Gain"
@@ -1606,11 +1611,6 @@
     "23:33 31/12",
     "Al Jazeera",
     "Across the border in Costa Rica, exiled dissidents fear Nicaragua’s reach"
-   ],
-   [
-    "23:12 31/12",
-    "Al Jazeera",
-    "Al Jazeera staff honour colleague killed in Sudan drone strike"
    ],
    [
     "22:16 31/12",
