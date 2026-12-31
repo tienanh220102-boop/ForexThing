@@ -77,7 +77,7 @@
  ],
  "outbox": [],
  "error": null,
- "updated_at": 1798687850.6435678,
+ "updated_at": 1798688748.284279,
  "stats": {
   "n": 1,
   "wins": 0,
@@ -536,7 +536,7 @@
     "ref": 3523.16605,
     "hours": 0,
     "last_hour": null,
-    "last_t": 1798687500,
+    "last_t": 1798688400,
     "status": "PENDING",
     "message_id": 1105,
     "next": []
@@ -1347,7 +1347,7 @@
  },
  "last_day": 20818,
  "news": {
-  "at": 1798687850.6435678,
+  "at": 1798688748.284279,
   "trending_yahoo": [
    "BTC-USD",
    "MSTR",
@@ -1372,9 +1372,24 @@
     "Crypto hack losses more than tripled to a record high in 2026 with overall theft at $10 billion"
    ],
    [
+    "10:24 31/12",
+    "Yahoo thị trường",
+    "Tom Lee Bets On Tech To Power S&P 500 To 8,500 By May 2027 — Ryan Detrick Sees 3 Sectors Stealing The Spotlight"
+   ],
+   [
+    "10:05 31/12",
+    "Al Jazeera",
+    "Israeli president condemns racist attacks against Arab minority"
+   ],
+   [
     "10:05 31/12",
     "Yahoo thị trường",
     "Here's How Fast You Could Get $100,000 With the S&P 500 vs. Cash Savings Accounts"
+   ],
+   [
+    "10:03 31/12",
+    "Al Jazeera",
+    "Guterres praises UNIFIL mission in Lebanon as peacekeepers’ mandate ends"
    ],
    [
     "09:46 31/12",
@@ -1394,7 +1409,7 @@
    [
     "09:33 31/12",
     "Al Jazeera",
-    "Indonesia’s Papua ‘trapped in a spiral of violence’, decades after Dutch rule"
+    "Indonesia’s Papua ‘trapped in spiral of violence’ decades after Dutch rule"
    ],
    [
     "09:27 31/12",
@@ -1537,11 +1552,6 @@
     "Hong Kong lights up skies with its largest-ever drone show"
    ],
    [
-    "07:00 31/12",
-    "Al Jazeera",
-    "Iran war live: More tankers catch fire after hitting Strait of Hormuz mines"
-   ],
-   [
     "06:52 31/12",
     "Yahoo hàng hoá",
     "A Mechanic Bought One Gold Coin With His Tax Refund Every April From 2005 to 2015. Now 70, He Has 11 Coins That Cost About $11,700 and Are Worth About $40,000"
@@ -1550,11 +1560,6 @@
     "06:51 31/12",
     "Yahoo thị trường",
     "S&P 500, Nasdaq Drop For Third Session Amid Broader Tech Weakness, While Fed Minutes Reveal Lingering Inflation — ANT, UBER, INTC, NVDA, SPCX In Focus"
-   ],
-   [
-    "06:29 31/12",
-    "Al Jazeera",
-    "Israeli president condemns racism after attacks on Palestinian citizens"
    ],
    [
     "06:20 31/12",
@@ -1570,11 +1575,6 @@
     "06:13 31/12",
     "CNBC",
     "This tiny Asian country is set to be the first to fly tourists in air taxis"
-   ],
-   [
-    "05:59 31/12",
-    "Yahoo thị trường",
-    "Stock Market Today, Dec. 30: Opendoor Slides as Rate Concerns Cloud Housing Outlook"
    ],
    [
     "05:35 31/12",
