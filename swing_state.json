@@ -94,11 +94,11 @@
    "sl": 3679.1595775,
    "tp": 3403.6977975,
    "risk": 41.31926700000001,
-   "best": 3575.86141,
-   "worst": 3575.86141,
-   "hours": 0,
-   "last_hour": null,
-   "last_t": null,
+   "best": 3575.84164,
+   "worst": 3576.05273,
+   "hours": 1,
+   "last_hour": 499655,
+   "last_t": 1798758600,
    "status": "OPEN",
    "macro": {
     "usd": 107.4489974975586,
@@ -140,7 +140,7 @@
  ],
  "outbox": [],
  "error": null,
- "updated_at": 1798758079.6791472,
+ "updated_at": 1798758942.5328887,
  "stats": {
   "n": 1,
   "wins": 0,
@@ -651,7 +651,7 @@
     "ref": 3568.73281,
     "hours": 0,
     "last_hour": null,
-    "last_t": 1798757700,
+    "last_t": 1798758600,
     "status": "PENDING",
     "message_id": 1110
    }
@@ -729,8 +729,8 @@
  "tape": {
   "d1": [
    [
-    "14:00 20/11",
-    3560.8,
+    "15:00 20/11",
+    3568.4,
     3595.5,
     3504.0,
     3533.3
@@ -937,16 +937,16 @@
     3593.6,
     3509.3,
     3576.7
+   ],
+   [
+    "05:00 01/01",
+    3576.9,
+    3577.9,
+    3574.8,
+    3575.9
    ]
   ],
   "h4": [
-   [
-    "05:00 23/12",
-    3599.6,
-    3609.5,
-    3594.4,
-    3599.3
-   ],
    [
     "09:00 23/12",
     3599.5,
@@ -1233,16 +1233,16 @@
     3588.5,
     3570.0,
     3576.7
+   ],
+   [
+    "05:00 01/01",
+    3576.9,
+    3577.9,
+    3574.8,
+    3575.9
    ]
   ],
   "h1": [
-   [
-    "23:00 30/12",
-    3537.1,
-    3537.7,
-    3522.4,
-    3522.9
-   ],
    [
     "00:00 31/12",
     3523.3,
@@ -1445,10 +1445,17 @@
     3580.4,
     3570.6,
     3576.7
+   ],
+   [
+    "05:00 01/01",
+    3576.9,
+    3577.9,
+    3574.8,
+    3575.9
    ]
   ]
  },
- "tape_at": 1798755342.8455684,
+ "tape_at": 1798758942.5328887,
  "ai_error": null,
  "last_view": {
   "at": 1798758079.6791472,
@@ -1462,23 +1469,23 @@
  },
  "last_day": 20819,
  "news": {
-  "at": 1798758079.6791472,
+  "at": 1798758942.5328887,
   "trending_yahoo": [
-   "^GSPC",
    "WNW",
+   "^GSPC",
    "FCX",
    "^IXIC",
    "^DJI",
-   "TGB",
    "^TNX",
-   "ANT",
-   "^RUT",
-   "COPR",
-   "VOO",
+   "TGB",
    "SLS",
-   "SCCO",
+   "TSLA",
+   "^RUT",
+   "XOM",
+   "VOO",
+   "HBM",
    "JBLU",
-   "HBM"
+   "SCCO"
   ],
   "tin": [
    [
@@ -1533,6 +1540,31 @@
    ],
    [
     "05:00 01/01",
+    "Yahoo thị trường",
+    "Why Quanta Services (PWR) Dipped More Than Broader Market Today"
+   ],
+   [
+    "05:00 01/01",
+    "Yahoo thị trường",
+    "Why CRH (CRH) Dipped More Than Broader Market Today"
+   ],
+   [
+    "05:00 01/01",
+    "Yahoo thị trường",
+    "Here's Why McKesson (MCK) Fell More Than Broader Market"
+   ],
+   [
+    "05:00 01/01",
+    "Yahoo thị trường",
+    "Badger Meter (BMI) Registers a Bigger Fall Than the Market: Important Facts to Note"
+   ],
+   [
+    "05:00 01/01",
+    "Yahoo thị trường",
+    "Abbott (ABT) Sees a More Significant Dip Than Broader Market: Some Facts to Know"
+   ],
+   [
+    "05:00 01/01",
     "Yahoo hàng hoá",
     "Lundin Gold Share Capital and Voting Rights Update"
    ],
@@ -1547,8 +1579,13 @@
     "Stocks slide to end a bumpy 2026 — as S&P 500 marks worst return in three years"
    ],
    [
-    "04:49 01/01",
+    "04:50 01/01",
     "Yahoo thị trường",
+    "Why the Market Dipped But Nutanix (NTNX) Gained Today"
+   ],
+   [
+    "04:49 01/01",
+    "Yahoo hàng hoá",
     "Stock Market Today, Dec. 31: Dow, S&P 500, and Nasdaq Tumble as Oil Surges and Copper Tariffs Shake Wall Street on 2026's Final Trading Day"
    ],
    [
@@ -1568,28 +1605,8 @@
    ],
    [
     "04:45 01/01",
-    "Yahoo thị trường",
+    "Yahoo hàng hoá",
     "Stocks Slide as Oil Surges on Fresh War Worries"
-   ],
-   [
-    "04:45 01/01",
-    "Yahoo thị trường",
-    "Why Bristol Myers Squibb (BMY) Dipped More Than Broader Market Today"
-   ],
-   [
-    "04:45 01/01",
-    "Yahoo thị trường",
-    "Walt Disney (DIS) Falls More Steeply Than Broader Market: What Investors Need to Know"
-   ],
-   [
-    "04:45 01/01",
-    "Yahoo thị trường",
-    "Eaton (ETN) Registers a Bigger Fall Than the Market: Important Facts to Note"
-   ],
-   [
-    "04:45 01/01",
-    "Yahoo thị trường",
-    "Chipotle Mexican Grill (CMG) Declines More Than Market: Some Information for Investors"
    ],
    [
     "04:43 01/01",
