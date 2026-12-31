@@ -94,11 +94,11 @@
    "sl": 3679.1595775,
    "tp": 3403.6977975,
    "risk": 41.31926700000001,
-   "best": 3575.84164,
+   "best": 3575.81988,
    "worst": 3576.05581,
    "hours": 1,
    "last_hour": 499655,
-   "last_t": 1798759500,
+   "last_t": 1798760400,
    "status": "OPEN",
    "macro": {
     "usd": 107.4489974975586,
@@ -140,7 +140,7 @@
  ],
  "outbox": [],
  "error": null,
- "updated_at": 1798759842.8195422,
+ "updated_at": 1798760734.516271,
  "stats": {
   "n": 1,
   "wins": 0,
@@ -651,7 +651,7 @@
     "ref": 3568.73281,
     "hours": 0,
     "last_hour": null,
-    "last_t": 1798759500,
+    "last_t": 1798760400,
     "status": "PENDING",
     "message_id": 1110
    }
@@ -1469,7 +1469,7 @@
  },
  "last_day": 20819,
  "news": {
-  "at": 1798759842.8195422,
+  "at": 1798760734.516271,
   "trending_yahoo": [
    "WNW",
    "^GSPC",
@@ -1519,24 +1519,64 @@
     "Trump taps EPA chief Lee Zeldin as acting US ambassador to United Nations"
    ],
    [
+    "05:15 01/01",
+    "Yahoo thị trường",
+    "Why VICI Properties Inc. (VICI) Dipped More Than Broader Market Today"
+   ],
+   [
+    "05:15 01/01",
+    "Yahoo thị trường",
+    "Why Teladoc (TDOC) Dipped More Than Broader Market Today"
+   ],
+   [
+    "05:15 01/01",
+    "Yahoo thị trường",
+    "Why Pacific Biosciences of California (PACB) Dipped More Than Broader Market Today"
+   ],
+   [
+    "05:15 01/01",
+    "Yahoo thị trường",
+    "Why Clearway Energy (CWEN) Dipped More Than Broader Market Today"
+   ],
+   [
+    "05:15 01/01",
+    "Yahoo thị trường",
+    "Why ATI (ATI) Dipped More Than Broader Market Today"
+   ],
+   [
+    "05:15 01/01",
+    "Yahoo thị trường",
+    "SolarEdge Technologies (SEDG) Dips More Than Broader Market: What You Should Know"
+   ],
+   [
+    "05:15 01/01",
+    "Yahoo thị trường",
+    "Rithm (RITM) Sees a More Significant Dip Than Broader Market: Some Facts to Know"
+   ],
+   [
+    "05:15 01/01",
+    "Yahoo thị trường",
+    "Oneok Inc. (OKE) Dips More Than Broader Market: What You Should Know"
+   ],
+   [
+    "05:15 01/01",
+    "Yahoo thị trường",
+    "Innovative Industrial Properties (IIPR) Dips More Than Broader Market: What You Should Know"
+   ],
+   [
+    "05:15 01/01",
+    "Yahoo thị trường",
+    "Griffon (GFF) Declines More Than Market: Some Information for Investors"
+   ],
+   [
     "05:14 01/01",
     "Yahoo hàng hoá",
     "Crypto Market Today, Dec. 31: Bitcoin's Rally Fizzles as Prices Slip Below $50,000. Can Crypto Rebound in 2027?"
    ],
    [
-    "05:06 01/01",
-    "Yahoo thị trường",
-    "How major US stock indexes fared Thursday 12/31/2026"
-   ],
-   [
     "05:05 01/01",
     "Yahoo hàng hoá",
     "Shipping Route Disruptions Might Change The Case For Investing In Nordic American Tankers Stock"
-   ],
-   [
-    "05:03 01/01",
-    "Yahoo thị trường",
-    "Stock Market Today, Dec. 31: BlackBerry Stock Slips Today After a 12% Surge. Can Its Massive 2026 Rally Continue?"
    ],
    [
     "05:01 01/01",
@@ -1545,48 +1585,13 @@
    ],
    [
     "05:00 01/01",
-    "Yahoo thị trường",
-    "Why Quanta Services (PWR) Dipped More Than Broader Market Today"
-   ],
-   [
-    "05:00 01/01",
-    "Yahoo thị trường",
-    "Why CRH (CRH) Dipped More Than Broader Market Today"
-   ],
-   [
-    "05:00 01/01",
-    "Yahoo thị trường",
-    "Here's Why McKesson (MCK) Fell More Than Broader Market"
-   ],
-   [
-    "05:00 01/01",
-    "Yahoo thị trường",
-    "Badger Meter (BMI) Registers a Bigger Fall Than the Market: Important Facts to Note"
-   ],
-   [
-    "05:00 01/01",
-    "Yahoo thị trường",
-    "Abbott (ABT) Sees a More Significant Dip Than Broader Market: Some Facts to Know"
-   ],
-   [
-    "05:00 01/01",
     "Yahoo hàng hoá",
     "Lundin Gold Share Capital and Voting Rights Update"
    ],
    [
     "04:56 01/01",
-    "Yahoo thị trường",
+    "Yahoo hàng hoá",
     "Update: Equities Fall on Last Day of 2026 as Oil Jumps"
-   ],
-   [
-    "04:54 01/01",
-    "Yahoo thị trường",
-    "Stocks slide to end a bumpy 2026 — as S&P 500 marks worst return in three years"
-   ],
-   [
-    "04:50 01/01",
-    "Yahoo thị trường",
-    "Why the Market Dipped But Nutanix (NTNX) Gained Today"
    ],
    [
     "04:49 01/01",
@@ -1650,6 +1655,11 @@
    ],
    [
     "04:09 01/01",
+    "Yahoo hàng hoá",
+    "Dow Slides 441 Points in Final Session of 2026: Stock Market Today"
+   ],
+   [
+    "04:09 01/01",
     "BBC",
     "'The toughest year for Cubans' - BBC reports from Havana"
    ],
@@ -1672,11 +1682,6 @@
     "03:46 01/01",
     "Al Jazeera",
     "Pakistan says 23 soldiers, 45 fighters killed in two provinces"
-   ],
-   [
-    "03:41 01/01",
-    "Yahoo hàng hoá",
-    "Chemical Companies Face Another Tough Year Following 'Turbulent' 2026, TPH Says"
    ],
    [
     "03:36 01/01",
