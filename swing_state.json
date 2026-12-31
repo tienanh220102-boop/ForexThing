@@ -77,7 +77,7 @@
  ],
  "outbox": [],
  "error": null,
- "updated_at": 1798751804.0000079,
+ "updated_at": 1798752676.155036,
  "stats": {
   "n": 1,
   "wins": 0,
@@ -577,7 +577,7 @@
     "ref": 3568.73281,
     "hours": 0,
     "last_hour": null,
-    "last_t": 1798751400,
+    "last_t": 1798752300,
     "status": "PENDING",
     "message_id": 1110
    }
@@ -1388,7 +1388,7 @@
  },
  "last_day": 20818,
  "news": {
-  "at": 1798751804.0000079,
+  "at": 1798752676.155036,
   "trending_yahoo": [
    "FCX",
    "WNW",
@@ -1408,7 +1408,7 @@
   ],
   "tin": [
    [
-    "04:14 01/01",
+    "04:26 01/01",
     "CNBC",
     "Stocks end 2026 on 4-day losing streak, cutting S&P 500's gain for the year to 6%: Live updates"
    ],
@@ -1421,6 +1421,11 @@
     "04:09 01/01",
     "CNBC",
     "10-year Treasury yield jumps to 5.2% to end 2026 as oil rallies on Iran report"
+   ],
+   [
+    "04:09 01/01",
+    "BBC",
+    "'The toughest year for Cubans' - BBC reports from Havana"
    ],
    [
     "04:07 01/01",
@@ -1613,6 +1618,11 @@
     "At least 31 dead and dozens missing after avalanche buries Kashmir village"
    ],
    [
+    "00:51 01/01",
+    "BBC",
+    "'This is no way to live': Cubans call for change after US strikes"
+   ],
+   [
     "00:37 01/01",
     "CNBC",
     "Hassett says cyber risks have dropped even as NSA urges faster security upgrades"
@@ -1676,16 +1686,6 @@
     "17:17 31/12",
     "CNBC",
     "Trump signs legislation to ban Chinese cars through at least 2042"
-   ],
-   [
-    "17:11 31/12",
-    "BBC",
-    "UK woman trafficked to Epstein ranch, New Mexico investigation alleges"
-   ],
-   [
-    "14:20 31/12",
-    "BBC",
-    "Trump signs legislation to ban Chinese cars from US market"
    ]
   ],
   "loi": []
