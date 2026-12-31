@@ -1,22 +1,10 @@
 {
- "id": "2026-12-31-dich-3430",
- "decided_at": "2026-12-31T09:23:49+07:00",
- "action": "UPDATE",
- "target": "2026-12-31-sell-hoi-3555-3568",
- "slack": 0.06,
- "hold_hours": 120,
- "legs": [
-  {"kind": "turn", "touch": 3555, "price": 3547, "w": 0.2, "sl": 3590, "close": 15},
-  {"kind": "turn", "touch": 3568, "price": 3560, "w": 0.3, "sl": 3590, "close": 15}
- ],
- "tp": 3430,
- "valid_until": "2027-01-05T22:00:00+07:00",
- "cancel_below": null,
- "cancel_above": null,
+ "id": "2026-12-31-tin-my-can-nhac-danh-iran",
+ "decided_at": "2026-12-31T16:42:26+07:00",
+ "action": "ALERT",
+ "event": "NYT: ông Trump đang cân nhắc đánh lớn vào Iran trở lại, chưa quyết định",
  "why": [
-  "Người dùng muốn gồng xa hơn, đích 3.480 quá gần. Đáy ngày lớn kế tiếp là 3.426 (25/11), đặt TP 3.430 ngay trên.",
-  "Đo 2 năm nến giờ, giá dưới trung bình 50 ngày, SL 0,5 biên độ ngày: đích 1,6 biên độ trúng 23% trong 120 giờ, đích 0,9 trúng 46%; lời trung bình mỗi lần ngang nhau. Đích xa cần giữ lâu.",
-  "Khi giá xuống quanh 3.480 thì siết SL về giá vào để không để lời thành lỗ."
- ],
- "change_mind": "Giá vượt 3.590 là sai hướng. Bật mạnh ở 3.500 hoặc 3.480 kèm USD, lợi suất giảm thì chốt sớm."
+  "Dầu Brent tăng gần 4%, lợi suất Mỹ 10 năm có lúc vượt 5,1%. Vàng chưa bật theo, vẫn quanh 3.570.",
+  "Nếu Mỹ đánh thật, vàng có thể giật mạnh cả hai chiều: mua trú ẩn đẩy lên, dầu và lợi suất kéo xuống."
+ ]
 }
