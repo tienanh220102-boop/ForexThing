@@ -77,7 +77,7 @@
  ],
  "outbox": [],
  "error": null,
- "updated_at": 1798688748.284279,
+ "updated_at": 1798689663.2417393,
  "stats": {
   "n": 1,
   "wins": 0,
@@ -503,27 +503,25 @@
     "legs": [
      {
       "kind": "turn",
-      "touch": 3555,
-      "price": 3547,
-      "w": 0.2,
-      "sl": 3590,
-      "close": 15,
-      "armed": 1798685400
-     },
-     {
-      "kind": "turn",
       "touch": 3568,
-      "price": 3560,
-      "w": 0.3,
+      "price": 3567.77192,
+      "w": 0.5,
       "sl": 3590,
       "close": 15,
-      "armed": 1798686000
+      "armed": 1798686000,
+      "ok": 1798689300
      }
     ],
-    "fills": [],
+    "fills": [
+     {
+      "price": 3567.77192,
+      "w": 0.5,
+      "t": 1798689300
+     }
+    ],
     "sl": 3590,
     "tp": 3430,
-    "risk": 17.6,
+    "risk": 11.114039999999932,
     "hold": 120,
     "cancel_below": null,
     "cancel_above": null,
@@ -536,10 +534,13 @@
     "ref": 3523.16605,
     "hours": 0,
     "last_hour": null,
-    "last_t": 1798688400,
-    "status": "PENDING",
+    "last_t": 1798689300,
+    "status": "OPEN",
     "message_id": 1105,
-    "next": []
+    "next": [],
+    "opened_at": 1798689300,
+    "best": 3567.77192,
+    "worst": 3567.77192
    }
   ],
   "outbox": [],
@@ -819,9 +820,9 @@
    [
     "05:00 31/12",
     3526.3,
-    3567.9,
+    3576.9,
     3509.3,
-    3567.7
+    3567.8
    ]
   ],
   "h4": [
@@ -1115,19 +1116,12 @@
    [
     "09:00 31/12",
     3531.0,
-    3567.9,
+    3576.9,
     3529.7,
-    3567.7
+    3567.8
    ]
   ],
   "h1": [
-   [
-    "04:00 30/12",
-    3541.9,
-    3544.2,
-    3539.4,
-    3542.8
-   ],
    [
     "05:00 30/12",
     3542.9,
@@ -1330,10 +1324,17 @@
     3567.9,
     3529.7,
     3567.7
+   ],
+   [
+    "10:00 31/12",
+    3567.4,
+    3576.9,
+    3562.8,
+    3567.8
    ]
   ]
  },
- "tape_at": 1798686099.267132,
+ "tape_at": 1798689663.2417393,
  "ai_error": null,
  "last_view": {
   "at": 1798671698.1018097,
@@ -1347,7 +1348,7 @@
  },
  "last_day": 20818,
  "news": {
-  "at": 1798688748.284279,
+  "at": 1798689663.2417393,
   "trending_yahoo": [
    "BTC-USD",
    "MSTR",
@@ -1366,6 +1367,11 @@
    "HOOD"
   ],
   "tin": [
+   [
+    "10:41 31/12",
+    "Yahoo hàng hoá",
+    "DHT Holdings Posts a Record Quarter, Pays $1.45"
+   ],
    [
     "10:26 31/12",
     "CNBC",
@@ -1597,11 +1603,6 @@
     "Oil prices rise as trouble returns to the Strait of Hormuz"
    ],
    [
-    "05:12 31/12",
-    "Yahoo hàng hoá",
-    "Loonie weakens slightly amid climb in the U.S. dollar after hawkish Fed minutes"
-   ],
-   [
     "04:17 31/12",
     "CNBC",
     "Short-term Treasury yields inch lower as investors assess Fed minutes"
@@ -1669,7 +1670,7 @@
   ],
   "loi": []
  },
- "shock_check": 1798669847.5597007,
+ "shock_check": 1798689663.2417393,
  "shocks_sent": {
   "BZ=F": "2026-12-30"
  }
