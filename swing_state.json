@@ -77,7 +77,7 @@
  ],
  "outbox": [],
  "error": null,
- "updated_at": 1798749942.0570436,
+ "updated_at": 1798750874.8892577,
  "stats": {
   "n": 1,
   "wins": 0,
@@ -577,7 +577,7 @@
     "ref": 3568.73281,
     "hours": 0,
     "last_hour": null,
-    "last_t": 1798749600,
+    "last_t": 1798750500,
     "status": "PENDING",
     "message_id": 1110
    }
@@ -1388,7 +1388,7 @@
  },
  "last_day": 20818,
  "news": {
-  "at": 1798749942.0570436,
+  "at": 1798750874.8892577,
   "trending_yahoo": [
    "FCX",
    "WNW",
@@ -1408,9 +1408,44 @@
   ],
   "tin": [
    [
+    "03:48 01/01",
+    "CNBC",
+    "No Santa and a death cross: 2027 trading kicks off next week on tough footing"
+   ],
+   [
+    "03:41 01/01",
+    "Yahoo hàng hoá",
+    "Chemical Companies Face Another Tough Year Following 'Turbulent' 2026, TPH Says"
+   ],
+   [
     "03:39 01/01",
     "CNBC",
     "Dow tumbles nearly 500 points in final session of the year, S&P 500's 2026 gain cut to less than 7%: Live updates"
+   ],
+   [
+    "03:36 01/01",
+    "CNBC",
+    "Kalshi held in contempt for violating Washington state gambling law injunction"
+   ],
+   [
+    "03:34 01/01",
+    "Al Jazeera",
+    "Colombian president warns of ‘intensified offensive’ after new drone attack"
+   ],
+   [
+    "03:28 01/01",
+    "Al Jazeera",
+    "Gurez avalanche in Kashmir region reported days after it struck"
+   ],
+   [
+    "03:26 01/01",
+    "Yahoo thị trường",
+    "Update: US Equity Indexes Fall Amid Oil Price Surge, China Trade Tensions Over Vehicle Ban"
+   ],
+   [
+    "03:25 01/01",
+    "Yahoo thị trường",
+    "Is Dell Stock A Real Bargain After Its Drop?"
    ],
    [
     "03:15 01/01",
@@ -1533,11 +1568,6 @@
     "FCC approves second US data centre project in space"
    ],
    [
-    "02:05 01/01",
-    "CNBC",
-    "No Santa and a death cross: 2027 trading kicks off next week on tough footing"
-   ],
-   [
     "02:02 01/01",
     "Yahoo thị trường",
     "Big Tech’s $1.2 Trillion Spending Bill for 2027 Beats the Rest of the S&P 500 Put Together"
@@ -1549,33 +1579,18 @@
    ],
    [
     "01:38 01/01",
-    "Yahoo thị trường",
-    "The Company Behind Your Credit Score Is 2026’s Worst S&P 500 Stock. It Still Turned $1,000 Into More Than $4,500 in a Decade"
-   ],
-   [
-    "01:38 01/01",
     "Yahoo hàng hoá",
     "Big investing ideas for 2027 & inflation will be the biggest headache for the new year"
    ],
    [
     "01:35 01/01",
-    "Yahoo thị trường",
+    "Yahoo hàng hoá",
     "Update: Equities Fall Intraday; Oil Jumps Amid Reports Trump Mulls Iran Strikes"
    ],
    [
     "01:30 01/01",
     "Yahoo hàng hoá",
     "Why inflation will still be the Fed's biggest headache in 2027"
-   ],
-   [
-    "01:25 01/01",
-    "Yahoo hàng hoá",
-    "Sector Update: Energy Stocks Edge Lower Thursday Afternoon"
-   ],
-   [
-    "01:24 01/01",
-    "Yahoo hàng hoá",
-    "US Dollar Advances Against Canada's Loonie Amid Higher Rate Hike Expectations"
    ],
    [
     "01:20 01/01",
@@ -1593,11 +1608,6 @@
     "Pressure piles on Lebanon’s army to confront Hezbollah, keep civil peace"
    ],
    [
-    "01:01 01/01",
-    "Al Jazeera",
-    "World welcomes 2027 with fireworks, music and traditional ceremonies"
-   ],
-   [
     "00:53 01/01",
     "BBC",
     "At least 31 dead and dozens missing after avalanche buries Kashmir village"
@@ -1611,11 +1621,6 @@
     "00:09 01/01",
     "BBC",
     "Actor sues over Grand Theft Auto 6 character's resemblance to him"
-   ],
-   [
-    "00:06 01/01",
-    "Al Jazeera",
-    "2026 in review: Wars, elections and the year’s biggest stories"
    ],
    [
     "00:03 01/01",
@@ -1686,11 +1691,6 @@
     "14:20 31/12",
     "BBC",
     "Trump signs legislation to ban Chinese cars from US market"
-   ],
-   [
-    "13:00 31/12",
-    "CNBC",
-    "Booming pharma stocks face a testing year of cheaper GLP-1s, cancer trials, and patent cliffs"
    ]
   ],
   "loi": []

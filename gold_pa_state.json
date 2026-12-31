@@ -2832,10 +2832,9 @@
     "updated": 1798740931.88698
   },
   "data_health": {
-    "ok": true,
-    "ts": 1798749940.6676776,
-    "source": "twelvedata:XAU/USD",
-    "latest_bar_t": 1798749840
+    "ok": false,
+    "reason": "M1 feed is stale",
+    "ts": 1798750873.67517
   },
   "monitor": {
     "n": 5,
@@ -224652,19 +224651,11 @@
     "ts": 1798567249.497673
   },
   "data_watchdog": {
-    "consecutive": 0,
-    "since": null,
-    "last_reason": "EXECUTION_DATA_REJECTED provider HTTP 429",
+    "consecutive": 1,
+    "since": 1798750873.67517,
+    "last_reason": "EXECUTION_DATA_REJECTED M1 feed is stale",
     "alerted": false,
     "recent": [
-      [
-        1798663541.258768,
-        0
-      ],
-      [
-        1798664450.939215,
-        0
-      ],
       [
         1798665382.424226,
         0
@@ -225092,15 +225083,19 @@
       [
         1798749940.522969,
         0
+      ],
+      [
+        1798750873.67517,
+        1
       ]
     ]
   },
   "pa_report": {
-    "generated_at": 1798749940.677597,
+    "generated_at": 1798750873.826312,
     "week": {
       "label": "Tuần 26/12 - 01/01/2027",
       "start": 1798243200.0,
-      "end": 1798749940.677597,
+      "end": 1798750873.826312,
       "stats": {
         "issued": 0,
         "filled": 0,
@@ -225197,7 +225192,7 @@
     "month": {
       "label": "Tháng 01/2027",
       "start": 1798736400.0,
-      "end": 1798749940.677597,
+      "end": 1798750873.826312,
       "stats": {
         "issued": 0,
         "filled": 0,
@@ -225294,7 +225289,7 @@
     "all": {
       "label": "Từ khi bắt đầu sổ lệnh v2",
       "start": 0,
-      "end": 1798749940.677597,
+      "end": 1798750873.826312,
       "stats": {
         "issued": 9,
         "filled": 5,
