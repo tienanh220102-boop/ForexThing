@@ -77,7 +77,7 @@
  ],
  "outbox": [],
  "error": null,
- "updated_at": 1798732854.7551851,
+ "updated_at": 1798733241.5496042,
  "stats": {
   "n": 1,
   "wins": 0,
@@ -534,16 +534,63 @@
     "exit": 3590,
     "closed_at": 1798726800,
     "net_r": -1.0284449587057602
+   },
+   {
+    "id": "2026-12-31-sell-hoi-3608",
+    "slack": 0.03,
+    "dir": -1,
+    "created_at": 1798733241.5496042,
+    "valid_until": 1799073000.0,
+    "legs": [
+     {
+      "kind": "turn",
+      "touch": 3608,
+      "price": 3600,
+      "w": 0.35,
+      "sl": 3634,
+      "close": 15
+     },
+     {
+      "kind": "stop",
+      "price": 3507,
+      "w": 0.2,
+      "sl": 3540,
+      "close": 15,
+      "own": true
+     }
+    ],
+    "fills": [],
+    "sl": 3634,
+    "tp": 3430,
+    "risk": 18.5,
+    "hold": 120,
+    "cancel_below": null,
+    "cancel_above": null,
+    "why": [
+     "Lệnh bán 3.568 đã dính SL 3.590. Giá đang quanh 3.571, giữa vùng 3.509–3.623, nên không vào ngay.",
+     "Đỉnh hồi trên D1 vẫn thấp dần: 3.663, 3.643, 3.623. Chờ bán khi giá lên vùng 3.608–3.623 rồi quay đầu; hoặc khi nến 15 phút đóng thủng đáy hôm nay 3.509.",
+     "Lợi suất Mỹ 10 năm trên 5,1%, USD gần đỉnh 22 tháng, biên bản Fed nghiêng về tăng lãi suất tiếp: vẫn ép vàng.",
+     "Khối lượng nhỏ: vàng vẫn hồi dù dầu tăng 6% và lợi suất tăng, có thể đang có mua trú ẩn. Thị trường nghỉ 1/1 tới sáng 4/1, tin Mỹ đánh Iran có thể tạo khoảng trống giá; nếu đã khớp thì xét lại trước giờ nghỉ."
+    ],
+    "change_mind": "Giá vượt 3.634, tức chuỗi đỉnh thấp dần bị phá; hoặc Mỹ đánh Iran mà vàng tăng mạnh cùng dầu. Khi đó thôi bán, xét chiều mua.",
+    "ref": 3568.73281,
+    "hours": 0,
+    "last_hour": null,
+    "last_t": null,
+    "status": "PENDING",
+    "message_id": 1110
    }
   ],
   "outbox": [],
-  "seen": "2026-12-31-tin-my-can-nhac-danh-iran",
+  "seen": "2026-12-31-sell-hoi-3608",
   "note": {
-   "at": 1798710200.979817,
-   "action": "ALERT",
+   "at": 1798733241.5496042,
+   "action": "SELL",
    "why": [
-    "Dầu Brent tăng gần 4%, lợi suất Mỹ 10 năm có lúc vượt 5,1%. Vàng chưa bật theo, vẫn quanh 3.570.",
-    "Nếu Mỹ đánh thật, vàng có thể giật mạnh cả hai chiều: mua trú ẩn đẩy lên, dầu và lợi suất kéo xuống."
+    "Lệnh bán 3.568 đã dính SL 3.590. Giá đang quanh 3.571, giữa vùng 3.509–3.623, nên không vào ngay.",
+    "Đỉnh hồi trên D1 vẫn thấp dần: 3.663, 3.643, 3.623. Chờ bán khi giá lên vùng 3.608–3.623 rồi quay đầu; hoặc khi nến 15 phút đóng thủng đáy hôm nay 3.509.",
+    "Lợi suất Mỹ 10 năm trên 5,1%, USD gần đỉnh 22 tháng, biên bản Fed nghiêng về tăng lãi suất tiếp: vẫn ép vàng.",
+    "Khối lượng nhỏ: vàng vẫn hồi dù dầu tăng 6% và lợi suất tăng, có thể đang có mua trú ẩn. Thị trường nghỉ 1/1 tới sáng 4/1, tin Mỹ đánh Iran có thể tạo khoảng trống giá; nếu đã khớp thì xét lại trước giờ nghỉ."
    ]
   },
   "error": null,
@@ -574,7 +621,8 @@
    "2026-12-31-tin-ngung-ban-nga-ukraine",
    "2026-12-31-sell-hoi-3555-3568",
    "2026-12-31-dich-3430",
-   "2026-12-31-tin-my-can-nhac-danh-iran"
+   "2026-12-31-tin-my-can-nhac-danh-iran",
+   "2026-12-31-sell-hoi-3608"
   ],
   "queued": null,
   "alerts": [
@@ -1339,7 +1387,7 @@
  },
  "last_day": 20818,
  "news": {
-  "at": 1798732854.7551851,
+  "at": 1798733241.5496042,
   "trending_yahoo": [
    "FCX",
    "TGB",
@@ -1358,6 +1406,16 @@
    "TONX"
   ],
   "tin": [
+   [
+    "23:03 31/12",
+    "Al Jazeera",
+    "700 prisoners freed in final Russia-Ukraine exchange of 2026"
+   ],
+   [
+    "22:49 31/12",
+    "Al Jazeera",
+    "MSF France president calls Israel’s UNICEF board seat ‘unacceptable’"
+   ],
    [
     "22:45 31/12",
     "Yahoo thị trường",
@@ -1572,16 +1630,6 @@
     "19:27 31/12",
     "CNBC",
     "Bombshell court ruling takes down one of crypto’s hottest trades"
-   ],
-   [
-    "19:12 31/12",
-    "Al Jazeera",
-    "Tehran says scientists assassinated: Israel’s history of killings in Iran"
-   ],
-   [
-    "18:31 31/12",
-    "Al Jazeera",
-    "Mohamed Salah Avenue: Mayor defends call to rename street after footballer"
    ],
    [
     "18:22 31/12",
