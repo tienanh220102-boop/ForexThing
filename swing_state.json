@@ -77,7 +77,7 @@
  ],
  "outbox": [],
  "error": null,
- "updated_at": 1798677941.1694827,
+ "updated_at": 1798678852.2463496,
  "stats": {
   "n": 1,
   "wins": 0,
@@ -534,7 +534,7 @@
     "ref": 3523.16605,
     "hours": 0,
     "last_hour": null,
-    "last_t": 1798677600,
+    "last_t": 1798678500,
     "status": "PENDING",
     "message_id": 1105
    }
@@ -603,8 +603,8 @@
  "tape": {
   "d1": [
    [
-    "15:00 19/11",
-    3736.9,
+    "16:00 19/11",
+    3736.8,
     3741.5,
     3621.0,
     3625.0
@@ -817,7 +817,7 @@
     3526.3,
     3546.0,
     3516.5,
-    3521.8
+    3520.7
    ]
   ],
   "h4": [
@@ -1113,17 +1113,10 @@
     3526.3,
     3546.0,
     3516.5,
-    3521.8
+    3520.7
    ]
   ],
   "h1": [
-   [
-    "01:00 30/12",
-    3549.7,
-    3552.7,
-    3544.8,
-    3547.7
-   ],
    [
     "02:00 30/12",
     3547.3,
@@ -1326,10 +1319,17 @@
     3546.0,
     3516.5,
     3521.8
+   ],
+   [
+    "07:00 31/12",
+    3522.4,
+    3525.8,
+    3517.5,
+    3520.7
    ]
   ]
  },
- "tape_at": 1798675264.7254624,
+ "tape_at": 1798678852.2463496,
  "ai_error": null,
  "last_view": {
   "at": 1798671698.1018097,
@@ -1343,7 +1343,7 @@
  },
  "last_day": 20818,
  "news": {
-  "at": 1798677941.1694827,
+  "at": 1798678852.2463496,
   "trending_yahoo": [
    "BB",
    "CRWD",
@@ -1363,6 +1363,11 @@
   ],
   "tin": [
    [
+    "08:00 31/12",
+    "BBC",
+    "Organisers halt Rose Parade as California pummelled by relentless storm"
+   ],
+   [
     "07:44 31/12",
     "CNBC",
     "Stock futures are flat as traders limp into final trading day of 2026: Live updates"
@@ -1376,6 +1381,16 @@
     "07:40 31/12",
     "CNBC",
     "Judge rejects Google, Meta, TikTok bid to block California youth social media law"
+   ],
+   [
+    "07:37 31/12",
+    "Yahoo thị trường",
+    "Why Rubrik Stock Crushed the Market on Wednesday"
+   ],
+   [
+    "07:37 31/12",
+    "Yahoo hàng hoá",
+    "Oil royalty company unveils $250 million buyback after major overhaul"
    ],
    [
     "07:30 31/12",
@@ -1508,11 +1523,6 @@
     "PPL (PPL) Falls More Steeply Than Broader Market: What Investors Need to Know"
    ],
    [
-    "05:15 31/12",
-    "Yahoo thị trường",
-    "Dominion Energy (D) Suffers a Larger Drop Than the General Market: Key Insights"
-   ],
-   [
     "05:12 31/12",
     "Yahoo hàng hoá",
     "Loonie weakens slightly amid climb in the U.S. dollar after hawkish Fed minutes"
@@ -1551,11 +1561,6 @@
     "04:17 31/12",
     "CNBC",
     "Short-term Treasury yields inch lower as investors assess Fed minutes"
-   ],
-   [
-    "04:07 31/12",
-    "Yahoo hàng hoá",
-    "Sector Update: Energy Stocks Lower in Late Afternoon Trading"
    ],
    [
     "04:03 31/12",
@@ -1606,11 +1611,6 @@
     "01:24 31/12",
     "CNBC",
     "Google says the Gemini hack was material. It hasn’t said why"
-   ],
-   [
-    "01:09 31/12",
-    "BBC",
-    "California reels from another winter storm as New Year's parade faces uncertainty"
    ],
    [
     "01:02 31/12",
