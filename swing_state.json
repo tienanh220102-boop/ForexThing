@@ -77,7 +77,7 @@
  ],
  "outbox": [],
  "error": null,
- "updated_at": 1798740932.9964144,
+ "updated_at": 1798741847.0134268,
  "stats": {
   "n": 1,
   "wins": 0,
@@ -577,7 +577,7 @@
     "ref": 3568.73281,
     "hours": 0,
     "last_hour": null,
-    "last_t": 1798740600,
+    "last_t": 1798741500,
     "status": "PENDING",
     "message_id": 1110
    }
@@ -1388,7 +1388,7 @@
  },
  "last_day": 20818,
  "news": {
-  "at": 1798740932.9964144,
+  "at": 1798741847.0134268,
   "trending_yahoo": [
    "FCX",
    "ANT",
@@ -1408,9 +1408,19 @@
   ],
   "tin": [
    [
+    "01:24 01/01",
+    "Yahoo hàng hoá",
+    "US Dollar Advances Against Canada's Loonie Amid Higher Rate Hike Expectations"
+   ],
+   [
     "01:04 01/01",
     "CNBC",
     "Dow tumbles 600 points during final session, S&P 500's 2026 gain cut to less than 6%: Live updates"
+   ],
+   [
+    "01:02 01/01",
+    "Yahoo thị trường",
+    "This Boring Dollar Fund Beat the S&P 500 in 2026"
    ],
    [
     "00:57 01/01",
@@ -1523,11 +1533,6 @@
     "Oil prices jump 6% on report Trump is weighing major new strikes on Iran, heads for biggest annual gain in 5 years"
    ],
    [
-    "23:51 31/12",
-    "Yahoo hàng hoá",
-    "Allenhouse Metals Launches Gold-to-Silver Ratio Accumulation Strategy"
-   ],
-   [
     "23:40 31/12",
     "Yahoo thị trường",
     "Snap Stock's Real Test Is Its February Ad Sales"
@@ -1556,11 +1561,6 @@
     "23:24 31/12",
     "Yahoo thị trường",
     "Wall Street Bets on a Strong 2027 Despite Cracks in the AI Boom"
-   ],
-   [
-    "23:20 31/12",
-    "Yahoo thị trường",
-    "eBay Stock Could Fall Further If The Market Turns"
    ],
    [
     "23:12 31/12",
