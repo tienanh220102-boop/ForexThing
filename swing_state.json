@@ -77,7 +77,7 @@
  ],
  "outbox": [],
  "error": null,
- "updated_at": 1798705849.9880624,
+ "updated_at": 1798706741.0762491,
  "stats": {
   "n": 1,
   "wins": 0,
@@ -523,7 +523,7 @@
     "ref": 3523.16605,
     "hours": 5,
     "last_hour": 499640,
-    "last_t": 1798705500,
+    "last_t": 1798706400,
     "status": "OPEN",
     "message_id": 1105,
     "next": [],
@@ -1337,7 +1337,7 @@
  },
  "last_day": 20818,
  "news": {
-  "at": 1798705849.9880624,
+  "at": 1798706741.0762491,
   "trending_yahoo": [
    "BTC-USD",
    "MSTR",
@@ -1357,6 +1357,31 @@
   ],
   "tin": [
    [
+    "15:40 31/12",
+    "CNBC",
+    "Oil prices jump on report Trump is weighing major new strikes on Iran, heads for biggest annual gain in 5 years"
+   ],
+   [
+    "15:39 31/12",
+    "Al Jazeera",
+    "Oil prices spike after reports Trump considering new strikes on Iran"
+   ],
+   [
+    "15:36 31/12",
+    "Al Jazeera",
+    "Hezbollah protesters block roads near Lebanon’s central bank"
+   ],
+   [
+    "15:35 31/12",
+    "BBC",
+    "Exhausted Cubans want lives to improve but question whether US strikes will help"
+   ],
+   [
+    "15:30 31/12",
+    "Al Jazeera",
+    "Dozens killed after tour bus plunges down slope in Turkiye"
+   ],
+   [
     "15:27 31/12",
     "BBC",
     "Nigerian singer Seyi Vibez apologises to fans after concert no-show sparks deadly rampage"
@@ -1365,11 +1390,6 @@
     "15:06 31/12",
     "Al Jazeera",
     "Al Jazeera mourns cameraman Eltayib Hassan killed in Sudan strike"
-   ],
-   [
-    "15:05 31/12",
-    "CNBC",
-    "Stock futures fall as traders limp into final trading day of 2026: Live updates"
    ],
    [
     "15:02 31/12",
@@ -1384,12 +1404,17 @@
    [
     "14:46 31/12",
     "Al Jazeera",
-    "Heaviest snowfall in decades kills at least 25 people in Kashmir"
+    "Dozens feared dead as avalanche hits India-administered Kashmir’s village"
    ],
    [
     "14:24 31/12",
     "Al Jazeera",
     "Who can hold the US accountable for the Havana strike?"
+   ],
+   [
+    "14:24 31/12",
+    "Yahoo hàng hoá",
+    "Company News for Dec 31, 2026"
    ],
    [
     "14:23 31/12",
@@ -1447,24 +1472,9 @@
     "Cape Verde, Antonelli, Valkyries and more: Top six sports moments of 2026"
    ],
    [
-    "13:53 31/12",
-    "Al Jazeera",
-    "Trump signs order banning money transfers to Somalia from or through US"
-   ],
-   [
     "13:49 31/12",
     "BBC",
     "New year ceasefire between Russia and Ukraine appears to be holding"
-   ],
-   [
-    "13:48 31/12",
-    "Al Jazeera",
-    "Israel killed one Palestinian every six hours in 2026, B’Tselem says"
-   ],
-   [
-    "13:44 31/12",
-    "Al Jazeera",
-    "Why is Palestine uniting football’s fiercest rivals?"
    ],
    [
     "13:32 31/12",
@@ -1602,11 +1612,6 @@
     "Inside India newsletter: Gold’s worst drop since 2013 puts India’s booming loan industry at risk"
    ],
    [
-    "07:10 31/12",
-    "Yahoo hàng hoá",
-    "Kosmos Energy (KOS) Stock Faces Mixed Analyst Target Changes As Fair Value Edges Lower"
-   ],
-   [
     "06:17 31/12",
     "BBC",
     "The 'quiet' Indian films that made a mark in 2026"
@@ -1645,11 +1650,6 @@
     "01:49 31/12",
     "BBC",
     "Analysis: Vance and Rubio navigate 2028 election tightrope after Cuba attack"
-   ],
-   [
-    "01:02 31/12",
-    "BBC",
-    "Snapchat owner agrees to pay up to $500m in US child safety settlement"
    ]
   ],
   "loi": []
