@@ -77,7 +77,7 @@
  ],
  "outbox": [],
  "error": null,
- "updated_at": 1798675264.7254624,
+ "updated_at": 1798676141.6343546,
  "stats": {
   "n": 1,
   "wins": 0,
@@ -534,7 +534,7 @@
     "ref": 3523.16605,
     "hours": 0,
     "last_hour": null,
-    "last_t": 1798674900,
+    "last_t": 1798675800,
     "status": "PENDING",
     "message_id": 1105
    }
@@ -1343,29 +1343,44 @@
  },
  "last_day": 20818,
  "news": {
-  "at": 1798675264.7254624,
+  "at": 1798676141.6343546,
   "trending_yahoo": [
    "BB",
-   "PLTR",
    "CRWD",
    "BTC-USD",
-   "USO",
-   "RBRK",
+   "PLTR",
    "MSTR",
-   "RGC",
+   "RBRK",
+   "USO",
    "ABT",
-   "^GSPC",
    "SNAP",
+   "IBIT",
+   "RGC",
+   "CRH",
+   "NET",
    "AVPT",
-   "BUG",
-   "NTSK",
-   "NET"
+   "KER.PA"
   ],
   "tin": [
+   [
+    "07:05 31/12",
+    "Yahoo thị trường",
+    "4 Financial Stocks to Buy That Rose in 2022 While the Fed Raised Rates 7 Times"
+   ],
    [
     "06:59 31/12",
     "CNBC",
     "Stock futures are flat as traders limp into final trading day of 2026: Live updates"
+   ],
+   [
+    "06:52 31/12",
+    "Yahoo hàng hoá",
+    "A Mechanic Bought One Gold Coin With His Tax Refund Every April From 2005 to 2015. Now 70, He Has 11 Coins That Cost About $11,700 and Are Worth About $40,000"
+   ],
+   [
+    "06:51 31/12",
+    "Yahoo thị trường",
+    "S&P 500, Nasdaq Drop For Third Session Amid Broader Tech Weakness, While Fed Minutes Reveal Lingering Inflation — ANT, UBER, INTC, NVDA, SPCX In Focus"
    ],
    [
     "06:29 31/12",
@@ -1458,16 +1473,6 @@
     "Dominion Energy (D) Suffers a Larger Drop Than the General Market: Key Insights"
    ],
    [
-    "05:15 31/12",
-    "Yahoo thị trường",
-    "Why M/I Homes (MHO) Dipped More Than Broader Market Today"
-   ],
-   [
-    "05:15 31/12",
-    "Yahoo thị trường",
-    "Kraft Heinz (KHC) Suffers a Larger Drop Than the General Market: Key Insights"
-   ],
-   [
     "05:12 31/12",
     "Yahoo hàng hoá",
     "Loonie weakens slightly amid climb in the U.S. dollar after hawkish Fed minutes"
@@ -1536,11 +1541,6 @@
     "03:55 31/12",
     "Al Jazeera",
     "Lawmakers call on Israel to release Palestinian US citizen Hatem Mohtaseb"
-   ],
-   [
-    "03:42 31/12",
-    "Yahoo hàng hoá",
-    "Sector Update: Energy"
    ],
    [
     "03:41 31/12",
