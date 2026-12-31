@@ -77,7 +77,7 @@
  ],
  "outbox": [],
  "error": null,
- "updated_at": 1798702246.663719,
+ "updated_at": 1798703142.212428,
  "stats": {
   "n": 1,
   "wins": 0,
@@ -523,7 +523,7 @@
     "ref": 3523.16605,
     "hours": 4,
     "last_hour": 499639,
-    "last_t": 1798701900,
+    "last_t": 1798702800,
     "status": "OPEN",
     "message_id": 1105,
     "next": [],
@@ -1337,7 +1337,7 @@
  },
  "last_day": 20818,
  "news": {
-  "at": 1798702246.663719,
+  "at": 1798703142.212428,
   "trending_yahoo": [
    "BTC-USD",
    "MSTR",
@@ -1356,6 +1356,11 @@
    "SPY"
   ],
   "tin": [
+   [
+    "14:24 31/12",
+    "Al Jazeera",
+    "Who can hold the US accountable for the Havana strike?"
+   ],
    [
     "14:23 31/12",
     "Yahoo hàng hoá",
@@ -1435,11 +1440,6 @@
     "13:24 31/12",
     "Al Jazeera",
     "Brazil’s president dismisses US claims about Cuba’s drone programme"
-   ],
-   [
-    "13:01 31/12",
-    "Al Jazeera",
-    "Lando Norris, Olympic champions recognised in UK’s New Year Honours list"
    ],
    [
     "13:00 31/12",
