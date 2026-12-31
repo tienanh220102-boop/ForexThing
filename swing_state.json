@@ -77,7 +77,7 @@
  ],
  "outbox": [],
  "error": null,
- "updated_at": 1798679745.1810431,
+ "updated_at": 1798680664.6652794,
  "stats": {
   "n": 1,
   "wins": 0,
@@ -534,7 +534,7 @@
     "ref": 3523.16605,
     "hours": 0,
     "last_hour": null,
-    "last_t": 1798679400,
+    "last_t": 1798680300,
     "status": "PENDING",
     "message_id": 1105
    }
@@ -1343,7 +1343,7 @@
  },
  "last_day": 20818,
  "news": {
-  "at": 1798679745.1810431,
+  "at": 1798680664.6652794,
   "trending_yahoo": [
    "BTC-USD",
    "BB",
@@ -1363,9 +1363,44 @@
   ],
   "tin": [
    [
+    "08:21 31/12",
+    "Yahoo thị trường",
+    "Is The Stock Market Open On New Year’s Eve? Here Are NYSE, Nasdaq Trading Hours Heading Into 2027"
+   ],
+   [
+    "08:20 31/12",
+    "Yahoo thị trường",
+    "Prediction: A $1.5 Trillion Bubble Will Burst in 2027 and Bring President Donald Trump's Bull Market to a Screeching Halt"
+   ],
+   [
+    "08:16 31/12",
+    "BBC",
+    "Bishop says more than 30 Christians beheaded in Mozambique"
+   ],
+   [
+    "08:10 31/12",
+    "Yahoo hàng hoá",
+    "Eldorado Gold (TSX:ELD) Stock Gets Fair Value Trim As Analysts Turn More Measured"
+   ],
+   [
     "08:09 31/12",
     "BBC",
     "California's Rose Parade postponed for first time ever over relentless storm"
+   ],
+   [
+    "08:04 31/12",
+    "Yahoo thị trường",
+    "Cipher Digital Is No Longer Just A Bitcoin Miner"
+   ],
+   [
+    "08:02 31/12",
+    "Yahoo thị trường",
+    "U.S. stock futures steady after Wall Street’s third straight decline"
+   ],
+   [
+    "08:01 31/12",
+    "Yahoo thị trường",
+    "If a Stock Market Crash Does Hit in 2027, History Says How This Kind of Year Tends to Finish"
    ],
    [
     "07:45 31/12",
@@ -1396,11 +1431,6 @@
     "07:37 31/12",
     "Yahoo hàng hoá",
     "Oil royalty company unveils $250 million buyback after major overhaul"
-   ],
-   [
-    "07:30 31/12",
-    "Al Jazeera",
-    "California hit with record breaking storm, impacting millions"
    ],
    [
     "07:24 31/12",
@@ -1489,13 +1519,8 @@
    ],
    [
     "05:35 31/12",
-    "Yahoo thị trường",
+    "Yahoo hàng hoá",
     "Stock Market Today, Dec. 30: Markets Slide, but Cybersecurity Stocks Gain"
-   ],
-   [
-    "05:33 31/12",
-    "Yahoo thị trường",
-    "Micron stock has a 2027 pricing problem"
    ],
    [
     "05:21 31/12",
@@ -1511,21 +1536,6 @@
     "05:17 31/12",
     "Yahoo hàng hoá",
     "Oil prices rise as trouble returns to the Strait of Hormuz"
-   ],
-   [
-    "05:15 31/12",
-    "Yahoo thị trường",
-    "Why the Market Dipped But Tilray Brands, Inc. (TLRY) Gained Today"
-   ],
-   [
-    "05:15 31/12",
-    "Yahoo thị trường",
-    "Waste Management (WM) Declines More Than Market: Some Information for Investors"
-   ],
-   [
-    "05:15 31/12",
-    "Yahoo thị trường",
-    "PPL (PPL) Falls More Steeply Than Broader Market: What Investors Need to Know"
    ],
    [
     "05:12 31/12",
@@ -1558,11 +1568,6 @@
     "US Stocks Fall For Third Day as Tech Drops on Mounting AI Worry"
    ],
    [
-    "04:24 31/12",
-    "Yahoo hàng hoá",
-    "Latest drop in US stocks dims 'Santa Claus rally' hopes"
-   ],
-   [
     "04:17 31/12",
     "CNBC",
     "Short-term Treasury yields inch lower as investors assess Fed minutes"
@@ -1581,6 +1586,11 @@
     "04:00 31/12",
     "Al Jazeera",
     "Will the US strike on Cuba bolster China’s claim on Taiwan?"
+   ],
+   [
+    "03:55 31/12",
+    "Al Jazeera",
+    "Lawmakers call on Israel to release Palestinian US citizen Hatem Mohtaseb"
    ],
    [
     "02:59 31/12",
@@ -1651,11 +1661,6 @@
     "23:12 30/12",
     "BBC",
     "Cuba 'will not kneel before the empire', President Díaz-Canel says"
-   ],
-   [
-    "22:35 30/12",
-    "BBC",
-    "Bishop says more than 30 Christians beheaded in Mozambique"
    ]
   ],
   "loi": []
