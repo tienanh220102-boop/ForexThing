@@ -77,7 +77,7 @@
  ],
  "outbox": [],
  "error": null,
- "updated_at": 1798706741.0762491,
+ "updated_at": 1798707656.2714348,
  "stats": {
   "n": 1,
   "wins": 0,
@@ -523,12 +523,12 @@
     "ref": 3523.16605,
     "hours": 5,
     "last_hour": 499640,
-    "last_t": 1798706400,
+    "last_t": 1798707300,
     "status": "OPEN",
     "message_id": 1105,
     "next": [],
     "opened_at": 1798689300,
-    "best": 3557.70599,
+    "best": 3555.71895,
     "worst": 3578.32964
    }
   ],
@@ -597,9 +597,9 @@
  "tape": {
   "d1": [
    [
-    "23:00 19/11",
-    3677.0,
-    3691.3,
+    "00:00 20/11",
+    3685.7,
+    3690.3,
     3621.0,
     3625.0
    ],
@@ -811,7 +811,7 @@
     3526.3,
     3578.3,
     3509.3,
-    3563.0
+    3558.6
    ]
   ],
   "h4": [
@@ -1106,18 +1106,11 @@
     "13:00 31/12",
     3569.7,
     3573.1,
-    3559.7,
-    3563.0
+    3555.7,
+    3558.6
    ]
   ],
   "h1": [
-   [
-    "09:00 30/12",
-    3554.2,
-    3554.5,
-    3545.2,
-    3554.4
-   ],
    [
     "10:00 30/12",
     3554.1,
@@ -1320,10 +1313,17 @@
     3573.1,
     3559.7,
     3563.0
+   ],
+   [
+    "15:00 31/12",
+    3561.2,
+    3567.1,
+    3555.7,
+    3558.6
    ]
   ]
  },
- "tape_at": 1798704064.476115,
+ "tape_at": 1798707656.2714348,
  "ai_error": null,
  "last_view": {
   "at": 1798671698.1018097,
@@ -1337,7 +1337,7 @@
  },
  "last_day": 20818,
  "news": {
-  "at": 1798706741.0762491,
+  "at": 1798707656.2714348,
   "trending_yahoo": [
    "BTC-USD",
    "MSTR",
@@ -1356,6 +1356,16 @@
    "SCCO"
   ],
   "tin": [
+   [
+    "15:54 31/12",
+    "Yahoo hàng hoá",
+    "Nativo Resources jumps as first cash lands for Peruvian gold plant"
+   ],
+   [
+    "15:48 31/12",
+    "BBC",
+    "Dozens feared dead after avalanche buries Kashmir village"
+   ],
    [
     "15:40 31/12",
     "CNBC",
@@ -1602,11 +1612,6 @@
     "Judge rejects Google, Meta, TikTok bid to block California youth social media law"
    ],
    [
-    "07:37 31/12",
-    "Yahoo hàng hoá",
-    "Oil royalty company unveils $250 million buyback after major overhaul"
-   ],
-   [
     "07:24 31/12",
     "CNBC",
     "Inside India newsletter: Gold’s worst drop since 2013 puts India’s booming loan industry at risk"
@@ -1645,16 +1650,11 @@
     "02:17 31/12",
     "BBC",
     "Bonding at Bite Club: The shark attack survivor group you hope to never join"
-   ],
-   [
-    "01:49 31/12",
-    "BBC",
-    "Analysis: Vance and Rubio navigate 2028 election tightrope after Cuba attack"
    ]
   ],
   "loi": []
  },
- "shock_check": 1798704064.476115,
+ "shock_check": 1798707656.2714348,
  "shocks_sent": {
   "BZ=F": "2026-12-30"
  }
