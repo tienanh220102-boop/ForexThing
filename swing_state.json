@@ -77,7 +77,7 @@
  ],
  "outbox": [],
  "error": null,
- "updated_at": 1798755342.8455684,
+ "updated_at": 1798756243.074482,
  "stats": {
   "n": 1,
   "wins": 0,
@@ -577,7 +577,7 @@
     "ref": 3568.73281,
     "hours": 0,
     "last_hour": null,
-    "last_t": 1798755000,
+    "last_t": 1798755900,
     "status": "PENDING",
     "message_id": 1110
    }
@@ -1388,7 +1388,7 @@
  },
  "last_day": 20818,
  "news": {
-  "at": 1798755342.8455684,
+  "at": 1798756243.074482,
   "trending_yahoo": [
    "^GSPC",
    "WNW",
@@ -1408,9 +1408,34 @@
   ],
   "tin": [
    [
+    "05:06 01/01",
+    "Yahoo thị trường",
+    "How major US stock indexes fared Thursday 12/31/2026"
+   ],
+   [
+    "05:06 01/01",
+    "CNBC",
+    "Trump hikes Canada auto tariffs to 35%"
+   ],
+   [
     "05:01 01/01",
     "BBC",
     "Fireworks, drones and bell tolling at new year celebrations across the world"
+   ],
+   [
+    "05:00 01/01",
+    "Yahoo hàng hoá",
+    "Lundin Gold Share Capital and Voting Rights Update"
+   ],
+   [
+    "04:56 01/01",
+    "Yahoo thị trường",
+    "Update: Equities Fall on Last Day of 2026 as Oil Jumps"
+   ],
+   [
+    "04:54 01/01",
+    "Yahoo thị trường",
+    "Stocks slide to end a bumpy 2026 — as S&P 500 marks worst return in three years"
    ],
    [
     "04:49 01/01",
@@ -1548,11 +1573,6 @@
     "Update: US Equity Indexes Fall Amid Oil Price Surge, China Trade Tensions Over Vehicle Ban"
    ],
    [
-    "03:25 01/01",
-    "Yahoo thị trường",
-    "Is Dell Stock A Real Bargain After Its Drop?"
-   ],
-   [
     "03:15 01/01",
     "BBC",
     "Russia and Ukraine exchange more prisoners as new year ceasefire holds despite claims of violations"
@@ -1574,23 +1594,8 @@
    ],
    [
     "03:00 01/01",
-    "Yahoo thị trường",
-    "How the Mag 7 became the Lag 7 in 2026"
-   ],
-   [
-    "03:00 01/01",
-    "Yahoo thị trường",
+    "Yahoo hàng hoá",
     "Sector Update: Energy Stocks Mixed Late Afternoon"
-   ],
-   [
-    "03:00 01/01",
-    "Yahoo hàng hoá",
-    "BC-OILS"
-   ],
-   [
-    "03:00 01/01",
-    "Yahoo hàng hoá",
-    "BC-Gold-Silver"
    ],
    [
     "02:53 01/01",
@@ -1671,11 +1676,6 @@
     "19:27 31/12",
     "CNBC",
     "Bombshell court ruling takes down one of crypto’s hottest trades"
-   ],
-   [
-    "18:22 31/12",
-    "CNBC",
-    "Wall Street's last test of 2026"
    ],
    [
     "18:08 31/12",
