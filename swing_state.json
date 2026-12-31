@@ -77,7 +77,7 @@
  ],
  "outbox": [],
  "error": null,
- "updated_at": 1798731939.845855,
+ "updated_at": 1798732854.7551851,
  "stats": {
   "n": 1,
   "wins": 0,
@@ -1339,7 +1339,7 @@
  },
  "last_day": 20818,
  "news": {
-  "at": 1798731939.845855,
+  "at": 1798732854.7551851,
   "trending_yahoo": [
    "FCX",
    "TGB",
@@ -1362,6 +1362,31 @@
     "22:45 31/12",
     "Yahoo thị trường",
     "Wall Street sees S&P 500 rising in 2027 — but it's split on how high it can go"
+   ],
+   [
+    "22:45 31/12",
+    "Yahoo thị trường",
+    "Your 'Safe' NRG Stock Now Falls With Nvidia"
+   ],
+   [
+    "22:45 31/12",
+    "Yahoo thị trường",
+    "Why SentinelOne's Losses Matter More Than Its Jump"
+   ],
+   [
+    "22:44 31/12",
+    "Al Jazeera",
+    "Palestinian-American detained by Israel on hunger strike, says family"
+   ],
+   [
+    "22:42 31/12",
+    "Yahoo thị trường",
+    "Tesla Stock Has Fallen 16% From Its High. History Offers a Warning for 2027"
+   ],
+   [
+    "22:36 31/12",
+    "Al Jazeera",
+    "US unemployment claims rise slightly as states recover from system breaches"
    ],
    [
     "22:34 31/12",
@@ -1440,7 +1465,7 @@
    ],
    [
     "22:02 31/12",
-    "Yahoo thị trường",
+    "Yahoo hàng hoá",
     "Stock Market Today: Dow, S&P 500, and Nasdaq in Focus This Morning"
    ],
    [
@@ -1480,11 +1505,6 @@
    ],
    [
     "21:42 31/12",
-    "Yahoo thị trường",
-    "Palantir Stock Has Nearly Doubled From Its June Low. Time to Take Profits?"
-   ],
-   [
-    "21:42 31/12",
     "CNBC",
     "10-year Treasury yield jumps above 5.1% as oil rallies on Iran report"
    ],
@@ -1492,11 +1512,6 @@
     "21:38 31/12",
     "CNBC",
     "China rehearsed keeping U.S. forces out of a Taiwan conflict, Pentagon says"
-   ],
-   [
-    "21:33 31/12",
-    "Yahoo thị trường",
-    "FTSE 100 beats Wall Street as Nvidia scandal roils tech sector"
    ],
    [
     "20:55 31/12",
@@ -1567,16 +1582,6 @@
     "18:31 31/12",
     "Al Jazeera",
     "Mohamed Salah Avenue: Mayor defends call to rename street after footballer"
-   ],
-   [
-    "18:29 31/12",
-    "Al Jazeera",
-    "Turkiye expects return to F-35 programme after removal of S-400s"
-   ],
-   [
-    "18:28 31/12",
-    "Al Jazeera",
-    "Man kills 9-year-old Roma girl in Hungary after alleged racist threats"
    ],
    [
     "18:22 31/12",
