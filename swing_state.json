@@ -77,7 +77,7 @@
  ],
  "outbox": [],
  "error": null,
- "updated_at": 1798710096.1862612,
+ "updated_at": 1798710200.979817,
  "stats": {
   "n": 1,
   "wins": 0,
@@ -533,14 +533,13 @@
    }
   ],
   "outbox": [],
-  "seen": "2026-12-31-dich-3430",
+  "seen": "2026-12-31-tin-my-can-nhac-danh-iran",
   "note": {
-   "at": 1798683878.1939483,
-   "action": "UPDATE",
+   "at": 1798710200.979817,
+   "action": "ALERT",
    "why": [
-    "Người dùng muốn gồng xa hơn, đích 3.480 quá gần. Đáy ngày lớn kế tiếp là 3.426 (25/11), đặt TP 3.430 ngay trên.",
-    "Đo 2 năm nến giờ, giá dưới trung bình 50 ngày, SL 0,5 biên độ ngày: đích 1,6 biên độ trúng 23% trong 120 giờ, đích 0,9 trúng 46%; lời trung bình mỗi lần ngang nhau. Đích xa cần giữ lâu.",
-    "Khi giá xuống quanh 3.480 thì siết SL về giá vào để không để lời thành lỗ."
+    "Dầu Brent tăng gần 4%, lợi suất Mỹ 10 năm có lúc vượt 5,1%. Vàng chưa bật theo, vẫn quanh 3.570.",
+    "Nếu Mỹ đánh thật, vàng có thể giật mạnh cả hai chiều: mua trú ẩn đẩy lên, dầu và lợi suất kéo xuống."
    ]
   },
   "error": null,
@@ -570,7 +569,8 @@
    "2026-12-30-dich-3480-gong",
    "2026-12-31-tin-ngung-ban-nga-ukraine",
    "2026-12-31-sell-hoi-3555-3568",
-   "2026-12-31-dich-3430"
+   "2026-12-31-dich-3430",
+   "2026-12-31-tin-my-can-nhac-danh-iran"
   ],
   "queued": null,
   "alerts": [
@@ -588,6 +588,11 @@
     "at": 1798668403.9324384,
     "id": "2026-12-31-tin-ngung-ban-nga-ukraine",
     "event": "Ngừng bắn Nga–Ukraine 48 giờ dịp năm mới có hiệu lực từ 04:01 31/12 giờ VN, Mỹ làm trung gian"
+   },
+   {
+    "at": 1798710200.979817,
+    "id": "2026-12-31-tin-my-can-nhac-danh-iran",
+    "event": "NYT: ông Trump đang cân nhắc đánh lớn vào Iran trở lại, chưa quyết định"
    }
   ],
   "brain": {
@@ -1337,7 +1342,7 @@
  },
  "last_day": 20818,
  "news": {
-  "at": 1798710096.1862612,
+  "at": 1798710200.979817,
   "trending_yahoo": [
    "BTC-USD",
    "PLTR",
@@ -1360,6 +1365,11 @@
     "16:34 31/12",
     "BBC",
     "Dozens feared dead after avalanche buries Kashmir village"
+   ],
+   [
+    "16:22 31/12",
+    "Yahoo thị trường",
+    "Is a Reckoning Coming for the Second-Priciest Stock Market in 2027? History Couldn't Be Any Clearer."
    ],
    [
     "16:10 31/12",
@@ -1610,11 +1620,6 @@
     "08:16 31/12",
     "BBC",
     "Bishop says more than 30 Christians beheaded in Mozambique"
-   ],
-   [
-    "08:04 31/12",
-    "Yahoo thị trường",
-    "Cipher Digital Is No Longer Just A Bitcoin Miner"
    ],
    [
     "07:40 31/12",

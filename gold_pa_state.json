@@ -2833,9 +2833,9 @@
   },
   "data_health": {
     "ok": true,
-    "ts": 1798710094.7493966,
+    "ts": 1798710199.4923973,
     "source": "twelvedata:XAU/USD",
-    "latest_bar_t": 1798710000
+    "latest_bar_t": 1798710060
   },
   "monitor": {
     "n": 5,
@@ -3456,7 +3456,7 @@
   "calendar_health": {
     "status": "PASS",
     "reason": "verified_no_blocking_event",
-    "checked_at": 1798710094.751851,
+    "checked_at": 1798710199.495536,
     "source": "https://nfs.faireconomy.media/ff_calendar_thisweek.json"
   },
   "portfolio": {
@@ -223861,7 +223861,7 @@
           }
         ],
         "purpose": "counterfactual from first_seen; baseline 6h limit; ignores admission filters; never sent",
-        "last_bar_t": 1798710000,
+        "last_bar_t": 1798710060,
         "initial_risk": 23.515700383380135,
         "active_sl": 3599.0524903833802,
         "filled_ts": 1798689840,
@@ -224617,7 +224617,7 @@
           }
         ],
         "purpose": "counterfactual from first_seen; baseline 6h limit; ignores admission filters; never sent",
-        "last_bar_t": 1798710000,
+        "last_bar_t": 1798710060,
         "initial_risk": 23.863021223424767,
         "active_sl": 3541.9892787765752,
         "filled_ts": 1798697760,
@@ -225095,15 +225095,19 @@
       [
         1798710094.547889,
         0
+      ],
+      [
+        1798710199.321567,
+        0
       ]
     ]
   },
   "pa_report": {
-    "generated_at": 1798710094.757187,
+    "generated_at": 1798710199.501457,
     "week": {
       "label": "Tuần 26/12 - 31/12/2026",
       "start": 1798243200.0,
-      "end": 1798710094.757187,
+      "end": 1798710199.501457,
       "stats": {
         "issued": 0,
         "filled": 0,
@@ -225200,7 +225204,7 @@
     "month": {
       "label": "Tháng 12/2026",
       "start": 1796058000.0,
-      "end": 1798710094.757187,
+      "end": 1798710199.501457,
       "stats": {
         "issued": 0,
         "filled": 0,
@@ -225297,7 +225301,7 @@
     "all": {
       "label": "Từ khi bắt đầu sổ lệnh v2",
       "start": 0,
-      "end": 1798710094.757187,
+      "end": 1798710199.501457,
       "stats": {
         "issued": 9,
         "filled": 5,
