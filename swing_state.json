@@ -77,7 +77,7 @@
  ],
  "outbox": [],
  "error": null,
- "updated_at": 1798734647.7673042,
+ "updated_at": 1798735551.1516547,
  "stats": {
   "n": 1,
   "wins": 0,
@@ -577,7 +577,7 @@
     "ref": 3568.73281,
     "hours": 0,
     "last_hour": null,
-    "last_t": 1798734300,
+    "last_t": 1798735200,
     "status": "PENDING",
     "message_id": 1110
    }
@@ -1388,7 +1388,7 @@
  },
  "last_day": 20818,
  "news": {
-  "at": 1798734647.7673042,
+  "at": 1798735551.1516547,
   "trending_yahoo": [
    "FCX",
    "ANT",
@@ -1408,6 +1408,11 @@
   ],
   "tin": [
    [
+    "23:41 31/12",
+    "CNBC",
+    "Houthis deploy mines at oil chokepoint in southern Red Sea, Saudi military says"
+   ],
+   [
     "23:24 31/12",
     "Yahoo thị trường",
     "Wall Street Bets on a Strong 2027 Despite Cracks in the AI Boom"
@@ -1421,11 +1426,6 @@
     "23:23 31/12",
     "Yahoo hàng hoá",
     "Top Midday Stories: Trump Signs China Vehicle Ban, Imposes 15% Tariff on Copper Imports; Anthropic Targeted by Hackers"
-   ],
-   [
-    "23:20 31/12",
-    "CNBC",
-    "Houthis deploy mines at oil chokepoint in southern Red Sea, Saudi military says"
    ],
    [
     "23:19 31/12",
