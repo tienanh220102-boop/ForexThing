@@ -77,7 +77,7 @@
  ],
  "outbox": [],
  "error": null,
- "updated_at": 1798752676.155036,
+ "updated_at": 1798753540.372287,
  "stats": {
   "n": 1,
   "wins": 0,
@@ -577,7 +577,7 @@
     "ref": 3568.73281,
     "hours": 0,
     "last_hour": null,
-    "last_t": 1798752300,
+    "last_t": 1798753200,
     "status": "PENDING",
     "message_id": 1110
    }
@@ -1388,7 +1388,7 @@
  },
  "last_day": 20818,
  "news": {
-  "at": 1798752676.155036,
+  "at": 1798753540.372287,
   "trending_yahoo": [
    "FCX",
    "WNW",
@@ -1408,14 +1408,39 @@
   ],
   "tin": [
    [
-    "04:26 01/01",
+    "04:43 01/01",
     "CNBC",
-    "Stocks end 2026 on 4-day losing streak, cutting S&P 500's gain for the year to 6%: Live updates"
+    "Stocks end 2026 on 4-day losing streak, cutting S&P 500's gain for the year to 6%"
+   ],
+   [
+    "04:29 01/01",
+    "Yahoo thị trường",
+    "The stock market was supposed to soar in 2026. What went wrong?"
+   ],
+   [
+    "04:29 01/01",
+    "Yahoo thị trường",
+    "Update: US Equity Indexes Fall as Trade Tensions Escalate, Middle East Risks Resurface"
+   ],
+   [
+    "04:24 01/01",
+    "Yahoo thị trường",
+    "US Equity Indexes End Lower This Week as Geopolitical Risks, Rate Concerns Mount"
+   ],
+   [
+    "04:17 01/01",
+    "Al Jazeera",
+    "UN Condemns drone strike that killed Al Jazeera cameraman in Sudan"
    ],
    [
     "04:12 01/01",
     "BBC",
     "Cubans tell BBC in Havana they want lives to improve but question whether US strikes will help"
+   ],
+   [
+    "04:11 01/01",
+    "Yahoo hàng hoá",
+    "US Equity Markets End Lower Amid Oil Price Surge, China Trade Tensions Over Vehicle Ban"
    ],
    [
     "04:09 01/01",
@@ -1490,7 +1515,7 @@
    [
     "03:15 01/01",
     "BBC",
-    "Russia and Ukraine swap hundreds more prisoners as new year ceasefire under way"
+    "Russia and Ukraine exchange more prisoners as new year ceasefire holds despite claims of violations"
    ],
    [
     "03:14 01/01",
@@ -1548,29 +1573,19 @@
     "Cuba opposition leader released after 57-hour detention, NGO says"
    ],
    [
-    "02:42 01/01",
-    "Yahoo thị trường",
-    "Anthropic Stock Loses $144 Billion Amid Claude Privacy Scandal"
-   ],
-   [
     "02:32 01/01",
     "Yahoo hàng hoá",
     "Gold's Record Rally Turns Into Its Worst Year Since 2013"
    ],
    [
     "02:31 01/01",
-    "Yahoo thị trường",
+    "Yahoo hàng hoá",
     "In 2026, geopolitics took a front seat for investors"
    ],
    [
     "02:26 01/01",
     "Yahoo hàng hoá",
     "JetBlue and Frontier plunge over 11% as oil’s surge hits airline and cruise stocks"
-   ],
-   [
-    "02:25 01/01",
-    "Yahoo thị trường",
-    "What Moved BlackBerry Stock On Wednesday?"
    ],
    [
     "02:25 01/01",
@@ -1596,21 +1611,6 @@
     "01:59 01/01",
     "BBC",
     "California's Rose Parade postponed for first time ever over relentless storm"
-   ],
-   [
-    "01:38 01/01",
-    "Yahoo hàng hoá",
-    "Big investing ideas for 2027 & inflation will be the biggest headache for the new year"
-   ],
-   [
-    "01:35 01/01",
-    "Yahoo hàng hoá",
-    "Update: Equities Fall Intraday; Oil Jumps Amid Reports Trump Mulls Iran Strikes"
-   ],
-   [
-    "01:20 01/01",
-    "Al Jazeera",
-    "Trump signs law targeting Chinese vehicle technology over US security fears"
    ],
    [
     "00:53 01/01",
