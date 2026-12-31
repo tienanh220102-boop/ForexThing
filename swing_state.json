@@ -77,7 +77,7 @@
  ],
  "outbox": [],
  "error": null,
- "updated_at": 1798724744.6162705,
+ "updated_at": 1798726536.6239204,
  "stats": {
   "n": 1,
   "wins": 0,
@@ -521,15 +521,15 @@
     ],
     "change_mind": "Giá vượt 3.590 là sai hướng. Bật mạnh ở 3.500 hoặc 3.480 kèm USD, lợi suất giảm thì chốt sớm.",
     "ref": 3523.16605,
-    "hours": 10,
-    "last_hour": 499645,
-    "last_t": 1798724400,
+    "hours": 11,
+    "last_hour": 499646,
+    "last_t": 1798726200,
     "status": "OPEN",
     "message_id": 1105,
     "next": [],
     "opened_at": 1798689300,
     "best": 3548.71134,
-    "worst": 3578.32964
+    "worst": 3585.38597
    }
   ],
   "outbox": [],
@@ -602,15 +602,8 @@
  "tape": {
   "d1": [
    [
-    "04:00 20/11",
-    3659.9,
-    3662.3,
-    3621.0,
-    3625.0
-   ],
-   [
-    "05:00 20/11",
-    3625.2,
+    "06:00 20/11",
+    3628.4,
     3636.2,
     3504.0,
     3533.3
@@ -816,7 +809,7 @@
     3526.3,
     3578.3,
     3509.3,
-    3553.4
+    3570.5
    ]
   ],
   "h4": [
@@ -1110,19 +1103,12 @@
    [
     "17:00 31/12",
     3565.5,
-    3565.8,
+    3573.0,
     3548.7,
-    3553.4
+    3570.5
    ]
   ],
   "h1": [
-   [
-    "14:00 30/12",
-    3567.7,
-    3568.0,
-    3557.5,
-    3561.8
-   ],
    [
     "15:00 30/12",
     3561.4,
@@ -1325,10 +1311,17 @@
     3558.8,
     3551.6,
     3553.4
+   ],
+   [
+    "20:00 31/12",
+    3554.0,
+    3573.0,
+    3551.0,
+    3570.5
    ]
   ]
  },
- "tape_at": 1798722050.1014333,
+ "tape_at": 1798726536.6239204,
  "ai_error": null,
  "last_view": {
   "at": 1798671698.1018097,
@@ -1342,34 +1335,134 @@
  },
  "last_day": 20818,
  "news": {
-  "at": 1798724744.6162705,
+  "at": 1798726536.6239204,
   "trending_yahoo": [
    "FCX",
    "MSTR",
    "BTC-USD",
-   "BB",
-   "PLTR",
    "SCCO",
    "TGB",
-   "IBIT",
+   "PLTR",
    "COPX",
    "HBM",
    "HG=F",
-   "XOM",
-   "NQ=F",
+   "IBIT",
    "CL=F",
-   "CRCL"
+   "NQ=F",
+   "BB",
+   "CRCL",
+   "COIN"
   ],
   "tin": [
+   [
+    "20:56 31/12",
+    "Yahoo thị trường",
+    "The stock market's easy-money era is over, and investors need a new game plan for 2027"
+   ],
+   [
+    "20:55 31/12",
+    "Al Jazeera",
+    "New report on Epstein abuses at his Zorro Ranch: Key takeaways"
+   ],
+   [
+    "20:55 31/12",
+    "Yahoo thị trường",
+    "Update: US Equity Futures Decline Pre-Bell Amid Trade, War Worries"
+   ],
+   [
+    "20:55 31/12",
+    "Yahoo thị trường",
+    "The S&P 500 Isn't as Passive as Most Investors Think. Here's What Happens Behind the Scenes."
+   ],
+   [
+    "20:50 31/12",
+    "Yahoo hàng hoá",
+    "Warren Buffett's 68-Foot Gold Cube Is Still the Best Argument Against Gold"
+   ],
+   [
+    "20:48 31/12",
+    "Al Jazeera",
+    "Iraq to Sudan: 27 Al Jazeera journalists killed since 1996"
+   ],
+   [
+    "20:45 31/12",
+    "Yahoo thị trường",
+    "Investors Urged to Go Beyond AI Trade in 2027 as Hawkish Monetary Policy Likely to Undermine Consumers"
+   ],
+   [
+    "20:43 31/12",
+    "Yahoo hàng hoá",
+    "Oil prices climb as Trump weighs new strikes on Iran"
+   ],
+   [
+    "20:42 31/12",
+    "Al Jazeera",
+    "Why was JD Vance missing when Trump announced the Cuba strikes?"
+   ],
+   [
+    "20:38 31/12",
+    "Yahoo thị trường",
+    "JEPI Paid About $162,700 on $500,000 Over Four Years. SPYI Paid About $264,100, and Its Shares Grew More Too"
+   ],
+   [
+    "20:37 31/12",
+    "Yahoo hàng hoá",
+    "Oil surges on Iran worries, stocks struggle at year-end"
+   ],
+   [
+    "20:36 31/12",
+    "Yahoo hàng hoá",
+    "Russia's battered refineries can no longer cover their own petrol demand"
+   ],
+   [
+    "20:31 31/12",
+    "Yahoo thị trường",
+    "Did SentinelOne Change As Much As Its Stock?"
+   ],
    [
     "20:29 31/12",
     "BBC",
     "At least 31 dead and dozens missing after avalanche buries Kashmir village"
    ],
    [
+    "20:28 31/12",
+    "Al Jazeera",
+    "Dozens killed after avalanche buries village in Kashmir"
+   ],
+   [
+    "20:28 31/12",
+    "Al Jazeera",
+    "Protests rock Indian city over ‘AI-generated exam paper’"
+   ],
+   [
+    "20:28 31/12",
+    "Yahoo hàng hoá",
+    "Canada futures flat on New Year’s Eve, caps 11.4% annual gain"
+   ],
+   [
+    "20:26 31/12",
+    "Yahoo thị trường",
+    "BTIG Strategist Jonathan Krinsky Expects S&P 500 to Decline Towards 6,600 Before Establishing a Market Bottom"
+   ],
+   [
+    "20:26 31/12",
+    "Yahoo hàng hoá",
+    "Cheaper Oil Is a Gift to Airlines. Here’s How Much United Airlines Stands to Gain."
+   ],
+   [
+    "20:25 31/12",
+    "Yahoo thị trường",
+    "Own QXO Stock? Its Deals Haven't Paid You Yet"
+   ],
+   [
     "20:24 31/12",
     "Yahoo thị trường",
     "Exchange-Traded Funds, Equity Futures Lower Pre-Bell Thursday Amid Oil Surge"
+   ],
+   [
+    "20:20 31/12",
+    "Yahoo thị trường",
+    "Investing $1,000 Per Month in 3 ETFs (SPY, VGT, and SCHD) Could Grow to $1 Million in 21 Years. Here's the Math."
    ],
    [
     "20:19 31/12",
@@ -1382,6 +1475,11 @@
     "Your money in 2027: What top banks expect for Europe's stock markets"
    ],
    [
+    "20:17 31/12",
+    "Yahoo hàng hoá",
+    "Barrick vs. Agnico Eagle: Smart Money Bought Both Miners—Only One Has the Cost Moat for 2027"
+   ],
+   [
     "20:16 31/12",
     "Yahoo thị trường",
     "Stock Futures Decline Ahead of Final Trading Session of 2026"
@@ -1392,19 +1490,9 @@
     "Copper prices surge as Trump puts 15% tariff on refined product"
    ],
    [
-    "20:08 31/12",
-    "Yahoo thị trường",
-    "US Equity Futures Decline Pre-Bell Amid Trade, War Worries"
-   ],
-   [
-    "20:07 31/12",
-    "Yahoo thị trường",
-    "US Stock Market Today: S&P 500 Futures Slip As Higher Yields Pressure Valuations"
-   ],
-   [
-    "20:03 31/12",
+    "20:10 31/12",
     "Yahoo hàng hoá",
-    "This Energy Company Is Walking Away From Oil Logistics and Betting on Water. Is It Worth Investing In?"
+    "A Calmer Year Can Still Hurt Barrick Holders"
    ],
    [
     "20:02 31/12",
@@ -1412,59 +1500,14 @@
     "Oil prices jump 6% on report Trump is weighing major new strikes on Iran, heads for biggest annual gain in 5 years"
    ],
    [
-    "20:00 31/12",
-    "Yahoo hàng hoá",
-    "The tiny islands hoping for an oil boom from Rosebank"
-   ],
-   [
     "19:59 31/12",
     "Al Jazeera",
     "Yemeni parties demand UN action after Houthi attack kills two in Taiz"
    ],
    [
-    "19:55 31/12",
-    "Yahoo thị trường",
-    "Is Hims & Hers' Next Big Thing Already Here?"
-   ],
-   [
-    "19:50 31/12",
-    "Yahoo hàng hoá",
-    "Why PAAS Looks On Sale After A 54% Drop"
-   ],
-   [
-    "19:50 31/12",
-    "Yahoo thị trường",
-    "Breakfast News: What to Expect in 2027"
-   ],
-   [
-    "19:39 31/12",
-    "Yahoo thị trường",
-    "Google AI Breach Echoes SolarWinds. Here’s What Cybersecurity Stocks Did in the Year After."
-   ],
-   [
-    "19:36 31/12",
-    "Yahoo thị trường",
-    "Stock market today: Dow, S&P 500, Nasdaq futures fall ahead of final trading day of the year, oil jumps"
-   ],
-   [
     "19:33 31/12",
     "BBC",
     "Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes"
-   ],
-   [
-    "19:32 31/12",
-    "Yahoo hàng hoá",
-    "US Dollar Rises Early Thursday Ahead of Jobless Claims, Natural Gas Stocks"
-   ],
-   [
-    "19:30 31/12",
-    "Yahoo thị trường",
-    "Premarket movers: Copper miners, cybersecurity stocks rally in 2026 final session"
-   ],
-   [
-    "19:30 31/12",
-    "Yahoo hàng hoá",
-    "Monument Non-Binding Indicative Proposal to Acquire Odyssey’s 80% Interest in the Tuckanarra Gold Project for A$50.0 million"
    ],
    [
     "19:29 31/12",
@@ -1475,31 +1518,6 @@
     "19:27 31/12",
     "CNBC",
     "Bombshell court ruling takes down one of crypto’s hottest trades"
-   ],
-   [
-    "19:26 31/12",
-    "Yahoo hàng hoá",
-    "Breaking down the dollar’s future as the world’s leading currency"
-   ],
-   [
-    "19:23 31/12",
-    "Yahoo hàng hoá",
-    "5 Energy Stocks That Stood Out With Dividend Hikes in 2026"
-   ],
-   [
-    "19:20 31/12",
-    "Yahoo thị trường",
-    "Why Has Target Stock Gone Up So Much?"
-   ],
-   [
-    "19:20 31/12",
-    "Yahoo hàng hoá",
-    "Oil Prices Jump After Trump Reportedly Considers New Wave Of Strikes On Iran – Brent, WTI On Track For Biggest Annual Gain In 5 Years"
-   ],
-   [
-    "19:20 31/12",
-    "Yahoo thị trường",
-    "Beyond Earth: 5 Space ETFs to Consider Heading Into 2027"
    ],
    [
     "19:12 31/12",
@@ -1532,39 +1550,14 @@
     "Wall Street's last test of 2026"
    ],
    [
-    "18:18 31/12",
-    "Al Jazeera",
-    "From the Castros to President Diaz-Canel: Who holds power in Cuba?"
-   ],
-   [
-    "18:15 31/12",
-    "Yahoo hàng hoá",
-    "Oil Prices, Treasury Yields Pressure Wall Street Pre-Bell; Asia Off, Europe Flat"
-   ],
-   [
     "18:08 31/12",
     "BBC",
     "Tour bus crashes in Turkey, killing 23 and injuring 25"
    ],
    [
-    "18:01 31/12",
-    "Al Jazeera",
-    "What happened to the year of peacemaking?"
-   ],
-   [
     "17:52 31/12",
     "BBC",
     "Al Jazeera cameraman killed in drone strike on hotel in Sudan"
-   ],
-   [
-    "17:38 31/12",
-    "Al Jazeera",
-    "Photos: New Year 2027 celebrations around the world"
-   ],
-   [
-    "17:37 31/12",
-    "Al Jazeera",
-    "Al Jazeera journalist killed in Sudan: Remembering 25 fallen colleagues"
    ],
    [
     "17:33 31/12",
@@ -1585,11 +1578,6 @@
     "17:11 31/12",
     "BBC",
     "UK woman trafficked to Epstein ranch, New Mexico investigation alleges"
-   ],
-   [
-    "16:56 31/12",
-    "Al Jazeera",
-    "Handala rises over Istanbul ahead of New Year’s Day Palestine march"
    ],
    [
     "15:59 31/12",
@@ -1649,7 +1637,7 @@
   ],
   "loi": []
  },
- "shock_check": 1798722050.1014333,
+ "shock_check": 1798726536.6239204,
  "shocks_sent": {
   "BZ=F": "2026-12-30"
  }
