@@ -77,7 +77,7 @@
  ],
  "outbox": [],
  "error": null,
- "updated_at": 1798750874.8892577,
+ "updated_at": 1798751804.0000079,
  "stats": {
   "n": 1,
   "wins": 0,
@@ -577,7 +577,7 @@
     "ref": 3568.73281,
     "hours": 0,
     "last_hour": null,
-    "last_t": 1798750500,
+    "last_t": 1798751400,
     "status": "PENDING",
     "message_id": 1110
    }
@@ -655,8 +655,8 @@
  "tape": {
   "d1": [
    [
-    "12:00 20/11",
-    3532.8,
+    "13:00 20/11",
+    3544.4,
     3595.5,
     3504.0,
     3533.3
@@ -862,7 +862,7 @@
     3526.3,
     3593.6,
     3509.3,
-    3576.7
+    3571.3
    ]
   ],
   "h4": [
@@ -1157,18 +1157,11 @@
     "01:00 01/01",
     3574.3,
     3588.5,
-    3574.1,
-    3576.7
+    3570.0,
+    3571.3
    ]
   ],
   "h1": [
-   [
-    "21:00 30/12",
-    3537.0,
-    3557.1,
-    3537.0,
-    3556.2
-   ],
    [
     "22:00 30/12",
     3554.2,
@@ -1371,10 +1364,17 @@
     3582.0,
     3574.1,
     3576.7
+   ],
+   [
+    "03:00 01/01",
+    3576.8,
+    3579.4,
+    3570.0,
+    3571.3
    ]
   ]
  },
- "tape_at": 1798748140.4812331,
+ "tape_at": 1798751804.0000079,
  "ai_error": null,
  "last_view": {
   "at": 1798671698.1018097,
@@ -1388,39 +1388,74 @@
  },
  "last_day": 20818,
  "news": {
-  "at": 1798750874.8892577,
+  "at": 1798751804.0000079,
   "trending_yahoo": [
    "FCX",
    "WNW",
-   "ANT",
    "TGB",
+   "ANT",
    "^TNX",
-   "COPR",
-   "SCCO",
-   "ALK",
-   "CCL",
-   "HBM",
-   "COPX",
-   "TLT",
-   "CAVA",
+   "TSLA",
+   "LAC",
    "SLS",
-   "NCLH"
+   "ALK",
+   "^GSPC",
+   "SCCO",
+   "HBM",
+   "TLT",
+   "JBLU",
+   "COPX"
   ],
   "tin": [
    [
-    "03:48 01/01",
+    "04:14 01/01",
+    "CNBC",
+    "Stocks end 2026 on 4-day losing streak, cutting S&P 500's gain for the year to 6%: Live updates"
+   ],
+   [
+    "04:12 01/01",
+    "BBC",
+    "Cubans tell BBC in Havana they want lives to improve but question whether US strikes will help"
+   ],
+   [
+    "04:09 01/01",
+    "CNBC",
+    "10-year Treasury yield jumps to 5.2% to end 2026 as oil rallies on Iran report"
+   ],
+   [
+    "04:07 01/01",
+    "Yahoo thị trường",
+    "Prospects of Renewed Attacks on Iran Are Rising. Oil Jumped and Stocks Fell to Close the Year."
+   ],
+   [
+    "04:03 01/01",
     "CNBC",
     "No Santa and a death cross: 2027 trading kicks off next week on tough footing"
+   ],
+   [
+    "04:03 01/01",
+    "Yahoo thị trường",
+    "A Sobering New Year’s Toast: $1,000 in the Maker of Jack Daniel’s Five Years Ago Is Worth Less Than $500"
+   ],
+   [
+    "04:02 01/01",
+    "Yahoo thị trường",
+    "He Moves His $1.1 Million 401(k) to Cash at 62 After the S&P 500 Flashes a “Death Cross.” That Same Move Last Time Meant Walking Away From $333,000 in a Single Year"
+   ],
+   [
+    "03:56 01/01",
+    "Al Jazeera",
+    "Lula excludes former environment minister from new cabinet"
+   ],
+   [
+    "03:46 01/01",
+    "Al Jazeera",
+    "Pakistan says 23 soldiers, 45 fighters killed in two provinces"
    ],
    [
     "03:41 01/01",
     "Yahoo hàng hoá",
     "Chemical Companies Face Another Tough Year Following 'Turbulent' 2026, TPH Says"
-   ],
-   [
-    "03:39 01/01",
-    "CNBC",
-    "Dow tumbles nearly 500 points in final session of the year, S&P 500's 2026 gain cut to less than 7%: Live updates"
    ],
    [
     "03:36 01/01",
@@ -1466,11 +1501,6 @@
     "03:07 01/01",
     "CNBC",
     "Oil prices post biggest annual gain in 5 years as Trump weighs renewed Iran strikes"
-   ],
-   [
-    "03:01 01/01",
-    "CNBC",
-    "10-year Treasury yield jumps above 5.1% as oil rallies on Iran report"
    ],
    [
     "03:00 01/01",
@@ -1553,24 +1583,9 @@
     "In rare move, Trump administration continues TPS legal status for Ukraine"
    ],
    [
-    "02:09 01/01",
-    "Yahoo thị trường",
-    "Datadog stock hit after a reported breach, as hackers come for the cybersecurity watchdogs"
-   ],
-   [
-    "02:07 01/01",
-    "Yahoo thị trường",
-    "The Stock Market Repeats a Pattern Not Seen in 27 Years. History Says This Could Come Next."
-   ],
-   [
     "02:05 01/01",
     "Al Jazeera",
     "FCC approves second US data centre project in space"
-   ],
-   [
-    "02:02 01/01",
-    "Yahoo thị trường",
-    "Big Tech’s $1.2 Trillion Spending Bill for 2027 Beats the Rest of the S&P 500 Put Together"
    ],
    [
     "01:59 01/01",
@@ -1588,24 +1603,9 @@
     "Update: Equities Fall Intraday; Oil Jumps Amid Reports Trump Mulls Iran Strikes"
    ],
    [
-    "01:30 01/01",
-    "Yahoo hàng hoá",
-    "Why inflation will still be the Fed's biggest headache in 2027"
-   ],
-   [
     "01:20 01/01",
     "Al Jazeera",
     "Trump signs law targeting Chinese vehicle technology over US security fears"
-   ],
-   [
-    "01:16 01/01",
-    "Al Jazeera",
-    "Cuba deploys military vehicle in Havana after US strike"
-   ],
-   [
-    "01:13 01/01",
-    "Al Jazeera",
-    "Pressure piles on Lebanon’s army to confront Hezbollah, keep civil peace"
    ],
    [
     "00:53 01/01",
@@ -1681,11 +1681,6 @@
     "17:11 31/12",
     "BBC",
     "UK woman trafficked to Epstein ranch, New Mexico investigation alleges"
-   ],
-   [
-    "15:35 31/12",
-    "BBC",
-    "Cubans tell BBC in Havana they want lives to improve but question whether US strikes will help"
    ],
    [
     "14:20 31/12",
