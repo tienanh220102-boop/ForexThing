@@ -77,7 +77,7 @@
  ],
  "outbox": [],
  "error": null,
- "updated_at": 1798707656.2714348,
+ "updated_at": 1798708542.030446,
  "stats": {
   "n": 1,
   "wins": 0,
@@ -521,9 +521,9 @@
     ],
     "change_mind": "Giá vượt 3.590 là sai hướng. Bật mạnh ở 3.500 hoặc 3.480 kèm USD, lợi suất giảm thì chốt sớm.",
     "ref": 3523.16605,
-    "hours": 5,
-    "last_hour": 499640,
-    "last_t": 1798707300,
+    "hours": 6,
+    "last_hour": 499641,
+    "last_t": 1798708200,
     "status": "OPEN",
     "message_id": 1105,
     "next": [],
@@ -1337,34 +1337,39 @@
  },
  "last_day": 20818,
  "news": {
-  "at": 1798707656.2714348,
+  "at": 1798708542.030446,
   "trending_yahoo": [
    "BTC-USD",
-   "MSTR",
+   "PLTR",
    "FCX",
    "BB",
-   "PLTR",
-   "^BSESN",
+   "MSTR",
    "RBRK",
+   "SPY",
    "HG=F",
    "IBIT",
+   "CRCL",
    "SLV",
-   "BMNR",
-   "SPY",
-   "KER.PA",
-   "COPX",
-   "SCCO"
+   "NET",
+   "CL=F",
+   "SCCO",
+   "COPX"
   ],
   "tin": [
+   [
+    "16:06 31/12",
+    "BBC",
+    "Dozens feared dead after avalanche buries Kashmir village"
+   ],
+   [
+    "15:59 31/12",
+    "CNBC",
+    "10-year Treasury yield jumps above 5.1% as oil rallies on Iran report"
+   ],
    [
     "15:54 31/12",
     "Yahoo hàng hoá",
     "Nativo Resources jumps as first cash lands for Peruvian gold plant"
-   ],
-   [
-    "15:48 31/12",
-    "BBC",
-    "Dozens feared dead after avalanche buries Kashmir village"
    ],
    [
     "15:40 31/12",
@@ -1485,6 +1490,11 @@
     "13:49 31/12",
     "BBC",
     "New year ceasefire between Russia and Ukraine appears to be holding"
+   ],
+   [
+    "13:48 31/12",
+    "BBC",
+    "Former Liberia vice-president ordered back to prison over drug charges"
    ],
    [
     "13:32 31/12",
@@ -1640,16 +1650,6 @@
     "02:59 31/12",
     "BBC",
     "Watch: On the ground in Cuba after US strikes"
-   ],
-   [
-    "02:47 31/12",
-    "CNBC",
-    "Prediction market traders are split on rate outlook for 2027"
-   ],
-   [
-    "02:17 31/12",
-    "BBC",
-    "Bonding at Bite Club: The shark attack survivor group you hope to never join"
    ]
   ],
   "loi": []
