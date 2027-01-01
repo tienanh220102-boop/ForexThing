@@ -140,7 +140,7 @@
  ],
  "outbox": [],
  "error": null,
- "updated_at": 1798841739.525138,
+ "updated_at": 1798842644.9725366,
  "stats": {
   "n": 1,
   "wins": 0,
@@ -1459,7 +1459,7 @@
  },
  "last_day": 20819,
  "news": {
-  "at": 1798841739.525138,
+  "at": 1798842644.9725366,
   "trending_yahoo": [
    "BTC-USD",
    "ETH-USD",
@@ -1479,6 +1479,11 @@
   ],
   "tin": [
    [
+    "05:20 02/01",
+    "BBC",
+    "Israeli attacks kill 20 Palestinians in Gaza, medics and witnesses say"
+   ],
+   [
     "05:05 02/01",
     "Yahoo hàng hoá",
     "Crypto Market Today, Jan. 1: Bitcoin Starts 2027 in the Red After a Brutal Year. Can Crypto Stage a Comeback?"
@@ -1494,9 +1499,19 @@
     "Every major Wall Street S&P 500 price target for 2027"
    ],
    [
+    "04:49 02/01",
+    "Al Jazeera",
+    "Several injured after truck explodes in New York"
+   ],
+   [
     "04:48 02/01",
     "BBC",
     "Rose Bowl halted for first time ever as tornado and heavy rain slam Los Angeles"
+   ],
+   [
+    "04:46 02/01",
+    "Al Jazeera",
+    "New year storm hits California"
    ],
    [
     "04:35 02/01",
@@ -1579,11 +1594,6 @@
     "The S&P 500 Just Fell 4 Months in a Row to End the Year. That Hasn't Happened Since 1941"
    ],
    [
-    "03:09 02/01",
-    "BBC",
-    "Israeli attacks kill 18 Palestinians in Gaza, medics and witnesses say"
-   ],
-   [
     "03:00 02/01",
     "Al Jazeera",
     "Thousands take part in Dutch new year dive into sea"
@@ -1654,11 +1664,6 @@
     "Kashmir villagers tell BBC they dug for avalanche survivors for days"
    ],
    [
-    "00:33 02/01",
-    "Al Jazeera",
-    "Rescues continue as 72 die in two avalanches in Indian-administered Kashmir"
-   ],
-   [
     "00:29 02/01",
     "CNBC",
     "Cuba, Nicaragua depending on China for drone systems, US intelligence says"
@@ -1667,11 +1672,6 @@
     "00:12 02/01",
     "BBC",
     "Inside Havana shipyard targeted by US strikes"
-   ],
-   [
-    "00:11 02/01",
-    "Al Jazeera",
-    "New Year floods and landslides hit Indonesia"
    ],
    [
     "23:06 01/01",
