@@ -98,7 +98,7 @@
    "worst": 3578.42016,
    "hours": 23,
    "last_hour": 499677,
-   "last_t": 1798839600,
+   "last_t": 1798839900,
    "status": "OPEN",
    "macro": {
     "usd": 107.4489974975586,
@@ -140,7 +140,7 @@
  ],
  "outbox": [],
  "error": null,
- "updated_at": 1798839939.624602,
+ "updated_at": 1798840256.316745,
  "stats": {
   "n": 1,
   "wins": 0,
@@ -648,7 +648,7 @@
     "ref": 3568.73281,
     "hours": 0,
     "last_hour": null,
-    "last_t": 1798839600,
+    "last_t": 1798839900,
     "status": "PENDING",
     "message_id": 1110
    }
@@ -1459,7 +1459,7 @@
  },
  "last_day": 20819,
  "news": {
-  "at": 1798839939.624602,
+  "at": 1798840256.316745,
   "trending_yahoo": [
    "BTC-USD",
    "GOLD",
@@ -1479,7 +1479,7 @@
   ],
   "tin": [
    [
-    "04:44 02/01",
+    "04:48 02/01",
     "BBC",
     "Rose Bowl halted for first time ever as tornado and heavy rain slam Los Angeles"
    ],
@@ -1487,6 +1487,11 @@
     "04:33 02/01",
     "Yahoo thị trường",
     "You’re About to Pull Out Your W-2s. $1,000 in H&R Block Five Years Ago Has More Than Doubled"
+   ],
+   [
+    "04:27 02/01",
+    "Al Jazeera",
+    "French police investigate new year explosion that injured dozens"
    ],
    [
     "04:25 02/01",
@@ -1662,11 +1667,6 @@
     "00:11 02/01",
     "Al Jazeera",
     "New Year floods and landslides hit Indonesia"
-   ],
-   [
-    "00:06 02/01",
-    "Al Jazeera",
-    "Two Palestinian children injured during Israeli settler attack in West Bank"
    ],
    [
     "23:06 01/01",
