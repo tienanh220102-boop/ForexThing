@@ -98,7 +98,7 @@
    "worst": 3578.07357,
    "hours": 11,
    "last_hour": 499665,
-   "last_t": 1798794600,
+   "last_t": 1798795500,
    "status": "OPEN",
    "macro": {
     "usd": 107.4489974975586,
@@ -140,7 +140,7 @@
  ],
  "outbox": [],
  "error": null,
- "updated_at": 1798794941.4659717,
+ "updated_at": 1798795844.127173,
  "stats": {
   "n": 1,
   "wins": 0,
@@ -648,7 +648,7 @@
     "ref": 3568.73281,
     "hours": 0,
     "last_hour": null,
-    "last_t": 1798794600,
+    "last_t": 1798795500,
     "status": "PENDING",
     "message_id": 1110
    }
@@ -1466,7 +1466,7 @@
  },
  "last_day": 20819,
  "news": {
-  "at": 1798794941.4659717,
+  "at": 1798795844.127173,
   "trending_yahoo": [
    "^GSPC",
    "^BSESN",
@@ -1485,6 +1485,11 @@
    "BRK-B"
   ],
   "tin": [
+   [
+    "16:10 01/01",
+    "Yahoo hàng hoá",
+    "Is Franco Nevada (TSX:FNV) Undervalued After Gold Volatility And Project Risk Concerns?"
+   ],
    [
     "16:00 01/01",
     "Yahoo hàng hoá",
@@ -1679,11 +1684,6 @@
     "08:08 01/01",
     "BBC",
     "Actor Kiefer Sutherland facing charges in alleged assault on Uber driver"
-   ],
-   [
-    "08:08 01/01",
-    "Yahoo hàng hoá",
-    "Why Hycroft Mining Stock Eked out a Gain on Thursday"
    ],
    [
     "07:50 01/01",
