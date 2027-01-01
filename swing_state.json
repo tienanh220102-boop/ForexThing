@@ -98,7 +98,7 @@
    "worst": 3577.30557,
    "hours": 6,
    "last_hour": 499660,
-   "last_t": 1798777500,
+   "last_t": 1798778400,
    "status": "OPEN",
    "macro": {
     "usd": 107.4489974975586,
@@ -140,7 +140,7 @@
  ],
  "outbox": [],
  "error": null,
- "updated_at": 1798777850.047644,
+ "updated_at": 1798778734.7309902,
  "stats": {
   "n": 1,
   "wins": 0,
@@ -648,7 +648,7 @@
     "ref": 3568.73281,
     "hours": 0,
     "last_hour": null,
-    "last_t": 1798777500,
+    "last_t": 1798778400,
     "status": "PENDING",
     "message_id": 1110
    }
@@ -1466,7 +1466,7 @@
  },
  "last_day": 20819,
  "news": {
-  "at": 1798777850.047644,
+  "at": 1798778734.7309902,
   "trending_yahoo": [
    "WNW",
    "^GSPC",
@@ -1485,6 +1485,16 @@
    "FCX"
   ],
   "tin": [
+   [
+    "11:26 01/01",
+    "Yahoo hàng hoá",
+    "His Grandmother Bought 28 Gold Coins for About $8,100 Two Days Before the Year 2000 and Hid Them in a Flour Tin. Her 44-Year-Old Grandson Found Them Worth About $101,800"
+   ],
+   [
+    "11:21 01/01",
+    "Yahoo hàng hoá",
+    "NGL Energy Partners (NGL) Agrees Crude Oil Logistics Divestiture To Focus On Water Solutions"
+   ],
    [
     "11:10 01/01",
     "BBC",
@@ -1696,19 +1706,9 @@
     "Crypto Market Today, Dec. 31: Bitcoin's Rally Fizzles as Prices Slip Below $50,000. Can Crypto Rebound in 2027?"
    ],
    [
-    "05:05 01/01",
-    "Yahoo hàng hoá",
-    "Shipping Route Disruptions Might Change The Case For Investing In Nordic American Tankers Stock"
-   ],
-   [
     "05:01 01/01",
     "BBC",
     "Fireworks, drones and bell tolling at new year celebrations across the world"
-   ],
-   [
-    "05:00 01/01",
-    "Yahoo hàng hoá",
-    "Lundin Gold Share Capital and Voting Rights Update"
    ],
    [
     "04:46 01/01",
