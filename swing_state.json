@@ -98,7 +98,7 @@
    "worst": 3578.42016,
    "hours": 19,
    "last_hour": 499673,
-   "last_t": 1798825200,
+   "last_t": 1798826100,
    "status": "OPEN",
    "macro": {
     "usd": 107.4489974975586,
@@ -140,7 +140,7 @@
  ],
  "outbox": [],
  "error": null,
- "updated_at": 1798825534.2880085,
+ "updated_at": 1798826443.6814919,
  "stats": {
   "n": 1,
   "wins": 0,
@@ -648,7 +648,7 @@
     "ref": 3568.73281,
     "hours": 0,
     "last_hour": null,
-    "last_t": 1798825200,
+    "last_t": 1798826100,
     "status": "PENDING",
     "message_id": 1110
    }
@@ -1459,7 +1459,7 @@
  },
  "last_day": 20819,
  "news": {
-  "at": 1798825534.2880085,
+  "at": 1798826443.6814919,
   "trending_yahoo": [
    "BTC-USD",
    "ETH-USD",
@@ -1479,9 +1479,19 @@
   ],
   "tin": [
    [
+    "00:42 02/01",
+    "Al Jazeera",
+    "Cuba relying on China to develop drones, US intel assessment claims: Report"
+   ],
+   [
     "00:37 02/01",
     "BBC",
     "Kashmir villagers tell BBC they dug for avalanche survivors for days"
+   ],
+   [
+    "00:33 02/01",
+    "Al Jazeera",
+    "Rescues continue as 72 die in two avalanches in Indian-administered Kashmir"
    ],
    [
     "00:29 02/01",
@@ -1632,16 +1642,6 @@
     "21:57 01/01",
     "Al Jazeera",
     "Chaos erupts during Netherlands’ first NYE under fireworks ban"
-   ],
-   [
-    "21:51 01/01",
-    "Al Jazeera",
-    "Doctors Without Borders calls out Israel’s UNICEF board appointment"
-   ],
-   [
-    "21:47 01/01",
-    "Al Jazeera",
-    "Lebanon says 24 soldiers, security personnel, wounded by protesters"
    ],
    [
     "21:39 01/01",
