@@ -94,11 +94,11 @@
    "sl": 3679.1595775,
    "tp": 3403.6977975,
    "risk": 41.31926700000001,
-   "best": 3575.71375,
+   "best": 3575.49102,
    "worst": 3577.30557,
    "hours": 9,
    "last_hour": 499663,
-   "last_t": 1798787400,
+   "last_t": 1798788300,
    "status": "OPEN",
    "macro": {
     "usd": 107.4489974975586,
@@ -140,7 +140,7 @@
  ],
  "outbox": [],
  "error": null,
- "updated_at": 1798787738.4482367,
+ "updated_at": 1798788646.953128,
  "stats": {
   "n": 1,
   "wins": 0,
@@ -648,7 +648,7 @@
     "ref": 3568.73281,
     "hours": 0,
     "last_hour": null,
-    "last_t": 1798787400,
+    "last_t": 1798788300,
     "status": "PENDING",
     "message_id": 1110
    }
@@ -1466,7 +1466,7 @@
  },
  "last_day": 20819,
  "news": {
-  "at": 1798787738.4482367,
+  "at": 1798788646.953128,
   "trending_yahoo": [
    "^GSPC",
    "^IXIC",
@@ -1485,6 +1485,31 @@
    "SGOV"
   ],
   "tin": [
+   [
+    "14:10 01/01",
+    "Al Jazeera",
+    "Eisenkot is carrying on Netanyahu’s settlement project"
+   ],
+   [
+    "14:10 01/01",
+    "Al Jazeera",
+    "As Sudan war shifts to Ethiopian border, fears of a wider conflict mount"
+   ],
+   [
+    "14:08 01/01",
+    "Al Jazeera",
+    "Nigerian capital welcomes 2027 with first New Year fireworks"
+   ],
+   [
+    "14:06 01/01",
+    "Al Jazeera",
+    "Latin America’s failure to stand together on Cuba emboldens Trump"
+   ],
+   [
+    "14:04 01/01",
+    "Al Jazeera",
+    "Iraqi PM’s rift with key Shia alliance deepens amid disarmament push"
+   ],
    [
     "13:48 01/01",
     "Al Jazeera",
@@ -1536,11 +1561,6 @@
     "Biggest sporting events of 2027: AFCON, Cricket World Cup and more"
    ],
    [
-    "11:47 01/01",
-    "Al Jazeera",
-    "California Supreme Court blocks Newsom’s bid to commute all death sentences"
-   ],
-   [
     "11:26 01/01",
     "Yahoo hàng hoá",
     "His Grandmother Bought 28 Gold Coins for About $8,100 Two Days Before the Year 2000 and Hid Them in a Flour Tin. Her 44-Year-Old Grandson Found Them Worth About $101,800"
@@ -1586,34 +1606,14 @@
     "Tornado hits LA as powerful storm upends California New Year celebrations"
    ],
    [
-    "09:47 01/01",
-    "Al Jazeera",
-    "Kim Jong Un urges Cuba to ‘safeguard its sovereignty’ following US strikes"
-   ],
-   [
-    "09:45 01/01",
-    "Al Jazeera",
-    "Gaza families live in dire conditions as world ushers in New Year"
-   ],
-   [
     "09:43 01/01",
     "BBC",
     "California's Rose Parade postponed for first time ever over relentless storm"
    ],
    [
-    "09:18 01/01",
-    "Al Jazeera",
-    "Trump triggers Cold War-era anti-communist law to target ties to Cuba"
-   ],
-   [
     "08:43 01/01",
     "BBC",
     "At least 60 dead after avalanche buries Kashmir village"
-   ],
-   [
-    "08:41 01/01",
-    "Al Jazeera",
-    "Trump announces 15 percent tariff on copper imports to US"
    ],
    [
     "08:30 01/01",
