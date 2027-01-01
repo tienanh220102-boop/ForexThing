@@ -96,9 +96,9 @@
    "risk": 41.31926700000001,
    "best": 3574.60249,
    "worst": 3578.07357,
-   "hours": 12,
-   "last_hour": 499666,
-   "last_t": 1798800900,
+   "hours": 13,
+   "last_hour": 499667,
+   "last_t": 1798801800,
    "status": "OPEN",
    "macro": {
     "usd": 107.4489974975586,
@@ -140,7 +140,7 @@
  ],
  "outbox": [],
  "error": null,
- "updated_at": 1798801241.603065,
+ "updated_at": 1798802144.8231747,
  "stats": {
   "n": 1,
   "wins": 0,
@@ -648,7 +648,7 @@
     "ref": 3568.73281,
     "hours": 0,
     "last_hour": null,
-    "last_t": 1798800900,
+    "last_t": 1798801800,
     "status": "PENDING",
     "message_id": 1110
    }
@@ -726,9 +726,9 @@
  "tape": {
   "d1": [
    [
-    "02:00 21/11",
-    3538.4,
-    3538.4,
+    "03:00 21/11",
+    3521.1,
+    3533.6,
     3504.0,
     3533.3
    ],
@@ -944,13 +944,6 @@
    ]
   ],
   "h4": [
-   [
-    "17:00 23/12",
-    3603.0,
-    3610.2,
-    3575.3,
-    3576.1
-   ],
    [
     "21:00 23/12",
     3577.7,
@@ -1237,16 +1230,16 @@
     3578.1,
     3574.6,
     3576.0
+   ],
+   [
+    "17:00 01/01",
+    3575.9,
+    3576.1,
+    3575.8,
+    3576.0
    ]
   ],
   "h1": [
-   [
-    "11:00 31/12",
-    3568.3,
-    3578.2,
-    3564.3,
-    3577.5
-   ],
    [
     "12:00 31/12",
     3577.3,
@@ -1449,10 +1442,17 @@
     3576.1,
     3575.8,
     3576.0
+   ],
+   [
+    "17:00 01/01",
+    3575.9,
+    3576.1,
+    3575.8,
+    3576.0
    ]
   ]
  },
- "tape_at": 1798798542.3509836,
+ "tape_at": 1798802144.8231747,
  "ai_error": null,
  "last_view": {
   "at": 1798758079.6791472,
@@ -1466,25 +1466,30 @@
  },
  "last_day": 20819,
  "news": {
-  "at": 1798801241.603065,
+  "at": 1798802144.8231747,
   "trending_yahoo": [
    "^BSESN",
    "^GSPC",
    "^IXIC",
    "^DJI",
    "WNW",
-   "^NSEI",
    "^GDAXI",
-   "CUPID.NS",
+   "^NSEI",
+   "^RUT",
+   "KALYANI.NS",
    "^TNX",
-   "^TWII",
    "^KS11",
-   "BRK-B",
-   "JPY=X",
-   "NVO",
-   "ETH-USD"
+   "^TWII",
+   "ETH-USD",
+   "^HSI",
+   "JPY=X"
   ],
   "tin": [
+   [
+    "18:03 01/01",
+    "BBC",
+    "Israeli strikes kill 13 Palestinians in Gaza, rescuers say"
+   ],
    [
     "17:53 01/01",
     "CNBC",
@@ -1774,11 +1779,6 @@
     "03:36 01/01",
     "CNBC",
     "Kalshi held in contempt for violating Washington state gambling law injunction"
-   ],
-   [
-    "03:15 01/01",
-    "BBC",
-    "Russia and Ukraine exchange more prisoners as new year ceasefire holds despite claims of violations"
    ],
    [
     "03:07 01/01",
