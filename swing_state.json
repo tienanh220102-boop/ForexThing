@@ -98,7 +98,7 @@
    "worst": 3578.42016,
    "hours": 19,
    "last_hour": 499673,
-   "last_t": 1798823400,
+   "last_t": 1798824300,
    "status": "OPEN",
    "macro": {
     "usd": 107.4489974975586,
@@ -140,7 +140,7 @@
  ],
  "outbox": [],
  "error": null,
- "updated_at": 1798823737.4012303,
+ "updated_at": 1798824638.1943982,
  "stats": {
   "n": 1,
   "wins": 0,
@@ -648,7 +648,7 @@
     "ref": 3568.73281,
     "hours": 0,
     "last_hour": null,
-    "last_t": 1798823400,
+    "last_t": 1798824300,
     "status": "PENDING",
     "message_id": 1110
    }
@@ -1459,7 +1459,7 @@
  },
  "last_day": 20819,
  "news": {
-  "at": 1798823737.4012303,
+  "at": 1798824638.1943982,
   "trending_yahoo": [
    "BTC-USD",
    "ETH-USD",
@@ -1478,6 +1478,11 @@
    "MRK"
   ],
   "tin": [
+   [
+    "00:29 02/01",
+    "CNBC",
+    "Cuba, Nicaragua depending on China for drone systems, US intelligence says"
+   ],
    [
     "00:06 02/01",
     "Yahoo thị trường",
@@ -1517,11 +1522,6 @@
     "23:35 01/01",
     "Yahoo thị trường",
     "I'm Picking the Best Stock in Every Sector for 2027. Here's My Top Communications Services Stock."
-   ],
-   [
-    "23:33 01/01",
-    "CNBC",
-    "Cuba, Nicaragua depending on China for drone systems, US intelligence says"
    ],
    [
     "23:30 01/01",
