@@ -98,7 +98,7 @@
    "worst": 3576.06345,
    "hours": 4,
    "last_hour": 499658,
-   "last_t": 1798769400,
+   "last_t": 1798770300,
    "status": "OPEN",
    "macro": {
     "usd": 107.4489974975586,
@@ -140,7 +140,7 @@
  ],
  "outbox": [],
  "error": null,
- "updated_at": 1798769738.961785,
+ "updated_at": 1798770641.5008347,
  "stats": {
   "n": 1,
   "wins": 0,
@@ -651,7 +651,7 @@
     "ref": 3568.73281,
     "hours": 0,
     "last_hour": null,
-    "last_t": 1798769400,
+    "last_t": 1798770300,
     "status": "PENDING",
     "message_id": 1110
    }
@@ -1469,7 +1469,7 @@
  },
  "last_day": 20819,
  "news": {
-  "at": 1798769738.961785,
+  "at": 1798770641.5008347,
   "trending_yahoo": [
    "WNW",
    "FCX",
@@ -1488,6 +1488,11 @@
    "FXAIX"
   ],
   "tin": [
+   [
+    "09:18 01/01",
+    "Al Jazeera",
+    "Trump triggers Cold War-era anti-communist law to target ties to Cuba"
+   ],
    [
     "08:43 01/01",
     "BBC",
@@ -1576,7 +1581,7 @@
    [
     "07:00 01/01",
     "Al Jazeera",
-    "Iran war live: Tehran warns of ‘immediate’ response as Trump mulls strikes"
+    "Iran war live: Trump says ‘nothing imminent’ on Iran as US weighs options"
    ],
    [
     "06:49 01/01",
@@ -1632,11 +1637,6 @@
     "05:39 01/01",
     "Yahoo thị trường",
     "Stock Market Today, Dec. 31: Nvidia Ends 2026 Down Amid AI Chip Probe Fallout"
-   ],
-   [
-    "05:27 01/01",
-    "Al Jazeera",
-    "Trump taps EPA chief Lee Zeldin as acting US ambassador to United Nations"
    ],
    [
     "05:15 01/01",
