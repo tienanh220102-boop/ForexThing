@@ -98,7 +98,7 @@
    "worst": 3578.42016,
    "hours": 17,
    "last_hour": 499671,
-   "last_t": 1798816200,
+   "last_t": 1798817100,
    "status": "OPEN",
    "macro": {
     "usd": 107.4489974975586,
@@ -140,7 +140,7 @@
  ],
  "outbox": [],
  "error": null,
- "updated_at": 1798816537.113405,
+ "updated_at": 1798817443.5419345,
  "stats": {
   "n": 1,
   "wins": 0,
@@ -648,7 +648,7 @@
     "ref": 3568.73281,
     "hours": 0,
     "last_hour": null,
-    "last_t": 1798816200,
+    "last_t": 1798817100,
     "status": "PENDING",
     "message_id": 1110
    }
@@ -1459,7 +1459,7 @@
  },
  "last_day": 20819,
  "news": {
-  "at": 1798816537.113405,
+  "at": 1798817443.5419345,
   "trending_yahoo": [
    "BTC-USD",
    "^GSPC",
@@ -1478,6 +1478,21 @@
    "^HSI"
   ],
   "tin": [
+   [
+    "22:14 01/01",
+    "Al Jazeera",
+    "Tens of thousands rally in Istanbul in support of Palestine"
+   ],
+   [
+    "21:57 01/01",
+    "Al Jazeera",
+    "Chaos erupts during Netherlands’ first NYE under fireworks ban"
+   ],
+   [
+    "21:51 01/01",
+    "Al Jazeera",
+    "Doctors Without Borders calls out Israel’s UNICEF board appointment"
+   ],
    [
     "21:47 01/01",
     "Al Jazeera",
@@ -1624,16 +1639,6 @@
     "Agnico Eagle Mines Limited (AEM) is Attracting Investor Attention: Here is What You Should Know"
    ],
    [
-    "19:54 01/01",
-    "Al Jazeera",
-    "New Year attacks kill seven relatives of Al Jazeera reporter in Gaza"
-   ],
-   [
-    "19:52 01/01",
-    "Al Jazeera",
-    "Russia bookends ceasefires with attacks so Ukraine gets no respite"
-   ],
-   [
     "19:50 01/01",
     "Yahoo hàng hoá",
     "Your Iamgold Shares Are A Bet On $4,000 Gold"
@@ -1652,11 +1657,6 @@
     "19:07 01/01",
     "Yahoo hàng hoá",
     "3 Funds With Oil And Gas Exposure Split On Iran Strike Risks"
-   ],
-   [
-    "19:01 01/01",
-    "Al Jazeera",
-    "Indian-administered Kashmir mourns avalanche victims"
    ],
    [
     "18:47 01/01",
