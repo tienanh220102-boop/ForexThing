@@ -140,7 +140,7 @@
  ],
  "outbox": [],
  "error": null,
- "updated_at": 1798840256.316745,
+ "updated_at": 1798840845.1574342,
  "stats": {
   "n": 1,
   "wins": 0,
@@ -1459,7 +1459,7 @@
  },
  "last_day": 20819,
  "news": {
-  "at": 1798840256.316745,
+  "at": 1798840845.1574342,
   "trending_yahoo": [
    "BTC-USD",
    "GOLD",
@@ -1479,9 +1479,29 @@
   ],
   "tin": [
    [
+    "04:50 02/01",
+    "Yahoo thị trường",
+    "Every major Wall Street S&P 500 price target for 2027"
+   ],
+   [
+    "04:49 02/01",
+    "Al Jazeera",
+    "Several injured after truck explodes in New York"
+   ],
+   [
     "04:48 02/01",
     "BBC",
     "Rose Bowl halted for first time ever as tornado and heavy rain slam Los Angeles"
+   ],
+   [
+    "04:46 02/01",
+    "Al Jazeera",
+    "New year storm hits California"
+   ],
+   [
+    "04:35 02/01",
+    "Yahoo thị trường",
+    "Moderna Is “Going to Be the Most Valuable Drug Company in the World,” per Steve Weiss. Eli Lilly Stands in the Way"
    ],
    [
     "04:33 02/01",
@@ -1629,16 +1649,6 @@
     "Worried That the Market Is Overvalued? History Says This Is the Smartest Long-Term Move."
    ],
    [
-    "01:05 02/01",
-    "Yahoo thị trường",
-    "Why Arqit Quantum Stock Surged 21% This Week"
-   ],
-   [
-    "01:02 02/01",
-    "Yahoo thị trường",
-    "“Safe” Treasury Bonds Lost More Than Cathie Wood’s ARK Fund Over 5 Years"
-   ],
-   [
     "00:42 02/01",
     "Al Jazeera",
     "Cuba relying on China to develop drones, US intel assessment claims"
@@ -1649,11 +1659,6 @@
     "Kashmir villagers tell BBC they dug for avalanche survivors for days"
    ],
    [
-    "00:33 02/01",
-    "Al Jazeera",
-    "Rescues continue as 72 die in two avalanches in Indian-administered Kashmir"
-   ],
-   [
     "00:29 02/01",
     "CNBC",
     "Cuba, Nicaragua depending on China for drone systems, US intelligence says"
@@ -1662,11 +1667,6 @@
     "00:12 02/01",
     "BBC",
     "Inside Havana shipyard targeted by US strikes"
-   ],
-   [
-    "00:11 02/01",
-    "Al Jazeera",
-    "New Year floods and landslides hit Indonesia"
    ],
    [
     "23:06 01/01",
