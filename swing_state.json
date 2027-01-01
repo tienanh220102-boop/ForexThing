@@ -98,7 +98,7 @@
    "worst": 3578.42016,
    "hours": 23,
    "last_hour": 499677,
-   "last_t": 1798837800,
+   "last_t": 1798838700,
    "status": "OPEN",
    "macro": {
     "usd": 107.4489974975586,
@@ -140,7 +140,7 @@
  ],
  "outbox": [],
  "error": null,
- "updated_at": 1798838138.4695866,
+ "updated_at": 1798839044.4222076,
  "stats": {
   "n": 1,
   "wins": 0,
@@ -648,7 +648,7 @@
     "ref": 3568.73281,
     "hours": 0,
     "last_hour": null,
-    "last_t": 1798837800,
+    "last_t": 1798838700,
     "status": "PENDING",
     "message_id": 1110
    }
@@ -1459,7 +1459,7 @@
  },
  "last_day": 20819,
  "news": {
-  "at": 1798838138.4695866,
+  "at": 1798839044.4222076,
   "trending_yahoo": [
    "BTC-USD",
    "GOLD",
