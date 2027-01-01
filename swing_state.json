@@ -140,7 +140,7 @@
  ],
  "outbox": [],
  "error": null,
- "updated_at": 1798845339.2672095,
+ "updated_at": 1798846242.634322,
  "stats": {
   "n": 1,
   "wins": 0,
@@ -1462,7 +1462,7 @@
  },
  "last_day": 20819,
  "news": {
-  "at": 1798845339.2672095,
+  "at": 1798846242.634322,
   "trending_yahoo": [
    "BTC-USD",
    "GOLD",
