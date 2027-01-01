@@ -95,10 +95,10 @@
    "tp": 3403.6977975,
    "risk": 41.31926700000001,
    "best": 3575.81988,
-   "worst": 3576.05581,
-   "hours": 1,
-   "last_hour": 499655,
-   "last_t": 1798761300,
+   "worst": 3576.05676,
+   "hours": 2,
+   "last_hour": 499656,
+   "last_t": 1798761900,
    "status": "OPEN",
    "macro": {
     "usd": 107.4489974975586,
@@ -140,7 +140,7 @@
  ],
  "outbox": [],
  "error": null,
- "updated_at": 1798761642.0555556,
+ "updated_at": 1798762312.4426095,
  "stats": {
   "n": 1,
   "wins": 0,
@@ -651,7 +651,7 @@
     "ref": 3568.73281,
     "hours": 0,
     "last_hour": null,
-    "last_t": 1798761300,
+    "last_t": 1798761900,
     "status": "PENDING",
     "message_id": 1110
    }
@@ -729,8 +729,8 @@
  "tape": {
   "d1": [
    [
-    "15:00 20/11",
-    3568.4,
+    "16:00 20/11",
+    3581.0,
     3595.5,
     3504.0,
     3533.3
@@ -1244,13 +1244,6 @@
   ],
   "h1": [
    [
-    "00:00 31/12",
-    3523.3,
-    3525.0,
-    3513.8,
-    3515.6
-   ],
-   [
     "01:00 31/12",
     3515.6,
     3529.2,
@@ -1452,10 +1445,17 @@
     3577.9,
     3574.8,
     3575.9
+   ],
+   [
+    "06:00 01/01",
+    3575.9,
+    3576.1,
+    3575.8,
+    3575.9
    ]
   ]
  },
- "tape_at": 1798758942.5328887,
+ "tape_at": 1798762312.4426095,
  "ai_error": null,
  "last_view": {
   "at": 1798758079.6791472,
@@ -1469,7 +1469,7 @@
  },
  "last_day": 20819,
  "news": {
-  "at": 1798761642.0555556,
+  "at": 1798762312.4426095,
   "trending_yahoo": [
    "WNW",
    "^GSPC",
@@ -1499,14 +1499,9 @@
     "Planning commission approves Trump's DC golf course project despite overwhelming public opposition"
    ],
    [
-    "06:47 01/01",
-    "Al Jazeera",
-    "China’s Xi urges Taiwanese to support ‘reunification’ in New Year address"
-   ],
-   [
-    "06:45 01/01",
-    "Al Jazeera",
-    "DR Congo, rebel alliance announce ‘humanitarian pause’ in fighting"
+    "06:39 01/01",
+    "Yahoo hàng hoá",
+    "A 53-Year-Old Bought $80,000 of a Gold Stock in 2013 That Paid Her $1,414 a Year. Now 66, After 13 Raises in a Row, She Collects $3,456 a Year, and Her Shares Are Worth About $503,800"
    ],
    [
     "06:27 01/01",
@@ -1664,11 +1659,6 @@
     "Cubans tell BBC in Havana they want lives to improve but question whether US strikes will help"
    ],
    [
-    "04:11 01/01",
-    "Yahoo hàng hoá",
-    "US Equity Markets End Lower Amid Oil Price Surge, China Trade Tensions Over Vehicle Ban"
-   ],
-   [
     "04:09 01/01",
     "CNBC",
     "10-year Treasury yield jumps to 5.2% to end 2026 as oil rallies on Iran report"
@@ -1737,6 +1727,16 @@
     "02:25 01/01",
     "Al Jazeera",
     "‘Nothing changed’ in Israeli violations of Palestinian rights in 2026: UN"
+   ],
+   [
+    "02:24 01/01",
+    "Al Jazeera",
+    "Could the war in Sudan spread beyond its borders?"
+   ],
+   [
+    "02:18 01/01",
+    "Al Jazeera",
+    "In rare move, Trump administration continues TPS legal status for Ukraine"
    ],
    [
     "01:59 01/01",
