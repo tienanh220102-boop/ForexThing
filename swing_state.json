@@ -96,9 +96,9 @@
    "risk": 41.31926700000001,
    "best": 3574.60249,
    "worst": 3578.42016,
-   "hours": 18,
-   "last_hour": 499672,
-   "last_t": 1798822500,
+   "hours": 19,
+   "last_hour": 499673,
+   "last_t": 1798823400,
    "status": "OPEN",
    "macro": {
     "usd": 107.4489974975586,
@@ -140,7 +140,7 @@
  ],
  "outbox": [],
  "error": null,
- "updated_at": 1798822847.6921933,
+ "updated_at": 1798823737.4012303,
  "stats": {
   "n": 1,
   "wins": 0,
@@ -648,7 +648,7 @@
     "ref": 3568.73281,
     "hours": 0,
     "last_hour": null,
-    "last_t": 1798822500,
+    "last_t": 1798823400,
     "status": "PENDING",
     "message_id": 1110
    }
@@ -933,7 +933,7 @@
     3576.9,
     3578.4,
     3574.6,
-    3575.9
+    3576.0
    ]
   ],
   "h4": [
@@ -1229,17 +1229,10 @@
     3577.5,
     3577.5,
     3575.8,
-    3575.9
+    3576.0
    ]
   ],
   "h1": [
-   [
-    "17:00 31/12",
-    3565.5,
-    3565.8,
-    3548.7,
-    3548.9
-   ],
    [
     "18:00 31/12",
     3549.0,
@@ -1442,10 +1435,17 @@
     3576.1,
     3575.8,
     3575.9
+   ],
+   [
+    "23:00 01/01",
+    3575.9,
+    3576.1,
+    3575.8,
+    3576.0
    ]
   ]
  },
- "tape_at": 1798820138.191942,
+ "tape_at": 1798823737.4012303,
  "ai_error": null,
  "last_view": {
   "at": 1798758079.6791472,
@@ -1459,25 +1459,55 @@
  },
  "last_day": 20819,
  "news": {
-  "at": 1798822847.6921933,
+  "at": 1798823737.4012303,
   "trending_yahoo": [
    "BTC-USD",
-   "WNW",
    "ETH-USD",
-   "^BSESN",
+   "WNW",
    "XRP-USD",
-   "VFIAX",
-   "^GDAXI",
-   "FCNTX",
-   "EURUSD=X",
-   "SPYI",
-   "MELI",
+   "^BSESN",
    "GOLD",
+   "VFIAX",
+   "KO",
+   "VTSAX",
+   "MELI",
+   "^GDAXI",
    "FXAIX",
-   "^NSEI",
-   "KO"
+   "ZEC-USD",
+   "EURUSD=X",
+   "MRK"
   ],
   "tin": [
+   [
+    "00:06 02/01",
+    "Yahoo thị trường",
+    "Moderna easily the best S&P 500 stock performer of 2026, Fair Isaac tops losers"
+   ],
+   [
+    "00:05 02/01",
+    "Yahoo thị trường",
+    "If a Bear Market Strikes in 2027, Avoid Making This Costly Mistake"
+   ],
+   [
+    "00:01 02/01",
+    "Yahoo thị trường",
+    "Ten Winning Years in a Row Have Turned $1,000 in Eli Lilly Into More Than $18,000"
+   ],
+   [
+    "23:57 01/01",
+    "Yahoo thị trường",
+    "Wall Street Sees 84% Upside in ServiceNow, One of 2026’s Worst Stocks"
+   ],
+   [
+    "23:47 01/01",
+    "Al Jazeera",
+    "Israeli tanks advance in southern Syria on first day of 2027"
+   ],
+   [
+    "23:42 01/01",
+    "Yahoo thị trường",
+    "AmEx Stock Is 22% Off Its Record at 15 Times Forward Earnings. Buy the Dip?"
+   ],
    [
     "23:37 01/01",
     "BBC",
@@ -1569,26 +1599,6 @@
     "Netskope (NTSK) Up 18.1% Since Last Earnings Report: Can It Continue?"
    ],
    [
-    "22:30 01/01",
-    "Yahoo thị trường",
-    "Five Below (FIVE) Down 22.9% Since Last Earnings Report: Can It Rebound?"
-   ],
-   [
-    "22:30 01/01",
-    "Yahoo thị trường",
-    "Why Is Cracker Barrel (CBRL) Down 13.8% Since Last Earnings Report?"
-   ],
-   [
-    "22:30 01/01",
-    "Yahoo thị trường",
-    "Donaldson (DCI) Down 7% Since Last Earnings Report: Can It Rebound?"
-   ],
-   [
-    "22:30 01/01",
-    "Yahoo thị trường",
-    "American Eagle (AEO) Down 6.8% Since Last Earnings Report: Can It Rebound?"
-   ],
-   [
     "22:21 01/01",
     "BBC",
     "'Every step we take is a victory': One year on from deadly Swiss ski resort fire"
@@ -1597,11 +1607,6 @@
     "22:14 01/01",
     "Al Jazeera",
     "Tens of thousands rally in Istanbul in support of Palestine"
-   ],
-   [
-    "22:12 01/01",
-    "Yahoo thị trường",
-    "Apple Stock Is Beating the S&P 500 by 12 Points Since Tim Cook Stepped Down"
    ],
    [
     "22:11 01/01",
@@ -1652,11 +1657,6 @@
     "20:55 01/01",
     "Yahoo hàng hoá",
     "Robert Kiyosaki warns ‘Global House of Fiat’ could collapse in 2027, calling the dollar ‘fake’ money. Is your cash safe?"
-   ],
-   [
-    "20:54 01/01",
-    "Al Jazeera",
-    "Hundreds of thousands march in Istanbul in solidarity with Gaza"
    ],
    [
     "20:10 01/01",
