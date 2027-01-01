@@ -98,7 +98,7 @@
    "worst": 3577.30557,
    "hours": 6,
    "last_hour": 499660,
-   "last_t": 1798776600,
+   "last_t": 1798777500,
    "status": "OPEN",
    "macro": {
     "usd": 107.4489974975586,
@@ -140,7 +140,7 @@
  ],
  "outbox": [],
  "error": null,
- "updated_at": 1798776954.355016,
+ "updated_at": 1798777850.047644,
  "stats": {
   "n": 1,
   "wins": 0,
@@ -648,7 +648,7 @@
     "ref": 3568.73281,
     "hours": 0,
     "last_hour": null,
-    "last_t": 1798776600,
+    "last_t": 1798777500,
     "status": "PENDING",
     "message_id": 1110
    }
@@ -1466,7 +1466,7 @@
  },
  "last_day": 20819,
  "news": {
-  "at": 1798776954.355016,
+  "at": 1798777850.047644,
   "trending_yahoo": [
    "WNW",
    "^GSPC",
@@ -1489,6 +1489,11 @@
     "11:10 01/01",
     "BBC",
     "Trump raises US auto tariffs on Canada in trade war escalation"
+   ],
+   [
+    "10:51 01/01",
+    "Yahoo hàng hoá",
+    "China's yuan basket puts euro ahead of dollar for first time"
    ],
    [
     "10:14 01/01",
@@ -1704,11 +1709,6 @@
     "05:00 01/01",
     "Yahoo hàng hoá",
     "Lundin Gold Share Capital and Voting Rights Update"
-   ],
-   [
-    "04:56 01/01",
-    "Yahoo hàng hoá",
-    "Update: Equities Fall on Last Day of 2026 as Oil Jumps"
    ],
    [
     "04:46 01/01",
