@@ -98,7 +98,7 @@
    "worst": 3577.30557,
    "hours": 8,
    "last_hour": 499662,
-   "last_t": 1798784700,
+   "last_t": 1798785600,
    "status": "OPEN",
    "macro": {
     "usd": 107.4489974975586,
@@ -140,7 +140,7 @@
  ],
  "outbox": [],
  "error": null,
- "updated_at": 1798785045.249409,
+ "updated_at": 1798785930.8654323,
  "stats": {
   "n": 1,
   "wins": 0,
@@ -648,7 +648,7 @@
     "ref": 3568.73281,
     "hours": 0,
     "last_hour": null,
-    "last_t": 1798784700,
+    "last_t": 1798785600,
     "status": "PENDING",
     "message_id": 1110
    }
@@ -1466,7 +1466,7 @@
  },
  "last_day": 20819,
  "news": {
-  "at": 1798785045.249409,
+  "at": 1798785930.8654323,
   "trending_yahoo": [
    "^GSPC",
    "^IXIC",
@@ -1646,6 +1646,11 @@
     "South Africans turn to drones to help tackle sky-high crime rate"
    ],
    [
+    "07:30 01/01",
+    "Yahoo thị trường",
+    "This Mag 7 Dividend Stock Whipsawed in 2026. How to Play It in 2027."
+   ],
+   [
     "07:28 01/01",
     "CNBC",
     "Stocks end 2026 on 4-day losing streak, cutting S&P 500's gain for the year to 6%"
@@ -1704,11 +1709,6 @@
     "05:15 01/01",
     "Yahoo thị trường",
     "Why Teladoc (TDOC) Dipped More Than Broader Market Today"
-   ],
-   [
-    "05:15 01/01",
-    "Yahoo thị trường",
-    "Why Pacific Biosciences of California (PACB) Dipped More Than Broader Market Today"
    ],
    [
     "05:01 01/01",
