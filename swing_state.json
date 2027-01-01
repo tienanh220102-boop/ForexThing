@@ -98,7 +98,7 @@
    "worst": 3577.30557,
    "hours": 7,
    "last_hour": 499661,
-   "last_t": 1798782000,
+   "last_t": 1798782900,
    "status": "OPEN",
    "macro": {
     "usd": 107.4489974975586,
@@ -140,7 +140,7 @@
  ],
  "outbox": [],
  "error": null,
- "updated_at": 1798782333.3261218,
+ "updated_at": 1798783251.3075237,
  "stats": {
   "n": 1,
   "wins": 0,
@@ -648,7 +648,7 @@
     "ref": 3568.73281,
     "hours": 0,
     "last_hour": null,
-    "last_t": 1798782000,
+    "last_t": 1798782900,
     "status": "PENDING",
     "message_id": 1110
    }
@@ -1466,7 +1466,7 @@
  },
  "last_day": 20819,
  "news": {
-  "at": 1798782333.3261218,
+  "at": 1798783251.3075237,
   "trending_yahoo": [
    "WNW",
    "^BSESN",
