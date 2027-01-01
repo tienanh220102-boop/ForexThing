@@ -96,9 +96,9 @@
    "risk": 41.31926700000001,
    "best": 3574.60249,
    "worst": 3578.42016,
-   "hours": 22,
-   "last_hour": 499676,
-   "last_t": 1798836900,
+   "hours": 23,
+   "last_hour": 499677,
+   "last_t": 1798837800,
    "status": "OPEN",
    "macro": {
     "usd": 107.4489974975586,
@@ -140,7 +140,7 @@
  ],
  "outbox": [],
  "error": null,
- "updated_at": 1798837245.7397716,
+ "updated_at": 1798838138.4695866,
  "stats": {
   "n": 1,
   "wins": 0,
@@ -648,7 +648,7 @@
     "ref": 3568.73281,
     "hours": 0,
     "last_hour": null,
-    "last_t": 1798836900,
+    "last_t": 1798837800,
     "status": "PENDING",
     "message_id": 1110
    }
@@ -1234,13 +1234,6 @@
   ],
   "h1": [
    [
-    "21:00 31/12",
-    3571.2,
-    3591.2,
-    3569.3,
-    3573.5
-   ],
-   [
     "22:00 31/12",
     3575.2,
     3593.6,
@@ -1442,10 +1435,17 @@
     3576.1,
     3575.8,
     3575.9
+   ],
+   [
+    "03:00 02/01",
+    3575.9,
+    3576.1,
+    3575.8,
+    3575.9
    ]
   ]
  },
- "tape_at": 1798834539.8088875,
+ "tape_at": 1798838138.4695866,
  "ai_error": null,
  "last_view": {
   "at": 1798758079.6791472,
@@ -1459,27 +1459,27 @@
  },
  "last_day": 20819,
  "news": {
-  "at": 1798837245.7397716,
+  "at": 1798838138.4695866,
   "trending_yahoo": [
    "BTC-USD",
-   "ETH-USD",
    "GOLD",
+   "ETH-USD",
    "XRP-USD",
    "VFIAX",
-   "KO",
-   "FXAIX",
    "ZEC-USD",
+   "KO",
+   "QNT",
    "SOL-USD",
-   "VTSAX",
-   "EURUSD=X",
-   "NIO",
-   "VYM",
-   "GC=F",
-   "ABBV"
+   "PEP",
+   "MRK",
+   "FXAIX",
+   "MO",
+   "ABBV",
+   "EURUSD=X"
   ],
   "tin": [
    [
-    "03:58 02/01",
+    "04:01 02/01",
     "CNBC",
     "UK withdraws embassy staff from Iran as Trump weighs major military strikes"
    ],
@@ -1487,6 +1487,16 @@
     "03:52 02/01",
     "BBC",
     "Staff temporarily pulled out of UK embassy in Iran, says Foreign Office"
+   ],
+   [
+    "03:43 02/01",
+    "Yahoo hàng hoá",
+    "Gold Just Had Its Worst Year Since 2013. Last Time, It Kept Falling for 2 More Years"
+   ],
+   [
+    "03:41 02/01",
+    "Al Jazeera",
+    "Goma residents cling to hope for 2027 amid persistent insecurity"
    ],
    [
     "03:38 02/01",
@@ -1644,11 +1654,6 @@
     "If a Bear Market Strikes in 2027, Avoid Making This Costly Mistake"
    ],
    [
-    "23:47 01/01",
-    "Al Jazeera",
-    "Israeli tanks advance in southern Syria on first day of 2027"
-   ],
-   [
     "23:37 01/01",
     "BBC",
     "Powerful storm threatens second tornado near Los Angeles"
@@ -1712,11 +1717,6 @@
     "20:05 01/01",
     "Yahoo hàng hoá",
     "Is Hudbay Minerals Stock Now A Different Bet?"
-   ],
-   [
-    "20:00 01/01",
-    "Yahoo hàng hoá",
-    "Agnico Eagle Mines Limited (AEM) is Attracting Investor Attention: Here is What You Should Know"
    ],
    [
     "19:16 01/01",
