@@ -98,7 +98,7 @@
    "worst": 3577.30557,
    "hours": 5,
    "last_hour": 499659,
-   "last_t": 1798774800,
+   "last_t": 1798775700,
    "status": "OPEN",
    "macro": {
     "usd": 107.4489974975586,
@@ -140,7 +140,7 @@
  ],
  "outbox": [],
  "error": null,
- "updated_at": 1798775140.2243538,
+ "updated_at": 1798776046.6402376,
  "stats": {
   "n": 1,
   "wins": 0,
@@ -648,7 +648,7 @@
     "ref": 3568.73281,
     "hours": 0,
     "last_hour": null,
-    "last_t": 1798774800,
+    "last_t": 1798775700,
     "status": "PENDING",
     "message_id": 1110
    }
@@ -1466,7 +1466,7 @@
  },
  "last_day": 20819,
  "news": {
-  "at": 1798775140.2243538,
+  "at": 1798776046.6402376,
   "trending_yahoo": [
    "WNW",
    "FCX",
@@ -1603,7 +1603,7 @@
    [
     "07:16 01/01",
     "Al Jazeera",
-    "Trump says ‘nothing imminent’ planned on Iran, Tehran warns ‘ready for war’"
+    "Trump signals no imminent Iran strikes as Tehran says it is ‘ready for war’"
    ],
    [
     "07:06 01/01",
