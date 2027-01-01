@@ -95,10 +95,10 @@
    "tp": 3403.6977975,
    "risk": 41.31926700000001,
    "best": 3575.81988,
-   "worst": 3576.06345,
+   "worst": 3576.07979,
    "hours": 4,
    "last_hour": 499658,
-   "last_t": 1798770300,
+   "last_t": 1798771200,
    "status": "OPEN",
    "macro": {
     "usd": 107.4489974975586,
@@ -140,7 +140,7 @@
  ],
  "outbox": [],
  "error": null,
- "updated_at": 1798770641.5008347,
+ "updated_at": 1798771532.115822,
  "stats": {
   "n": 1,
   "wins": 0,
@@ -148,14 +148,12 @@
  },
  "mode": "paper",
  "macro": {
-  "usd": 107.4489974975586,
-  "usd_5d": 1.0143787939417281,
+  "usd": 107.4469985961914,
+  "usd_5d": 1.0124995974431172,
   "oil": 90.26000213623047,
   "oil_5d": -0.4302254639643843,
-  "usd_20d": 2.488555180085439,
+  "usd_20d": 2.4866485591039433,
   "usd_day": "2026-12-31",
-  "vix": 17.690000534057617,
-  "vix_day": "2026-12-31",
   "oil_corr": -0.20175990558215762,
   "ry": 2.9,
   "ry_5d_bp": 4.0000000000000036,
@@ -181,11 +179,10 @@
   "bias": -1,
   "errors": []
  },
- "macro_at": 1798698650.6442852,
+ "macro_at": 1798771532.115822,
  "macro_lines": [
   "• Lần xét lệnh 06:01 01/01: USD tăng 2.5% trong 20 phiên, cùng ủng hộ SELL",
   "• USD 107.4 (+1.0% / 5 phiên, +2.5% / 20 phiên)",
-  "• VIX 17.7: chưa hoảng loạn",
   "• Lãi suất thực Mỹ 10 năm 2.90% (+4 điểm cơ bản / 5 phiên)",
   "• Lợi suất Mỹ 2 năm 4.83% (-1 điểm / 20 phiên), 10 năm 5.06% (+0)",
   "• Phần bù rủi ro nợ dài hạn 0.90% (+5 điểm / 20 phiên)",
@@ -651,7 +648,7 @@
     "ref": 3568.73281,
     "hours": 0,
     "last_hour": null,
-    "last_t": 1798770300,
+    "last_t": 1798771200,
     "status": "PENDING",
     "message_id": 1110
    }
@@ -1469,7 +1466,7 @@
  },
  "last_day": 20819,
  "news": {
-  "at": 1798770641.5008347,
+  "at": 1798771532.115822,
   "trending_yahoo": [
    "WNW",
    "FCX",
@@ -1488,6 +1485,11 @@
    "FXAIX"
   ],
   "tin": [
+   [
+    "09:43 01/01",
+    "BBC",
+    "California's Rose Parade postponed for first time ever over relentless storm"
+   ],
    [
     "09:18 01/01",
     "Al Jazeera",
@@ -1752,11 +1754,6 @@
     "03:07 01/01",
     "CNBC",
     "Oil prices post biggest annual gain in 5 years as Trump weighs renewed Iran strikes"
-   ],
-   [
-    "01:59 01/01",
-    "BBC",
-    "California's Rose Parade postponed for first time ever over relentless storm"
    ],
    [
     "00:51 01/01",

@@ -29998,3 +29998,7 @@
 2026-12-31 22:01:32 UTC [USD/JPY] DATA_REJECTED provider transport failure
 2026-12-31 23:01:16 UTC [EUR/USD] DATA_REJECTED provider transport failure
 2026-12-31 23:01:20 UTC Failed to create TzCache, reason: Error creating TzCache folder: '/home/runner/.cache/py-yfinance' reason: [Errno 17] File exists: '/home/runner/.cache/py-yfinance'. TzCache will not be used. Tip: You can direct cache to use a different location with 'set_tz_cache_location(mylocation)'
+2027-01-01 02:45:33 UTC Failed to create TzCache, reason: Error creating TzCache folder: '/home/runner/.cache/py-yfinance' reason: [Errno 17] File exists: '/home/runner/.cache/py-yfinance'. TzCache will not be used. Tip: You can direct cache to use a different location with 'set_tz_cache_location(mylocation)'
+2027-01-01 02:45:33 UTC 
+1 Failed download:
+2027-01-01 02:45:33 UTC ['^VIX']: OperationalError('database is locked')
