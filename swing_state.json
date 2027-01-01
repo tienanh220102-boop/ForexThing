@@ -98,7 +98,7 @@
    "worst": 3578.07357,
    "hours": 13,
    "last_hour": 499667,
-   "last_t": 1798802700,
+   "last_t": 1798803600,
    "status": "OPEN",
    "macro": {
     "usd": 107.4489974975586,
@@ -140,7 +140,7 @@
  ],
  "outbox": [],
  "error": null,
- "updated_at": 1798803036.6227822,
+ "updated_at": 1798803952.8719497,
  "stats": {
   "n": 1,
   "wins": 0,
@@ -648,7 +648,7 @@
     "ref": 3568.73281,
     "hours": 0,
     "last_hour": null,
-    "last_t": 1798802700,
+    "last_t": 1798803600,
     "status": "PENDING",
     "message_id": 1110
    }
@@ -1466,7 +1466,7 @@
  },
  "last_day": 20819,
  "news": {
-  "at": 1798803036.6227822,
+  "at": 1798803952.8719497,
   "trending_yahoo": [
    "^BSESN",
    "^GSPC",
@@ -1486,9 +1486,29 @@
   ],
   "tin": [
    [
+    "18:35 01/01",
+    "Yahoo thị trường",
+    "Investing $357 Per Month in This 1 ETF Could Give You a $100,000 Portfolio in 10 Years. But There's 1 Big Risk."
+   ],
+   [
+    "18:22 01/01",
+    "Yahoo hàng hoá",
+    "Oil Whipsawed in 2026. Is It Time to Buy Energy Stocks for 2027?"
+   ],
+   [
     "18:03 01/01",
     "BBC",
     "Israeli strikes kill 13 Palestinians in Gaza, rescuers say"
+   ],
+   [
+    "18:02 01/01",
+    "Yahoo hàng hoá",
+    "UBS Maintains $5,000 Gold Price Target for End-2027 and Forecasts Silver at $90 as Precious Metals Recovery Expected"
+   ],
+   [
+    "18:00 01/01",
+    "Yahoo hàng hoá",
+    "This 37-year-old leads the oilpatch’s latest spinoff. And he’s betting his own money on the venture"
    ],
    [
     "17:53 01/01",
@@ -1671,24 +1691,9 @@
     "Trump raises US auto tariffs on Canada in trade war escalation"
    ],
    [
-    "10:51 01/01",
-    "Yahoo hàng hoá",
-    "China's yuan basket puts euro ahead of dollar for first time"
-   ],
-   [
     "10:14 01/01",
     "Yahoo thị trường",
     "Why Everyone Is Watching Home Depot (HD) Right Now"
-   ],
-   [
-    "10:02 01/01",
-    "Yahoo hàng hoá",
-    "Global markets are closed, set to reopen next week for the new year"
-   ],
-   [
-    "10:00 01/01",
-    "Yahoo hàng hoá",
-    "Peter Schiff Tells Bitcoin Holders to Stop Hoping but His Own Pick Fell Just as Far"
    ],
    [
     "09:57 01/01",
@@ -1714,11 +1719,6 @@
     "08:08 01/01",
     "BBC",
     "Actor Kiefer Sutherland facing charges in alleged assault on Uber driver"
-   ],
-   [
-    "07:50 01/01",
-    "Yahoo thị trường",
-    "This Is the Biggest Lesson for Investors After a Month of Stock Market Volatility"
    ],
    [
     "07:38 01/01",
