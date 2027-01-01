@@ -98,7 +98,7 @@
    "worst": 3577.30557,
    "hours": 5,
    "last_hour": 499659,
-   "last_t": 1798773900,
+   "last_t": 1798774800,
    "status": "OPEN",
    "macro": {
     "usd": 107.4489974975586,
@@ -140,7 +140,7 @@
  ],
  "outbox": [],
  "error": null,
- "updated_at": 1798774262.1035087,
+ "updated_at": 1798775140.2243538,
  "stats": {
   "n": 1,
   "wins": 0,
@@ -648,7 +648,7 @@
     "ref": 3568.73281,
     "hours": 0,
     "last_hour": null,
-    "last_t": 1798773900,
+    "last_t": 1798774800,
     "status": "PENDING",
     "message_id": 1110
    }
@@ -1466,7 +1466,7 @@
  },
  "last_day": 20819,
  "news": {
-  "at": 1798774262.1035087,
+  "at": 1798775140.2243538,
   "trending_yahoo": [
    "WNW",
    "FCX",
@@ -1485,6 +1485,11 @@
    "FXAIX"
   ],
   "tin": [
+   [
+    "10:14 01/01",
+    "Yahoo thị trường",
+    "Why Everyone Is Watching Home Depot (HD) Right Now"
+   ],
    [
     "10:02 01/01",
     "Yahoo thị trường",
@@ -1679,11 +1684,6 @@
     "05:15 01/01",
     "Yahoo thị trường",
     "Why Clearway Energy (CWEN) Dipped More Than Broader Market Today"
-   ],
-   [
-    "05:15 01/01",
-    "Yahoo thị trường",
-    "Why ATI (ATI) Dipped More Than Broader Market Today"
    ],
    [
     "05:14 01/01",
