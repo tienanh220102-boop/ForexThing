@@ -98,7 +98,7 @@
    "worst": 3578.42016,
    "hours": 20,
    "last_hour": 499674,
-   "last_t": 1798828800,
+   "last_t": 1798829700,
    "status": "OPEN",
    "macro": {
     "usd": 107.4489974975586,
@@ -140,7 +140,7 @@
  ],
  "outbox": [],
  "error": null,
- "updated_at": 1798829146.251616,
+ "updated_at": 1798830043.7698927,
  "stats": {
   "n": 1,
   "wins": 0,
@@ -648,7 +648,7 @@
     "ref": 3568.73281,
     "hours": 0,
     "last_hour": null,
-    "last_t": 1798828800,
+    "last_t": 1798829700,
     "status": "PENDING",
     "message_id": 1110
    }
@@ -1459,7 +1459,7 @@
  },
  "last_day": 20819,
  "news": {
-  "at": 1798829146.251616,
+  "at": 1798830043.7698927,
   "trending_yahoo": [
    "BTC-USD",
    "ETH-USD",
@@ -1484,6 +1484,11 @@
     "Government accuses Houthis of shelling mosque in Yemen’s Taiz"
    ],
    [
+    "01:18 02/01",
+    "BBC",
+    "Cuba says drones targeted in US strikes were for 'defensive' use"
+   ],
+   [
     "01:05 02/01",
     "Yahoo thị trường",
     "Worried That the Market Is Overvalued? History Says This Is the Smartest Long-Term Move."
@@ -1497,6 +1502,11 @@
     "01:02 02/01",
     "Yahoo thị trường",
     "“Safe” Treasury Bonds Lost More Than Cathie Wood’s ARK Fund Over 5 Years"
+   ],
+   [
+    "00:52 02/01",
+    "BBC",
+    "Truck explosion in New York City injures at least three"
    ],
    [
     "00:42 02/01",
@@ -1517,6 +1527,11 @@
     "00:29 02/01",
     "CNBC",
     "Cuba, Nicaragua depending on China for drone systems, US intelligence says"
+   ],
+   [
+    "00:12 02/01",
+    "BBC",
+    "Inside Havana shipyard targeted by US strikes"
    ],
    [
     "00:11 02/01",
@@ -1699,11 +1714,6 @@
     "China's BYD posts weakest sales growth in six years as competition intensifies"
    ],
    [
-    "17:41 01/01",
-    "BBC",
-    "Raúl Castro says Cuba will 'overcome obstacles' as Trump says Castros could leave country"
-   ],
-   [
     "15:05 01/01",
     "CNBC",
     "Will the Iran war end in 2027? Why experts see a prolonged standoff"
@@ -1722,16 +1732,6 @@
     "11:10 01/01",
     "BBC",
     "Trump raises US auto tariffs on Canada in trade war escalation"
-   ],
-   [
-    "09:43 01/01",
-    "BBC",
-    "California's Rose Parade postponed for first time ever over relentless storm"
-   ],
-   [
-    "08:08 01/01",
-    "BBC",
-    "Actor Kiefer Sutherland facing charges in alleged assault on Uber driver"
    ],
    [
     "07:28 01/01",
