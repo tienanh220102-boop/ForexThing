@@ -98,7 +98,7 @@
    "worst": 3578.07357,
    "hours": 12,
    "last_hour": 499666,
-   "last_t": 1798798200,
+   "last_t": 1798799100,
    "status": "OPEN",
    "macro": {
     "usd": 107.4489974975586,
@@ -140,7 +140,7 @@
  ],
  "outbox": [],
  "error": null,
- "updated_at": 1798798542.3509836,
+ "updated_at": 1798799440.7409973,
  "stats": {
   "n": 1,
   "wins": 0,
@@ -648,7 +648,7 @@
     "ref": 3568.73281,
     "hours": 0,
     "last_hour": null,
-    "last_t": 1798798200,
+    "last_t": 1798799100,
     "status": "PENDING",
     "message_id": 1110
    }
@@ -1466,7 +1466,7 @@
  },
  "last_day": 20819,
  "news": {
-  "at": 1798798542.3509836,
+  "at": 1798799440.7409973,
   "trending_yahoo": [
    "^BSESN",
    "^GSPC",
@@ -1486,6 +1486,16 @@
   ],
   "tin": [
    [
+    "17:18 01/01",
+    "Yahoo thị trường",
+    "10 Potential Short-Selling Opportunities for 2027"
+   ],
+   [
+    "17:12 01/01",
+    "Yahoo thị trường",
+    "Charlie Munger Said ‘The First Rule of a Happy Life Is Low Expectations.’ It’s a Warning for a 68-Year-Old With $1 Million Who Plans on 10% a Year From Stocks"
+   ],
+   [
     "17:08 01/01",
     "BBC",
     "US working to get stranded Americans out of Cuba, Trump says"
@@ -1494,6 +1504,11 @@
     "17:06 01/01",
     "BBC",
     "More than 40 dead and dozens missing in Kashmir avalanche that buried village"
+   ],
+   [
+    "16:57 01/01",
+    "Al Jazeera",
+    "New Year protests erupt in Berlin over house evictions"
    ],
    [
     "16:41 01/01",
@@ -1589,11 +1604,6 @@
     "14:04 01/01",
     "Al Jazeera",
     "Iraqi PM’s rift with key Shia alliance deepens amid disarmament push"
-   ],
-   [
-    "13:48 01/01",
-    "Al Jazeera",
-    "Hezbollah supporters protest disarmament on New Year’s Eve in Beirut"
    ],
    [
     "13:13 01/01",
@@ -1724,16 +1734,6 @@
     "05:58 01/01",
     "CNBC",
     "Trump taps EPA boss Lee Zeldin for acting UN ambassador"
-   ],
-   [
-    "05:53 01/01",
-    "Yahoo thị trường",
-    "Your S&P 500 Index Fund Doesn't Own SpaceX or Anthropic. Here's My Estimate of the Cost So Far on Every $10,000."
-   ],
-   [
-    "05:39 01/01",
-    "Yahoo thị trường",
-    "Stock Market Today, Dec. 31: Nvidia Ends 2026 Down Amid AI Chip Probe Fallout"
    ],
    [
     "05:01 01/01",
