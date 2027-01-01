@@ -95,10 +95,10 @@
    "tp": 3403.6977975,
    "risk": 41.31926700000001,
    "best": 3575.81988,
-   "worst": 3576.07979,
+   "worst": 3577.30557,
    "hours": 4,
    "last_hour": 499658,
-   "last_t": 1798771200,
+   "last_t": 1798772100,
    "status": "OPEN",
    "macro": {
     "usd": 107.4489974975586,
@@ -140,7 +140,7 @@
  ],
  "outbox": [],
  "error": null,
- "updated_at": 1798771532.115822,
+ "updated_at": 1798772452.4518209,
  "stats": {
   "n": 1,
   "wins": 0,
@@ -648,7 +648,7 @@
     "ref": 3568.73281,
     "hours": 0,
     "last_hour": null,
-    "last_t": 1798771200,
+    "last_t": 1798772100,
     "status": "PENDING",
     "message_id": 1110
    }
@@ -1466,7 +1466,7 @@
  },
  "last_day": 20819,
  "news": {
-  "at": 1798771532.115822,
+  "at": 1798772452.4518209,
   "trending_yahoo": [
    "WNW",
    "FCX",
@@ -1485,6 +1485,11 @@
    "FXAIX"
   ],
   "tin": [
+   [
+    "09:52 01/01",
+    "BBC",
+    "Tornado hits LA as powerful storm upends California New Year celebrations"
+   ],
    [
     "09:43 01/01",
     "BBC",
@@ -1764,11 +1769,6 @@
     "00:37 01/01",
     "CNBC",
     "Hassett says cyber risks have dropped even as NSA urges faster security upgrades"
-   ],
-   [
-    "00:09 01/01",
-    "BBC",
-    "Actor sues over Grand Theft Auto 6 character's resemblance to him"
    ],
    [
     "00:03 01/01",
