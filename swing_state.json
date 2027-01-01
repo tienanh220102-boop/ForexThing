@@ -96,9 +96,9 @@
    "risk": 41.31926700000001,
    "best": 3574.60249,
    "worst": 3578.07357,
-   "hours": 11,
-   "last_hour": 499665,
-   "last_t": 1798797300,
+   "hours": 12,
+   "last_hour": 499666,
+   "last_t": 1798798200,
    "status": "OPEN",
    "macro": {
     "usd": 107.4489974975586,
@@ -140,7 +140,7 @@
  ],
  "outbox": [],
  "error": null,
- "updated_at": 1798797642.1705737,
+ "updated_at": 1798798542.3509836,
  "stats": {
   "n": 1,
   "wins": 0,
@@ -648,7 +648,7 @@
     "ref": 3568.73281,
     "hours": 0,
     "last_hour": null,
-    "last_t": 1798797300,
+    "last_t": 1798798200,
     "status": "PENDING",
     "message_id": 1110
    }
@@ -726,9 +726,9 @@
  "tape": {
   "d1": [
    [
-    "01:00 21/11",
-    3528.9,
-    3539.9,
+    "02:00 21/11",
+    3538.4,
+    3538.4,
     3504.0,
     3533.3
    ],
@@ -1241,13 +1241,6 @@
   ],
   "h1": [
    [
-    "10:00 31/12",
-    3567.4,
-    3576.9,
-    3562.8,
-    3567.8
-   ],
-   [
     "11:00 31/12",
     3568.3,
     3578.2,
@@ -1449,10 +1442,17 @@
     3578.1,
     3574.6,
     3576.0
+   ],
+   [
+    "16:00 01/01",
+    3575.9,
+    3576.1,
+    3575.8,
+    3576.0
    ]
   ]
  },
- "tape_at": 1798794941.4659717,
+ "tape_at": 1798798542.3509836,
  "ai_error": null,
  "last_view": {
   "at": 1798758079.6791472,
@@ -1466,25 +1466,40 @@
  },
  "last_day": 20819,
  "news": {
-  "at": 1798797642.1705737,
+  "at": 1798798542.3509836,
   "trending_yahoo": [
-   "^GSPC",
    "^BSESN",
-   "WNW",
+   "^GSPC",
    "^IXIC",
    "^DJI",
+   "WNW",
    "^NSEI",
-   "^TNX",
    "^GDAXI",
    "CUPID.NS",
+   "^TNX",
+   "^TWII",
    "^KS11",
+   "BRK-B",
    "JPY=X",
-   "XRP-USD",
-   "NIO",
-   "SLS",
-   "BRK-B"
+   "NVO",
+   "ETH-USD"
   ],
   "tin": [
+   [
+    "17:08 01/01",
+    "BBC",
+    "US working to get stranded Americans out of Cuba, Trump says"
+   ],
+   [
+    "17:06 01/01",
+    "BBC",
+    "More than 40 dead and dozens missing in Kashmir avalanche that buried village"
+   ],
+   [
+    "16:41 01/01",
+    "Al Jazeera",
+    "Groundbreaking law to create ‘smoke-free’ generation in the UK comes into force"
+   ],
    [
     "16:10 01/01",
     "Yahoo hàng hoá",
@@ -1541,16 +1556,6 @@
     "Will the Iran war end in 2027? Why experts see a prolonged standoff"
    ],
    [
-    "14:50 01/01",
-    "BBC",
-    "More than 30 dead and dozens missing in Kashmir avalanche that buried village"
-   ],
-   [
-    "14:43 01/01",
-    "BBC",
-    "Trump says US working to get stranded Americans out of Cuba"
-   ],
-   [
     "14:26 01/01",
     "Yahoo hàng hoá",
     "2026's Best ETF Soared 4,300%, Even as Investors Headed for the Exit"
@@ -1594,11 +1599,6 @@
     "13:13 01/01",
     "BBC",
     "'Nothing imminent' planned against Iran, Trump says after reports he was weighing strikes"
-   ],
-   [
-    "13:02 01/01",
-    "Al Jazeera",
-    "JJ Gabriel, 16-year-old sensation, joins Real Madrid after Man United exit"
    ],
    [
     "13:00 01/01",
