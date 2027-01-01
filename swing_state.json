@@ -140,7 +140,7 @@
  ],
  "outbox": [],
  "error": null,
- "updated_at": 1798844443.9418237,
+ "updated_at": 1798845339.2672095,
  "stats": {
   "n": 1,
   "wins": 0,
@@ -1462,25 +1462,35 @@
  },
  "last_day": 20819,
  "news": {
-  "at": 1798844443.9418237,
+  "at": 1798845339.2672095,
   "trending_yahoo": [
    "BTC-USD",
-   "ETH-USD",
    "GOLD",
+   "ETH-USD",
    "XRP-USD",
-   "VFIAX",
-   "SOL-USD",
    "ZEC-USD",
+   "VFIAX",
    "DOGE-USD",
+   "SOL-USD",
+   "XLV",
+   "PEP",
+   "LUNR",
    "KO",
    "QNT",
-   "VTSAX",
-   "LUNR",
-   "EURUSD=X",
-   "PEP",
-   "FXAIX"
+   "ASML",
+   "OXY"
   ],
   "tin": [
+   [
+    "06:06 02/01",
+    "BBC",
+    "Staff temporarily pulled out of UK embassy in Iran, says Foreign Office"
+   ],
+   [
+    "05:52 02/01",
+    "Al Jazeera",
+    "UK migrant crossings fall to lowest level in six years in 2026"
+   ],
    [
     "05:38 02/01",
     "Yahoo thị trường",
@@ -1567,11 +1577,6 @@
     "UK withdraws embassy staff from Iran as Trump weighs major military strikes"
    ],
    [
-    "03:52 02/01",
-    "BBC",
-    "Staff temporarily pulled out of UK embassy in Iran, says Foreign Office"
-   ],
-   [
     "03:43 02/01",
     "Yahoo hàng hoá",
     "Gold Just Had Its Worst Year Since 2013. Last Time, It Kept Falling for 2 More Years"
@@ -1650,11 +1655,6 @@
     "01:37 02/01",
     "Al Jazeera",
     "What might happen if the global cost of living crisis continues?"
-   ],
-   [
-    "01:19 02/01",
-    "Al Jazeera",
-    "Government accuses Houthis of shelling mosque in Yemen’s Taiz"
    ],
    [
     "01:18 02/01",
