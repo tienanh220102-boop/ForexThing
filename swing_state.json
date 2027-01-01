@@ -98,7 +98,7 @@
    "worst": 3578.42016,
    "hours": 18,
    "last_hour": 499672,
-   "last_t": 1798820700,
+   "last_t": 1798821600,
    "status": "OPEN",
    "macro": {
     "usd": 107.4489974975586,
@@ -140,7 +140,7 @@
  ],
  "outbox": [],
  "error": null,
- "updated_at": 1798821046.582449,
+ "updated_at": 1798821938.4351678,
  "stats": {
   "n": 1,
   "wins": 0,
@@ -648,7 +648,7 @@
     "ref": 3568.73281,
     "hours": 0,
     "last_hour": null,
-    "last_t": 1798820700,
+    "last_t": 1798821600,
     "status": "PENDING",
     "message_id": 1110
    }
@@ -1459,7 +1459,7 @@
  },
  "last_day": 20819,
  "news": {
-  "at": 1798821046.582449,
+  "at": 1798821938.4351678,
   "trending_yahoo": [
    "BTC-USD",
    "WNW",
@@ -1478,6 +1478,16 @@
    "KO"
   ],
   "tin": [
+   [
+    "23:37 01/01",
+    "BBC",
+    "Powerful storm threatens second tornado near Los Angeles"
+   ],
+   [
+    "23:33 01/01",
+    "CNBC",
+    "Cuba, Nicaragua depending on China for drone systems, US intelligence says"
+   ],
    [
     "23:22 01/01",
     "BBC",
@@ -1499,14 +1509,14 @@
     "SCHD Just Gave Its Smallest Raise Ever. For Someone Who Put In $500,000 a Year Ago, It Came to About $12 a Month"
    ],
    [
+    "23:00 01/01",
+    "Al Jazeera",
+    "Franklin expedition wreck dives paused: What it means for the mystery"
+   ],
+   [
     "22:50 01/01",
     "Yahoo thị trường",
     "Is Now the \"Right Time\" to Invest in the S&P 500? Here Are 3 Questions to Find Out."
-   ],
-   [
-    "22:49 01/01",
-    "CNBC",
-    "Cuba, Nicaragua depending on China for drone systems, US intelligence says"
    ],
    [
     "22:48 01/01",
@@ -1626,7 +1636,7 @@
    [
     "20:46 01/01",
     "Al Jazeera",
-    "UK labour law reforms go ahead, but hated ‘zero-hours’ contracts remain"
+    "UK labour law reforms go ahead, but ‘zero-hours’ contracts remain – for now"
    ],
    [
     "20:40 01/01",
@@ -1647,11 +1657,6 @@
     "20:31 01/01",
     "Yahoo thị trường",
     "$100,000 In Micron Became $811,000. Hold A Third Year?"
-   ],
-   [
-    "20:25 01/01",
-    "Al Jazeera",
-    "Pope Leo warns against ‘worship of power’ in New Year address"
    ],
    [
     "20:10 01/01",
@@ -1717,11 +1722,6 @@
     "11:10 01/01",
     "BBC",
     "Trump raises US auto tariffs on Canada in trade war escalation"
-   ],
-   [
-    "09:52 01/01",
-    "BBC",
-    "Tornado hits LA as powerful storm upends California New Year celebrations"
    ],
    [
     "09:43 01/01",
