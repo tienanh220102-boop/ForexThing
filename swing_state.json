@@ -98,7 +98,7 @@
    "worst": 3578.42016,
    "hours": 16,
    "last_hour": 499670,
-   "last_t": 1798813500,
+   "last_t": 1798814400,
    "status": "OPEN",
    "macro": {
     "usd": 107.4489974975586,
@@ -140,7 +140,7 @@
  ],
  "outbox": [],
  "error": null,
- "updated_at": 1798813847.100307,
+ "updated_at": 1798814734.7891119,
  "stats": {
   "n": 1,
   "wins": 0,
@@ -648,7 +648,7 @@
     "ref": 3568.73281,
     "hours": 0,
     "last_hour": null,
-    "last_t": 1798813500,
+    "last_t": 1798814400,
     "status": "PENDING",
     "message_id": 1110
    }
@@ -1459,7 +1459,7 @@
  },
  "last_day": 20819,
  "news": {
-  "at": 1798813847.100307,
+  "at": 1798814734.7891119,
   "trending_yahoo": [
    "^GSPC",
    "^IXIC",
@@ -1478,6 +1478,21 @@
    "EURUSD=X"
   ],
   "tin": [
+   [
+    "21:39 01/01",
+    "BBC",
+    "As war drags on, what are Russians' hopes and fears for 2027?"
+   ],
+   [
+    "21:26 01/01",
+    "Yahoo thị trường",
+    "How Likely Is It That the Stock Market Crashes Under President Donald Trump in 2027? Here's What History Tells Us."
+   ],
+   [
+    "21:16 01/01",
+    "Al Jazeera",
+    "Trump raises Canada car tariffs: Why it’s a major escalation of trade war"
+   ],
    [
     "21:09 01/01",
     "Yahoo hàng hoá",
@@ -1590,11 +1605,6 @@
    ],
    [
     "20:00 01/01",
-    "Yahoo thị trường",
-    "Is Trending Stock Marvell Technology, Inc. (MRVL) a Buy Now?"
-   ],
-   [
-    "20:00 01/01",
     "Yahoo hàng hoá",
     "Agnico Eagle Mines Limited (AEM) is Attracting Investor Attention: Here is What You Should Know"
    ],
@@ -1642,11 +1652,6 @@
     "18:50 01/01",
     "Al Jazeera",
     "At least 4 killed in flash flooding on Indonesia’s Sulawesi"
-   ],
-   [
-    "18:49 01/01",
-    "Al Jazeera",
-    "Mandarin-first in Xinjiang: What China’s new rules mean for Uighur language"
    ],
    [
     "18:47 01/01",
@@ -1747,11 +1752,6 @@
     "05:58 01/01",
     "CNBC",
     "Trump taps EPA boss Lee Zeldin for acting UN ambassador"
-   ],
-   [
-    "05:01 01/01",
-    "BBC",
-    "Fireworks, drones and bell tolling at new year celebrations across the world"
    ],
    [
     "04:18 01/01",
