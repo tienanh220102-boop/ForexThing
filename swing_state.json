@@ -98,7 +98,7 @@
    "worst": 3578.42016,
    "hours": 18,
    "last_hour": 499672,
-   "last_t": 1798819800,
+   "last_t": 1798820700,
    "status": "OPEN",
    "macro": {
     "usd": 107.4489974975586,
@@ -140,7 +140,7 @@
  ],
  "outbox": [],
  "error": null,
- "updated_at": 1798820138.191942,
+ "updated_at": 1798821046.582449,
  "stats": {
   "n": 1,
   "wins": 0,
@@ -648,7 +648,7 @@
     "ref": 3568.73281,
     "hours": 0,
     "last_hour": null,
-    "last_t": 1798819800,
+    "last_t": 1798820700,
     "status": "PENDING",
     "message_id": 1110
    }
@@ -1459,7 +1459,7 @@
  },
  "last_day": 20819,
  "news": {
-  "at": 1798820138.191942,
+  "at": 1798821046.582449,
   "trending_yahoo": [
    "BTC-USD",
    "WNW",
@@ -1479,6 +1479,26 @@
   ],
   "tin": [
    [
+    "23:22 01/01",
+    "BBC",
+    "Israeli attacks kill 18 Palestinians in Gaza, medics and witnesses say"
+   ],
+   [
+    "23:06 01/01",
+    "Yahoo hàng hoá",
+    "3 Oil Stocks Retail Investors Are Screening As Strait Of Hormuz Risk Returns"
+   ],
+   [
+    "23:03 01/01",
+    "Yahoo thị trường",
+    "Why Americans Missed Out on The European Stock Market Rally in 2026"
+   ],
+   [
+    "23:03 01/01",
+    "Yahoo hàng hoá",
+    "SCHD Just Gave Its Smallest Raise Ever. For Someone Who Put In $500,000 a Year Ago, It Came to About $12 a Month"
+   ],
+   [
     "22:50 01/01",
     "Yahoo thị trường",
     "Is Now the \"Right Time\" to Invest in the S&P 500? Here Are 3 Questions to Find Out."
@@ -1497,11 +1517,6 @@
     "22:42 01/01",
     "Al Jazeera",
     "Kashmiri man mourns 28 family members killed in avalanche"
-   ],
-   [
-    "22:39 01/01",
-    "BBC",
-    "Israeli attacks kill 14 Palestinians in Gaza, medics and witnesses say"
    ],
    [
     "22:34 01/01",
@@ -1634,11 +1649,6 @@
     "$100,000 In Micron Became $811,000. Hold A Third Year?"
    ],
    [
-    "20:30 01/01",
-    "Yahoo thị trường",
-    "Are Long-Term Bonds Really Safe Money?"
-   ],
-   [
     "20:25 01/01",
     "Al Jazeera",
     "Pope Leo warns against ‘worship of power’ in New Year address"
@@ -1669,29 +1679,14 @@
     "Your Iamgold Shares Are A Bet On $4,000 Gold"
    ],
    [
-    "19:21 01/01",
-    "Yahoo hàng hoá",
-    "Chevron or Energy Transfer: Only One Gets My Dividend Dollars for the Next 10 Years"
-   ],
-   [
     "19:16 01/01",
     "BBC",
     "'A flood of emotions' - One year on from deadly Swiss ski resort fire"
    ],
    [
-    "19:07 01/01",
-    "Yahoo hàng hoá",
-    "3 Funds With Oil And Gas Exposure Split On Iran Strike Risks"
-   ],
-   [
     "18:47 01/01",
     "BBC",
     "In pictures: World rings in new year with spectacular celebrations"
-   ],
-   [
-    "18:22 01/01",
-    "Yahoo hàng hoá",
-    "Oil Whipsawed in 2026. Is It Time to Buy Energy Stocks for 2027?"
    ],
    [
     "17:53 01/01",
