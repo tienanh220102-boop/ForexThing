@@ -98,7 +98,7 @@
    "worst": 3577.30557,
    "hours": 9,
    "last_hour": 499663,
-   "last_t": 1798788300,
+   "last_t": 1798789200,
    "status": "OPEN",
    "macro": {
     "usd": 107.4489974975586,
@@ -140,7 +140,7 @@
  ],
  "outbox": [],
  "error": null,
- "updated_at": 1798788646.953128,
+ "updated_at": 1798789537.1063297,
  "stats": {
   "n": 1,
   "wins": 0,
@@ -648,7 +648,7 @@
     "ref": 3568.73281,
     "hours": 0,
     "last_hour": null,
-    "last_t": 1798788300,
+    "last_t": 1798789200,
     "status": "PENDING",
     "message_id": 1110
    }
@@ -1466,7 +1466,7 @@
  },
  "last_day": 20819,
  "news": {
-  "at": 1798788646.953128,
+  "at": 1798789537.1063297,
   "trending_yahoo": [
    "^GSPC",
    "^IXIC",
@@ -1485,6 +1485,21 @@
    "SGOV"
   ],
   "tin": [
+   [
+    "14:43 01/01",
+    "BBC",
+    "Trump says US working to get stranded Americans out of Cuba"
+   ],
+   [
+    "14:26 01/01",
+    "Yahoo hàng hoá",
+    "2026's Best ETF Soared 4,300%, Even as Investors Headed for the Exit"
+   ],
+   [
+    "14:19 01/01",
+    "Al Jazeera",
+    "Wembanyama makes San Antonio Spurs history in win over Charlotte Hornets"
+   ],
    [
     "14:10 01/01",
     "Al Jazeera",
@@ -1554,11 +1569,6 @@
     "12:08 01/01",
     "Yahoo hàng hoá",
     "NGL Energy Partners (NGL) Sells Grand Mesa As Its Water Pivot Raises A Value Question"
-   ],
-   [
-    "12:00 01/01",
-    "Al Jazeera",
-    "Biggest sporting events of 2027: AFCON, Cricket World Cup and more"
    ],
    [
     "11:26 01/01",
@@ -1671,11 +1681,6 @@
     "A 53-Year-Old Bought $80,000 of a Gold Stock in 2013 That Paid Her $1,414 a Year. Now 66, After 13 Raises in a Row, She Collects $3,456 a Year, and Her Shares Are Worth About $503,800"
    ],
    [
-    "06:27 01/01",
-    "Yahoo hàng hoá",
-    "Loonie ends 2026 on a sour note, drops about 5% for the year"
-   ],
-   [
     "06:22 01/01",
     "CNBC",
     "Trump hikes Canada auto tariffs to 35%"
@@ -1714,11 +1719,6 @@
     "05:01 01/01",
     "BBC",
     "Fireworks, drones and bell tolling at new year celebrations across the world"
-   ],
-   [
-    "04:46 01/01",
-    "BBC",
-    "Trump says US working to get stranded Americans out of Cuba"
    ],
    [
     "04:18 01/01",
