@@ -96,9 +96,9 @@
    "risk": 41.31926700000001,
    "best": 3575.81988,
    "worst": 3577.30557,
-   "hours": 4,
-   "last_hour": 499658,
-   "last_t": 1798772100,
+   "hours": 5,
+   "last_hour": 499659,
+   "last_t": 1798773000,
    "status": "OPEN",
    "macro": {
     "usd": 107.4489974975586,
@@ -140,7 +140,7 @@
  ],
  "outbox": [],
  "error": null,
- "updated_at": 1798772452.4518209,
+ "updated_at": 1798773335.2737777,
  "stats": {
   "n": 1,
   "wins": 0,
@@ -648,7 +648,7 @@
     "ref": 3568.73281,
     "hours": 0,
     "last_hour": null,
-    "last_t": 1798772100,
+    "last_t": 1798773000,
     "status": "PENDING",
     "message_id": 1110
    }
@@ -726,9 +726,9 @@
  "tape": {
   "d1": [
    [
-    "18:00 20/11",
-    3586.7,
-    3591.7,
+    "19:00 20/11",
+    3577.7,
+    3585.1,
     3504.0,
     3533.3
    ],
@@ -944,13 +944,6 @@
    ]
   ],
   "h4": [
-   [
-    "09:00 23/12",
-    3599.5,
-    3612.3,
-    3583.2,
-    3599.0
-   ],
    [
     "13:00 23/12",
     3598.9,
@@ -1237,16 +1230,16 @@
     3577.9,
     3574.8,
     3575.9
+   ],
+   [
+    "09:00 01/01",
+    3575.9,
+    3577.3,
+    3575.8,
+    3575.9
    ]
   ],
   "h1": [
-   [
-    "03:00 31/12",
-    3521.3,
-    3530.2,
-    3518.6,
-    3521.1
-   ],
    [
     "04:00 31/12",
     3521.4,
@@ -1449,10 +1442,17 @@
     3576.1,
     3575.8,
     3575.9
+   ],
+   [
+    "09:00 01/01",
+    3575.9,
+    3577.3,
+    3575.8,
+    3575.9
    ]
   ]
  },
- "tape_at": 1798769738.961785,
+ "tape_at": 1798773335.2737777,
  "ai_error": null,
  "last_view": {
   "at": 1798758079.6791472,
@@ -1466,29 +1466,54 @@
  },
  "last_day": 20819,
  "news": {
-  "at": 1798772452.4518209,
+  "at": 1798773335.2737777,
   "trending_yahoo": [
    "WNW",
    "FCX",
    "^GSPC",
    "TGB",
-   "NQ=F",
-   "ES=F",
-   "^TNX",
    "^DJI",
-   "SLS",
+   "^TNX",
    "COPR",
+   "ES=F",
+   "NQ=F",
    "JBLU",
    "HBM",
    "SCCO",
+   "^IXIC",
    "VOO",
    "FXAIX"
   ],
   "tin": [
    [
+    "10:02 01/01",
+    "Yahoo thị trường",
+    "Markets are closed in Asia, set to reopen next week for the new year"
+   ],
+   [
+    "10:00 01/01",
+    "Yahoo hàng hoá",
+    "Peter Schiff Tells Bitcoin Holders to Stop Hoping but His Own Pick Fell Just as Far"
+   ],
+   [
+    "09:57 01/01",
+    "Yahoo thị trường",
+    "The Stock Market Is Showing Something It Has Shown Only 4 Other Times in Almost a Century. History Says How Stocks Fared From There."
+   ],
+   [
     "09:52 01/01",
     "BBC",
     "Tornado hits LA as powerful storm upends California New Year celebrations"
+   ],
+   [
+    "09:47 01/01",
+    "Al Jazeera",
+    "Kim Jong Un urges Cuba to ‘safeguard its sovereignty’ following US strikes"
+   ],
+   [
+    "09:45 01/01",
+    "Al Jazeera",
+    "Gaza families live in dire conditions as world ushers in New Year"
    ],
    [
     "09:43 01/01",
@@ -1573,7 +1598,7 @@
    [
     "07:16 01/01",
     "Al Jazeera",
-    "Iranian foreign minister says Tehran ‘ready for war’ as US mulls next steps"
+    "Trump says ‘nothing imminent’ planned on Iran, Tehran warns ‘ready for war’"
    ],
    [
     "07:06 01/01",
@@ -1599,16 +1624,6 @@
     "06:47 01/01",
     "CNBC",
     "Planning commission approves Trump's DC golf course project despite overwhelming public opposition"
-   ],
-   [
-    "06:47 01/01",
-    "Al Jazeera",
-    "China’s Xi urges Taiwanese to support ‘reunification’ in New Year address"
-   ],
-   [
-    "06:45 01/01",
-    "Al Jazeera",
-    "DR Congo, rebel alliance announce ‘humanitarian pause’ in fighting"
    ],
    [
     "06:39 01/01",
@@ -1671,16 +1686,6 @@
     "Why ATI (ATI) Dipped More Than Broader Market Today"
    ],
    [
-    "05:15 01/01",
-    "Yahoo thị trường",
-    "SolarEdge Technologies (SEDG) Dips More Than Broader Market: What You Should Know"
-   ],
-   [
-    "05:15 01/01",
-    "Yahoo thị trường",
-    "Rithm (RITM) Sees a More Significant Dip Than Broader Market: Some Facts to Know"
-   ],
-   [
     "05:14 01/01",
     "Yahoo hàng hoá",
     "Crypto Market Today, Dec. 31: Bitcoin's Rally Fizzles as Prices Slip Below $50,000. Can Crypto Rebound in 2027?"
@@ -1704,16 +1709,6 @@
     "04:56 01/01",
     "Yahoo hàng hoá",
     "Update: Equities Fall on Last Day of 2026 as Oil Jumps"
-   ],
-   [
-    "04:49 01/01",
-    "Yahoo hàng hoá",
-    "Stock Market Today, Dec. 31: Dow, S&P 500, and Nasdaq Tumble as Oil Surges and Copper Tariffs Shake Wall Street on 2026's Final Trading Day"
-   ],
-   [
-    "04:47 01/01",
-    "Yahoo hàng hoá",
-    "Stocks end tumultuous year on a low note, oil surges on Iran war fears"
    ],
    [
     "04:46 01/01",
