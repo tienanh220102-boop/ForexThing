@@ -98,7 +98,7 @@
    "worst": 3576.06345,
    "hours": 3,
    "last_hour": 499657,
-   "last_t": 1798767600,
+   "last_t": 1798768500,
    "status": "OPEN",
    "macro": {
     "usd": 107.4489974975586,
@@ -140,7 +140,7 @@
  ],
  "outbox": [],
  "error": null,
- "updated_at": 1798767937.7499154,
+ "updated_at": 1798768844.9388537,
  "stats": {
   "n": 1,
   "wins": 0,
@@ -651,7 +651,7 @@
     "ref": 3568.73281,
     "hours": 0,
     "last_hour": null,
-    "last_t": 1798767600,
+    "last_t": 1798768500,
     "status": "PENDING",
     "message_id": 1110
    }
@@ -1469,7 +1469,7 @@
  },
  "last_day": 20819,
  "news": {
-  "at": 1798767937.7499154,
+  "at": 1798768844.9388537,
   "trending_yahoo": [
    "WNW",
    "^GSPC",
@@ -1488,6 +1488,16 @@
    "ALK"
   ],
   "tin": [
+   [
+    "08:43 01/01",
+    "BBC",
+    "At least 60 dead after avalanche buries Kashmir village"
+   ],
+   [
+    "08:41 01/01",
+    "Al Jazeera",
+    "Trump announces 15 percent tariff on copper imports to US"
+   ],
    [
     "08:34 01/01",
     "Al Jazeera",
@@ -1527,6 +1537,11 @@
     "07:50 01/01",
     "Yahoo thị trường",
     "This Is the Biggest Lesson for Investors After a Month of Stock Market Volatility"
+   ],
+   [
+    "07:38 01/01",
+    "BBC",
+    "South Africans turn to drones to help tackle sky-high crime rate"
    ],
    [
     "07:32 01/01",
@@ -1704,11 +1719,6 @@
     "FAA strikes deal for potential stake in AI firm Air Space Intelligence"
    ],
    [
-    "04:17 01/01",
-    "Al Jazeera",
-    "UN condemns drone strike that killed Al Jazeera cameraman in Sudan"
-   ],
-   [
     "04:12 01/01",
     "BBC",
     "Cubans tell BBC in Havana they want lives to improve but question whether US strikes will help"
@@ -1749,11 +1759,6 @@
     "California's Rose Parade postponed for first time ever over relentless storm"
    ],
    [
-    "00:53 01/01",
-    "BBC",
-    "At least 31 dead and dozens missing after avalanche buries Kashmir village"
-   ],
-   [
     "00:51 01/01",
     "BBC",
     "'This is no way to live': Cubans call for change after US strikes"
@@ -1777,11 +1782,6 @@
     "00:02 01/01",
     "CNBC",
     "Energy investing outlook for 2027: Four themes to watch"
-   ],
-   [
-    "22:16 31/12",
-    "BBC",
-    "Why has the US banned Chinese cars?"
    ]
   ],
   "loi": []
