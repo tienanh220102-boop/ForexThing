@@ -98,7 +98,7 @@
    "worst": 3578.42016,
    "hours": 16,
    "last_hour": 499670,
-   "last_t": 1798812600,
+   "last_t": 1798813500,
    "status": "OPEN",
    "macro": {
     "usd": 107.4489974975586,
@@ -140,7 +140,7 @@
  ],
  "outbox": [],
  "error": null,
- "updated_at": 1798812936.6166089,
+ "updated_at": 1798813847.100307,
  "stats": {
   "n": 1,
   "wins": 0,
@@ -648,7 +648,7 @@
     "ref": 3568.73281,
     "hours": 0,
     "last_hour": null,
-    "last_t": 1798812600,
+    "last_t": 1798813500,
     "status": "PENDING",
     "message_id": 1110
    }
@@ -1459,7 +1459,7 @@
  },
  "last_day": 20819,
  "news": {
-  "at": 1798812936.6166089,
+  "at": 1798813847.100307,
   "trending_yahoo": [
    "^GSPC",
    "^IXIC",
@@ -1479,9 +1479,29 @@
   ],
   "tin": [
    [
+    "21:09 01/01",
+    "Yahoo hàng hoá",
+    "Should Iraq Oil Expansion Require Action From Chevron (CVX) Investors?"
+   ],
+   [
+    "21:03 01/01",
+    "Yahoo thị trường",
+    "Warren Buffett’s Simple Investing Bet Returned 125.8%. 1 of Wall Street’s Handpicked Funds Managed Just 2.8%"
+   ],
+   [
     "20:55 01/01",
     "Yahoo hàng hoá",
     "Robert Kiyosaki warns ‘Global House of Fiat’ could collapse in 2027, calling the dollar ‘fake’ money. Is your cash safe?"
+   ],
+   [
+    "20:54 01/01",
+    "Al Jazeera",
+    "Hundreds of thousands march in Istanbul in solidarity with Gaza"
+   ],
+   [
+    "20:46 01/01",
+    "Al Jazeera",
+    "UK labour law reforms go ahead, but hated ‘zero-hours’ contracts remain"
    ],
    [
     "20:40 01/01",
@@ -1575,11 +1595,6 @@
    ],
    [
     "20:00 01/01",
-    "Yahoo thị trường",
-    "Reddit Inc. (RDDT) is Attracting Investor Attention: Here is What You Should Know"
-   ],
-   [
-    "20:00 01/01",
     "Yahoo hàng hoá",
     "Agnico Eagle Mines Limited (AEM) is Attracting Investor Attention: Here is What You Should Know"
    ],
@@ -1639,19 +1654,9 @@
     "In pictures: World rings in new year with spectacular celebrations"
    ],
    [
-    "18:37 01/01",
-    "Al Jazeera",
-    "Who did New Year best? The world welcomes 2027"
-   ],
-   [
     "18:22 01/01",
     "Yahoo hàng hoá",
     "Oil Whipsawed in 2026. Is It Time to Buy Energy Stocks for 2027?"
-   ],
-   [
-    "18:15 01/01",
-    "Al Jazeera",
-    "Stolen cars, lost livelihoods: Sudanese pledge to recover losses from war"
    ],
    [
     "18:03 01/01",
@@ -1682,11 +1687,6 @@
     "17:41 01/01",
     "BBC",
     "Raúl Castro says Cuba will 'overcome obstacles' as Trump says Castros could leave country"
-   ],
-   [
-    "17:36 01/01",
-    "Yahoo hàng hoá",
-    "Will Tokenized Gold Buyers Stay in 2027? The Next Clue Comes From Tether"
    ],
    [
     "15:05 01/01",
