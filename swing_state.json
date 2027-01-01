@@ -98,7 +98,7 @@
    "worst": 3578.42016,
    "hours": 22,
    "last_hour": 499676,
-   "last_t": 1798836000,
+   "last_t": 1798836900,
    "status": "OPEN",
    "macro": {
     "usd": 107.4489974975586,
@@ -140,7 +140,7 @@
  ],
  "outbox": [],
  "error": null,
- "updated_at": 1798836352.845579,
+ "updated_at": 1798837245.7397716,
  "stats": {
   "n": 1,
   "wins": 0,
@@ -648,7 +648,7 @@
     "ref": 3568.73281,
     "hours": 0,
     "last_hour": null,
-    "last_t": 1798836000,
+    "last_t": 1798836900,
     "status": "PENDING",
     "message_id": 1110
    }
@@ -1459,7 +1459,7 @@
  },
  "last_day": 20819,
  "news": {
-  "at": 1798836352.845579,
+  "at": 1798837245.7397716,
   "trending_yahoo": [
    "BTC-USD",
    "ETH-USD",
@@ -1478,6 +1478,16 @@
    "ABBV"
   ],
   "tin": [
+   [
+    "03:58 02/01",
+    "CNBC",
+    "UK withdraws embassy staff from Iran as Trump weighs major military strikes"
+   ],
+   [
+    "03:52 02/01",
+    "BBC",
+    "Staff temporarily pulled out of UK embassy in Iran, says Foreign Office"
+   ],
    [
     "03:38 02/01",
     "BBC",
@@ -1547,11 +1557,6 @@
     "02:15 02/01",
     "Al Jazeera",
     "Venezuelan opposition leader Machado calls for protests demanding elections"
-   ],
-   [
-    "02:10 02/01",
-    "BBC",
-    "Staff temporarily pulled out of UK embassy in Iran, says Foreign Office"
    ],
    [
     "01:37 02/01",
@@ -1772,11 +1777,6 @@
     "04:03 01/01",
     "CNBC",
     "No Santa and a death cross: 2027 trading kicks off next week on tough footing"
-   ],
-   [
-    "03:36 01/01",
-    "CNBC",
-    "Kalshi held in contempt for violating Washington state gambling law injunction"
    ]
   ],
   "loi": []
