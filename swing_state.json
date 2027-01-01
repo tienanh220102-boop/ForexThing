@@ -98,7 +98,7 @@
    "worst": 3578.42016,
    "hours": 21,
    "last_hour": 499675,
-   "last_t": 1798830600,
+   "last_t": 1798831500,
    "status": "OPEN",
    "macro": {
     "usd": 107.4489974975586,
@@ -140,7 +140,7 @@
  ],
  "outbox": [],
  "error": null,
- "updated_at": 1798830935.1653223,
+ "updated_at": 1798831841.7861052,
  "stats": {
   "n": 1,
   "wins": 0,
@@ -648,7 +648,7 @@
     "ref": 3568.73281,
     "hours": 0,
     "last_hour": null,
-    "last_t": 1798830600,
+    "last_t": 1798831500,
     "status": "PENDING",
     "message_id": 1110
    }
@@ -1459,7 +1459,7 @@
  },
  "last_day": 20819,
  "news": {
-  "at": 1798830935.1653223,
+  "at": 1798831841.7861052,
   "trending_yahoo": [
    "BTC-USD",
    "ETH-USD",
@@ -1479,9 +1479,19 @@
   ],
   "tin": [
    [
+    "02:15 02/01",
+    "Al Jazeera",
+    "Venezuelan opposition leader Machado calls for protests demanding elections"
+   ],
+   [
     "02:12 02/01",
     "BBC",
     "Truck explosion in New York City injures eight people"
+   ],
+   [
+    "02:10 02/01",
+    "BBC",
+    "Staff temporarily pulled out of UK embassy in Iran, says Foreign Office"
    ],
    [
     "01:37 02/01",
@@ -1644,11 +1654,6 @@
     "$6K/month teaching Microsoft Excel"
    ],
    [
-    "22:30 01/01",
-    "Al Jazeera",
-    "Cuba’s Castro makes first address since US attack"
-   ],
-   [
     "22:21 01/01",
     "BBC",
     "'Every step we take is a victory': One year on from deadly Swiss ski resort fire"
@@ -1717,11 +1722,6 @@
     "15:05 01/01",
     "CNBC",
     "Will the Iran war end in 2027? Why experts see a prolonged standoff"
-   ],
-   [
-    "13:13 01/01",
-    "BBC",
-    "'Nothing imminent' planned against Iran, Trump says after reports he was weighing strikes"
    ],
    [
     "12:01 01/01",
