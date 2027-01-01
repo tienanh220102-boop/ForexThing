@@ -98,7 +98,7 @@
    "worst": 3578.42016,
    "hours": 21,
    "last_hour": 499675,
-   "last_t": 1798831500,
+   "last_t": 1798832400,
    "status": "OPEN",
    "macro": {
     "usd": 107.4489974975586,
@@ -140,7 +140,7 @@
  ],
  "outbox": [],
  "error": null,
- "updated_at": 1798831841.7861052,
+ "updated_at": 1798832735.189493,
  "stats": {
   "n": 1,
   "wins": 0,
@@ -648,7 +648,7 @@
     "ref": 3568.73281,
     "hours": 0,
     "last_hour": null,
-    "last_t": 1798831500,
+    "last_t": 1798832400,
     "status": "PENDING",
     "message_id": 1110
    }
@@ -1459,7 +1459,7 @@
  },
  "last_day": 20819,
  "news": {
-  "at": 1798831841.7861052,
+  "at": 1798832735.189493,
   "trending_yahoo": [
    "BTC-USD",
    "ETH-USD",
@@ -1478,6 +1478,21 @@
    "ABBV"
   ],
   "tin": [
+   [
+    "02:38 02/01",
+    "Yahoo thị trường",
+    "Why Rubrik Stock Surged 17.6% This Week"
+   ],
+   [
+    "02:35 02/01",
+    "Yahoo hàng hoá",
+    "Gold Had a Terrible 2026. Can It Rebound in the New Year?"
+   ],
+   [
+    "02:23 02/01",
+    "Al Jazeera",
+    "Jerusalem Daily: Israeli army vehicle tries to run over journalists"
+   ],
    [
     "02:15 02/01",
     "Al Jazeera",
@@ -1625,7 +1640,7 @@
    ],
    [
     "23:03 01/01",
-    "Yahoo thị trường",
+    "Yahoo hàng hoá",
     "Why Americans Missed Out on The European Stock Market Rally in 2026"
    ],
    [
@@ -1642,11 +1657,6 @@
     "22:48 01/01",
     "Al Jazeera",
     "Lame-duck Trump and a Democrat Congress: What to watch in 2027 US politics"
-   ],
-   [
-    "22:42 01/01",
-    "Al Jazeera",
-    "Kashmiri man mourns 28 family members killed in avalanche"
    ],
    [
     "22:34 01/01",
@@ -1697,11 +1707,6 @@
     "20:00 01/01",
     "Yahoo hàng hoá",
     "Agnico Eagle Mines Limited (AEM) is Attracting Investor Attention: Here is What You Should Know"
-   ],
-   [
-    "19:50 01/01",
-    "Yahoo hàng hoá",
-    "Your Iamgold Shares Are A Bet On $4,000 Gold"
    ],
    [
     "19:16 01/01",
