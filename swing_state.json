@@ -98,7 +98,7 @@
    "worst": 3578.07357,
    "hours": 12,
    "last_hour": 499666,
-   "last_t": 1798800000,
+   "last_t": 1798800900,
    "status": "OPEN",
    "macro": {
     "usd": 107.4489974975586,
@@ -140,7 +140,7 @@
  ],
  "outbox": [],
  "error": null,
- "updated_at": 1798800339.2028801,
+ "updated_at": 1798801241.603065,
  "stats": {
   "n": 1,
   "wins": 0,
@@ -648,7 +648,7 @@
     "ref": 3568.73281,
     "hours": 0,
     "last_hour": null,
-    "last_t": 1798800000,
+    "last_t": 1798800900,
     "status": "PENDING",
     "message_id": 1110
    }
@@ -1466,7 +1466,7 @@
  },
  "last_day": 20819,
  "news": {
-  "at": 1798800339.2028801,
+  "at": 1798801241.603065,
   "trending_yahoo": [
    "^BSESN",
    "^GSPC",
@@ -1486,9 +1486,29 @@
   ],
   "tin": [
    [
+    "17:53 01/01",
+    "CNBC",
+    "China's BYD posts weakest sales growth in six years as competition intensifies"
+   ],
+   [
+    "17:43 01/01",
+    "Al Jazeera",
+    "Ukraine reports six civilians killed during new year truce with Russia"
+   ],
+   [
     "17:41 01/01",
     "BBC",
     "Raúl Castro says Cuba will 'overcome obstacles' as Trump says Castros could leave country"
+   ],
+   [
+    "17:37 01/01",
+    "Al Jazeera",
+    "Cuba ready for ‘serious’ US talks after attack: What do Havana, Trump want?"
+   ],
+   [
+    "17:36 01/01",
+    "Yahoo hàng hoá",
+    "Will Tokenized Gold Buyers Stay in 2027? The Next Clue Comes From Tether"
    ],
    [
     "17:31 01/01",
@@ -1543,7 +1563,7 @@
    [
     "15:36 01/01",
     "Al Jazeera",
-    "Israeli attacks in Gaza kill 14, including two children"
+    "Israeli attacks in Gaza kill 15, including two children"
    ],
    [
     "15:35 01/01",
@@ -1594,16 +1614,6 @@
     "14:10 01/01",
     "Al Jazeera",
     "As Sudan war shifts to Ethiopian border, fears of a wider conflict mount"
-   ],
-   [
-    "14:08 01/01",
-    "Al Jazeera",
-    "Nigerian capital welcomes 2027 with first New Year fireworks"
-   ],
-   [
-    "14:06 01/01",
-    "Al Jazeera",
-    "Latin America’s failure to stand together on Cuba emboldens Trump"
    ],
    [
     "13:13 01/01",
@@ -1679,11 +1689,6 @@
     "09:43 01/01",
     "BBC",
     "California's Rose Parade postponed for first time ever over relentless storm"
-   ],
-   [
-    "08:30 01/01",
-    "Yahoo hàng hoá",
-    "Why JetBlue Stock Dived by Almost 14% Today"
    ],
    [
     "08:20 01/01",
@@ -1779,11 +1784,6 @@
     "03:07 01/01",
     "CNBC",
     "Oil prices post biggest annual gain in 5 years as Trump weighs renewed Iran strikes"
-   ],
-   [
-    "00:45 01/01",
-    "CNBC",
-    "Houthis deploy mines at oil chokepoint in southern Red Sea, Saudi military says"
    ]
   ],
   "loi": []
