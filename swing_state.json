@@ -98,7 +98,7 @@
    "worst": 3577.30557,
    "hours": 10,
    "last_hour": 499664,
-   "last_t": 1798791000,
+   "last_t": 1798791900,
    "status": "OPEN",
    "macro": {
     "usd": 107.4489974975586,
@@ -140,7 +140,7 @@
  ],
  "outbox": [],
  "error": null,
- "updated_at": 1798791352.8730645,
+ "updated_at": 1798792249.7530847,
  "stats": {
   "n": 1,
   "wins": 0,
@@ -648,7 +648,7 @@
     "ref": 3568.73281,
     "hours": 0,
     "last_hour": null,
-    "last_t": 1798791000,
+    "last_t": 1798791900,
     "status": "PENDING",
     "message_id": 1110
    }
@@ -1466,7 +1466,7 @@
  },
  "last_day": 20819,
  "news": {
-  "at": 1798791352.8730645,
+  "at": 1798792249.7530847,
   "trending_yahoo": [
    "^GSPC",
    "^IXIC",
@@ -1485,6 +1485,16 @@
    "^GDAXI"
   ],
   "tin": [
+   [
+    "15:10 01/01",
+    "Yahoo thị trường",
+    "PayPal Holdings (PYPL) Could Be 18% Overvalued Following Its Latest Valuation Check"
+   ],
+   [
+    "15:08 01/01",
+    "Yahoo hàng hoá",
+    "January effect: Could gold and copper lead markets higher in 2027?"
+   ],
    [
     "15:07 01/01",
     "Al Jazeera",
@@ -1686,11 +1696,6 @@
     "Planning commission approves Trump's DC golf course project despite overwhelming public opposition"
    ],
    [
-    "06:39 01/01",
-    "Yahoo hàng hoá",
-    "A 53-Year-Old Bought $80,000 of a Gold Stock in 2013 That Paid Her $1,414 a Year. Now 66, After 13 Raises in a Row, She Collects $3,456 a Year, and Her Shares Are Worth About $503,800"
-   ],
-   [
     "06:22 01/01",
     "CNBC",
     "Trump hikes Canada auto tariffs to 35%"
@@ -1724,11 +1729,6 @@
     "05:15 01/01",
     "Yahoo thị trường",
     "Why Teladoc (TDOC) Dipped More Than Broader Market Today"
-   ],
-   [
-    "05:15 01/01",
-    "Yahoo thị trường",
-    "Why Pacific Biosciences of California (PACB) Dipped More Than Broader Market Today"
    ],
    [
     "05:01 01/01",
