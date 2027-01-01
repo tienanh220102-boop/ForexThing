@@ -98,7 +98,7 @@
    "worst": 3577.30557,
    "hours": 9,
    "last_hour": 499663,
-   "last_t": 1798789200,
+   "last_t": 1798790100,
    "status": "OPEN",
    "macro": {
     "usd": 107.4489974975586,
@@ -140,7 +140,7 @@
  ],
  "outbox": [],
  "error": null,
- "updated_at": 1798789537.1063297,
+ "updated_at": 1798790445.9749088,
  "stats": {
   "n": 1,
   "wins": 0,
@@ -648,7 +648,7 @@
     "ref": 3568.73281,
     "hours": 0,
     "last_hour": null,
-    "last_t": 1798789200,
+    "last_t": 1798790100,
     "status": "PENDING",
     "message_id": 1110
    }
@@ -1466,7 +1466,7 @@
  },
  "last_day": 20819,
  "news": {
-  "at": 1798789537.1063297,
+  "at": 1798790445.9749088,
   "trending_yahoo": [
    "^GSPC",
    "^IXIC",
@@ -1485,6 +1485,11 @@
    "SGOV"
   ],
   "tin": [
+   [
+    "14:50 01/01",
+    "BBC",
+    "More than 30 dead and dozens missing in Kashmir avalanche that buried village"
+   ],
    [
     "14:43 01/01",
     "BBC",
@@ -1619,11 +1624,6 @@
     "09:43 01/01",
     "BBC",
     "California's Rose Parade postponed for first time ever over relentless storm"
-   ],
-   [
-    "08:43 01/01",
-    "BBC",
-    "At least 60 dead after avalanche buries Kashmir village"
    ],
    [
     "08:30 01/01",
