@@ -96,9 +96,9 @@
    "risk": 41.31926700000001,
    "best": 3575.49102,
    "worst": 3577.30557,
-   "hours": 9,
-   "last_hour": 499663,
-   "last_t": 1798790100,
+   "hours": 10,
+   "last_hour": 499664,
+   "last_t": 1798791000,
    "status": "OPEN",
    "macro": {
     "usd": 107.4489974975586,
@@ -140,7 +140,7 @@
  ],
  "outbox": [],
  "error": null,
- "updated_at": 1798790445.9749088,
+ "updated_at": 1798791352.8730645,
  "stats": {
   "n": 1,
   "wins": 0,
@@ -648,7 +648,7 @@
     "ref": 3568.73281,
     "hours": 0,
     "last_hour": null,
-    "last_t": 1798790100,
+    "last_t": 1798791000,
     "status": "PENDING",
     "message_id": 1110
    }
@@ -726,9 +726,9 @@
  "tape": {
   "d1": [
    [
-    "23:00 20/11",
-    3549.1,
-    3556.7,
+    "00:00 21/11",
+    3544.1,
+    3548.3,
     3504.0,
     3533.3
    ],
@@ -940,7 +940,7 @@
     3576.9,
     3577.9,
     3574.8,
-    3575.9
+    3576.0
    ]
   ],
   "h4": [
@@ -1234,19 +1234,12 @@
    [
     "13:00 01/01",
     3575.9,
-    3576.1,
-    3575.8,
-    3575.9
+    3576.4,
+    3575.5,
+    3576.0
    ]
   ],
   "h1": [
-   [
-    "08:00 31/12",
-    3520.9,
-    3536.6,
-    3509.3,
-    3530.6
-   ],
    [
     "09:00 31/12",
     3531.0,
@@ -1449,10 +1442,17 @@
     3576.1,
     3575.8,
     3575.9
+   ],
+   [
+    "14:00 01/01",
+    3575.9,
+    3576.4,
+    3575.5,
+    3576.0
    ]
   ]
  },
- "tape_at": 1798787738.4482367,
+ "tape_at": 1798791352.8730645,
  "ai_error": null,
  "last_view": {
   "at": 1798758079.6791472,
@@ -1466,25 +1466,35 @@
  },
  "last_day": 20819,
  "news": {
-  "at": 1798790445.9749088,
+  "at": 1798791352.8730645,
   "trending_yahoo": [
    "^GSPC",
    "^IXIC",
-   "WNW",
    "^DJI",
+   "WNW",
    "^BSESN",
    "^RUT",
-   "^NSEI",
    "^TNX",
-   "JBLU",
-   "JPY=X",
+   "^NSEI",
    "CUPID.NS",
-   "TGB",
-   "LUNR",
-   "VTI",
-   "SGOV"
+   "JPY=X",
+   "KO",
+   "BRK-B",
+   "VOO",
+   "SCHD",
+   "^GDAXI"
   ],
   "tin": [
+   [
+    "15:07 01/01",
+    "Al Jazeera",
+    "Iran to host foreign ministers of five nations for regional security talks"
+   ],
+   [
+    "15:05 01/01",
+    "CNBC",
+    "Will the Iran war end in 2027? Why experts see a prolonged standoff"
+   ],
    [
     "14:50 01/01",
     "BBC",
@@ -1561,11 +1571,6 @@
     "Ukraine’s Zelenskyy urges country to stand strong against Russia"
    ],
    [
-    "12:17 01/01",
-    "Al Jazeera",
-    "Tesla showcases humanoids amid growing fears over AI-related job losseds"
-   ],
-   [
     "12:09 01/01",
     "Yahoo hàng hoá",
     "How Strong Refining Margins Will Impact Phillips 66 Stock Investors"
@@ -1574,6 +1579,11 @@
     "12:08 01/01",
     "Yahoo hàng hoá",
     "NGL Energy Partners (NGL) Sells Grand Mesa As Its Water Pivot Raises A Value Question"
+   ],
+   [
+    "12:01 01/01",
+    "CNBC",
+    "The strongest El Niño in decades is set to push up shipping and food prices in 2027"
    ],
    [
     "11:26 01/01",
@@ -1602,8 +1612,8 @@
    ],
    [
     "10:02 01/01",
-    "Yahoo thị trường",
-    "Markets are closed in Asia, set to reopen next week for the new year"
+    "Yahoo hàng hoá",
+    "Global markets are closed, set to reopen next week for the new year"
    ],
    [
     "10:00 01/01",
@@ -1716,6 +1726,11 @@
     "Why Teladoc (TDOC) Dipped More Than Broader Market Today"
    ],
    [
+    "05:15 01/01",
+    "Yahoo thị trường",
+    "Why Pacific Biosciences of California (PACB) Dipped More Than Broader Market Today"
+   ],
+   [
     "05:01 01/01",
     "BBC",
     "Fireworks, drones and bell tolling at new year celebrations across the world"
@@ -1769,16 +1784,6 @@
     "00:45 01/01",
     "CNBC",
     "Houthis deploy mines at oil chokepoint in southern Red Sea, Saudi military says"
-   ],
-   [
-    "00:37 01/01",
-    "CNBC",
-    "Hassett says cyber risks have dropped even as NSA urges faster security upgrades"
-   ],
-   [
-    "00:03 01/01",
-    "CNBC",
-    "China rehearsed keeping U.S. forces out of a Taiwan conflict, Pentagon says"
    ]
   ],
   "loi": []
