@@ -96,9 +96,9 @@
    "risk": 41.31926700000001,
    "best": 3574.60249,
    "worst": 3578.07357,
-   "hours": 14,
-   "last_hour": 499668,
-   "last_t": 1798808100,
+   "hours": 15,
+   "last_hour": 499669,
+   "last_t": 1798809000,
    "status": "OPEN",
    "macro": {
     "usd": 107.4489974975586,
@@ -140,7 +140,7 @@
  ],
  "outbox": [],
  "error": null,
- "updated_at": 1798808457.1690955,
+ "updated_at": 1798809332.909452,
  "stats": {
   "n": 1,
   "wins": 0,
@@ -648,7 +648,7 @@
     "ref": 3568.73281,
     "hours": 0,
     "last_hour": null,
-    "last_t": 1798808100,
+    "last_t": 1798809000,
     "status": "PENDING",
     "message_id": 1110
    }
@@ -725,13 +725,6 @@
  },
  "tape": {
   "d1": [
-   [
-    "04:00 21/11",
-    3520.3,
-    3533.6,
-    3514.9,
-    3533.3
-   ],
    [
     "05:00 23/11",
     3532.8,
@@ -1235,18 +1228,11 @@
     "17:00 01/01",
     3575.9,
     3577.9,
-    3575.6,
+    3574.8,
     3576.0
    ]
   ],
   "h1": [
-   [
-    "13:00 31/12",
-    3569.7,
-    3572.3,
-    3562.6,
-    3569.7
-   ],
    [
     "14:00 31/12",
     3570.1,
@@ -1449,10 +1435,17 @@
     3577.9,
     3575.6,
     3576.0
+   ],
+   [
+    "19:00 01/01",
+    3575.9,
+    3577.9,
+    3574.8,
+    3576.0
    ]
   ]
  },
- "tape_at": 1798805737.8503058,
+ "tape_at": 1798809332.909452,
  "ai_error": null,
  "last_view": {
   "at": 1798758079.6791472,
@@ -1466,25 +1459,65 @@
  },
  "last_day": 20819,
  "news": {
-  "at": 1798808457.1690955,
+  "at": 1798809332.909452,
   "trending_yahoo": [
    "^GSPC",
-   "^BSESN",
    "^IXIC",
    "^DJI",
    "WNW",
+   "^BSESN",
    "^RUT",
    "^GDAXI",
-   "^NSEI",
-   "^TNX",
    "BTC-USD",
+   "^TNX",
+   "FXAIX",
    "JPY=X",
-   "EURUSD=X",
    "ETH-USD",
-   "XRP-USD",
-   "SLS"
+   "^NSEI",
+   "NIO",
+   "XRP-USD"
   ],
   "tin": [
+   [
+    "20:05 01/01",
+    "Yahoo thị trường",
+    "If You'd Invested $10,000 in Boeing 10 Years Ago, Here's How Much You'd Have Today"
+   ],
+   [
+    "19:55 01/01",
+    "Yahoo thị trường",
+    "Salesforce's Sales Sped Up While Its Stock Sank"
+   ],
+   [
+    "19:54 01/01",
+    "Al Jazeera",
+    "New Year attacks kill seven relatives of Al Jazeera reporter in Gaza"
+   ],
+   [
+    "19:52 01/01",
+    "Al Jazeera",
+    "Russia bookends ceasefires with attacks so Ukraine gets no respite"
+   ],
+   [
+    "19:51 01/01",
+    "Yahoo thị trường",
+    "Meet the Unstoppable Vanguard ETF With 44.8% of Its Portfolio Parked in Apple, Nvidia, and Microsoft"
+   ],
+   [
+    "19:50 01/01",
+    "Yahoo hàng hoá",
+    "Your Iamgold Shares Are A Bet On $4,000 Gold"
+   ],
+   [
+    "19:50 01/01",
+    "Yahoo thị trường",
+    "Breakfast News: The 2026 Stock Market in 9 Charts"
+   ],
+   [
+    "19:37 01/01",
+    "Yahoo thị trường",
+    "Nike Tops the 2027 Dogs of the Dow. Can It Afford the Dividend?"
+   ],
    [
     "19:32 01/01",
     "Yahoo thị trường",
@@ -1631,11 +1664,6 @@
     "New Year protests erupt in Berlin over house evictions"
    ],
    [
-    "16:41 01/01",
-    "Al Jazeera",
-    "Groundbreaking law to create ‘smoke-free’ generation in the UK comes into force"
-   ],
-   [
     "16:10 01/01",
     "Yahoo hàng hoá",
     "Is Franco Nevada (TSX:FNV) Undervalued After Gold Volatility And Project Risk Concerns?"
@@ -1644,26 +1672,6 @@
     "16:00 01/01",
     "Yahoo hàng hoá",
     "North Sea oil could be used in EV batteries"
-   ],
-   [
-    "15:54 01/01",
-    "Yahoo thị trường",
-    "Alphabet Took Verizon's Place in the Dow in June. Here's Which Stock I Like Better for 2027."
-   ],
-   [
-    "15:43 01/01",
-    "Al Jazeera",
-    "‘Snow graves’: Families mourn relatives killed in deadly Kashmir avalanche"
-   ],
-   [
-    "15:35 01/01",
-    "Yahoo thị trường",
-    "I'm Picking the Best Stock in Every Sector for 2027. Here's My Top Technology Stock."
-   ],
-   [
-    "15:10 01/01",
-    "Yahoo thị trường",
-    "PayPal Holdings (PYPL) Could Be 18% Overvalued Following Its Latest Valuation Check"
    ],
    [
     "15:08 01/01",
@@ -1676,11 +1684,6 @@
     "Will the Iran war end in 2027? Why experts see a prolonged standoff"
    ],
    [
-    "15:00 01/01",
-    "Yahoo thị trường",
-    "Wall Street suffered some nasty surprises in 2026: From a recession to oil at $60 a barrel, these are the 2027 shocks analysts want to get ahead of"
-   ],
-   [
     "14:26 01/01",
     "Yahoo hàng hoá",
     "2026's Best ETF Soared 4,300%, Even as Investors Headed for the Exit"
@@ -1691,19 +1694,9 @@
     "'Nothing imminent' planned against Iran, Trump says after reports he was weighing strikes"
    ],
    [
-    "13:00 01/01",
-    "Yahoo thị trường",
-    "Our five-step guide to smart investing in 2027"
-   ],
-   [
     "12:09 01/01",
     "Yahoo hàng hoá",
     "How Strong Refining Margins Will Impact Phillips 66 Stock Investors"
-   ],
-   [
-    "12:08 01/01",
-    "Yahoo hàng hoá",
-    "NGL Energy Partners (NGL) Sells Grand Mesa As Its Water Pivot Raises A Value Question"
    ],
    [
     "12:01 01/01",
