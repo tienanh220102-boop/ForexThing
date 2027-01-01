@@ -98,7 +98,7 @@
    "worst": 3577.30557,
    "hours": 8,
    "last_hour": 499662,
-   "last_t": 1798783800,
+   "last_t": 1798784700,
    "status": "OPEN",
    "macro": {
     "usd": 107.4489974975586,
@@ -140,7 +140,7 @@
  ],
  "outbox": [],
  "error": null,
- "updated_at": 1798784135.1839132,
+ "updated_at": 1798785045.249409,
  "stats": {
   "n": 1,
   "wins": 0,
@@ -648,7 +648,7 @@
     "ref": 3568.73281,
     "hours": 0,
     "last_hour": null,
-    "last_t": 1798783800,
+    "last_t": 1798784700,
     "status": "PENDING",
     "message_id": 1110
    }
@@ -1466,7 +1466,7 @@
  },
  "last_day": 20819,
  "news": {
-  "at": 1798784135.1839132,
+  "at": 1798785045.249409,
   "trending_yahoo": [
    "^GSPC",
    "^IXIC",
@@ -1486,9 +1486,29 @@
   ],
   "tin": [
    [
+    "13:02 01/01",
+    "Al Jazeera",
+    "JJ Gabriel, 16-year-old sensation, joins Real Madrid after Man United exit"
+   ],
+   [
+    "13:01 01/01",
+    "Al Jazeera",
+    "Putin hails war effort as Russians wish for peace"
+   ],
+   [
     "13:00 01/01",
     "Yahoo thị trường",
     "Our five-step guide to smart investing in 2027"
+   ],
+   [
+    "12:59 01/01",
+    "Al Jazeera",
+    "Photos: World welcomes 2027 with fireworks, music and tradition"
+   ],
+   [
+    "12:54 01/01",
+    "Al Jazeera",
+    "Ukraine’s Zelenskyy urges country to stand strong against Russia"
    ],
    [
     "12:17 01/01",
@@ -1616,16 +1636,6 @@
     "Why Hycroft Mining Stock Eked out a Gain on Thursday"
    ],
    [
-    "08:05 01/01",
-    "Al Jazeera",
-    "European leaders address war, economic challenges in New Year messages"
-   ],
-   [
-    "07:58 01/01",
-    "Al Jazeera",
-    "Betting on the Cuba strike: What we know"
-   ],
-   [
     "07:50 01/01",
     "Yahoo thị trường",
     "This Is the Biggest Lesson for Investors After a Month of Stock Market Volatility"
@@ -1636,19 +1646,9 @@
     "South Africans turn to drones to help tackle sky-high crime rate"
    ],
    [
-    "07:32 01/01",
-    "Al Jazeera",
-    "Kenya aid cuts deepen refugee hunger"
-   ],
-   [
     "07:28 01/01",
     "CNBC",
     "Stocks end 2026 on 4-day losing streak, cutting S&P 500's gain for the year to 6%"
-   ],
-   [
-    "07:17 01/01",
-    "Al Jazeera",
-    "US raises tariffs on Canadian autos from 25 to 35 percent"
    ],
    [
     "07:00 01/01",
