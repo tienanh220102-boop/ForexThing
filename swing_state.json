@@ -98,7 +98,7 @@
    "worst": 3576.05676,
    "hours": 2,
    "last_hour": 499656,
-   "last_t": 1798762200,
+   "last_t": 1798763100,
    "status": "OPEN",
    "macro": {
     "usd": 107.4489974975586,
@@ -140,7 +140,7 @@
  ],
  "outbox": [],
  "error": null,
- "updated_at": 1798762534.3299487,
+ "updated_at": 1798763442.9303327,
  "stats": {
   "n": 1,
   "wins": 0,
@@ -651,7 +651,7 @@
     "ref": 3568.73281,
     "hours": 0,
     "last_hour": null,
-    "last_t": 1798762200,
+    "last_t": 1798763100,
     "status": "PENDING",
     "message_id": 1110
    }
@@ -1469,7 +1469,7 @@
  },
  "last_day": 20819,
  "news": {
-  "at": 1798762534.3299487,
+  "at": 1798763442.9303327,
   "trending_yahoo": [
    "WNW",
    "^GSPC",
@@ -1488,6 +1488,21 @@
    "COPX"
   ],
   "tin": [
+   [
+    "07:28 01/01",
+    "CNBC",
+    "Stocks end 2026 on 4-day losing streak, cutting S&P 500's gain for the year to 6%"
+   ],
+   [
+    "07:16 01/01",
+    "Al Jazeera",
+    "Iranian foreign minister says Tehran ‘ready for war’ as US mulls next steps"
+   ],
+   [
+    "07:06 01/01",
+    "Al Jazeera",
+    "Danes brave icy North Sea for New Year’s Eve swim"
+   ],
    [
     "07:00 01/01",
     "Al Jazeera",
@@ -1649,11 +1664,6 @@
     "Stocks Slide as Oil Surges on Fresh War Worries"
    ],
    [
-    "04:43 01/01",
-    "CNBC",
-    "Stocks end 2026 on 4-day losing streak, cutting S&P 500's gain for the year to 6%"
-   ],
-   [
     "04:29 01/01",
     "Yahoo hàng hoá",
     "Update: US Equity Indexes Fall as Trade Tensions Escalate, Middle East Risks Resurface"
@@ -1727,16 +1737,6 @@
     "03:07 01/01",
     "CNBC",
     "Oil prices post biggest annual gain in 5 years as Trump weighs renewed Iran strikes"
-   ],
-   [
-    "02:53 01/01",
-    "Al Jazeera",
-    "Thai devotees embrace symbolic rebirth inside coffins for 2027"
-   ],
-   [
-    "02:42 01/01",
-    "Al Jazeera",
-    "Cuba opposition leader released after 57-hour detention, NGO says"
    ],
    [
     "01:59 01/01",
