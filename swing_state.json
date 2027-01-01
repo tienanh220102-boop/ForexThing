@@ -98,7 +98,7 @@
    "worst": 3576.05581,
    "hours": 1,
    "last_hour": 499655,
-   "last_t": 1798760400,
+   "last_t": 1798761300,
    "status": "OPEN",
    "macro": {
     "usd": 107.4489974975586,
@@ -140,7 +140,7 @@
  ],
  "outbox": [],
  "error": null,
- "updated_at": 1798760734.516271,
+ "updated_at": 1798761642.0555556,
  "stats": {
   "n": 1,
   "wins": 0,
@@ -651,7 +651,7 @@
     "ref": 3568.73281,
     "hours": 0,
     "last_hour": null,
-    "last_t": 1798760400,
+    "last_t": 1798761300,
     "status": "PENDING",
     "message_id": 1110
    }
@@ -1469,7 +1469,7 @@
  },
  "last_day": 20819,
  "news": {
-  "at": 1798760734.516271,
+  "at": 1798761642.0555556,
   "trending_yahoo": [
    "WNW",
    "^GSPC",
@@ -1489,14 +1489,39 @@
   ],
   "tin": [
    [
-    "06:26 01/01",
+    "06:49 01/01",
     "BBC",
     "Trump raises US auto tariffs on Canada in trade war escalation"
+   ],
+   [
+    "06:47 01/01",
+    "CNBC",
+    "Planning commission approves Trump's DC golf course project despite overwhelming public opposition"
+   ],
+   [
+    "06:47 01/01",
+    "Al Jazeera",
+    "China’s Xi urges Taiwanese to support ‘reunification’ in New Year address"
+   ],
+   [
+    "06:45 01/01",
+    "Al Jazeera",
+    "DR Congo, rebel alliance announce ‘humanitarian pause’ in fighting"
+   ],
+   [
+    "06:27 01/01",
+    "Yahoo hàng hoá",
+    "Loonie ends 2026 on a sour note, drops about 5% for the year"
    ],
    [
     "06:22 01/01",
     "CNBC",
     "Trump hikes Canada auto tariffs to 35%"
+   ],
+   [
+    "06:19 01/01",
+    "Yahoo thị trường",
+    "Stock Market Today, Dec. 31: JetBlue Falls 13% as Oil Spike Squeezes Airline Margins"
    ],
    [
     "05:58 01/01",
@@ -1562,11 +1587,6 @@
     "05:15 01/01",
     "Yahoo thị trường",
     "Innovative Industrial Properties (IIPR) Dips More Than Broader Market: What You Should Know"
-   ],
-   [
-    "05:15 01/01",
-    "Yahoo thị trường",
-    "Griffon (GFF) Declines More Than Market: Some Information for Investors"
    ],
    [
     "05:14 01/01",
@@ -1655,18 +1675,8 @@
    ],
    [
     "04:09 01/01",
-    "Yahoo hàng hoá",
-    "Dow Slides 441 Points in Final Session of 2026: Stock Market Today"
-   ],
-   [
-    "04:09 01/01",
     "BBC",
     "'The toughest year for Cubans' - BBC reports from Havana"
-   ],
-   [
-    "04:07 01/01",
-    "Yahoo hàng hoá",
-    "Prospects of Renewed Attacks on Iran Are Rising. Oil Jumped and Stocks Fell to Close the Year."
    ],
    [
     "04:03 01/01",
@@ -1729,16 +1739,6 @@
     "‘Nothing changed’ in Israeli violations of Palestinian rights in 2026: UN"
    ],
    [
-    "02:24 01/01",
-    "Al Jazeera",
-    "Could the war in Sudan spread beyond its borders?"
-   ],
-   [
-    "02:18 01/01",
-    "Al Jazeera",
-    "In rare move, Trump administration continues TPS legal status for Ukraine"
-   ],
-   [
     "01:59 01/01",
     "BBC",
     "California's Rose Parade postponed for first time ever over relentless storm"
@@ -1782,11 +1782,6 @@
     "19:33 31/12",
     "BBC",
     "Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes"
-   ],
-   [
-    "19:27 31/12",
-    "CNBC",
-    "Bombshell court ruling takes down one of crypto’s hottest trades"
    ]
   ],
   "loi": []
