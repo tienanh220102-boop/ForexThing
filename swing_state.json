@@ -98,7 +98,7 @@
    "worst": 3578.07357,
    "hours": 15,
    "last_hour": 499669,
-   "last_t": 1798809000,
+   "last_t": 1798809900,
    "status": "OPEN",
    "macro": {
     "usd": 107.4489974975586,
@@ -140,7 +140,7 @@
  ],
  "outbox": [],
  "error": null,
- "updated_at": 1798809332.909452,
+ "updated_at": 1798810239.835912,
  "stats": {
   "n": 1,
   "wins": 0,
@@ -648,7 +648,7 @@
     "ref": 3568.73281,
     "hours": 0,
     "last_hour": null,
-    "last_t": 1798809000,
+    "last_t": 1798809900,
     "status": "PENDING",
     "message_id": 1110
    }
@@ -1459,7 +1459,7 @@
  },
  "last_day": 20819,
  "news": {
-  "at": 1798809332.909452,
+  "at": 1798810239.835912,
   "trending_yahoo": [
    "^GSPC",
    "^IXIC",
@@ -1478,6 +1478,11 @@
    "XRP-USD"
   ],
   "tin": [
+   [
+    "20:10 01/01",
+    "BBC",
+    "News of Kashmir avalanche did not reach outside world for days, locals tell BBC"
+   ],
    [
     "20:05 01/01",
     "Yahoo thị trường",
@@ -1552,11 +1557,6 @@
     "18:56 01/01",
     "Yahoo thị trường",
     "Warren Buffett Wrote in 2013, \"The Risks of Being Out of the Game Are Huge.\" $10,000 Put Into Berkshire That Day Is Worth About $57,000."
-   ],
-   [
-    "18:53 01/01",
-    "BBC",
-    "More than 40 dead and dozens missing in Kashmir avalanche that buried village"
    ],
    [
     "18:51 01/01",
