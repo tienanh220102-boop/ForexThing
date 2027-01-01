@@ -95,10 +95,10 @@
    "tp": 3403.6977975,
    "risk": 41.31926700000001,
    "best": 3575.81988,
-   "worst": 3576.05676,
-   "hours": 2,
-   "last_hour": 499656,
-   "last_t": 1798764900,
+   "worst": 3576.06345,
+   "hours": 3,
+   "last_hour": 499657,
+   "last_t": 1798765800,
    "status": "OPEN",
    "macro": {
     "usd": 107.4489974975586,
@@ -140,7 +140,7 @@
  ],
  "outbox": [],
  "error": null,
- "updated_at": 1798765248.2852619,
+ "updated_at": 1798766141.9391704,
  "stats": {
   "n": 1,
   "wins": 0,
@@ -651,7 +651,7 @@
     "ref": 3568.73281,
     "hours": 0,
     "last_hour": null,
-    "last_t": 1798764900,
+    "last_t": 1798765800,
     "status": "PENDING",
     "message_id": 1110
    }
@@ -729,8 +729,8 @@
  "tape": {
   "d1": [
    [
-    "16:00 20/11",
-    3581.0,
+    "17:00 20/11",
+    3569.7,
     3595.5,
     3504.0,
     3533.3
@@ -1244,13 +1244,6 @@
   ],
   "h1": [
    [
-    "01:00 31/12",
-    3515.6,
-    3529.2,
-    3515.0,
-    3525.5
-   ],
-   [
     "02:00 31/12",
     3525.7,
     3537.2,
@@ -1452,10 +1445,17 @@
     3576.1,
     3575.8,
     3575.9
+   ],
+   [
+    "07:00 01/01",
+    3575.9,
+    3576.1,
+    3575.8,
+    3575.9
    ]
   ]
  },
- "tape_at": 1798762312.4426095,
+ "tape_at": 1798766141.9391704,
  "ai_error": null,
  "last_view": {
   "at": 1798758079.6791472,
@@ -1469,25 +1469,30 @@
  },
  "last_day": 20819,
  "news": {
-  "at": 1798765248.2852619,
+  "at": 1798766141.9391704,
   "trending_yahoo": [
    "WNW",
    "^GSPC",
    "FCX",
    "^IXIC",
-   "^DJI",
    "TGB",
-   "^TNX",
+   "^DJI",
    "TSLA",
+   "^TNX",
    "SLS",
-   "^RUT",
-   "ANT",
-   "JBLU",
+   "COPR",
    "HBM",
+   "JBLU",
+   "SCCO",
    "VOO",
-   "COPX"
+   "ALK"
   ],
   "tin": [
+   [
+    "08:08 01/01",
+    "BBC",
+    "Actor Kiefer Sutherland facing charges in alleged assault on Uber driver"
+   ],
    [
     "07:50 01/01",
     "Yahoo thị trường",
@@ -1777,11 +1782,6 @@
     "22:16 31/12",
     "BBC",
     "Why has the US banned Chinese cars?"
-   ],
-   [
-    "19:33 31/12",
-    "BBC",
-    "Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes"
    ]
   ],
   "loi": []
