@@ -98,7 +98,7 @@
    "worst": 3576.06345,
    "hours": 3,
    "last_hour": 499657,
-   "last_t": 1798765800,
+   "last_t": 1798766700,
    "status": "OPEN",
    "macro": {
     "usd": 107.4489974975586,
@@ -140,7 +140,7 @@
  ],
  "outbox": [],
  "error": null,
- "updated_at": 1798766141.9391704,
+ "updated_at": 1798767042.4258745,
  "stats": {
   "n": 1,
   "wins": 0,
@@ -651,7 +651,7 @@
     "ref": 3568.73281,
     "hours": 0,
     "last_hour": null,
-    "last_t": 1798765800,
+    "last_t": 1798766700,
     "status": "PENDING",
     "message_id": 1110
    }
@@ -1469,7 +1469,7 @@
  },
  "last_day": 20819,
  "news": {
-  "at": 1798766141.9391704,
+  "at": 1798767042.4258745,
   "trending_yahoo": [
    "WNW",
    "^GSPC",
@@ -1492,6 +1492,16 @@
     "08:08 01/01",
     "BBC",
     "Actor Kiefer Sutherland facing charges in alleged assault on Uber driver"
+   ],
+   [
+    "08:08 01/01",
+    "Yahoo hàng hoá",
+    "Why Hycroft Mining Stock Eked out a Gain on Thursday"
+   ],
+   [
+    "07:58 01/01",
+    "Al Jazeera",
+    "Betting on the Cuba strike: What we know"
    ],
    [
     "07:50 01/01",
@@ -1679,11 +1689,6 @@
     "Trump says US working to get stranded Americans out of Cuba"
    ],
    [
-    "04:45 01/01",
-    "Yahoo hàng hoá",
-    "Stocks Slide as Oil Surges on Fresh War Worries"
-   ],
-   [
     "04:18 01/01",
     "CNBC",
     "FAA strikes deal for potential stake in AI firm Air Space Intelligence"
@@ -1727,11 +1732,6 @@
     "03:36 01/01",
     "CNBC",
     "Kalshi held in contempt for violating Washington state gambling law injunction"
-   ],
-   [
-    "03:34 01/01",
-    "Al Jazeera",
-    "Colombian president warns of ‘intensified offensive’ after new drone attack"
    ],
    [
     "03:15 01/01",
