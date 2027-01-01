@@ -98,7 +98,7 @@
    "worst": 3578.42016,
    "hours": 18,
    "last_hour": 499672,
-   "last_t": 1798821600,
+   "last_t": 1798822500,
    "status": "OPEN",
    "macro": {
     "usd": 107.4489974975586,
@@ -140,7 +140,7 @@
  ],
  "outbox": [],
  "error": null,
- "updated_at": 1798821938.4351678,
+ "updated_at": 1798822847.6921933,
  "stats": {
   "n": 1,
   "wins": 0,
@@ -648,7 +648,7 @@
     "ref": 3568.73281,
     "hours": 0,
     "last_hour": null,
-    "last_t": 1798821600,
+    "last_t": 1798822500,
     "status": "PENDING",
     "message_id": 1110
    }
@@ -1459,7 +1459,7 @@
  },
  "last_day": 20819,
  "news": {
-  "at": 1798821938.4351678,
+  "at": 1798822847.6921933,
   "trending_yahoo": [
    "BTC-USD",
    "WNW",
@@ -1484,9 +1484,24 @@
     "Powerful storm threatens second tornado near Los Angeles"
    ],
    [
+    "23:35 01/01",
+    "Yahoo thị trường",
+    "I'm Picking the Best Stock in Every Sector for 2027. Here's My Top Communications Services Stock."
+   ],
+   [
     "23:33 01/01",
     "CNBC",
     "Cuba, Nicaragua depending on China for drone systems, US intelligence says"
+   ],
+   [
+    "23:30 01/01",
+    "Al Jazeera",
+    "Chinese astronauts ring in 2027 from orbit"
+   ],
+   [
+    "23:26 01/01",
+    "Yahoo thị trường",
+    "Wall Street Is Entering 2027 With a $1.5 Trillion Bubble (No, Not AI) Possibly Bursting Before Our Eyes"
    ],
    [
     "23:22 01/01",
@@ -1544,6 +1559,36 @@
     "Cuba’s Castro makes first address since US attack"
    ],
    [
+    "22:30 01/01",
+    "Yahoo thị trường",
+    "Signet (SIG) Down 12.1% Since Last Earnings Report: Can It Rebound?"
+   ],
+   [
+    "22:30 01/01",
+    "Yahoo thị trường",
+    "Netskope (NTSK) Up 18.1% Since Last Earnings Report: Can It Continue?"
+   ],
+   [
+    "22:30 01/01",
+    "Yahoo thị trường",
+    "Five Below (FIVE) Down 22.9% Since Last Earnings Report: Can It Rebound?"
+   ],
+   [
+    "22:30 01/01",
+    "Yahoo thị trường",
+    "Why Is Cracker Barrel (CBRL) Down 13.8% Since Last Earnings Report?"
+   ],
+   [
+    "22:30 01/01",
+    "Yahoo thị trường",
+    "Donaldson (DCI) Down 7% Since Last Earnings Report: Can It Rebound?"
+   ],
+   [
+    "22:30 01/01",
+    "Yahoo thị trường",
+    "American Eagle (AEO) Down 6.8% Since Last Earnings Report: Can It Rebound?"
+   ],
+   [
     "22:21 01/01",
     "BBC",
     "'Every step we take is a victory': One year on from deadly Swiss ski resort fire"
@@ -1579,29 +1624,14 @@
     "Lebanon says 24 soldiers, security personnel, wounded by protesters"
    ],
    [
-    "21:42 01/01",
-    "Yahoo thị trường",
-    "Opinion: Nvidia and Micron Are “Grossly Under Appreciated” While Carrying Half of 2027 Profit Growth, per Daniel Newman"
-   ],
-   [
     "21:39 01/01",
     "BBC",
     "As war drags on, what are Russians' hopes and fears for 2027?"
    ],
    [
-    "21:37 01/01",
-    "Yahoo thị trường",
-    "Nvidia Is at 9.3 Times Forward Earnings, and Wall Street Is Losing Interest"
-   ],
-   [
     "21:35 01/01",
     "Al Jazeera",
     "Family rush to rescue coffin as floods sweep away funeral vehicle in Peru"
-   ],
-   [
-    "21:26 01/01",
-    "Yahoo thị trường",
-    "How Likely Is It That the Stock Market Crashes Under President Donald Trump in 2027? Here's What History Tells Us."
    ],
    [
     "21:20 01/01",
@@ -1619,11 +1649,6 @@
     "Should Iraq Oil Expansion Require Action From Chevron (CVX) Investors?"
    ],
    [
-    "21:03 01/01",
-    "Yahoo thị trường",
-    "Warren Buffett’s Simple Investing Bet Returned 125.8%. 1 of Wall Street’s Handpicked Funds Managed Just 2.8%"
-   ],
-   [
     "20:55 01/01",
     "Yahoo hàng hoá",
     "Robert Kiyosaki warns ‘Global House of Fiat’ could collapse in 2027, calling the dollar ‘fake’ money. Is your cash safe?"
@@ -1634,34 +1659,9 @@
     "Hundreds of thousands march in Istanbul in solidarity with Gaza"
    ],
    [
-    "20:46 01/01",
-    "Al Jazeera",
-    "UK labour law reforms go ahead, but ‘zero-hours’ contracts remain – for now"
-   ],
-   [
-    "20:40 01/01",
-    "Yahoo thị trường",
-    "The Stock Market Is Flashing a Rare Warning Heading Into 2027. Here's What History Says Could Happen Next."
-   ],
-   [
-    "20:33 01/01",
-    "Yahoo thị trường",
-    "Warren Buffett Had Access to the Best Money Managers on Earth. His Investing Instructions for His Wife Were Almost Ridiculously Simple"
-   ],
-   [
-    "20:31 01/01",
-    "Yahoo thị trường",
-    "Can T-Mobile Stock Hit $220?"
-   ],
-   [
-    "20:31 01/01",
-    "Yahoo thị trường",
-    "$100,000 In Micron Became $811,000. Hold A Third Year?"
-   ],
-   [
     "20:10 01/01",
     "BBC",
-    "News of Kashmir avalanche did not reach outside world for days, locals tell BBC"
+    "Kashmir villagers tell BBC they dug for avalanche survivors for days"
    ],
    [
     "20:07 01/01",
