@@ -98,7 +98,7 @@
    "worst": 3578.42016,
    "hours": 21,
    "last_hour": 499675,
-   "last_t": 1798832400,
+   "last_t": 1798833300,
    "status": "OPEN",
    "macro": {
     "usd": 107.4489974975586,
@@ -140,7 +140,7 @@
  ],
  "outbox": [],
  "error": null,
- "updated_at": 1798832735.189493,
+ "updated_at": 1798833647.7761388,
  "stats": {
   "n": 1,
   "wins": 0,
@@ -648,7 +648,7 @@
     "ref": 3568.73281,
     "hours": 0,
     "last_hour": null,
-    "last_t": 1798832400,
+    "last_t": 1798833300,
     "status": "PENDING",
     "message_id": 1110
    }
@@ -1459,7 +1459,7 @@
  },
  "last_day": 20819,
  "news": {
-  "at": 1798832735.189493,
+  "at": 1798833647.7761388,
   "trending_yahoo": [
    "BTC-USD",
    "ETH-USD",
@@ -1487,6 +1487,11 @@
     "02:35 02/01",
     "Yahoo hàng hoá",
     "Gold Had a Terrible 2026. Can It Rebound in the New Year?"
+   ],
+   [
+    "02:32 02/01",
+    "Yahoo thị trường",
+    "The Dow’s 10 Highest Yielders Beat the Magnificent Seven by 18 Points"
    ],
    [
     "02:23 02/01",
@@ -1622,11 +1627,6 @@
     "23:30 01/01",
     "Al Jazeera",
     "Chinese astronauts ring in 2027 from orbit"
-   ],
-   [
-    "23:26 01/01",
-    "Yahoo thị trường",
-    "Wall Street Is Entering 2027 With a $1.5 Trillion Bubble (No, Not AI) Possibly Bursting Before Our Eyes"
    ],
    [
     "23:22 01/01",
