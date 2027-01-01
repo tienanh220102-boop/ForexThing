@@ -94,11 +94,11 @@
    "sl": 3679.1595775,
    "tp": 3403.6977975,
    "risk": 41.31926700000001,
-   "best": 3575.49102,
-   "worst": 3577.30557,
+   "best": 3574.60249,
+   "worst": 3578.07357,
    "hours": 10,
    "last_hour": 499664,
-   "last_t": 1798791900,
+   "last_t": 1798792800,
    "status": "OPEN",
    "macro": {
     "usd": 107.4489974975586,
@@ -140,7 +140,7 @@
  ],
  "outbox": [],
  "error": null,
- "updated_at": 1798792249.7530847,
+ "updated_at": 1798793138.6805456,
  "stats": {
   "n": 1,
   "wins": 0,
@@ -648,7 +648,7 @@
     "ref": 3568.73281,
     "hours": 0,
     "last_hour": null,
-    "last_t": 1798791900,
+    "last_t": 1798792800,
     "status": "PENDING",
     "message_id": 1110
    }
@@ -1466,7 +1466,7 @@
  },
  "last_day": 20819,
  "news": {
-  "at": 1798792249.7530847,
+  "at": 1798793138.6805456,
   "trending_yahoo": [
    "^GSPC",
    "^IXIC",
@@ -1485,6 +1485,21 @@
    "^GDAXI"
   ],
   "tin": [
+   [
+    "15:36 01/01",
+    "Al Jazeera",
+    "Israeli attacks in Gaza kill 13, including two children"
+   ],
+   [
+    "15:35 01/01",
+    "Yahoo thị trường",
+    "I'm Picking the Best Stock in Every Sector for 2027. Here's My Top Technology Stock."
+   ],
+   [
+    "15:12 01/01",
+    "Al Jazeera",
+    "From Havana: Cuba on edge amid fears of another US attack"
+   ],
    [
     "15:10 01/01",
     "Yahoo thị trường",
@@ -1556,6 +1571,11 @@
     "Hezbollah supporters protest disarmament on New Year’s Eve in Beirut"
    ],
    [
+    "13:13 01/01",
+    "BBC",
+    "'Nothing imminent' planned against Iran, Trump says after reports he was weighing strikes"
+   ],
+   [
     "13:02 01/01",
     "Al Jazeera",
     "JJ Gabriel, 16-year-old sensation, joins Real Madrid after Man United exit"
@@ -1569,16 +1589,6 @@
     "13:00 01/01",
     "Yahoo thị trường",
     "Our five-step guide to smart investing in 2027"
-   ],
-   [
-    "12:59 01/01",
-    "Al Jazeera",
-    "Photos: World welcomes 2027 with fireworks, music and tradition"
-   ],
-   [
-    "12:54 01/01",
-    "Al Jazeera",
-    "Ukraine’s Zelenskyy urges country to stand strong against Russia"
    ],
    [
     "12:09 01/01",
@@ -1726,11 +1736,6 @@
     "Why VICI Properties Inc. (VICI) Dipped More Than Broader Market Today"
    ],
    [
-    "05:15 01/01",
-    "Yahoo thị trường",
-    "Why Teladoc (TDOC) Dipped More Than Broader Market Today"
-   ],
-   [
     "05:01 01/01",
     "BBC",
     "Fireworks, drones and bell tolling at new year celebrations across the world"
@@ -1774,11 +1779,6 @@
     "03:07 01/01",
     "CNBC",
     "Oil prices post biggest annual gain in 5 years as Trump weighs renewed Iran strikes"
-   ],
-   [
-    "00:51 01/01",
-    "BBC",
-    "'This is no way to live': Cubans call for change after US strikes"
    ],
    [
     "00:45 01/01",
