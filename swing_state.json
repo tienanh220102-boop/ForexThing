@@ -96,9 +96,9 @@
    "risk": 41.31926700000001,
    "best": 3574.60249,
    "worst": 3578.07357,
-   "hours": 13,
-   "last_hour": 499667,
-   "last_t": 1798804500,
+   "hours": 14,
+   "last_hour": 499668,
+   "last_t": 1798805400,
    "status": "OPEN",
    "macro": {
     "usd": 107.4489974975586,
@@ -140,7 +140,7 @@
  ],
  "outbox": [],
  "error": null,
- "updated_at": 1798804848.5907962,
+ "updated_at": 1798805737.8503058,
  "stats": {
   "n": 1,
   "wins": 0,
@@ -648,7 +648,7 @@
     "ref": 3568.73281,
     "hours": 0,
     "last_hour": null,
-    "last_t": 1798804500,
+    "last_t": 1798805400,
     "status": "PENDING",
     "message_id": 1110
    }
@@ -726,10 +726,10 @@
  "tape": {
   "d1": [
    [
-    "03:00 21/11",
-    3521.1,
+    "04:00 21/11",
+    3520.3,
     3533.6,
-    3504.0,
+    3514.9,
     3533.3
    ],
    [
@@ -1234,19 +1234,12 @@
    [
     "17:00 01/01",
     3575.9,
-    3576.1,
-    3575.8,
+    3577.9,
+    3575.6,
     3576.0
    ]
   ],
   "h1": [
-   [
-    "12:00 31/12",
-    3577.3,
-    3578.3,
-    3557.7,
-    3570.1
-   ],
    [
     "13:00 31/12",
     3569.7,
@@ -1449,10 +1442,17 @@
     3576.1,
     3575.8,
     3576.0
+   ],
+   [
+    "18:00 01/01",
+    3575.9,
+    3577.9,
+    3575.6,
+    3576.0
    ]
   ]
  },
- "tape_at": 1798802144.8231747,
+ "tape_at": 1798805737.8503058,
  "ai_error": null,
  "last_view": {
   "at": 1798758079.6791472,
@@ -1466,23 +1466,23 @@
  },
  "last_day": 20819,
  "news": {
-  "at": 1798804848.5907962,
+  "at": 1798805737.8503058,
   "trending_yahoo": [
-   "^BSESN",
    "^GSPC",
+   "^BSESN",
    "^IXIC",
    "^DJI",
    "WNW",
+   "^RUT",
    "^GDAXI",
    "^NSEI",
-   "^RUT",
-   "KALYANI.NS",
    "^TNX",
-   "^KS11",
-   "^TWII",
+   "BTC-USD",
+   "JPY=X",
+   "EURUSD=X",
    "ETH-USD",
-   "^HSI",
-   "JPY=X"
+   "XRP-USD",
+   "SLS"
   ],
   "tin": [
    [
@@ -1499,6 +1499,11 @@
     "18:49 01/01",
     "Al Jazeera",
     "Mandarin-first in Xinjiang: What China’s new rules mean for Uighur language"
+   ],
+   [
+    "18:47 01/01",
+    "BBC",
+    "In pictures: World rings in new year with spectacular celebrations"
    ],
    [
     "18:37 01/01",
@@ -1539,6 +1544,11 @@
     "17:53 01/01",
     "CNBC",
     "China's BYD posts weakest sales growth in six years as competition intensifies"
+   ],
+   [
+    "17:45 01/01",
+    "Yahoo hàng hoá",
+    "'Mysterious' Crypto Whale Scoops Up $4 Million in Tokenized Gold—Betting on a 2027 Bullion Comeback?"
    ],
    [
     "17:43 01/01",
@@ -1681,11 +1691,6 @@
     "His Grandmother Bought 28 Gold Coins for About $8,100 Two Days Before the Year 2000 and Hid Them in a Flour Tin. Her 44-Year-Old Grandson Found Them Worth About $101,800"
    ],
    [
-    "11:21 01/01",
-    "Yahoo hàng hoá",
-    "NGL Energy Partners (NGL) Agrees Crude Oil Logistics Divestiture To Focus On Water Solutions"
-   ],
-   [
     "11:10 01/01",
     "BBC",
     "Trump raises US auto tariffs on Canada in trade war escalation"
@@ -1764,11 +1769,6 @@
     "04:09 01/01",
     "CNBC",
     "10-year Treasury yield jumps to 5.2% to end 2026 as oil rallies on Iran report"
-   ],
-   [
-    "04:09 01/01",
-    "BBC",
-    "'The toughest year for Cubans' - BBC reports from Havana"
    ],
    [
     "04:03 01/01",
