@@ -98,7 +98,7 @@
    "worst": 3577.30557,
    "hours": 7,
    "last_hour": 499661,
-   "last_t": 1798780200,
+   "last_t": 1798781100,
    "status": "OPEN",
    "macro": {
     "usd": 107.4489974975586,
@@ -140,7 +140,7 @@
  ],
  "outbox": [],
  "error": null,
- "updated_at": 1798780533.6491597,
+ "updated_at": 1798781442.7827685,
  "stats": {
   "n": 1,
   "wins": 0,
@@ -648,7 +648,7 @@
     "ref": 3568.73281,
     "hours": 0,
     "last_hour": null,
-    "last_t": 1798780200,
+    "last_t": 1798781100,
     "status": "PENDING",
     "message_id": 1110
    }
@@ -1466,7 +1466,7 @@
  },
  "last_day": 20819,
  "news": {
-  "at": 1798780533.6491597,
+  "at": 1798781442.7827685,
   "trending_yahoo": [
    "WNW",
    "^BSESN",
@@ -1485,6 +1485,26 @@
    "NQ=F"
   ],
   "tin": [
+   [
+    "12:17 01/01",
+    "Al Jazeera",
+    "Tesla showcases humanoids amid growing fears over AI-related job losseds"
+   ],
+   [
+    "12:09 01/01",
+    "Yahoo hàng hoá",
+    "How Strong Refining Margins Will Impact Phillips 66 Stock Investors"
+   ],
+   [
+    "12:08 01/01",
+    "Yahoo hàng hoá",
+    "NGL Energy Partners (NGL) Sells Grand Mesa As Its Water Pivot Raises A Value Question"
+   ],
+   [
+    "12:00 01/01",
+    "Al Jazeera",
+    "Biggest sporting events of 2027: AFCON, Cricket World Cup and more"
+   ],
    [
     "11:47 01/01",
     "Al Jazeera",
@@ -1626,16 +1646,6 @@
     "US raises tariffs on Canadian autos from 25 to 35 percent"
    ],
    [
-    "07:16 01/01",
-    "Al Jazeera",
-    "Trump signals no imminent Iran strikes as Tehran says it is ‘ready for war’"
-   ],
-   [
-    "07:06 01/01",
-    "Al Jazeera",
-    "Danes brave icy North Sea for New Year’s Eve swim"
-   ],
-   [
     "07:00 01/01",
     "Yahoo hàng hoá",
     "Libya’s Oil Revival Faces a Crisis of Confidence"
@@ -1699,11 +1709,6 @@
     "05:15 01/01",
     "Yahoo thị trường",
     "Why Clearway Energy (CWEN) Dipped More Than Broader Market Today"
-   ],
-   [
-    "05:14 01/01",
-    "Yahoo hàng hoá",
-    "Crypto Market Today, Dec. 31: Bitcoin's Rally Fizzles as Prices Slip Below $50,000. Can Crypto Rebound in 2027?"
    ],
    [
     "05:01 01/01",
