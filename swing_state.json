@@ -95,10 +95,10 @@
    "tp": 3403.6977975,
    "risk": 41.31926700000001,
    "best": 3574.60249,
-   "worst": 3578.07357,
+   "worst": 3578.42016,
    "hours": 15,
    "last_hour": 499669,
-   "last_t": 1798810800,
+   "last_t": 1798811700,
    "status": "OPEN",
    "macro": {
     "usd": 107.4489974975586,
@@ -140,7 +140,7 @@
  ],
  "outbox": [],
  "error": null,
- "updated_at": 1798811137.6629534,
+ "updated_at": 1798812047.0793474,
  "stats": {
   "n": 1,
   "wins": 0,
@@ -648,7 +648,7 @@
     "ref": 3568.73281,
     "hours": 0,
     "last_hour": null,
-    "last_t": 1798810800,
+    "last_t": 1798811700,
     "status": "PENDING",
     "message_id": 1110
    }
@@ -1459,7 +1459,7 @@
  },
  "last_day": 20819,
  "news": {
-  "at": 1798811137.6629534,
+  "at": 1798812047.0793474,
   "trending_yahoo": [
    "^GSPC",
    "^IXIC",
@@ -1478,6 +1478,66 @@
    "XRP-USD"
   ],
   "tin": [
+   [
+    "20:55 01/01",
+    "Yahoo hàng hoá",
+    "Robert Kiyosaki warns ‘Global House of Fiat’ could collapse in 2027, calling the dollar ‘fake’ money. Is your cash safe?"
+   ],
+   [
+    "20:40 01/01",
+    "Yahoo thị trường",
+    "The Stock Market Is Flashing a Rare Warning Heading Into 2027. Here's What History Says Could Happen Next."
+   ],
+   [
+    "20:33 01/01",
+    "Yahoo thị trường",
+    "Warren Buffett Had Access to the Best Money Managers on Earth. His Investing Instructions for His Wife Were Almost Ridiculously Simple"
+   ],
+   [
+    "20:31 01/01",
+    "Yahoo thị trường",
+    "Can T-Mobile Stock Hit $220?"
+   ],
+   [
+    "20:31 01/01",
+    "Yahoo thị trường",
+    "$100,000 In Micron Became $811,000. Hold A Third Year?"
+   ],
+   [
+    "20:30 01/01",
+    "Yahoo thị trường",
+    "Are Long-Term Bonds Really Safe Money?"
+   ],
+   [
+    "20:25 01/01",
+    "Al Jazeera",
+    "Pope Leo warns against ‘worship of power’ in New Year address"
+   ],
+   [
+    "20:22 01/01",
+    "Al Jazeera",
+    "The new year brings new wages, healthcare cuts and tariffs to the US"
+   ],
+   [
+    "20:20 01/01",
+    "Al Jazeera",
+    "2026: Al Jazeera’s year in numbers"
+   ],
+   [
+    "20:20 01/01",
+    "Yahoo thị trường",
+    "Death Cross: Should You Sell Your Stocks?"
+   ],
+   [
+    "20:20 01/01",
+    "Al Jazeera",
+    "Iran to host meeting with five regional countries: Why it matters"
+   ],
+   [
+    "20:10 01/01",
+    "Yahoo thị trường",
+    "Should You Put 10% In Property Fund VNQ?"
+   ],
    [
     "20:10 01/01",
     "BBC",
@@ -1534,24 +1594,9 @@
     "Your Iamgold Shares Are A Bet On $4,000 Gold"
    ],
    [
-    "19:50 01/01",
-    "Yahoo thị trường",
-    "Breakfast News: The 2026 Stock Market in 9 Charts"
-   ],
-   [
-    "19:37 01/01",
-    "Yahoo thị trường",
-    "Nike Tops the 2027 Dogs of the Dow. Can It Afford the Dividend?"
-   ],
-   [
-    "19:32 01/01",
-    "Yahoo thị trường",
-    "How Much Further Could Take-Two Stock Fall?"
-   ],
-   [
-    "19:32 01/01",
-    "Yahoo thị trường",
-    "ASTS Stock Fell 66% Despite Carrier Deal As Debt Swelled"
+    "19:21 01/01",
+    "Yahoo hàng hoá",
+    "Chevron or Energy Transfer: Only One Gets My Dividend Dollars for the Next 10 Years"
    ],
    [
     "19:16 01/01",
@@ -1564,11 +1609,6 @@
     "3 Funds With Oil And Gas Exposure Split On Iran Strike Risks"
    ],
    [
-    "19:07 01/01",
-    "Yahoo thị trường",
-    "Moderna Soared 765% in 2026. Its CEO Thinks It Will “Work in More Cancers Than Melanoma.” Too Late to Buy?"
-   ],
-   [
     "19:01 01/01",
     "Al Jazeera",
     "Indian-administered Kashmir mourns avalanche victims"
@@ -1577,16 +1617,6 @@
     "18:59 01/01",
     "Al Jazeera",
     "Ethiopia’s elusive quest for regional hegemony"
-   ],
-   [
-    "18:56 01/01",
-    "Yahoo thị trường",
-    "Warren Buffett Wrote in 2013, \"The Risks of Being Out of the Game Are Huge.\" $10,000 Put Into Berkshire That Day Is Worth About $57,000."
-   ],
-   [
-    "18:51 01/01",
-    "Yahoo thị trường",
-    "10 Stock Market Predictions for 2027"
    ],
    [
     "18:50 01/01",
@@ -1644,19 +1674,9 @@
     "'Mysterious' Crypto Whale Scoops Up $4 Million in Tokenized Gold—Betting on a 2027 Bullion Comeback?"
    ],
    [
-    "17:43 01/01",
-    "Al Jazeera",
-    "Ukraine reports six civilians killed during new year truce with Russia"
-   ],
-   [
     "17:41 01/01",
     "BBC",
     "Raúl Castro says Cuba will 'overcome obstacles' as Trump says Castros could leave country"
-   ],
-   [
-    "17:37 01/01",
-    "Al Jazeera",
-    "Cuba ready for ‘serious’ US talks after attack: What do Havana, Trump want?"
    ],
    [
     "17:36 01/01",
@@ -1664,29 +1684,9 @@
     "Will Tokenized Gold Buyers Stay in 2027? The Next Clue Comes From Tether"
    ],
    [
-    "17:31 01/01",
-    "Al Jazeera",
-    "Why is Trump invoking a Cold War-era anti-communist law after Cuba attack?"
-   ],
-   [
-    "16:57 01/01",
-    "Al Jazeera",
-    "New Year protests erupt in Berlin over house evictions"
-   ],
-   [
     "16:10 01/01",
     "Yahoo hàng hoá",
     "Is Franco Nevada (TSX:FNV) Undervalued After Gold Volatility And Project Risk Concerns?"
-   ],
-   [
-    "16:00 01/01",
-    "Yahoo hàng hoá",
-    "North Sea oil could be used in EV batteries"
-   ],
-   [
-    "15:08 01/01",
-    "Yahoo hàng hoá",
-    "January effect: Could gold and copper lead markets higher in 2027?"
    ],
    [
     "15:05 01/01",
