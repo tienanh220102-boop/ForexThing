@@ -98,7 +98,7 @@
    "worst": 3577.30557,
    "hours": 8,
    "last_hour": 499662,
-   "last_t": 1798786200,
+   "last_t": 1798786500,
    "status": "OPEN",
    "macro": {
     "usd": 107.4489974975586,
@@ -140,7 +140,7 @@
  ],
  "outbox": [],
  "error": null,
- "updated_at": 1798786776.772383,
+ "updated_at": 1798786842.2825856,
  "stats": {
   "n": 1,
   "wins": 0,
@@ -648,7 +648,7 @@
     "ref": 3568.73281,
     "hours": 0,
     "last_hour": null,
-    "last_t": 1798786200,
+    "last_t": 1798786500,
     "status": "PENDING",
     "message_id": 1110
    }
@@ -1466,7 +1466,7 @@
  },
  "last_day": 20819,
  "news": {
-  "at": 1798786776.772383,
+  "at": 1798786842.2825856,
   "trending_yahoo": [
    "^GSPC",
    "^IXIC",
@@ -1485,11 +1485,6 @@
    "FXAIX"
   ],
   "tin": [
-   [
-    "13:48 01/01",
-    "Al Jazeera",
-    "Hezbollah supporters protest disarmament on New Year’s Eve in Beirut"
-   ],
    [
     "13:02 01/01",
     "Al Jazeera",
@@ -1614,6 +1609,11 @@
     "08:41 01/01",
     "Al Jazeera",
     "Trump announces 15 percent tariff on copper imports to US"
+   ],
+   [
+    "08:34 01/01",
+    "Al Jazeera",
+    "Nigeria recalls UN ambassador over Cuba remarks"
    ],
    [
     "08:30 01/01",
