@@ -96,9 +96,9 @@
    "risk": 41.31926700000001,
    "best": 3574.60249,
    "worst": 3578.42016,
-   "hours": 16,
-   "last_hour": 499670,
-   "last_t": 1798815300,
+   "hours": 17,
+   "last_hour": 499671,
+   "last_t": 1798816200,
    "status": "OPEN",
    "macro": {
     "usd": 107.4489974975586,
@@ -140,7 +140,7 @@
  ],
  "outbox": [],
  "error": null,
- "updated_at": 1798815648.6992142,
+ "updated_at": 1798816537.113405,
  "stats": {
   "n": 1,
   "wins": 0,
@@ -648,7 +648,7 @@
     "ref": 3568.73281,
     "hours": 0,
     "last_hour": null,
-    "last_t": 1798815300,
+    "last_t": 1798816200,
     "status": "PENDING",
     "message_id": 1110
    }
@@ -933,17 +933,10 @@
     3576.9,
     3578.4,
     3574.6,
-    3577.8
+    3575.9
    ]
   ],
   "h4": [
-   [
-    "21:00 23/12",
-    3577.7,
-    3611.0,
-    3568.8,
-    3609.9
-   ],
    [
     "01:00 24/12",
     3609.7,
@@ -1230,16 +1223,16 @@
     3578.4,
     3574.8,
     3577.8
+   ],
+   [
+    "21:00 01/01",
+    3577.5,
+    3577.5,
+    3575.8,
+    3575.9
    ]
   ],
   "h1": [
-   [
-    "15:00 31/12",
-    3561.2,
-    3567.1,
-    3555.7,
-    3558.6
-   ],
    [
     "16:00 31/12",
     3558.2,
@@ -1442,10 +1435,17 @@
     3578.4,
     3575.2,
     3577.8
+   ],
+   [
+    "21:00 01/01",
+    3577.5,
+    3577.5,
+    3575.8,
+    3575.9
    ]
   ]
  },
- "tape_at": 1798812936.6166089,
+ "tape_at": 1798816537.113405,
  "ai_error": null,
  "last_view": {
   "at": 1798758079.6791472,
@@ -1459,25 +1459,35 @@
  },
  "last_day": 20819,
  "news": {
-  "at": 1798815648.6992142,
+  "at": 1798816537.113405,
   "trending_yahoo": [
-   "^GSPC",
-   "^IXIC",
-   "^DJI",
-   "WNW",
-   "^BSESN",
-   "^RUT",
    "BTC-USD",
-   "ETH-USD",
+   "^GSPC",
+   "WNW",
+   "^DJI",
+   "^BSESN",
    "^GDAXI",
-   "SPYI",
-   "^NSEI",
-   "FXAIX",
-   "VFIAX",
+   "ETH-USD",
    "XRP-USD",
-   "EURUSD=X"
+   "VFIAX",
+   "KO",
+   "EURUSD=X",
+   "^NSEI",
+   "^RUT",
+   "^KS11",
+   "^HSI"
   ],
   "tin": [
+   [
+    "21:47 01/01",
+    "Al Jazeera",
+    "Lebanon says 24 soldiers, security personnel, wounded by protesters"
+   ],
+   [
+    "21:42 01/01",
+    "Yahoo thị trường",
+    "Opinion: Nvidia and Micron Are “Grossly Under Appreciated” While Carrying Half of 2027 Profit Growth, per Daniel Newman"
+   ],
    [
     "21:39 01/01",
     "BBC",
@@ -1609,11 +1619,6 @@
     "Is Hudbay Minerals Stock Now A Different Bet?"
    ],
    [
-    "20:05 01/01",
-    "Yahoo thị trường",
-    "If You'd Invested $10,000 in Boeing 10 Years Ago, Here's How Much You'd Have Today"
-   ],
-   [
     "20:00 01/01",
     "Yahoo hàng hoá",
     "Agnico Eagle Mines Limited (AEM) is Attracting Investor Attention: Here is What You Should Know"
@@ -1652,11 +1657,6 @@
     "19:01 01/01",
     "Al Jazeera",
     "Indian-administered Kashmir mourns avalanche victims"
-   ],
-   [
-    "18:59 01/01",
-    "Al Jazeera",
-    "Ethiopia’s elusive quest for regional hegemony"
    ],
    [
     "18:47 01/01",
