@@ -98,7 +98,7 @@
    "worst": 3578.42016,
    "hours": 17,
    "last_hour": 499671,
-   "last_t": 1798817100,
+   "last_t": 1798817700,
    "status": "OPEN",
    "macro": {
     "usd": 107.4489974975586,
@@ -140,7 +140,7 @@
  ],
  "outbox": [],
  "error": null,
- "updated_at": 1798817443.5419345,
+ "updated_at": 1798818233.893885,
  "stats": {
   "n": 1,
   "wins": 0,
@@ -648,7 +648,7 @@
     "ref": 3568.73281,
     "hours": 0,
     "last_hour": null,
-    "last_t": 1798817100,
+    "last_t": 1798817700,
     "status": "PENDING",
     "message_id": 1110
    }
@@ -1459,7 +1459,7 @@
  },
  "last_day": 20819,
  "news": {
-  "at": 1798817443.5419345,
+  "at": 1798818233.893885,
   "trending_yahoo": [
    "BTC-USD",
    "^GSPC",
@@ -1479,9 +1479,34 @@
   ],
   "tin": [
    [
+    "22:39 01/01",
+    "BBC",
+    "Israeli attacks kill 14 Palestinians in Gaza, medics and witnesses say"
+   ],
+   [
+    "22:30 01/01",
+    "Yahoo thị trường",
+    "Why SentinelOne Stock Jumped This Week"
+   ],
+   [
+    "22:21 01/01",
+    "BBC",
+    "'Every step we take is a victory': One year on from deadly Swiss ski resort fire"
+   ],
+   [
     "22:14 01/01",
     "Al Jazeera",
     "Tens of thousands rally in Istanbul in support of Palestine"
+   ],
+   [
+    "22:12 01/01",
+    "Yahoo thị trường",
+    "Apple Stock Is Beating the S&P 500 by 12 Points Since Tim Cook Stepped Down"
+   ],
+   [
+    "22:11 01/01",
+    "Yahoo hàng hoá",
+    "He Sells His Ranch at 65 but Keeps the Oil Rights. Crude Jumps 40%, the Royalties Pour In, and Social Security Treats Him Like He’s Broke"
    ],
    [
     "21:57 01/01",
@@ -1610,11 +1635,6 @@
    ],
    [
     "20:10 01/01",
-    "Yahoo thị trường",
-    "Should You Put 10% In Property Fund VNQ?"
-   ],
-   [
-    "20:10 01/01",
     "BBC",
     "News of Kashmir avalanche did not reach outside world for days, locals tell BBC"
    ],
@@ -1622,11 +1642,6 @@
     "20:07 01/01",
     "Yahoo hàng hoá",
     "Which Funds With Oil And Gas Exposure Best Track Iran Strike Oil Moves?"
-   ],
-   [
-    "20:05 01/01",
-    "Yahoo thị trường",
-    "Why CSX Stock Is Less Steady Than It Looks"
    ],
    [
     "20:05 01/01",
@@ -1669,19 +1684,9 @@
     "Oil Whipsawed in 2026. Is It Time to Buy Energy Stocks for 2027?"
    ],
    [
-    "18:03 01/01",
-    "BBC",
-    "Israeli strikes kill 13 Palestinians in Gaza, rescuers say"
-   ],
-   [
     "18:02 01/01",
     "Yahoo hàng hoá",
     "UBS Maintains $5,000 Gold Price Target for End-2027 and Forecasts Silver at $90 as Precious Metals Recovery Expected"
-   ],
-   [
-    "18:00 01/01",
-    "Yahoo hàng hoá",
-    "This 37-year-old leads the oilpatch’s latest spinoff. And he’s betting his own money on the venture"
    ],
    [
     "17:53 01/01",
@@ -1727,11 +1732,6 @@
     "08:08 01/01",
     "BBC",
     "Actor Kiefer Sutherland facing charges in alleged assault on Uber driver"
-   ],
-   [
-    "07:38 01/01",
-    "BBC",
-    "South Africans turn to drones to help tackle sky-high crime rate"
    ],
    [
     "07:28 01/01",
