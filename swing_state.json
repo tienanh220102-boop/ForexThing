@@ -98,7 +98,7 @@
    "worst": 3578.42016,
    "hours": 22,
    "last_hour": 499676,
-   "last_t": 1798834200,
+   "last_t": 1798835100,
    "status": "OPEN",
    "macro": {
     "usd": 107.4489974975586,
@@ -140,7 +140,7 @@
  ],
  "outbox": [],
  "error": null,
- "updated_at": 1798834539.8088875,
+ "updated_at": 1798835440.489162,
  "stats": {
   "n": 1,
   "wins": 0,
@@ -648,7 +648,7 @@
     "ref": 3568.73281,
     "hours": 0,
     "last_hour": null,
-    "last_t": 1798834200,
+    "last_t": 1798835100,
     "status": "PENDING",
     "message_id": 1110
    }
@@ -1459,7 +1459,7 @@
  },
  "last_day": 20819,
  "news": {
-  "at": 1798834539.8088875,
+  "at": 1798835440.489162,
   "trending_yahoo": [
    "BTC-USD",
    "ETH-USD",
@@ -1479,9 +1479,34 @@
   ],
   "tin": [
    [
+    "03:20 02/01",
+    "Yahoo thị trường",
+    "History Says This ETF Could Make You a Millionaire. Here's How."
+   ],
+   [
+    "03:12 02/01",
+    "Yahoo thị trường",
+    "The S&P 500 Just Fell 4 Months in a Row to End the Year. That Hasn't Happened Since 1941"
+   ],
+   [
     "03:09 02/01",
     "BBC",
     "Israeli attacks kill 18 Palestinians in Gaza, medics and witnesses say"
+   ],
+   [
+    "03:00 02/01",
+    "Al Jazeera",
+    "Thousands take part in Dutch new year dive into sea"
+   ],
+   [
+    "02:59 02/01",
+    "Al Jazeera",
+    "Ethiopia’s PM accuses unnamed ‘external parties’ of exploiting Sudan war"
+   ],
+   [
+    "02:52 02/01",
+    "BBC",
+    "Celebratory gunfire during Texas new year celebrations leaves one dead and eight hurt"
    ],
    [
     "02:38 02/01",
@@ -1554,6 +1579,11 @@
     "“Safe” Treasury Bonds Lost More Than Cathie Wood’s ARK Fund Over 5 Years"
    ],
    [
+    "01:00 02/01",
+    "Yahoo thị trường",
+    "How Much Risk is AI Market Concentration Posing?"
+   ],
+   [
     "00:42 02/01",
     "Al Jazeera",
     "Cuba relying on China to develop drones, US intel assessment claims"
@@ -1604,29 +1634,14 @@
     "Ten Winning Years in a Row Have Turned $1,000 in Eli Lilly Into More Than $18,000"
    ],
    [
-    "23:57 01/01",
-    "Yahoo thị trường",
-    "Wall Street Sees 84% Upside in ServiceNow, One of 2026’s Worst Stocks"
-   ],
-   [
     "23:47 01/01",
     "Al Jazeera",
     "Israeli tanks advance in southern Syria on first day of 2027"
    ],
    [
-    "23:42 01/01",
-    "Yahoo thị trường",
-    "AmEx Stock Is 22% Off Its Record at 15 Times Forward Earnings. Buy the Dip?"
-   ],
-   [
     "23:37 01/01",
     "BBC",
     "Powerful storm threatens second tornado near Los Angeles"
-   ],
-   [
-    "23:35 01/01",
-    "Yahoo thị trường",
-    "I'm Picking the Best Stock in Every Sector for 2027. Here's My Top Communications Services Stock."
    ],
    [
     "23:30 01/01",
@@ -1647,16 +1662,6 @@
     "23:03 01/01",
     "Yahoo hàng hoá",
     "SCHD Just Gave Its Smallest Raise Ever. For Someone Who Put In $500,000 a Year Ago, It Came to About $12 a Month"
-   ],
-   [
-    "23:00 01/01",
-    "Al Jazeera",
-    "Franklin expedition wreck dives paused: What it means for the mystery"
-   ],
-   [
-    "22:48 01/01",
-    "Al Jazeera",
-    "Lame-duck Trump and a Democrat Congress: What to watch in 2027 US politics"
    ],
    [
     "22:34 01/01",
@@ -1732,11 +1737,6 @@
     "12:01 01/01",
     "CNBC",
     "The strongest El Niño in decades is set to push up shipping and food prices in 2027"
-   ],
-   [
-    "11:10 01/01",
-    "BBC",
-    "Trump raises US auto tariffs on Canada in trade war escalation"
    ],
    [
     "07:28 01/01",
