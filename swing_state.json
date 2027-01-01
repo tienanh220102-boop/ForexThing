@@ -96,9 +96,9 @@
    "risk": 41.31926700000001,
    "best": 3574.60249,
    "worst": 3578.42016,
-   "hours": 15,
-   "last_hour": 499669,
-   "last_t": 1798811700,
+   "hours": 16,
+   "last_hour": 499670,
+   "last_t": 1798812600,
    "status": "OPEN",
    "macro": {
     "usd": 107.4489974975586,
@@ -140,7 +140,7 @@
  ],
  "outbox": [],
  "error": null,
- "updated_at": 1798812047.0793474,
+ "updated_at": 1798812936.6166089,
  "stats": {
   "n": 1,
   "wins": 0,
@@ -648,7 +648,7 @@
     "ref": 3568.73281,
     "hours": 0,
     "last_hour": null,
-    "last_t": 1798811700,
+    "last_t": 1798812600,
     "status": "PENDING",
     "message_id": 1110
    }
@@ -931,9 +931,9 @@
    [
     "05:00 01/01",
     3576.9,
-    3578.1,
+    3578.4,
     3574.6,
-    3576.0
+    3577.8
    ]
   ],
   "h4": [
@@ -1227,19 +1227,12 @@
    [
     "17:00 01/01",
     3575.9,
-    3577.9,
+    3578.4,
     3574.8,
-    3576.0
+    3577.8
    ]
   ],
   "h1": [
-   [
-    "14:00 31/12",
-    3570.1,
-    3573.1,
-    3559.7,
-    3563.0
-   ],
    [
     "15:00 31/12",
     3561.2,
@@ -1442,10 +1435,17 @@
     3577.9,
     3574.8,
     3576.0
+   ],
+   [
+    "20:00 01/01",
+    3575.9,
+    3578.4,
+    3575.2,
+    3577.8
    ]
   ]
  },
- "tape_at": 1798809332.909452,
+ "tape_at": 1798812936.6166089,
  "ai_error": null,
  "last_view": {
   "at": 1798758079.6791472,
@@ -1459,7 +1459,7 @@
  },
  "last_day": 20819,
  "news": {
-  "at": 1798812047.0793474,
+  "at": 1798812936.6166089,
   "trending_yahoo": [
    "^GSPC",
    "^IXIC",
@@ -1467,15 +1467,15 @@
    "WNW",
    "^BSESN",
    "^RUT",
-   "^GDAXI",
    "BTC-USD",
-   "^TNX",
-   "FXAIX",
-   "JPY=X",
    "ETH-USD",
+   "^GDAXI",
+   "SPYI",
    "^NSEI",
-   "NIO",
-   "XRP-USD"
+   "FXAIX",
+   "VFIAX",
+   "XRP-USD",
+   "EURUSD=X"
   ],
   "tin": [
    [
@@ -1569,9 +1569,19 @@
     "Grand Theft Auto VI Sales Won't Decide Take-Two Stock"
    ],
    [
-    "19:55 01/01",
+    "20:00 01/01",
     "Yahoo thị trường",
-    "Salesforce's Sales Sped Up While Its Stock Sank"
+    "Is Trending Stock Marvell Technology, Inc. (MRVL) a Buy Now?"
+   ],
+   [
+    "20:00 01/01",
+    "Yahoo thị trường",
+    "Reddit Inc. (RDDT) is Attracting Investor Attention: Here is What You Should Know"
+   ],
+   [
+    "20:00 01/01",
+    "Yahoo hàng hoá",
+    "Agnico Eagle Mines Limited (AEM) is Attracting Investor Attention: Here is What You Should Know"
    ],
    [
     "19:54 01/01",
@@ -1582,11 +1592,6 @@
     "19:52 01/01",
     "Al Jazeera",
     "Russia bookends ceasefires with attacks so Ukraine gets no respite"
-   ],
-   [
-    "19:51 01/01",
-    "Yahoo thị trường",
-    "Meet the Unstoppable Vanguard ETF With 44.8% of Its Portfolio Parked in Apple, Nvidia, and Microsoft"
    ],
    [
     "19:50 01/01",
@@ -1682,11 +1687,6 @@
     "17:36 01/01",
     "Yahoo hàng hoá",
     "Will Tokenized Gold Buyers Stay in 2027? The Next Clue Comes From Tether"
-   ],
-   [
-    "16:10 01/01",
-    "Yahoo hàng hoá",
-    "Is Franco Nevada (TSX:FNV) Undervalued After Gold Volatility And Project Risk Concerns?"
    ],
    [
     "15:05 01/01",
