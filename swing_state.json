@@ -98,7 +98,7 @@
    "worst": 3578.07357,
    "hours": 12,
    "last_hour": 499666,
-   "last_t": 1798799100,
+   "last_t": 1798800000,
    "status": "OPEN",
    "macro": {
     "usd": 107.4489974975586,
@@ -140,7 +140,7 @@
  ],
  "outbox": [],
  "error": null,
- "updated_at": 1798799440.7409973,
+ "updated_at": 1798800339.2028801,
  "stats": {
   "n": 1,
   "wins": 0,
@@ -648,7 +648,7 @@
     "ref": 3568.73281,
     "hours": 0,
     "last_hour": null,
-    "last_t": 1798799100,
+    "last_t": 1798800000,
     "status": "PENDING",
     "message_id": 1110
    }
@@ -1466,7 +1466,7 @@
  },
  "last_day": 20819,
  "news": {
-  "at": 1798799440.7409973,
+  "at": 1798800339.2028801,
   "trending_yahoo": [
    "^BSESN",
    "^GSPC",
@@ -1486,6 +1486,16 @@
   ],
   "tin": [
    [
+    "17:41 01/01",
+    "BBC",
+    "Raúl Castro says Cuba will 'overcome obstacles' as Trump says Castros could leave country"
+   ],
+   [
+    "17:31 01/01",
+    "Al Jazeera",
+    "Why is Trump invoking a Cold War-era anti-communist law after Cuba attack?"
+   ],
+   [
     "17:18 01/01",
     "Yahoo thị trường",
     "10 Potential Short-Selling Opportunities for 2027"
@@ -1494,11 +1504,6 @@
     "17:12 01/01",
     "Yahoo thị trường",
     "Charlie Munger Said ‘The First Rule of a Happy Life Is Low Expectations.’ It’s a Warning for a 68-Year-Old With $1 Million Who Plans on 10% a Year From Stocks"
-   ],
-   [
-    "17:08 01/01",
-    "BBC",
-    "US working to get stranded Americans out of Cuba, Trump says"
    ],
    [
     "17:06 01/01",
@@ -1599,11 +1604,6 @@
     "14:06 01/01",
     "Al Jazeera",
     "Latin America’s failure to stand together on Cuba emboldens Trump"
-   ],
-   [
-    "14:04 01/01",
-    "Al Jazeera",
-    "Iraqi PM’s rift with key Shia alliance deepens amid disarmament push"
    ],
    [
     "13:13 01/01",
