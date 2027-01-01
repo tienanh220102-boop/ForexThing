@@ -98,7 +98,7 @@
    "worst": 3578.07357,
    "hours": 14,
    "last_hour": 499668,
-   "last_t": 1798806300,
+   "last_t": 1798807200,
    "status": "OPEN",
    "macro": {
     "usd": 107.4489974975586,
@@ -140,7 +140,7 @@
  ],
  "outbox": [],
  "error": null,
- "updated_at": 1798806644.1339157,
+ "updated_at": 1798807553.373153,
  "stats": {
   "n": 1,
   "wins": 0,
@@ -648,7 +648,7 @@
     "ref": 3568.73281,
     "hours": 0,
     "last_hour": null,
-    "last_t": 1798806300,
+    "last_t": 1798807200,
     "status": "PENDING",
     "message_id": 1110
    }
@@ -1466,7 +1466,7 @@
  },
  "last_day": 20819,
  "news": {
-  "at": 1798806644.1339157,
+  "at": 1798807553.373153,
   "trending_yahoo": [
    "^GSPC",
    "^BSESN",
@@ -1486,9 +1486,24 @@
   ],
   "tin": [
    [
+    "19:32 01/01",
+    "Yahoo thị trường",
+    "How Much Further Could Take-Two Stock Fall?"
+   ],
+   [
+    "19:32 01/01",
+    "Yahoo thị trường",
+    "ASTS Stock Fell 66% Despite Carrier Deal As Debt Swelled"
+   ],
+   [
     "19:16 01/01",
     "BBC",
     "'A flood of emotions' - One year on from deadly Swiss ski resort fire"
+   ],
+   [
+    "19:07 01/01",
+    "Yahoo hàng hoá",
+    "3 Funds With Oil And Gas Exposure Split On Iran Strike Risks"
    ],
    [
     "19:01 01/01",
@@ -1696,24 +1711,9 @@
     "The strongest El Niño in decades is set to push up shipping and food prices in 2027"
    ],
    [
-    "11:28 01/01",
-    "Yahoo thị trường",
-    "Uber Is Down 11% in a Month. What Will It Take to Get UBER Stock Back to $65?"
-   ],
-   [
-    "11:26 01/01",
-    "Yahoo hàng hoá",
-    "His Grandmother Bought 28 Gold Coins for About $8,100 Two Days Before the Year 2000 and Hid Them in a Flour Tin. Her 44-Year-Old Grandson Found Them Worth About $101,800"
-   ],
-   [
     "11:10 01/01",
     "BBC",
     "Trump raises US auto tariffs on Canada in trade war escalation"
-   ],
-   [
-    "10:14 01/01",
-    "Yahoo thị trường",
-    "Why Everyone Is Watching Home Depot (HD) Right Now"
    ],
    [
     "09:52 01/01",
