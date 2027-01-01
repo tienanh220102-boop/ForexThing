@@ -98,7 +98,7 @@
    "worst": 3576.05676,
    "hours": 2,
    "last_hour": 499656,
-   "last_t": 1798763100,
+   "last_t": 1798764000,
    "status": "OPEN",
    "macro": {
     "usd": 107.4489974975586,
@@ -140,7 +140,7 @@
  ],
  "outbox": [],
  "error": null,
- "updated_at": 1798763442.9303327,
+ "updated_at": 1798764336.5931015,
  "stats": {
   "n": 1,
   "wins": 0,
@@ -651,7 +651,7 @@
     "ref": 3568.73281,
     "hours": 0,
     "last_hour": null,
-    "last_t": 1798763100,
+    "last_t": 1798764000,
     "status": "PENDING",
     "message_id": 1110
    }
@@ -1469,7 +1469,7 @@
  },
  "last_day": 20819,
  "news": {
-  "at": 1798763442.9303327,
+  "at": 1798764336.5931015,
   "trending_yahoo": [
    "WNW",
    "^GSPC",
@@ -1489,9 +1489,19 @@
   ],
   "tin": [
    [
+    "07:32 01/01",
+    "Al Jazeera",
+    "Kenya aid cuts deepen refugee hunger"
+   ],
+   [
     "07:28 01/01",
     "CNBC",
     "Stocks end 2026 on 4-day losing streak, cutting S&P 500's gain for the year to 6%"
+   ],
+   [
+    "07:17 01/01",
+    "Al Jazeera",
+    "US raises tariffs on Canadian autos from 25 to 35 percent"
    ],
    [
     "07:16 01/01",
@@ -1719,19 +1729,9 @@
     "Colombian president warns of ‘intensified offensive’ after new drone attack"
    ],
    [
-    "03:28 01/01",
-    "Al Jazeera",
-    "Gurez avalanche in Kashmir region reported days after it struck"
-   ],
-   [
     "03:15 01/01",
     "BBC",
     "Russia and Ukraine exchange more prisoners as new year ceasefire holds despite claims of violations"
-   ],
-   [
-    "03:14 01/01",
-    "Al Jazeera",
-    "Cities across the world are welcoming 2027"
    ],
    [
     "03:07 01/01",
