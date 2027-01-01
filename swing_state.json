@@ -96,9 +96,9 @@
    "risk": 41.31926700000001,
    "best": 3575.71375,
    "worst": 3577.30557,
-   "hours": 7,
-   "last_hour": 499661,
-   "last_t": 1798782900,
+   "hours": 8,
+   "last_hour": 499662,
+   "last_t": 1798783800,
    "status": "OPEN",
    "macro": {
     "usd": 107.4489974975586,
@@ -140,7 +140,7 @@
  ],
  "outbox": [],
  "error": null,
- "updated_at": 1798783251.3075237,
+ "updated_at": 1798784135.1839132,
  "stats": {
   "n": 1,
   "wins": 0,
@@ -648,7 +648,7 @@
     "ref": 3568.73281,
     "hours": 0,
     "last_hour": null,
-    "last_t": 1798782900,
+    "last_t": 1798783800,
     "status": "PENDING",
     "message_id": 1110
    }
@@ -726,8 +726,8 @@
  "tape": {
   "d1": [
    [
-    "21:00 20/11",
-    3570.7,
+    "22:00 20/11",
+    3575.8,
     3585.1,
     3504.0,
     3533.3
@@ -1241,13 +1241,6 @@
   ],
   "h1": [
    [
-    "06:00 31/12",
-    3537.4,
-    3546.0,
-    3516.5,
-    3521.8
-   ],
-   [
     "07:00 31/12",
     3522.4,
     3525.8,
@@ -1449,10 +1442,17 @@
     3576.1,
     3575.8,
     3575.9
+   ],
+   [
+    "12:00 01/01",
+    3575.9,
+    3576.1,
+    3575.8,
+    3575.9
    ]
   ]
  },
- "tape_at": 1798780533.6491597,
+ "tape_at": 1798784135.1839132,
  "ai_error": null,
  "last_view": {
   "at": 1798758079.6791472,
@@ -1466,25 +1466,30 @@
  },
  "last_day": 20819,
  "news": {
-  "at": 1798783251.3075237,
+  "at": 1798784135.1839132,
   "trending_yahoo": [
+   "^GSPC",
+   "^IXIC",
    "WNW",
+   "^DJI",
    "^BSESN",
    "COPR",
-   "^GSPC",
-   "^DJI",
-   "TGB",
+   "^RUT",
    "^TNX",
    "^NSEI",
+   "JPY=X",
    "JBLU",
    "CUPID.NS",
-   "ES=F",
-   "^KS11",
-   "^IXIC",
-   "SPYI",
-   "NQ=F"
+   "TGB",
+   "XOM",
+   "FXAIX"
   ],
   "tin": [
+   [
+    "13:00 01/01",
+    "Yahoo thị trường",
+    "Our five-step guide to smart investing in 2027"
+   ],
    [
     "12:17 01/01",
     "Al Jazeera",
@@ -1704,11 +1709,6 @@
     "05:15 01/01",
     "Yahoo thị trường",
     "Why Pacific Biosciences of California (PACB) Dipped More Than Broader Market Today"
-   ],
-   [
-    "05:15 01/01",
-    "Yahoo thị trường",
-    "Why Clearway Energy (CWEN) Dipped More Than Broader Market Today"
    ],
    [
     "05:01 01/01",
