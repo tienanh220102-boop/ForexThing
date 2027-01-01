@@ -98,7 +98,7 @@
    "worst": 3578.07357,
    "hours": 10,
    "last_hour": 499664,
-   "last_t": 1798792800,
+   "last_t": 1798793700,
    "status": "OPEN",
    "macro": {
     "usd": 107.4489974975586,
@@ -140,7 +140,7 @@
  ],
  "outbox": [],
  "error": null,
- "updated_at": 1798793138.6805456,
+ "updated_at": 1798794060.9355483,
  "stats": {
   "n": 1,
   "wins": 0,
@@ -648,7 +648,7 @@
     "ref": 3568.73281,
     "hours": 0,
     "last_hour": null,
-    "last_t": 1798792800,
+    "last_t": 1798793700,
     "status": "PENDING",
     "message_id": 1110
    }
@@ -1466,7 +1466,7 @@
  },
  "last_day": 20819,
  "news": {
-  "at": 1798793138.6805456,
+  "at": 1798794060.9355483,
   "trending_yahoo": [
    "^GSPC",
    "^IXIC",
@@ -1486,9 +1486,19 @@
   ],
   "tin": [
    [
+    "15:54 01/01",
+    "Yahoo thị trường",
+    "Alphabet Took Verizon's Place in the Dow in June. Here's Which Stock I Like Better for 2027."
+   ],
+   [
+    "15:43 01/01",
+    "Al Jazeera",
+    "‘Snow graves’: Families mourn relatives killed in deadly Kashmir avalanche"
+   ],
+   [
     "15:36 01/01",
     "Al Jazeera",
-    "Israeli attacks in Gaza kill 13, including two children"
+    "Israeli attacks in Gaza kill 14, including two children"
    ],
    [
     "15:35 01/01",
@@ -1579,11 +1589,6 @@
     "13:02 01/01",
     "Al Jazeera",
     "JJ Gabriel, 16-year-old sensation, joins Real Madrid after Man United exit"
-   ],
-   [
-    "13:01 01/01",
-    "Al Jazeera",
-    "Putin hails war effort as Russians wish for peace"
    ],
    [
     "13:00 01/01",
@@ -1729,11 +1734,6 @@
     "05:39 01/01",
     "Yahoo thị trường",
     "Stock Market Today, Dec. 31: Nvidia Ends 2026 Down Amid AI Chip Probe Fallout"
-   ],
-   [
-    "05:15 01/01",
-    "Yahoo thị trường",
-    "Why VICI Properties Inc. (VICI) Dipped More Than Broader Market Today"
    ],
    [
     "05:01 01/01",
