@@ -98,7 +98,7 @@
    "worst": 3578.42016,
    "hours": 22,
    "last_hour": 499676,
-   "last_t": 1798835100,
+   "last_t": 1798836000,
    "status": "OPEN",
    "macro": {
     "usd": 107.4489974975586,
@@ -140,7 +140,7 @@
  ],
  "outbox": [],
  "error": null,
- "updated_at": 1798835440.489162,
+ "updated_at": 1798836352.845579,
  "stats": {
   "n": 1,
   "wins": 0,
@@ -648,7 +648,7 @@
     "ref": 3568.73281,
     "hours": 0,
     "last_hour": null,
-    "last_t": 1798835100,
+    "last_t": 1798836000,
     "status": "PENDING",
     "message_id": 1110
    }
@@ -1459,7 +1459,7 @@
  },
  "last_day": 20819,
  "news": {
-  "at": 1798835440.489162,
+  "at": 1798836352.845579,
   "trending_yahoo": [
    "BTC-USD",
    "ETH-USD",
@@ -1479,9 +1479,24 @@
   ],
   "tin": [
    [
+    "03:38 02/01",
+    "BBC",
+    "Truck explosion in New York City injures eight people"
+   ],
+   [
+    "03:32 02/01",
+    "Yahoo thị trường",
+    "The Dow Kicked Out Exxon in 2020 and Verizon in 2026. Both Beat Their Replacements"
+   ],
+   [
     "03:20 02/01",
     "Yahoo thị trường",
     "History Says This ETF Could Make You a Millionaire. Here's How."
+   ],
+   [
+    "03:18 02/01",
+    "Al Jazeera",
+    "UN peacekeepers begin withdrawal from Lebanon after mandate ends"
    ],
    [
     "03:12 02/01",
@@ -1532,11 +1547,6 @@
     "02:15 02/01",
     "Al Jazeera",
     "Venezuelan opposition leader Machado calls for protests demanding elections"
-   ],
-   [
-    "02:12 02/01",
-    "BBC",
-    "Truck explosion in New York City injures eight people"
    ],
    [
     "02:10 02/01",
@@ -1629,11 +1639,6 @@
     "If a Bear Market Strikes in 2027, Avoid Making This Costly Mistake"
    ],
    [
-    "00:01 02/01",
-    "Yahoo thị trường",
-    "Ten Winning Years in a Row Have Turned $1,000 in Eli Lilly Into More Than $18,000"
-   ],
-   [
     "23:47 01/01",
     "Al Jazeera",
     "Israeli tanks advance in southern Syria on first day of 2027"
@@ -1642,11 +1647,6 @@
     "23:37 01/01",
     "BBC",
     "Powerful storm threatens second tornado near Los Angeles"
-   ],
-   [
-    "23:30 01/01",
-    "Al Jazeera",
-    "Chinese astronauts ring in 2027 from orbit"
    ],
    [
     "23:06 01/01",
