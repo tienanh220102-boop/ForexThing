@@ -96,9 +96,9 @@
    "risk": 41.31926700000001,
    "best": 3575.71375,
    "worst": 3577.30557,
-   "hours": 5,
-   "last_hour": 499659,
-   "last_t": 1798775700,
+   "hours": 6,
+   "last_hour": 499660,
+   "last_t": 1798776600,
    "status": "OPEN",
    "macro": {
     "usd": 107.4489974975586,
@@ -140,7 +140,7 @@
  ],
  "outbox": [],
  "error": null,
- "updated_at": 1798776046.6402376,
+ "updated_at": 1798776954.355016,
  "stats": {
   "n": 1,
   "wins": 0,
@@ -648,7 +648,7 @@
     "ref": 3568.73281,
     "hours": 0,
     "last_hour": null,
-    "last_t": 1798775700,
+    "last_t": 1798776600,
     "status": "PENDING",
     "message_id": 1110
    }
@@ -726,8 +726,8 @@
  "tape": {
   "d1": [
    [
-    "19:00 20/11",
-    3577.7,
+    "20:00 20/11",
+    3570.9,
     3585.1,
     3504.0,
     3533.3
@@ -1235,18 +1235,11 @@
     "09:00 01/01",
     3575.9,
     3577.3,
-    3575.8,
+    3575.7,
     3575.9
    ]
   ],
   "h1": [
-   [
-    "04:00 31/12",
-    3521.4,
-    3527.2,
-    3519.9,
-    3526.1
-   ],
    [
     "05:00 31/12",
     3526.3,
@@ -1449,10 +1442,17 @@
     3577.3,
     3575.8,
     3575.9
+   ],
+   [
+    "10:00 01/01",
+    3575.9,
+    3577.2,
+    3575.7,
+    3575.9
    ]
   ]
  },
- "tape_at": 1798773335.2737777,
+ "tape_at": 1798776954.355016,
  "ai_error": null,
  "last_view": {
   "at": 1798758079.6791472,
@@ -1466,25 +1466,30 @@
  },
  "last_day": 20819,
  "news": {
-  "at": 1798776046.6402376,
+  "at": 1798776954.355016,
   "trending_yahoo": [
    "WNW",
-   "FCX",
    "^GSPC",
-   "TGB",
    "^DJI",
-   "^TNX",
+   "TGB",
    "COPR",
+   "^TNX",
    "ES=F",
+   "^BSESN",
    "NQ=F",
    "JBLU",
-   "HBM",
-   "SCCO",
-   "^IXIC",
    "VOO",
-   "FXAIX"
+   "^NSEI",
+   "^IXIC",
+   "FXAIX",
+   "FCX"
   ],
   "tin": [
+   [
+    "11:10 01/01",
+    "BBC",
+    "Trump raises US auto tariffs on Canada in trade war escalation"
+   ],
    [
     "10:14 01/01",
     "Yahoo thị trường",
@@ -1619,11 +1624,6 @@
     "07:00 01/01",
     "Al Jazeera",
     "Iran war live: Trump says ‘nothing imminent’ on Iran as US weighs options"
-   ],
-   [
-    "06:49 01/01",
-    "BBC",
-    "Trump raises US auto tariffs on Canada in trade war escalation"
    ],
    [
     "06:47 01/01",
