@@ -98,7 +98,7 @@
    "worst": 3578.42016,
    "hours": 19,
    "last_hour": 499673,
-   "last_t": 1798824300,
+   "last_t": 1798825200,
    "status": "OPEN",
    "macro": {
     "usd": 107.4489974975586,
@@ -140,7 +140,7 @@
  ],
  "outbox": [],
  "error": null,
- "updated_at": 1798824638.1943982,
+ "updated_at": 1798825534.2880085,
  "stats": {
   "n": 1,
   "wins": 0,
@@ -648,7 +648,7 @@
     "ref": 3568.73281,
     "hours": 0,
     "last_hour": null,
-    "last_t": 1798824300,
+    "last_t": 1798825200,
     "status": "PENDING",
     "message_id": 1110
    }
@@ -1459,7 +1459,7 @@
  },
  "last_day": 20819,
  "news": {
-  "at": 1798824638.1943982,
+  "at": 1798825534.2880085,
   "trending_yahoo": [
    "BTC-USD",
    "ETH-USD",
@@ -1479,9 +1479,24 @@
   ],
   "tin": [
    [
+    "00:37 02/01",
+    "BBC",
+    "Kashmir villagers tell BBC they dug for avalanche survivors for days"
+   ],
+   [
     "00:29 02/01",
     "CNBC",
     "Cuba, Nicaragua depending on China for drone systems, US intelligence says"
+   ],
+   [
+    "00:11 02/01",
+    "Al Jazeera",
+    "New Year floods and landslides hit Indonesia"
+   ],
+   [
+    "00:06 02/01",
+    "Al Jazeera",
+    "Two Palestinian children injured during Israeli settler attack in West Bank"
    ],
    [
     "00:06 02/01",
@@ -1634,19 +1649,9 @@
     "As war drags on, what are Russians' hopes and fears for 2027?"
    ],
    [
-    "21:35 01/01",
-    "Al Jazeera",
-    "Family rush to rescue coffin as floods sweep away funeral vehicle in Peru"
-   ],
-   [
     "21:20 01/01",
     "Yahoo hàng hoá",
     "Oil Ends 2026 With “Little Stock Buffer” as Brent Jumps 7%. That’s Good News for Exxon"
-   ],
-   [
-    "21:16 01/01",
-    "Al Jazeera",
-    "Trump raises Canada car tariffs: Why it’s a major escalation of trade war"
    ],
    [
     "21:09 01/01",
@@ -1657,11 +1662,6 @@
     "20:55 01/01",
     "Yahoo hàng hoá",
     "Robert Kiyosaki warns ‘Global House of Fiat’ could collapse in 2027, calling the dollar ‘fake’ money. Is your cash safe?"
-   ],
-   [
-    "20:10 01/01",
-    "BBC",
-    "Kashmir villagers tell BBC they dug for avalanche survivors for days"
    ],
    [
     "20:07 01/01",
