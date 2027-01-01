@@ -98,7 +98,7 @@
    "worst": 3576.05676,
    "hours": 2,
    "last_hour": 499656,
-   "last_t": 1798764000,
+   "last_t": 1798764900,
    "status": "OPEN",
    "macro": {
     "usd": 107.4489974975586,
@@ -140,7 +140,7 @@
  ],
  "outbox": [],
  "error": null,
- "updated_at": 1798764336.5931015,
+ "updated_at": 1798765248.2852619,
  "stats": {
   "n": 1,
   "wins": 0,
@@ -651,7 +651,7 @@
     "ref": 3568.73281,
     "hours": 0,
     "last_hour": null,
-    "last_t": 1798764000,
+    "last_t": 1798764900,
     "status": "PENDING",
     "message_id": 1110
    }
@@ -1469,7 +1469,7 @@
  },
  "last_day": 20819,
  "news": {
-  "at": 1798764336.5931015,
+  "at": 1798765248.2852619,
   "trending_yahoo": [
    "WNW",
    "^GSPC",
@@ -1488,6 +1488,11 @@
    "COPX"
   ],
   "tin": [
+   [
+    "07:50 01/01",
+    "Yahoo thị trường",
+    "This Is the Biggest Lesson for Investors After a Month of Stock Market Volatility"
+   ],
    [
     "07:32 01/01",
     "Al Jazeera",
@@ -1512,6 +1517,11 @@
     "07:06 01/01",
     "Al Jazeera",
     "Danes brave icy North Sea for New Year’s Eve swim"
+   ],
+   [
+    "07:00 01/01",
+    "Yahoo hàng hoá",
+    "Libya’s Oil Revival Faces a Crisis of Confidence"
    ],
    [
     "07:00 01/01",
@@ -1619,11 +1629,6 @@
     "Oneok Inc. (OKE) Dips More Than Broader Market: What You Should Know"
    ],
    [
-    "05:15 01/01",
-    "Yahoo thị trường",
-    "Innovative Industrial Properties (IIPR) Dips More Than Broader Market: What You Should Know"
-   ],
-   [
     "05:14 01/01",
     "Yahoo hàng hoá",
     "Crypto Market Today, Dec. 31: Bitcoin's Rally Fizzles as Prices Slip Below $50,000. Can Crypto Rebound in 2027?"
@@ -1672,11 +1677,6 @@
     "04:45 01/01",
     "Yahoo hàng hoá",
     "Stocks Slide as Oil Surges on Fresh War Worries"
-   ],
-   [
-    "04:29 01/01",
-    "Yahoo hàng hoá",
-    "Update: US Equity Indexes Fall as Trade Tensions Escalate, Middle East Risks Resurface"
    ],
    [
     "04:18 01/01",
