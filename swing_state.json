@@ -98,7 +98,7 @@
    "worst": 3578.07357,
    "hours": 15,
    "last_hour": 499669,
-   "last_t": 1798809900,
+   "last_t": 1798810800,
    "status": "OPEN",
    "macro": {
     "usd": 107.4489974975586,
@@ -140,7 +140,7 @@
  ],
  "outbox": [],
  "error": null,
- "updated_at": 1798810239.835912,
+ "updated_at": 1798811137.6629534,
  "stats": {
   "n": 1,
   "wins": 0,
@@ -648,7 +648,7 @@
     "ref": 3568.73281,
     "hours": 0,
     "last_hour": null,
-    "last_t": 1798809900,
+    "last_t": 1798810800,
     "status": "PENDING",
     "message_id": 1110
    }
@@ -1459,7 +1459,7 @@
  },
  "last_day": 20819,
  "news": {
-  "at": 1798810239.835912,
+  "at": 1798811137.6629534,
   "trending_yahoo": [
    "^GSPC",
    "^IXIC",
@@ -1484,9 +1484,29 @@
     "News of Kashmir avalanche did not reach outside world for days, locals tell BBC"
    ],
    [
+    "20:07 01/01",
+    "Yahoo hàng hoá",
+    "Which Funds With Oil And Gas Exposure Best Track Iran Strike Oil Moves?"
+   ],
+   [
+    "20:05 01/01",
+    "Yahoo thị trường",
+    "Why CSX Stock Is Less Steady Than It Looks"
+   ],
+   [
+    "20:05 01/01",
+    "Yahoo hàng hoá",
+    "Is Hudbay Minerals Stock Now A Different Bet?"
+   ],
+   [
     "20:05 01/01",
     "Yahoo thị trường",
     "If You'd Invested $10,000 in Boeing 10 Years Ago, Here's How Much You'd Have Today"
+   ],
+   [
+    "20:00 01/01",
+    "Yahoo thị trường",
+    "Grand Theft Auto VI Sales Won't Decide Take-Two Stock"
    ],
    [
     "19:55 01/01",
@@ -1544,6 +1564,11 @@
     "3 Funds With Oil And Gas Exposure Split On Iran Strike Risks"
    ],
    [
+    "19:07 01/01",
+    "Yahoo thị trường",
+    "Moderna Soared 765% in 2026. Its CEO Thinks It Will “Work in More Cancers Than Melanoma.” Too Late to Buy?"
+   ],
+   [
     "19:01 01/01",
     "Al Jazeera",
     "Indian-administered Kashmir mourns avalanche victims"
@@ -1582,11 +1607,6 @@
     "18:37 01/01",
     "Al Jazeera",
     "Who did New Year best? The world welcomes 2027"
-   ],
-   [
-    "18:35 01/01",
-    "Yahoo thị trường",
-    "Investing $357 Per Month in This 1 ETF Could Give You a $100,000 Portfolio in 10 Years. But There's 1 Big Risk."
    ],
    [
     "18:22 01/01",
@@ -1649,16 +1669,6 @@
     "Why is Trump invoking a Cold War-era anti-communist law after Cuba attack?"
    ],
    [
-    "17:18 01/01",
-    "Yahoo thị trường",
-    "10 Potential Short-Selling Opportunities for 2027"
-   ],
-   [
-    "17:12 01/01",
-    "Yahoo thị trường",
-    "Charlie Munger Said ‘The First Rule of a Happy Life Is Low Expectations.’ It’s a Warning for a 68-Year-Old With $1 Million Who Plans on 10% a Year From Stocks"
-   ],
-   [
     "16:57 01/01",
     "Al Jazeera",
     "New Year protests erupt in Berlin over house evictions"
@@ -1684,19 +1694,9 @@
     "Will the Iran war end in 2027? Why experts see a prolonged standoff"
    ],
    [
-    "14:26 01/01",
-    "Yahoo hàng hoá",
-    "2026's Best ETF Soared 4,300%, Even as Investors Headed for the Exit"
-   ],
-   [
     "13:13 01/01",
     "BBC",
     "'Nothing imminent' planned against Iran, Trump says after reports he was weighing strikes"
-   ],
-   [
-    "12:09 01/01",
-    "Yahoo hàng hoá",
-    "How Strong Refining Margins Will Impact Phillips 66 Stock Investors"
    ],
    [
     "12:01 01/01",
