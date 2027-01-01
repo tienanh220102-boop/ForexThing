@@ -140,7 +140,7 @@
  ],
  "outbox": [],
  "error": null,
- "updated_at": 1798846242.634322,
+ "updated_at": 1798847139.791261,
  "stats": {
   "n": 1,
   "wins": 0,
@@ -1462,7 +1462,7 @@
  },
  "last_day": 20819,
  "news": {
-  "at": 1798846242.634322,
+  "at": 1798847139.791261,
   "trending_yahoo": [
    "BTC-USD",
    "GOLD",
@@ -1482,9 +1482,24 @@
   ],
   "tin": [
    [
-    "06:06 02/01",
+    "06:42 02/01",
     "BBC",
-    "Staff temporarily pulled out of UK embassy in Iran, says Foreign Office"
+    "Burnham urged alternative to Iran strikes in Trump call, No 10 says"
+   ],
+   [
+    "06:40 02/01",
+    "Yahoo hàng hoá",
+    "US and Israel launch major new round of strikes on Iran, raising prospect of renewed market disruption"
+   ],
+   [
+    "06:14 02/01",
+    "Al Jazeera",
+    "Blasts heard in Tehran, Mashhad and other Iranian cities"
+   ],
+   [
+    "06:07 02/01",
+    "Yahoo thị trường",
+    "AMD Was an $11 Stock 10 Years Ago. Here’s What a $1,000 Investment Became"
    ],
    [
     "05:52 02/01",
@@ -1637,11 +1652,6 @@
     "Gold Had a Terrible 2026. Can It Rebound in the New Year?"
    ],
    [
-    "02:32 02/01",
-    "Yahoo thị trường",
-    "The Dow’s 10 Highest Yielders Beat the Magnificent Seven by 18 Points"
-   ],
-   [
     "02:23 02/01",
     "Al Jazeera",
     "Jerusalem Daily: Israeli army vehicle tries to run over journalists"
@@ -1650,11 +1660,6 @@
     "02:15 02/01",
     "Al Jazeera",
     "Venezuelan opposition leader Machado calls for protests demanding elections"
-   ],
-   [
-    "01:37 02/01",
-    "Al Jazeera",
-    "What might happen if the global cost of living crisis continues?"
    ],
    [
     "01:18 02/01",
@@ -1715,11 +1720,6 @@
     "21:20 01/01",
     "Yahoo hàng hoá",
     "Oil Ends 2026 With “Little Stock Buffer” as Brent Jumps 7%. That’s Good News for Exxon"
-   ],
-   [
-    "21:09 01/01",
-    "Yahoo hàng hoá",
-    "Should Iraq Oil Expansion Require Action From Chevron (CVX) Investors?"
    ],
    [
     "19:16 01/01",
