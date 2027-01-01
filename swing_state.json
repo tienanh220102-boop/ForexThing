@@ -98,7 +98,7 @@
    "worst": 3577.30557,
    "hours": 6,
    "last_hour": 499660,
-   "last_t": 1798778400,
+   "last_t": 1798779300,
    "status": "OPEN",
    "macro": {
     "usd": 107.4489974975586,
@@ -140,7 +140,7 @@
  ],
  "outbox": [],
  "error": null,
- "updated_at": 1798778734.7309902,
+ "updated_at": 1798779646.7765105,
  "stats": {
   "n": 1,
   "wins": 0,
@@ -648,7 +648,7 @@
     "ref": 3568.73281,
     "hours": 0,
     "last_hour": null,
-    "last_t": 1798778400,
+    "last_t": 1798779300,
     "status": "PENDING",
     "message_id": 1110
    }
@@ -1466,7 +1466,7 @@
  },
  "last_day": 20819,
  "news": {
-  "at": 1798778734.7309902,
+  "at": 1798779646.7765105,
   "trending_yahoo": [
    "WNW",
    "^GSPC",
@@ -1485,6 +1485,11 @@
    "FCX"
   ],
   "tin": [
+   [
+    "11:47 01/01",
+    "Al Jazeera",
+    "California Supreme Court blocks Newsom’s bid to commute all death sentences"
+   ],
    [
     "11:26 01/01",
     "Yahoo hàng hoá",
@@ -1634,11 +1639,6 @@
     "07:00 01/01",
     "Yahoo hàng hoá",
     "Libya’s Oil Revival Faces a Crisis of Confidence"
-   ],
-   [
-    "07:00 01/01",
-    "Al Jazeera",
-    "Iran war live: Trump says ‘nothing imminent’ on Iran as US weighs options"
    ],
    [
     "06:47 01/01",
