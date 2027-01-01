@@ -98,7 +98,7 @@
    "worst": 3578.07357,
    "hours": 14,
    "last_hour": 499668,
-   "last_t": 1798805400,
+   "last_t": 1798806300,
    "status": "OPEN",
    "macro": {
     "usd": 107.4489974975586,
@@ -140,7 +140,7 @@
  ],
  "outbox": [],
  "error": null,
- "updated_at": 1798805737.8503058,
+ "updated_at": 1798806644.1339157,
  "stats": {
   "n": 1,
   "wins": 0,
@@ -648,7 +648,7 @@
     "ref": 3568.73281,
     "hours": 0,
     "last_hour": null,
-    "last_t": 1798805400,
+    "last_t": 1798806300,
     "status": "PENDING",
     "message_id": 1110
    }
@@ -1466,7 +1466,7 @@
  },
  "last_day": 20819,
  "news": {
-  "at": 1798805737.8503058,
+  "at": 1798806644.1339157,
   "trending_yahoo": [
    "^GSPC",
    "^BSESN",
@@ -1486,9 +1486,34 @@
   ],
   "tin": [
    [
+    "19:16 01/01",
+    "BBC",
+    "'A flood of emotions' - One year on from deadly Swiss ski resort fire"
+   ],
+   [
+    "19:01 01/01",
+    "Al Jazeera",
+    "Indian-administered Kashmir mourns avalanche victims"
+   ],
+   [
+    "18:59 01/01",
+    "Al Jazeera",
+    "Ethiopia’s elusive quest for regional hegemony"
+   ],
+   [
+    "18:56 01/01",
+    "Yahoo thị trường",
+    "Warren Buffett Wrote in 2013, \"The Risks of Being Out of the Game Are Huge.\" $10,000 Put Into Berkshire That Day Is Worth About $57,000."
+   ],
+   [
     "18:53 01/01",
     "BBC",
     "More than 40 dead and dozens missing in Kashmir avalanche that buried village"
+   ],
+   [
+    "18:51 01/01",
+    "Yahoo thị trường",
+    "10 Stock Market Predictions for 2027"
    ],
    [
     "18:50 01/01",
@@ -1616,19 +1641,9 @@
     "‘Snow graves’: Families mourn relatives killed in deadly Kashmir avalanche"
    ],
    [
-    "15:36 01/01",
-    "Al Jazeera",
-    "Israeli attacks in Gaza kill 15, including two children"
-   ],
-   [
     "15:35 01/01",
     "Yahoo thị trường",
     "I'm Picking the Best Stock in Every Sector for 2027. Here's My Top Technology Stock."
-   ],
-   [
-    "15:12 01/01",
-    "Al Jazeera",
-    "From Havana: Cuba on edge amid fears of another US attack"
    ],
    [
     "15:10 01/01",
@@ -1701,11 +1716,6 @@
     "Why Everyone Is Watching Home Depot (HD) Right Now"
    ],
    [
-    "09:57 01/01",
-    "Yahoo thị trường",
-    "The Stock Market Is Showing Something It Has Shown Only 4 Other Times in Almost a Century. History Says How Stocks Fared From There."
-   ],
-   [
     "09:52 01/01",
     "BBC",
     "Tornado hits LA as powerful storm upends California New Year celebrations"
@@ -1714,11 +1724,6 @@
     "09:43 01/01",
     "BBC",
     "California's Rose Parade postponed for first time ever over relentless storm"
-   ],
-   [
-    "08:20 01/01",
-    "Yahoo thị trường",
-    "Want $1,000 in Annual Dividend Income? Here's How Much AbbVie Stock You'd Need to Own"
    ],
    [
     "08:08 01/01",
@@ -1759,11 +1764,6 @@
     "04:18 01/01",
     "CNBC",
     "FAA strikes deal for potential stake in AI firm Air Space Intelligence"
-   ],
-   [
-    "04:12 01/01",
-    "BBC",
-    "Cubans tell BBC in Havana they want lives to improve but question whether US strikes will help"
    ],
    [
     "04:09 01/01",
