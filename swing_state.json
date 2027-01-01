@@ -98,7 +98,7 @@
    "worst": 3576.05676,
    "hours": 2,
    "last_hour": 499656,
-   "last_t": 1798761900,
+   "last_t": 1798762200,
    "status": "OPEN",
    "macro": {
     "usd": 107.4489974975586,
@@ -140,7 +140,7 @@
  ],
  "outbox": [],
  "error": null,
- "updated_at": 1798762312.4426095,
+ "updated_at": 1798762534.3299487,
  "stats": {
   "n": 1,
   "wins": 0,
@@ -651,7 +651,7 @@
     "ref": 3568.73281,
     "hours": 0,
     "last_hour": null,
-    "last_t": 1798761900,
+    "last_t": 1798762200,
     "status": "PENDING",
     "message_id": 1110
    }
@@ -1469,25 +1469,30 @@
  },
  "last_day": 20819,
  "news": {
-  "at": 1798762312.4426095,
+  "at": 1798762534.3299487,
   "trending_yahoo": [
    "WNW",
    "^GSPC",
    "FCX",
    "^IXIC",
    "^DJI",
-   "^TNX",
    "TGB",
-   "SLS",
+   "^TNX",
    "TSLA",
+   "SLS",
    "^RUT",
-   "XOM",
-   "VOO",
-   "HBM",
+   "ANT",
    "JBLU",
-   "SCCO"
+   "HBM",
+   "VOO",
+   "COPX"
   ],
   "tin": [
+   [
+    "07:00 01/01",
+    "Al Jazeera",
+    "Iran war live: Tehran warns of ‘immediate’ response as Trump mulls strikes"
+   ],
    [
     "06:49 01/01",
     "BBC",
@@ -1497,6 +1502,16 @@
     "06:47 01/01",
     "CNBC",
     "Planning commission approves Trump's DC golf course project despite overwhelming public opposition"
+   ],
+   [
+    "06:47 01/01",
+    "Al Jazeera",
+    "China’s Xi urges Taiwanese to support ‘reunification’ in New Year address"
+   ],
+   [
+    "06:45 01/01",
+    "Al Jazeera",
+    "DR Congo, rebel alliance announce ‘humanitarian pause’ in fighting"
    ],
    [
     "06:39 01/01",
@@ -1722,21 +1737,6 @@
     "02:42 01/01",
     "Al Jazeera",
     "Cuba opposition leader released after 57-hour detention, NGO says"
-   ],
-   [
-    "02:25 01/01",
-    "Al Jazeera",
-    "‘Nothing changed’ in Israeli violations of Palestinian rights in 2026: UN"
-   ],
-   [
-    "02:24 01/01",
-    "Al Jazeera",
-    "Could the war in Sudan spread beyond its borders?"
-   ],
-   [
-    "02:18 01/01",
-    "Al Jazeera",
-    "In rare move, Trump administration continues TPS legal status for Ukraine"
    ],
    [
     "01:59 01/01",
