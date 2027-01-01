@@ -98,7 +98,7 @@
    "worst": 3578.07357,
    "hours": 13,
    "last_hour": 499667,
-   "last_t": 1798803600,
+   "last_t": 1798804500,
    "status": "OPEN",
    "macro": {
     "usd": 107.4489974975586,
@@ -140,7 +140,7 @@
  ],
  "outbox": [],
  "error": null,
- "updated_at": 1798803952.8719497,
+ "updated_at": 1798804848.5907962,
  "stats": {
   "n": 1,
   "wins": 0,
@@ -648,7 +648,7 @@
     "ref": 3568.73281,
     "hours": 0,
     "last_hour": null,
-    "last_t": 1798803600,
+    "last_t": 1798804500,
     "status": "PENDING",
     "message_id": 1110
    }
@@ -1466,7 +1466,7 @@
  },
  "last_day": 20819,
  "news": {
-  "at": 1798803952.8719497,
+  "at": 1798804848.5907962,
   "trending_yahoo": [
    "^BSESN",
    "^GSPC",
@@ -1486,6 +1486,26 @@
   ],
   "tin": [
    [
+    "18:53 01/01",
+    "BBC",
+    "More than 40 dead and dozens missing in Kashmir avalanche that buried village"
+   ],
+   [
+    "18:50 01/01",
+    "Al Jazeera",
+    "At least 4 killed in flash flooding on Indonesia’s Sulawesi"
+   ],
+   [
+    "18:49 01/01",
+    "Al Jazeera",
+    "Mandarin-first in Xinjiang: What China’s new rules mean for Uighur language"
+   ],
+   [
+    "18:37 01/01",
+    "Al Jazeera",
+    "Who did New Year best? The world welcomes 2027"
+   ],
+   [
     "18:35 01/01",
     "Yahoo thị trường",
     "Investing $357 Per Month in This 1 ETF Could Give You a $100,000 Portfolio in 10 Years. But There's 1 Big Risk."
@@ -1494,6 +1514,11 @@
     "18:22 01/01",
     "Yahoo hàng hoá",
     "Oil Whipsawed in 2026. Is It Time to Buy Energy Stocks for 2027?"
+   ],
+   [
+    "18:15 01/01",
+    "Al Jazeera",
+    "Stolen cars, lost livelihoods: Sudanese pledge to recover losses from war"
    ],
    [
     "18:03 01/01",
@@ -1551,11 +1576,6 @@
     "Charlie Munger Said ‘The First Rule of a Happy Life Is Low Expectations.’ It’s a Warning for a 68-Year-Old With $1 Million Who Plans on 10% a Year From Stocks"
    ],
    [
-    "17:06 01/01",
-    "BBC",
-    "More than 40 dead and dozens missing in Kashmir avalanche that buried village"
-   ],
-   [
     "16:57 01/01",
     "Al Jazeera",
     "New Year protests erupt in Berlin over house evictions"
@@ -1611,11 +1631,6 @@
     "January effect: Could gold and copper lead markets higher in 2027?"
    ],
    [
-    "15:07 01/01",
-    "Al Jazeera",
-    "Iran to host foreign ministers of five nations for regional security talks"
-   ],
-   [
     "15:05 01/01",
     "CNBC",
     "Will the Iran war end in 2027? Why experts see a prolonged standoff"
@@ -1629,21 +1644,6 @@
     "14:26 01/01",
     "Yahoo hàng hoá",
     "2026's Best ETF Soared 4,300%, Even as Investors Headed for the Exit"
-   ],
-   [
-    "14:19 01/01",
-    "Al Jazeera",
-    "Wembanyama makes San Antonio Spurs history in win over Charlotte Hornets"
-   ],
-   [
-    "14:10 01/01",
-    "Al Jazeera",
-    "Eisenkot is carrying on Netanyahu’s settlement project"
-   ],
-   [
-    "14:10 01/01",
-    "Al Jazeera",
-    "As Sudan war shifts to Ethiopian border, fears of a wider conflict mount"
    ],
    [
     "13:13 01/01",
