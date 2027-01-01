@@ -98,7 +98,7 @@
    "worst": 3578.07357,
    "hours": 13,
    "last_hour": 499667,
-   "last_t": 1798801800,
+   "last_t": 1798802700,
    "status": "OPEN",
    "macro": {
     "usd": 107.4489974975586,
@@ -140,7 +140,7 @@
  ],
  "outbox": [],
  "error": null,
- "updated_at": 1798802144.8231747,
+ "updated_at": 1798803036.6227822,
  "stats": {
   "n": 1,
   "wins": 0,
@@ -648,7 +648,7 @@
     "ref": 3568.73281,
     "hours": 0,
     "last_hour": null,
-    "last_t": 1798801800,
+    "last_t": 1798802700,
     "status": "PENDING",
     "message_id": 1110
    }
@@ -1466,7 +1466,7 @@
  },
  "last_day": 20819,
  "news": {
-  "at": 1798802144.8231747,
+  "at": 1798803036.6227822,
   "trending_yahoo": [
    "^BSESN",
    "^GSPC",
@@ -1601,6 +1601,11 @@
     "Will the Iran war end in 2027? Why experts see a prolonged standoff"
    ],
    [
+    "15:00 01/01",
+    "Yahoo thị trường",
+    "Wall Street suffered some nasty surprises in 2026: From a recession to oil at $60 a barrel, these are the 2027 shocks analysts want to get ahead of"
+   ],
+   [
     "14:26 01/01",
     "Yahoo hàng hoá",
     "2026's Best ETF Soared 4,300%, Even as Investors Headed for the Exit"
@@ -1644,6 +1649,11 @@
     "12:01 01/01",
     "CNBC",
     "The strongest El Niño in decades is set to push up shipping and food prices in 2027"
+   ],
+   [
+    "11:28 01/01",
+    "Yahoo thị trường",
+    "Uber Is Down 11% in a Month. What Will It Take to Get UBER Stock Back to $65?"
    ],
    [
     "11:26 01/01",
@@ -1716,11 +1726,6 @@
     "South Africans turn to drones to help tackle sky-high crime rate"
    ],
    [
-    "07:30 01/01",
-    "Yahoo thị trường",
-    "This Mag 7 Dividend Stock Whipsawed in 2026. How to Play It in 2027."
-   ],
-   [
     "07:28 01/01",
     "CNBC",
     "Stocks end 2026 on 4-day losing streak, cutting S&P 500's gain for the year to 6%"
@@ -1734,11 +1739,6 @@
     "06:22 01/01",
     "CNBC",
     "Trump hikes Canada auto tariffs to 35%"
-   ],
-   [
-    "06:19 01/01",
-    "Yahoo thị trường",
-    "Stock Market Today, Dec. 31: JetBlue Falls 13% as Oil Spike Squeezes Airline Margins"
    ],
    [
     "05:58 01/01",
