@@ -96,9 +96,9 @@
    "risk": 41.31926700000001,
    "best": 3574.60249,
    "worst": 3578.42016,
-   "hours": 17,
-   "last_hour": 499671,
-   "last_t": 1798818900,
+   "hours": 18,
+   "last_hour": 499672,
+   "last_t": 1798819800,
    "status": "OPEN",
    "macro": {
     "usd": 107.4489974975586,
@@ -140,7 +140,7 @@
  ],
  "outbox": [],
  "error": null,
- "updated_at": 1798819260.886077,
+ "updated_at": 1798820138.191942,
  "stats": {
   "n": 1,
   "wins": 0,
@@ -648,7 +648,7 @@
     "ref": 3568.73281,
     "hours": 0,
     "last_hour": null,
-    "last_t": 1798818900,
+    "last_t": 1798819800,
     "status": "PENDING",
     "message_id": 1110
    }
@@ -1234,13 +1234,6 @@
   ],
   "h1": [
    [
-    "16:00 31/12",
-    3558.2,
-    3574.5,
-    3556.5,
-    3565.4
-   ],
-   [
     "17:00 31/12",
     3565.5,
     3565.8,
@@ -1442,10 +1435,17 @@
     3577.5,
     3575.8,
     3575.9
+   ],
+   [
+    "22:00 01/01",
+    3575.9,
+    3576.1,
+    3575.8,
+    3575.9
    ]
   ]
  },
- "tape_at": 1798816537.113405,
+ "tape_at": 1798820138.191942,
  "ai_error": null,
  "last_view": {
   "at": 1798758079.6791472,
@@ -1459,29 +1459,44 @@
  },
  "last_day": 20819,
  "news": {
-  "at": 1798819260.886077,
+  "at": 1798820138.191942,
   "trending_yahoo": [
    "BTC-USD",
-   "^GSPC",
    "WNW",
-   "^DJI",
-   "^BSESN",
-   "^GDAXI",
    "ETH-USD",
+   "^BSESN",
    "XRP-USD",
    "VFIAX",
-   "KO",
+   "^GDAXI",
+   "FCNTX",
    "EURUSD=X",
+   "SPYI",
+   "MELI",
+   "GOLD",
+   "FXAIX",
    "^NSEI",
-   "^RUT",
-   "^KS11",
-   "^HSI"
+   "KO"
   ],
   "tin": [
+   [
+    "22:50 01/01",
+    "Yahoo thị trường",
+    "Is Now the \"Right Time\" to Invest in the S&P 500? Here Are 3 Questions to Find Out."
+   ],
    [
     "22:49 01/01",
     "CNBC",
     "Cuba, Nicaragua depending on China for drone systems, US intelligence says"
+   ],
+   [
+    "22:48 01/01",
+    "Al Jazeera",
+    "Lame-duck Trump and a Democrat Congress: What to watch in 2027 US politics"
+   ],
+   [
+    "22:42 01/01",
+    "Al Jazeera",
+    "Kashmiri man mourns 28 family members killed in avalanche"
    ],
    [
     "22:39 01/01",
@@ -1497,6 +1512,11 @@
     "22:30 01/01",
     "Yahoo thị trường",
     "Why SentinelOne Stock Jumped This Week"
+   ],
+   [
+    "22:30 01/01",
+    "Al Jazeera",
+    "Cuba’s Castro makes first address since US attack"
    ],
    [
     "22:21 01/01",
@@ -1622,26 +1642,6 @@
     "20:25 01/01",
     "Al Jazeera",
     "Pope Leo warns against ‘worship of power’ in New Year address"
-   ],
-   [
-    "20:22 01/01",
-    "Al Jazeera",
-    "The new year brings new wages, healthcare cuts and tariffs to the US"
-   ],
-   [
-    "20:20 01/01",
-    "Al Jazeera",
-    "2026: Al Jazeera’s year in numbers"
-   ],
-   [
-    "20:20 01/01",
-    "Yahoo thị trường",
-    "Death Cross: Should You Sell Your Stocks?"
-   ],
-   [
-    "20:20 01/01",
-    "Al Jazeera",
-    "Iran to host meeting with five regional countries: Why it matters"
    ],
    [
     "20:10 01/01",
