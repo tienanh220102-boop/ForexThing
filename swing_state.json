@@ -140,7 +140,7 @@
  ],
  "outbox": [],
  "error": null,
- "updated_at": 1798848938.9893572,
+ "updated_at": 1798849840.6727886,
  "stats": {
   "n": 1,
   "wins": 0,
@@ -1462,7 +1462,7 @@
  },
  "last_day": 20819,
  "news": {
-  "at": 1798848938.9893572,
+  "at": 1798849840.6727886,
   "trending_yahoo": [
    "BTC-USD",
    "CL=F",
@@ -1482,7 +1482,7 @@
   ],
   "tin": [
    [
-    "07:07 02/01",
+    "07:25 02/01",
     "CNBC",
     "Trump says the U.S. has launched airstrikes against Iran"
    ],
