@@ -140,7 +140,7 @@
  ],
  "outbox": [],
  "error": null,
- "updated_at": 1798874134.0927353,
+ "updated_at": 1798875038.554153,
  "stats": {
   "n": 1,
   "wins": 0,
@@ -1462,7 +1462,7 @@
  },
  "last_day": 20819,
  "news": {
-  "at": 1798874134.0927353,
+  "at": 1798875038.554153,
   "trending_yahoo": [
    "BTC-USD",
    "CL=F",
@@ -1482,9 +1482,19 @@
   ],
   "tin": [
    [
+    "14:20 02/01",
+    "BBC",
+    "What we know about US and Israel's latest strikes on Iran"
+   ],
+   [
     "14:11 02/01",
     "CNBC",
     "Trump says the U.S. has launched new airstrikes against Iran, as Tehran retaliates"
+   ],
+   [
+    "14:03 02/01",
+    "Yahoo thị trường",
+    "The 3 Best ETFs to Buy for 2027 in Case the Sell-Off Comes Back"
    ],
    [
     "14:00 02/01",
@@ -1500,11 +1510,6 @@
     "13:53 02/01",
     "BBC",
     "Watch: Moment strikes hit Iran, sending clouds of smoke into sky"
-   ],
-   [
-    "13:21 02/01",
-    "BBC",
-    "What we know about US and Israel's latest strikes on Iran"
    ],
    [
     "13:07 02/01",
@@ -1535,6 +1540,11 @@
     "12:37 02/01",
     "Al Jazeera",
     "Lamine Yamal available for Barcelona derby after month out with injury"
+   ],
+   [
+    "12:01 02/01",
+    "CNBC",
+    "Domain experts: How industry experience can help you land your dream AI job"
    ],
    [
     "11:35 02/01",
@@ -1705,11 +1715,6 @@
     "03:32 02/01",
     "Yahoo thị trường",
     "The Dow Kicked Out Exxon in 2020 and Verizon in 2026. Both Beat Their Replacements"
-   ],
-   [
-    "03:20 02/01",
-    "Yahoo thị trường",
-    "History Says This ETF Could Make You a Millionaire. Here's How."
    ],
    [
     "02:52 02/01",
