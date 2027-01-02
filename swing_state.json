@@ -140,7 +140,7 @@
  ],
  "outbox": [],
  "error": null,
- "updated_at": 1798880449.4716728,
+ "updated_at": 1798881335.8423972,
  "stats": {
   "n": 1,
   "wins": 0,
@@ -1462,25 +1462,30 @@
  },
  "last_day": 20819,
  "news": {
-  "at": 1798880449.4716728,
+  "at": 1798881335.8423972,
   "trending_yahoo": [
    "BTC-USD",
    "CL=F",
    "USO",
    "GOLD",
    "BZ=F",
+   "ETH-USD",
    "XOM",
    "CVX",
-   "XRP-USD",
-   "ZEC-USD",
-   "LMT",
-   "GC=F",
-   "ETH-USD",
-   "COST",
+   "GLD",
    "EURUSD=X",
-   "USAR"
+   "GC=F",
+   "XRP-USD",
+   "NVDA",
+   "NBIS",
+   "test"
   ],
   "tin": [
+   [
+    "15:57 02/01",
+    "Al Jazeera",
+    "Photos: Iranians rally against new wave of US and Israeli strikes"
+   ],
    [
     "15:56 02/01",
     "CNBC",
@@ -1490,6 +1495,11 @@
     "15:48 02/01",
     "Al Jazeera",
     "Three reasons the US used the ‘Mother of All Bombs’ on Iran"
+   ],
+   [
+    "15:45 02/01",
+    "BBC",
+    "Smokejumping and other unusual career paths to new US Congress"
    ],
    [
     "15:42 02/01",
@@ -1557,11 +1567,6 @@
     "US-Israeli ‘brutal aggression’ won’t force Iran into surrender: Pezeshkian"
    ],
    [
-    "14:13 02/01",
-    "Al Jazeera",
-    "Wembanyama shines as Spurs win eight straight, LeBron makes NBA history"
-   ],
-   [
     "14:03 02/01",
     "Yahoo thị trường",
     "The 3 Best ETFs to Buy for 2027 in Case the Sell-Off Comes Back"
@@ -1625,6 +1630,11 @@
     "08:47 02/01",
     "BBC",
     "'Elbows up': How Carney's Canada is pushing back against Trump"
+   ],
+   [
+    "08:07 02/01",
+    "BBC",
+    "How Pepsi lost its fizz in the soda wars"
    ],
    [
     "07:50 02/01",
@@ -1717,6 +1727,11 @@
     "UK withdraws embassy staff from Iran as Trump weighs major military strikes"
    ],
    [
+    "03:38 02/01",
+    "BBC",
+    "Truck explosion in New York City injures eight people"
+   ],
+   [
     "03:32 02/01",
     "Yahoo thị trường",
     "The Dow Kicked Out Exxon in 2020 and Verizon in 2026. Both Beat Their Replacements"
@@ -1727,24 +1742,9 @@
     "Celebratory gunfire during Texas new year celebrations leaves one dead and eight hurt"
    ],
    [
-    "01:18 02/01",
-    "BBC",
-    "Cuba says drones targeted in US strikes were for 'defensive' use"
-   ],
-   [
-    "00:37 02/01",
-    "BBC",
-    "Kashmir villagers tell BBC they dug for avalanche survivors for days"
-   ],
-   [
     "00:29 02/01",
     "CNBC",
     "Cuba, Nicaragua depending on China for drone systems, US intelligence says"
-   ],
-   [
-    "00:12 02/01",
-    "BBC",
-    "Inside Havana shipyard targeted by US strikes"
    ],
    [
     "17:53 01/01",
