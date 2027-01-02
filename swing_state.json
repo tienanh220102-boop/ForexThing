@@ -140,7 +140,7 @@
  ],
  "outbox": [],
  "error": null,
- "updated_at": 1798878638.233308,
+ "updated_at": 1798879534.341026,
  "stats": {
   "n": 1,
   "wins": 0,
@@ -1462,7 +1462,7 @@
  },
  "last_day": 20819,
  "news": {
-  "at": 1798878638.233308,
+  "at": 1798879534.341026,
   "trending_yahoo": [
    "BTC-USD",
    "CL=F",
@@ -1481,6 +1481,16 @@
    "USAR"
   ],
   "tin": [
+   [
+    "15:37 02/01",
+    "Al Jazeera",
+    "Iranians take to streets in show of defiance following US-Israel strikes"
+   ],
+   [
+    "15:32 02/01",
+    "Al Jazeera",
+    "Abdul El-Sayed criticises Trump Iran strikes, calls to end war"
+   ],
    [
     "15:23 02/01",
     "BBC",
@@ -1505,6 +1515,11 @@
     "15:09 02/01",
     "Al Jazeera",
     "Iraq and Lebanon: Is Iran’s regional influence at a turning point?"
+   ],
+   [
+    "15:08 02/01",
+    "Yahoo hàng hoá",
+    "Centerra Gold (TSX:CG) Stock Still Looks Like A Bargain On Earnings"
    ],
    [
     "15:03 02/01",
@@ -1547,11 +1562,6 @@
     "Condemn loudly, act never: Why the US gets away with striking Cuba"
    ],
    [
-    "13:55 02/01",
-    "Al Jazeera",
-    "Trump wants all of Latin America to do as he says"
-   ],
-   [
     "13:53 02/01",
     "BBC",
     "Watch: Moment strikes hit Iran, sending clouds of smoke into sky"
@@ -1565,11 +1575,6 @@
     "13:01 02/01",
     "BBC",
     "David Miliband says 2027 'shaping up to be year of living dangerously'"
-   ],
-   [
-    "13:01 02/01",
-    "Al Jazeera",
-    "Democrats pledge congressional push against new US-Israeli attacks on Iran"
    ],
    [
     "12:01 02/01",
@@ -1705,11 +1710,6 @@
     "04:01 02/01",
     "CNBC",
     "UK withdraws embassy staff from Iran as Trump weighs major military strikes"
-   ],
-   [
-    "03:43 02/01",
-    "Yahoo hàng hoá",
-    "Gold Just Had Its Worst Year Since 2013. Last Time, It Kept Falling for 2 More Years"
    ],
    [
     "03:32 02/01",
