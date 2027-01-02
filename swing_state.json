@@ -140,7 +140,7 @@
  ],
  "outbox": [],
  "error": null,
- "updated_at": 1798850740.4155097,
+ "updated_at": 1798851665.6439924,
  "stats": {
   "n": 1,
   "wins": 0,
@@ -1462,7 +1462,7 @@
  },
  "last_day": 20819,
  "news": {
-  "at": 1798850740.4155097,
+  "at": 1798851665.6439924,
   "trending_yahoo": [
    "BTC-USD",
    "CL=F",
@@ -1482,9 +1482,14 @@
   ],
   "tin": [
    [
-    "07:36 02/01",
+    "07:59 02/01",
     "CNBC",
     "Trump says the U.S. has launched airstrikes against Iran"
+   ],
+   [
+    "07:24 02/01",
+    "Al Jazeera",
+    "Explosions reported in Tel Aviv and Jerusalem"
    ],
    [
     "07:11 02/01",
@@ -1650,11 +1655,6 @@
     "03:20 02/01",
     "Yahoo thị trường",
     "History Says This ETF Could Make You a Millionaire. Here's How."
-   ],
-   [
-    "03:18 02/01",
-    "Al Jazeera",
-    "UN peacekeepers begin withdrawal from Lebanon after mandate ends"
    ],
    [
     "03:12 02/01",
