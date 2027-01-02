@@ -140,7 +140,7 @@
  ],
  "outbox": [],
  "error": null,
- "updated_at": 1798854335.4634025,
+ "updated_at": 1798855247.1896002,
  "stats": {
   "n": 1,
   "wins": 0,
@@ -1462,7 +1462,7 @@
  },
  "last_day": 20819,
  "news": {
-  "at": 1798854335.4634025,
+  "at": 1798855247.1896002,
   "trending_yahoo": [
    "BTC-USD",
    "CL=F",
@@ -1482,9 +1482,19 @@
   ],
   "tin": [
    [
-    "08:10 02/01",
+    "08:47 02/01",
     "CNBC",
     "Trump says the U.S. has launched airstrikes against Iran"
+   ],
+   [
+    "08:30 02/01",
+    "Al Jazeera",
+    "US Media reports Israel tried to assassinate Iran’s Supreme Leader"
+   ],
+   [
+    "08:29 02/01",
+    "Al Jazeera",
+    "Iran fires missiles at Israel in retaliation to US-Israeli strikes"
    ],
    [
     "08:07 02/01",
@@ -1514,7 +1524,7 @@
    [
     "07:00 02/01",
     "Al Jazeera",
-    "Iran war live: US, Israel launch fresh air strikes as blasts rock Iran"
+    "Iran war live: US, Israel launch air strikes as blasts rock Iran"
    ],
    [
     "06:47 02/01",
@@ -1592,19 +1602,9 @@
     "Every major Wall Street S&P 500 price target for 2027"
    ],
    [
-    "04:49 02/01",
-    "Al Jazeera",
-    "Several injured after truck explodes in New York"
-   ],
-   [
     "04:48 02/01",
     "BBC",
     "Rose Bowl halted for first time ever as tornado and heavy rain slam Los Angeles"
-   ],
-   [
-    "04:46 02/01",
-    "Al Jazeera",
-    "New year storm hits California"
    ],
    [
     "04:35 02/01",
