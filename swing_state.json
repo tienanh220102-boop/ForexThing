@@ -140,7 +140,7 @@
  ],
  "outbox": [],
  "error": null,
- "updated_at": 1798851665.6439924,
+ "updated_at": 1798852550.2400286,
  "stats": {
   "n": 1,
   "wins": 0,
@@ -1462,29 +1462,39 @@
  },
  "last_day": 20819,
  "news": {
-  "at": 1798851665.6439924,
+  "at": 1798852550.2400286,
   "trending_yahoo": [
    "BTC-USD",
    "CL=F",
+   "USO",
    "GOLD",
    "ETH-USD",
-   "USO",
-   "XRP-USD",
    "BZ=F",
+   "XRP-USD",
    "DOGE-USD",
-   "SOL-USD",
    "OXY",
-   "ZEC-USD",
-   "ES=F",
-   "XOM",
+   "RTX",
+   "LMT",
    "CVX",
-   "LMT"
+   "SOL-USD",
+   "XOM",
+   "ZEC-USD"
   ],
   "tin": [
    [
-    "07:59 02/01",
+    "08:10 02/01",
     "CNBC",
     "Trump says the U.S. has launched airstrikes against Iran"
+   ],
+   [
+    "07:55 02/01",
+    "Al Jazeera",
+    "Uganda’s Mount Elgon families fight to keep their land"
+   ],
+   [
+    "07:50 02/01",
+    "Yahoo thị trường",
+    "Should You Sell Your Stocks When the Market Is Shaky? Here's What 100 Years of History Suggest."
    ],
    [
     "07:24 02/01",
@@ -1637,11 +1647,6 @@
     "Gold Just Had Its Worst Year Since 2013. Last Time, It Kept Falling for 2 More Years"
    ],
    [
-    "03:41 02/01",
-    "Al Jazeera",
-    "Goma residents cling to hope for 2027 amid persistent insecurity"
-   ],
-   [
     "03:38 02/01",
     "BBC",
     "Truck explosion in New York City injures eight people"
@@ -1665,11 +1670,6 @@
     "02:52 02/01",
     "BBC",
     "Celebratory gunfire during Texas new year celebrations leaves one dead and eight hurt"
-   ],
-   [
-    "02:38 02/01",
-    "Yahoo thị trường",
-    "Why Rubrik Stock Surged 17.6% This Week"
    ],
    [
     "02:35 02/01",
