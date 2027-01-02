@@ -140,7 +140,7 @@
  ],
  "outbox": [],
  "error": null,
- "updated_at": 1798863351.0306187,
+ "updated_at": 1798864243.8276193,
  "stats": {
   "n": 1,
   "wins": 0,
@@ -1462,7 +1462,7 @@
  },
  "last_day": 20819,
  "news": {
-  "at": 1798863351.0306187,
+  "at": 1798864243.8276193,
   "trending_yahoo": [
    "BTC-USD",
    "CL=F",
@@ -1481,6 +1481,11 @@
    "GLD"
   ],
   "tin": [
+   [
+    "11:19 02/01",
+    "Yahoo hàng hoá",
+    "Her Late Mother Kept 24 Gold Coins in a Box of Christmas Ornaments After Paying About $7,595 for Them in 2002. Her 66-Year-Old Daughter Found Them Worth $87,282, and the IRS Counts Her Cost as $80,124"
+   ],
    [
     "11:03 02/01",
     "Al Jazeera",
@@ -1710,11 +1715,6 @@
     "00:12 02/01",
     "BBC",
     "Inside Havana shipyard targeted by US strikes"
-   ],
-   [
-    "23:06 01/01",
-    "Yahoo hàng hoá",
-    "3 Oil Stocks Retail Investors Are Screening As Strait Of Hormuz Risk Returns"
    ],
    [
     "22:21 01/01",
