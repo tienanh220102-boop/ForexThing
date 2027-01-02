@@ -140,7 +140,7 @@
  ],
  "outbox": [],
  "error": null,
- "updated_at": 1798849840.6727886,
+ "updated_at": 1798850740.4155097,
  "stats": {
   "n": 1,
   "wins": 0,
@@ -1462,7 +1462,7 @@
  },
  "last_day": 20819,
  "news": {
-  "at": 1798849840.6727886,
+  "at": 1798850740.4155097,
   "trending_yahoo": [
    "BTC-USD",
    "CL=F",
@@ -1482,9 +1482,14 @@
   ],
   "tin": [
    [
-    "07:25 02/01",
+    "07:36 02/01",
     "CNBC",
     "Trump says the U.S. has launched airstrikes against Iran"
+   ],
+   [
+    "07:11 02/01",
+    "Yahoo hàng hoá",
+    "How Investors Are Reacting To Cenovus Energy Stock (TSX:CVE) Record Production Outlook"
    ],
    [
     "07:00 02/01",
@@ -1524,7 +1529,7 @@
    [
     "06:14 02/01",
     "Al Jazeera",
-    "Blasts heard in Tehran, Mashhad and other Iranian cities"
+    "US and Israel launch joint attack on Iran, Tehran retaliates with missiles"
    ],
    [
     "06:07 02/01",
@@ -1715,11 +1720,6 @@
     "22:21 01/01",
     "BBC",
     "'Every step we take is a victory': One year on from deadly Swiss ski resort fire"
-   ],
-   [
-    "22:11 01/01",
-    "Yahoo hàng hoá",
-    "He Sells His Ranch at 65 but Keeps the Oil Rights. Crude Jumps 40%, the Royalties Pour In, and Social Security Treats Him Like He’s Broke"
    ],
    [
     "21:39 01/01",
