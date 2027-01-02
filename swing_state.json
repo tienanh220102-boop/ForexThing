@@ -140,7 +140,7 @@
  ],
  "outbox": [],
  "error": null,
- "updated_at": 1798856136.653383,
+ "updated_at": 1798856851.3423004,
  "stats": {
   "n": 1,
   "wins": 0,
@@ -1462,7 +1462,7 @@
  },
  "last_day": 20819,
  "news": {
-  "at": 1798856136.653383,
+  "at": 1798856851.3423004,
   "trending_yahoo": [
    "BTC-USD",
    "CL=F",
@@ -1481,6 +1481,11 @@
    "SOL-USD"
   ],
   "tin": [
+   [
+    "09:06 02/01",
+    "Al Jazeera",
+    "France reels as ‘unprecedented’ Storm Eric leaves 550,000 without power"
+   ],
    [
     "09:01 02/01",
     "Yahoo hàng hoá",
@@ -1580,11 +1585,6 @@
     "05:38 02/01",
     "Yahoo thị trường",
     "Warren Buffett Said You Should Be Ready for the Stock Market to Cut Any Stock You Own in Half. History Says He Was Right."
-   ],
-   [
-    "05:32 02/01",
-    "Al Jazeera",
-    "Did Iran supply Cuba with drones? What we know about US claims"
    ],
    [
     "05:20 02/01",
