@@ -140,7 +140,7 @@
  ],
  "outbox": [],
  "error": null,
- "updated_at": 1798859739.4240534,
+ "updated_at": 1798860644.3965173,
  "stats": {
   "n": 1,
   "wins": 0,
@@ -1462,7 +1462,7 @@
  },
  "last_day": 20819,
  "news": {
-  "at": 1798859739.4240534,
+  "at": 1798860644.3965173,
   "trending_yahoo": [
    "BTC-USD",
    "CL=F",
@@ -1765,11 +1765,6 @@
     "05:58 01/01",
     "CNBC",
     "Trump taps EPA boss Lee Zeldin for acting UN ambassador"
-   ],
-   [
-    "04:18 01/01",
-    "CNBC",
-    "FAA strikes deal for potential stake in AI firm Air Space Intelligence"
    ]
   ],
   "loi": []
