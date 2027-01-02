@@ -140,7 +140,7 @@
  ],
  "outbox": [],
  "error": null,
- "updated_at": 1798879534.341026,
+ "updated_at": 1798880449.4716728,
  "stats": {
   "n": 1,
   "wins": 0,
@@ -1462,7 +1462,7 @@
  },
  "last_day": 20819,
  "news": {
-  "at": 1798879534.341026,
+  "at": 1798880449.4716728,
   "trending_yahoo": [
    "BTC-USD",
    "CL=F",
@@ -1481,6 +1481,21 @@
    "USAR"
   ],
   "tin": [
+   [
+    "15:56 02/01",
+    "CNBC",
+    "Flights across the Middle East disrupted after U.S. and Israel resume Iran strikes"
+   ],
+   [
+    "15:48 02/01",
+    "Al Jazeera",
+    "Three reasons the US used the ‘Mother of All Bombs’ on Iran"
+   ],
+   [
+    "15:42 02/01",
+    "Al Jazeera",
+    "Alerts issued as Iran attacks Gulf nations in response to US-Israel strikes"
+   ],
    [
     "15:37 02/01",
     "Al Jazeera",
@@ -1552,16 +1567,6 @@
     "The 3 Best ETFs to Buy for 2027 in Case the Sell-Off Comes Back"
    ],
    [
-    "14:00 02/01",
-    "Al Jazeera",
-    "Who is Mojtaba Khamenei, Iran’s supreme leader amid US-Israeli war?"
-   ],
-   [
-    "14:00 02/01",
-    "Al Jazeera",
-    "Condemn loudly, act never: Why the US gets away with striking Cuba"
-   ],
-   [
     "13:53 02/01",
     "BBC",
     "Watch: Moment strikes hit Iran, sending clouds of smoke into sky"
@@ -1574,7 +1579,7 @@
    [
     "13:01 02/01",
     "BBC",
-    "David Miliband says 2027 'shaping up to be year of living dangerously'"
+    "David Miliband warns of 'dangerous' 2027 for world with 'no-one really in charge'"
    ],
    [
     "12:01 02/01",
