@@ -140,7 +140,7 @@
  ],
  "outbox": [],
  "error": null,
- "updated_at": 1798885840.8102944,
+ "updated_at": 1798886738.4313426,
  "stats": {
   "n": 1,
   "wins": 0,
@@ -1462,7 +1462,7 @@
  },
  "last_day": 20819,
  "news": {
-  "at": 1798885840.8102944,
+  "at": 1798886738.4313426,
   "trending_yahoo": [
    "BTC-USD",
    "CL=F",
@@ -1482,14 +1482,24 @@
   ],
   "tin": [
    [
+    "17:42 02/01",
+    "CNBC",
+    "Flights across the Middle East disrupted after U.S. and Israel resume Iran strikes"
+   ],
+   [
+    "17:35 02/01",
+    "CNBC",
+    "Trump says the U.S. has launched new airstrikes against Iran, as Tehran retaliates"
+   ],
+   [
+    "17:28 02/01",
+    "CNBC",
+    "Oil prices could top $100 again, analysts say, amid fresh U.S. strikes on Iran"
+   ],
+   [
     "17:13 02/01",
     "Yahoo thị trường",
     "Warren Buffett Said Buy This Vanguard Index Fund -- It Could Turn $500 Per Month Into $961,000"
-   ],
-   [
-    "17:10 02/01",
-    "CNBC",
-    "Trump says the U.S. has launched new airstrikes against Iran, as Tehran retaliates"
    ],
    [
     "17:06 02/01",
@@ -1540,11 +1550,6 @@
     "15:57 02/01",
     "Al Jazeera",
     "Photos: Iranians rally against new wave of US and Israeli strikes"
-   ],
-   [
-    "15:56 02/01",
-    "CNBC",
-    "Flights across the Middle East disrupted after U.S. and Israel resume Iran strikes"
    ],
    [
     "15:48 02/01",
