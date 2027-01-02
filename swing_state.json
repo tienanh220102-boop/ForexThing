@@ -140,7 +140,7 @@
  ],
  "outbox": [],
  "error": null,
- "updated_at": 1798869645.3851519,
+ "updated_at": 1798870537.5430355,
  "stats": {
   "n": 1,
   "wins": 0,
@@ -1462,23 +1462,23 @@
  },
  "last_day": 20819,
  "news": {
-  "at": 1798869645.3851519,
+  "at": 1798870537.5430355,
   "trending_yahoo": [
    "BTC-USD",
    "CL=F",
    "USO",
    "GOLD",
    "BZ=F",
-   "^GSPC",
-   "^IXIC",
-   "OXY",
-   "XRP-USD",
-   "CVX",
    "ETH-USD",
-   "XOM",
-   "LMT",
+   "CVX",
+   "ZEC-USD",
+   "OXY",
    "COST",
-   "GC=F"
+   "GLD",
+   "XRP-USD",
+   "XOM",
+   "GC=F",
+   "SOL-USD"
   ],
   "tin": [
    [
