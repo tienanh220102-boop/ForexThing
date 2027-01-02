@@ -140,7 +140,7 @@
  ],
  "outbox": [],
  "error": null,
- "updated_at": 1798887644.5526352,
+ "updated_at": 1798888554.4721594,
  "stats": {
   "n": 1,
   "wins": 0,
@@ -1462,34 +1462,39 @@
  },
  "last_day": 20819,
  "news": {
-  "at": 1798887644.5526352,
+  "at": 1798888554.4721594,
   "trending_yahoo": [
    "BTC-USD",
    "CL=F",
-   "BZ=F",
-   "GOLD",
    "USO",
-   "XOM",
-   "CVX",
+   "GOLD",
+   "BZ=F",
    "XRP-USD",
-   "EURUSD=X",
-   "NVDA",
+   "XOM",
    "ETH-USD",
+   "NVDA",
+   "CVX",
+   "AVGO",
+   "GLD",
    "GC=F",
-   "BABA",
-   "MRVL",
-   "GLD"
+   "AMD",
+   "SOFI"
   ],
   "tin": [
    [
-    "17:58 02/01",
+    "18:15 02/01",
+    "BBC",
+    "Why have the US and Israel launched fresh strikes on Iran?"
+   ],
+   [
+    "18:13 02/01",
     "BBC",
     "What we know about US and Israel's latest strikes on Iran"
    ],
    [
-    "17:52 02/01",
-    "BBC",
-    "Why have the US and Israel launched fresh strikes on Iran?"
+    "17:46 02/01",
+    "Yahoo hàng hoá",
+    "Oil-linked crypto futures surge on Hyperliquid after US-Israel strikes on Iran"
    ],
    [
     "17:43 02/01",
@@ -1687,11 +1692,6 @@
     "Her Late Brother Paid About $34,000 for a Kilo Gold Bar in 2010 and Kept It in a Bank Box. His 68-Year-Old Sister Now Owns It, It’s Worth About $116,900, and the Gain From His Lifetime Will Never Be T"
    ],
    [
-    "06:40 02/01",
-    "Yahoo hàng hoá",
-    "US and Israel launch major new round of strikes on Iran, raising prospect of renewed market disruption"
-   ],
-   [
     "06:07 02/01",
     "Yahoo thị trường",
     "AMD Was an $11 Stock 10 Years Ago. Here’s What a $1,000 Investment Became"
@@ -1750,11 +1750,6 @@
     "17:53 01/01",
     "CNBC",
     "China's BYD posts weakest sales growth in six years as competition intensifies"
-   ],
-   [
-    "12:01 01/01",
-    "CNBC",
-    "The strongest El Niño in decades is set to push up shipping and food prices in 2027"
    ]
   ],
   "loi": []

@@ -2832,10 +2832,9 @@
     "updated": 1798827340.493025
   },
   "data_health": {
-    "ok": true,
-    "ts": 1798887642.979298,
-    "source": "twelvedata:XAU/USD",
-    "latest_bar_t": 1798887540
+    "ok": false,
+    "reason": "M1 feed is stale",
+    "ts": 1798888552.849279
   },
   "monitor": {
     "n": 5,
@@ -225066,11 +225065,11 @@
     ]
   },
   "pa_report": {
-    "generated_at": 1798887643.411752,
+    "generated_at": 1798888553.020945,
     "week": {
       "label": "Tuần 02/01 - 02/01/2027",
       "start": 1798848000.0,
-      "end": 1798887643.411752,
+      "end": 1798888553.020945,
       "stats": {
         "issued": 0,
         "filled": 0,
@@ -225167,7 +225166,7 @@
     "month": {
       "label": "Tháng 01/2027",
       "start": 1798736400.0,
-      "end": 1798887643.411752,
+      "end": 1798888553.020945,
       "stats": {
         "issued": 0,
         "filled": 0,
@@ -225264,7 +225263,7 @@
     "all": {
       "label": "Từ khi bắt đầu sổ lệnh v2",
       "start": 0,
-      "end": 1798887643.411752,
+      "end": 1798888553.020945,
       "stats": {
         "issued": 9,
         "filled": 5,
