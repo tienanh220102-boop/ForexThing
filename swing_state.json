@@ -140,7 +140,7 @@
  ],
  "outbox": [],
  "error": null,
- "updated_at": 1798866937.1575267,
+ "updated_at": 1798867842.7653363,
  "stats": {
   "n": 1,
   "wins": 0,
@@ -1462,7 +1462,7 @@
  },
  "last_day": 20819,
  "news": {
-  "at": 1798866937.1575267,
+  "at": 1798867842.7653363,
   "trending_yahoo": [
    "BTC-USD",
    "CL=F",
@@ -1755,11 +1755,6 @@
     "06:47 01/01",
     "CNBC",
     "Planning commission approves Trump's DC golf course project despite overwhelming public opposition"
-   ],
-   [
-    "06:22 01/01",
-    "CNBC",
-    "Trump hikes Canada auto tariffs to 35%"
    ]
   ],
   "loi": []
