@@ -140,7 +140,7 @@
  ],
  "outbox": [],
  "error": null,
- "updated_at": 1798856851.3423004,
+ "updated_at": 1798857055.8631344,
  "stats": {
   "n": 1,
   "wins": 0,
@@ -1462,7 +1462,7 @@
  },
  "last_day": 20819,
  "news": {
-  "at": 1798856851.3423004,
+  "at": 1798857055.8631344,
   "trending_yahoo": [
    "BTC-USD",
    "CL=F",
@@ -1481,6 +1481,11 @@
    "SOL-USD"
   ],
   "tin": [
+   [
+    "09:17 02/01",
+    "Yahoo thị trường",
+    "Cathie Wood dumped Nvidia stock for $1 billion tech bet in 2026"
+   ],
    [
     "09:06 02/01",
     "Al Jazeera",
@@ -1665,11 +1670,6 @@
     "03:20 02/01",
     "Yahoo thị trường",
     "History Says This ETF Could Make You a Millionaire. Here's How."
-   ],
-   [
-    "03:12 02/01",
-    "Yahoo thị trường",
-    "The S&P 500 Just Fell 4 Months in a Row to End the Year. That Hasn't Happened Since 1941"
    ],
    [
     "02:52 02/01",
