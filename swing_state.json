@@ -140,7 +140,7 @@
  ],
  "outbox": [],
  "error": null,
- "updated_at": 1798852550.2400286,
+ "updated_at": 1798853438.9790795,
  "stats": {
   "n": 1,
   "wins": 0,
@@ -1462,7 +1462,7 @@
  },
  "last_day": 20819,
  "news": {
-  "at": 1798852550.2400286,
+  "at": 1798853438.9790795,
   "trending_yahoo": [
    "BTC-USD",
    "CL=F",
@@ -1485,6 +1485,11 @@
     "08:10 02/01",
     "CNBC",
     "Trump says the U.S. has launched airstrikes against Iran"
+   ],
+   [
+    "08:07 02/01",
+    "Al Jazeera",
+    "California hit by flash floods on New Year’s Day"
    ],
    [
     "07:55 02/01",
@@ -1610,11 +1615,6 @@
     "04:33 02/01",
     "Yahoo thị trường",
     "You’re About to Pull Out Your W-2s. $1,000 in H&R Block Five Years Ago Has More Than Doubled"
-   ],
-   [
-    "04:27 02/01",
-    "Al Jazeera",
-    "French police investigate new year explosion that injured dozens"
    ],
    [
     "04:25 02/01",
