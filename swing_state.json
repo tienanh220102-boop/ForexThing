@@ -140,7 +140,7 @@
  ],
  "outbox": [],
  "error": null,
- "updated_at": 1798876848.0983882,
+ "updated_at": 1798877734.3711445,
  "stats": {
   "n": 1,
   "wins": 0,
@@ -1462,34 +1462,44 @@
  },
  "last_day": 20819,
  "news": {
-  "at": 1798876848.0983882,
+  "at": 1798877734.3711445,
   "trending_yahoo": [
    "BTC-USD",
    "CL=F",
    "USO",
    "GOLD",
    "BZ=F",
-   "ETH-USD",
-   "OXY",
+   "XOM",
    "CVX",
    "XRP-USD",
-   "XOM",
    "ZEC-USD",
    "LMT",
+   "GC=F",
+   "ETH-USD",
    "COST",
-   "BA",
-   "GC=F"
+   "EURUSD=X",
+   "USAR"
   ],
   "tin": [
    [
-    "14:59 02/01",
+    "15:09 02/01",
     "CNBC",
     "Trump says the U.S. has launched new airstrikes against Iran, as Tehran retaliates"
+   ],
+   [
+    "14:57 02/01",
+    "Al Jazeera",
+    "Children among the dead as US-Israeli strikes hit Iranian homes"
    ],
    [
     "14:48 02/01",
     "BBC",
     "What we know about US and Israel's latest strikes on Iran"
+   ],
+   [
+    "14:40 02/01",
+    "Al Jazeera",
+    "US-Israeli ‘brutal aggression’ won’t force Iran into surrender: Pezeshkian"
    ],
    [
     "14:13 02/01",
@@ -1572,11 +1582,6 @@
     "Eyewitness captures moment US-Israel strike hits Iran"
    ],
    [
-    "10:52 02/01",
-    "Al Jazeera",
-    "US-Israel strikes target Iran’s supreme leader and other officials"
-   ],
-   [
     "10:33 02/01",
     "Yahoo hàng hoá",
     "Top bank resets gold price target for 2027"
@@ -1590,11 +1595,6 @@
     "10:12 02/01",
     "Yahoo hàng hoá",
     "3 Oil And Gas Stocks With Cash Flow Leverage To Higher Crude Prices"
-   ],
-   [
-    "09:47 02/01",
-    "Al Jazeera",
-    "Explosions rock Baghdad’s Green Zone after strikes on PMF headquarters"
    ],
    [
     "09:33 02/01",
