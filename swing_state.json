@@ -140,7 +140,7 @@
  ],
  "outbox": [],
  "error": null,
- "updated_at": 1798883134.9194205,
+ "updated_at": 1798884064.9112844,
  "stats": {
   "n": 1,
   "wins": 0,
@@ -1462,7 +1462,7 @@
  },
  "last_day": 20819,
  "news": {
-  "at": 1798883134.9194205,
+  "at": 1798884064.9112844,
   "trending_yahoo": [
    "BTC-USD",
    "CL=F",
@@ -1495,6 +1495,16 @@
     "16:32 02/01",
     "Al Jazeera",
     "Brighton vs Manchester United LIVE: Premier League"
+   ],
+   [
+    "16:26 02/01",
+    "Yahoo thị trường",
+    "A New Inflation Report Portends Disaster for President Donald Trump's Economy and the AI-Driven Bull Market in 2027"
+   ],
+   [
+    "16:07 02/01",
+    "Yahoo hàng hoá",
+    "3 US AI Infrastructure Stocks as Marvell, Cadence and AMD Face a Strong Dollar"
    ],
    [
     "16:03 02/01",
@@ -1717,11 +1727,6 @@
     "Which ETFs Give You Hudbay After Copper Tariff News?"
    ],
    [
-    "04:07 02/01",
-    "Yahoo hàng hoá",
-    "What Bharat Petroleum (NSEI:BPCL) Bears Saw Before The Fall"
-   ],
-   [
     "04:01 02/01",
     "CNBC",
     "UK withdraws embassy staff from Iran as Trump weighs major military strikes"
@@ -1730,11 +1735,6 @@
     "03:38 02/01",
     "BBC",
     "Truck explosion in New York City injures eight people"
-   ],
-   [
-    "03:32 02/01",
-    "Yahoo thị trường",
-    "The Dow Kicked Out Exxon in 2020 and Verizon in 2026. Both Beat Their Replacements"
    ],
    [
     "02:52 02/01",
