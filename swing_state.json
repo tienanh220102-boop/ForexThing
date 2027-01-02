@@ -140,7 +140,7 @@
  ],
  "outbox": [],
  "error": null,
- "updated_at": 1798884064.9112844,
+ "updated_at": 1798884931.4209108,
  "stats": {
   "n": 1,
   "wins": 0,
@@ -1462,29 +1462,39 @@
  },
  "last_day": 20819,
  "news": {
-  "at": 1798884064.9112844,
+  "at": 1798884931.4209108,
   "trending_yahoo": [
    "BTC-USD",
    "CL=F",
-   "USO",
-   "GOLD",
    "BZ=F",
-   "ETH-USD",
+   "GOLD",
+   "USO",
    "XOM",
    "CVX",
-   "GLD",
-   "EURUSD=X",
-   "GC=F",
    "XRP-USD",
+   "EURUSD=X",
    "NVDA",
-   "NBIS",
-   "test"
+   "ETH-USD",
+   "GC=F",
+   "BABA",
+   "MRVL",
+   "GLD"
   ],
   "tin": [
    [
-    "16:37 02/01",
+    "17:10 02/01",
     "CNBC",
     "Trump says the U.S. has launched new airstrikes against Iran, as Tehran retaliates"
+   ],
+   [
+    "16:48 02/01",
+    "Al Jazeera",
+    "Colombia’s president says strike on drug trafficking group kills 31"
+   ],
+   [
+    "16:43 02/01",
+    "Al Jazeera",
+    "Lebanon president warns country cannot be drawn into new ‘confrontation’"
    ],
    [
     "16:33 02/01",
@@ -1565,16 +1575,6 @@
     "15:08 02/01",
     "Yahoo hàng hoá",
     "Centerra Gold (TSX:CG) Stock Still Looks Like A Bargain On Earnings"
-   ],
-   [
-    "15:03 02/01",
-    "Al Jazeera",
-    "Sabalenka aims for ‘more control’ of emotions with Federer’s ex-coach"
-   ],
-   [
-    "15:01 02/01",
-    "Al Jazeera",
-    "Who was Saeed Jalili, top Iranian official confirmed dead in strikes?"
    ],
    [
     "14:03 02/01",
