@@ -140,7 +140,7 @@
  ],
  "outbox": [],
  "error": null,
- "updated_at": 1798881335.8423972,
+ "updated_at": 1798882232.7635684,
  "stats": {
   "n": 1,
   "wins": 0,
@@ -1462,7 +1462,7 @@
  },
  "last_day": 20819,
  "news": {
-  "at": 1798881335.8423972,
+  "at": 1798882232.7635684,
   "trending_yahoo": [
    "BTC-USD",
    "CL=F",
@@ -1481,6 +1481,16 @@
    "test"
   ],
   "tin": [
+   [
+    "16:28 02/01",
+    "CNBC",
+    "Trump says the U.S. has launched new airstrikes against Iran, as Tehran retaliates"
+   ],
+   [
+    "16:03 02/01",
+    "Al Jazeera",
+    "Iran pledges military response after new US-Israel attacks on key officials"
+   ],
    [
     "15:57 02/01",
     "Al Jazeera",
@@ -1522,11 +1532,6 @@
     "What we know about US and Israel's latest strikes on Iran"
    ],
    [
-    "15:16 02/01",
-    "CNBC",
-    "Trump says the U.S. has launched new airstrikes against Iran, as Tehran retaliates"
-   ],
-   [
     "15:13 02/01",
     "Al Jazeera",
     "US-Israeli strikes hit cities across Iran as casualties mount"
@@ -1560,11 +1565,6 @@
     "14:57 02/01",
     "Al Jazeera",
     "Children among the dead as US-Israeli strikes hit Iranian homes"
-   ],
-   [
-    "14:40 02/01",
-    "Al Jazeera",
-    "US-Israeli ‘brutal aggression’ won’t force Iran into surrender: Pezeshkian"
    ],
    [
     "14:03 02/01",
