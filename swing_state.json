@@ -140,7 +140,7 @@
  ],
  "outbox": [],
  "error": null,
- "updated_at": 1798855247.1896002,
+ "updated_at": 1798856136.653383,
  "stats": {
   "n": 1,
   "wins": 0,
@@ -1462,25 +1462,30 @@
  },
  "last_day": 20819,
  "news": {
-  "at": 1798855247.1896002,
+  "at": 1798856136.653383,
   "trending_yahoo": [
    "BTC-USD",
    "CL=F",
    "USO",
    "GOLD",
-   "ETH-USD",
    "BZ=F",
+   "ETH-USD",
    "XRP-USD",
-   "DOGE-USD",
-   "OXY",
-   "RTX",
-   "LMT",
-   "CVX",
-   "SOL-USD",
+   "^IXIC",
    "XOM",
-   "ZEC-USD"
+   "LMT",
+   "DOGE-USD",
+   "^GSPC",
+   "OXY",
+   "CVX",
+   "SOL-USD"
   ],
   "tin": [
+   [
+    "09:01 02/01",
+    "Yahoo hàng hoá",
+    "He Cheers as the Dollar Jumps 9% at 66 Because It’s Supposed to Bring Prices Down. Then He Realizes What That Does to His Next Social Security Raise"
+   ],
    [
     "08:47 02/01",
     "CNBC",
@@ -1559,7 +1564,7 @@
    [
     "06:14 02/01",
     "Al Jazeera",
-    "US and Israel launch joint attack on Iran, Tehran retaliates with missiles"
+    "Iran fires missiles after new joint US-Israeli attack"
    ],
    [
     "06:07 02/01",
@@ -1710,11 +1715,6 @@
     "23:03 01/01",
     "Yahoo hàng hoá",
     "SCHD Just Gave Its Smallest Raise Ever. For Someone Who Put In $500,000 a Year Ago, It Came to About $12 a Month"
-   ],
-   [
-    "22:34 01/01",
-    "Yahoo hàng hoá",
-    "$6K/month teaching Microsoft Excel"
    ],
    [
     "22:21 01/01",
