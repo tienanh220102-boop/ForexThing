@@ -140,7 +140,7 @@
  ],
  "outbox": [],
  "error": null,
- "updated_at": 1798875940.4681866,
+ "updated_at": 1798876848.0983882,
  "stats": {
   "n": 1,
   "wins": 0,
@@ -1462,7 +1462,7 @@
  },
  "last_day": 20819,
  "news": {
-  "at": 1798875940.4681866,
+  "at": 1798876848.0983882,
   "trending_yahoo": [
    "BTC-USD",
    "CL=F",
@@ -1482,12 +1482,12 @@
   ],
   "tin": [
    [
-    "14:45 02/01",
+    "14:59 02/01",
     "CNBC",
     "Trump says the U.S. has launched new airstrikes against Iran, as Tehran retaliates"
    ],
    [
-    "14:20 02/01",
+    "14:48 02/01",
     "BBC",
     "What we know about US and Israel's latest strikes on Iran"
    ],
@@ -1500,6 +1500,11 @@
     "14:03 02/01",
     "Yahoo thị trường",
     "The 3 Best ETFs to Buy for 2027 in Case the Sell-Off Comes Back"
+   ],
+   [
+    "14:00 02/01",
+    "Al Jazeera",
+    "Who is Mojtaba Khamenei, Iran’s supreme leader amid US-Israeli war?"
    ],
    [
     "14:00 02/01",
@@ -1590,11 +1595,6 @@
     "09:47 02/01",
     "Al Jazeera",
     "Explosions rock Baghdad’s Green Zone after strikes on PMF headquarters"
-   ],
-   [
-    "09:43 02/01",
-    "Al Jazeera",
-    "Brighton vs Manchester United: Premier League – teams, prediction, lineups"
    ],
    [
     "09:33 02/01",
