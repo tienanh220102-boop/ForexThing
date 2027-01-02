@@ -140,7 +140,7 @@
  ],
  "outbox": [],
  "error": null,
- "updated_at": 1798882263.2215278,
+ "updated_at": 1798883134.9194205,
  "stats": {
   "n": 1,
   "wins": 0,
@@ -1462,7 +1462,7 @@
  },
  "last_day": 20819,
  "news": {
-  "at": 1798882263.2215278,
+  "at": 1798883134.9194205,
   "trending_yahoo": [
    "BTC-USD",
    "CL=F",
@@ -1482,9 +1482,19 @@
   ],
   "tin": [
    [
-    "16:28 02/01",
+    "16:37 02/01",
     "CNBC",
     "Trump says the U.S. has launched new airstrikes against Iran, as Tehran retaliates"
+   ],
+   [
+    "16:33 02/01",
+    "BBC",
+    "What we know about US and Israel's latest strikes on Iran"
+   ],
+   [
+    "16:32 02/01",
+    "Al Jazeera",
+    "Brighton vs Manchester United LIVE: Premier League"
    ],
    [
     "16:03 02/01",
@@ -1527,11 +1537,6 @@
     "Abdul El-Sayed criticises Trump Iran strikes, calls to end war"
    ],
    [
-    "15:23 02/01",
-    "BBC",
-    "What we know about US and Israel's latest strikes on Iran"
-   ],
-   [
     "15:13 02/01",
     "Al Jazeera",
     "US-Israeli strikes hit cities across Iran as casualties mount"
@@ -1560,11 +1565,6 @@
     "15:01 02/01",
     "Al Jazeera",
     "Who was Saeed Jalili, top Iranian official confirmed dead in strikes?"
-   ],
-   [
-    "14:57 02/01",
-    "Al Jazeera",
-    "Children among the dead as US-Israeli strikes hit Iranian homes"
    ],
    [
     "14:03 02/01",
