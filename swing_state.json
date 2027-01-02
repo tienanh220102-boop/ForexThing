@@ -140,7 +140,7 @@
  ],
  "outbox": [],
  "error": null,
- "updated_at": 1798873244.7098987,
+ "updated_at": 1798874134.0927353,
  "stats": {
   "n": 1,
   "wins": 0,
@@ -1462,7 +1462,7 @@
  },
  "last_day": 20819,
  "news": {
-  "at": 1798873244.7098987,
+  "at": 1798874134.0927353,
   "trending_yahoo": [
    "BTC-USD",
    "CL=F",
@@ -1470,17 +1470,32 @@
    "GOLD",
    "BZ=F",
    "ETH-USD",
-   "CVX",
-   "ZEC-USD",
    "OXY",
-   "COST",
-   "GLD",
+   "CVX",
    "XRP-USD",
    "XOM",
-   "GC=F",
-   "SOL-USD"
+   "ZEC-USD",
+   "LMT",
+   "COST",
+   "BA",
+   "GC=F"
   ],
   "tin": [
+   [
+    "14:11 02/01",
+    "CNBC",
+    "Trump says the U.S. has launched new airstrikes against Iran, as Tehran retaliates"
+   ],
+   [
+    "14:00 02/01",
+    "Al Jazeera",
+    "Condemn loudly, act never: Why the US gets away with striking Cuba"
+   ],
+   [
+    "13:55 02/01",
+    "Al Jazeera",
+    "Trump wants all of Latin America to do as he says"
+   ],
    [
     "13:53 02/01",
     "BBC",
@@ -1588,23 +1603,8 @@
    ],
    [
     "08:47 02/01",
-    "CNBC",
-    "Trump says the U.S. has launched airstrikes against Iran"
-   ],
-   [
-    "08:47 02/01",
     "BBC",
     "'Elbows up': How Carney's Canada is pushing back against Trump"
-   ],
-   [
-    "08:30 02/01",
-    "Al Jazeera",
-    "US Media reports Israel tried to assassinate Iran’s Supreme Leader"
-   ],
-   [
-    "08:29 02/01",
-    "Al Jazeera",
-    "Iran fires missiles at Israel in retaliation to US-Israeli strikes"
    ],
    [
     "07:50 02/01",
