@@ -140,7 +140,7 @@
  ],
  "outbox": [],
  "error": null,
- "updated_at": 1798870537.5430355,
+ "updated_at": 1798871438.3577528,
  "stats": {
   "n": 1,
   "wins": 0,
@@ -1462,7 +1462,7 @@
  },
  "last_day": 20819,
  "news": {
-  "at": 1798870537.5430355,
+  "at": 1798871438.3577528,
   "trending_yahoo": [
    "BTC-USD",
    "CL=F",
@@ -1481,6 +1481,21 @@
    "SOL-USD"
   ],
   "tin": [
+   [
+    "13:21 02/01",
+    "BBC",
+    "What we know about US and Israel's latest strikes on Iran"
+   ],
+   [
+    "13:01 02/01",
+    "Al Jazeera",
+    "Democrats pledge congressional push against new US-Israeli attacks on Iran"
+   ],
+   [
+    "12:59 02/01",
+    "Al Jazeera",
+    "Mamelodi Sundowns’ Arthur Sales dies aged 24 after training-ground injury"
+   ],
    [
     "12:47 02/01",
     "Al Jazeera",
@@ -1560,16 +1575,6 @@
     "08:29 02/01",
     "Al Jazeera",
     "Iran fires missiles at Israel in retaliation to US-Israeli strikes"
-   ],
-   [
-    "08:07 02/01",
-    "Al Jazeera",
-    "California hit by flash floods on New Year’s Day"
-   ],
-   [
-    "07:55 02/01",
-    "Al Jazeera",
-    "Uganda’s Mount Elgon families fight to keep their land"
    ],
    [
     "07:50 02/01",
@@ -1732,11 +1737,6 @@
     "'A flood of emotions' - One year on from deadly Swiss ski resort fire"
    ],
    [
-    "18:47 01/01",
-    "BBC",
-    "In pictures: World rings in new year with spectacular celebrations"
-   ],
-   [
     "17:53 01/01",
     "CNBC",
     "China's BYD posts weakest sales growth in six years as competition intensifies"
@@ -1745,11 +1745,6 @@
     "12:01 01/01",
     "CNBC",
     "The strongest El Niño in decades is set to push up shipping and food prices in 2027"
-   ],
-   [
-    "07:28 01/01",
-    "CNBC",
-    "Stocks end 2026 on 4-day losing streak, cutting S&P 500's gain for the year to 6%"
    ]
   ],
   "loi": []
