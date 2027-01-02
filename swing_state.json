@@ -140,7 +140,7 @@
  ],
  "outbox": [],
  "error": null,
- "updated_at": 1798872340.201673,
+ "updated_at": 1798873244.7098987,
  "stats": {
   "n": 1,
   "wins": 0,
@@ -1462,7 +1462,7 @@
  },
  "last_day": 20819,
  "news": {
-  "at": 1798872340.201673,
+  "at": 1798873244.7098987,
   "trending_yahoo": [
    "BTC-USD",
    "CL=F",
@@ -1481,6 +1481,11 @@
    "SOL-USD"
   ],
   "tin": [
+   [
+    "13:53 02/01",
+    "BBC",
+    "Watch: Moment strikes hit Iran, sending clouds of smoke into sky"
+   ],
    [
     "13:21 02/01",
     "BBC",
@@ -1730,11 +1735,6 @@
     "00:12 02/01",
     "BBC",
     "Inside Havana shipyard targeted by US strikes"
-   ],
-   [
-    "22:21 01/01",
-    "BBC",
-    "'Every step we take is a victory': One year on from deadly Swiss ski resort fire"
    ],
    [
     "17:53 01/01",
