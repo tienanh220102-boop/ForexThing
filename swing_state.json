@@ -140,7 +140,7 @@
  ],
  "outbox": [],
  "error": null,
- "updated_at": 1798889454.5730247,
+ "updated_at": 1798890339.3735836,
  "stats": {
   "n": 1,
   "wins": 0,
@@ -1462,7 +1462,7 @@
  },
  "last_day": 20819,
  "news": {
-  "at": 1798889454.5730247,
+  "at": 1798890339.3735836,
   "trending_yahoo": [
    "BTC-USD",
    "CL=F",
@@ -1482,9 +1482,19 @@
   ],
   "tin": [
    [
-    "18:23 02/01",
+    "18:44 02/01",
+    "Yahoo hàng hoá",
+    "Trump's re-escalation of the Iran war could change how investors need to play the next two years"
+   ],
+   [
+    "18:37 02/01",
     "CNBC",
     "Trump says the U.S. has launched new airstrikes against Iran, as Tehran retaliates"
+   ],
+   [
+    "18:30 02/01",
+    "Yahoo thị trường",
+    "65% of Berkshire Hathaway's Stock Portfolio Sits in 5 Companies, and 2 of Them Beat the S&P 500 in 2026. Which One Is the Best Buy Now?"
    ],
    [
     "18:19 02/01",
@@ -1494,7 +1504,7 @@
    [
     "18:15 02/01",
     "BBC",
-    "Why have the US and Israel launched fresh strikes on Iran?"
+    "How fresh attacks on Iran by US and Israel have unfolded"
    ],
    [
     "18:13 02/01",
@@ -1502,9 +1512,24 @@
     "What we know about US and Israel's latest strikes on Iran"
    ],
    [
+    "18:07 02/01",
+    "Yahoo hàng hoá",
+    "Woodside Energy Stock And 2 Oil Plays for Higher Crude Price Risk"
+   ],
+   [
     "18:02 02/01",
     "Al Jazeera",
     "America’s military supremacy is exposing the limits of its power"
+   ],
+   [
+    "18:00 02/01",
+    "Yahoo thị trường",
+    "McDonald’s Raised Prices. Why Did Its Stock Trail?"
+   ],
+   [
+    "18:00 02/01",
+    "Yahoo hàng hoá",
+    "$1 Million For Ten Years: VOO's Stocks Became $3.86 Million, Gold $3.08 Million"
    ],
    [
     "17:46 02/01",
@@ -1662,11 +1687,6 @@
     "Cathie Wood dumped Nvidia stock for $1 billion tech bet in 2026"
    ],
    [
-    "09:01 02/01",
-    "Yahoo hàng hoá",
-    "He Cheers as the Dollar Jumps 9% at 66 Because It’s Supposed to Bring Prices Down. Then He Realizes What That Does to His Next Social Security Raise"
-   ],
-   [
     "08:47 02/01",
     "BBC",
     "'Elbows up': How Carney's Canada is pushing back against Trump"
@@ -1680,16 +1700,6 @@
     "07:50 02/01",
     "Yahoo thị trường",
     "Should You Sell Your Stocks When the Market Is Shaky? Here's What 100 Years of History Suggest."
-   ],
-   [
-    "07:11 02/01",
-    "Yahoo hàng hoá",
-    "How Investors Are Reacting To Cenovus Energy Stock (TSX:CVE) Record Production Outlook"
-   ],
-   [
-    "06:47 02/01",
-    "Yahoo hàng hoá",
-    "Her Late Brother Paid About $34,000 for a Kilo Gold Bar in 2010 and Kept It in a Bank Box. His 68-Year-Old Sister Now Owns It, It’s Worth About $116,900, and the Gain From His Lifetime Will Never Be T"
    ],
    [
     "06:07 02/01",
@@ -1725,16 +1735,6 @@
     "04:48 02/01",
     "BBC",
     "Rose Bowl halted for first time ever as tornado and heavy rain slam Los Angeles"
-   ],
-   [
-    "04:35 02/01",
-    "Yahoo thị trường",
-    "Moderna Is “Going to Be the Most Valuable Drug Company in the World,” per Steve Weiss. Eli Lilly Stands in the Way"
-   ],
-   [
-    "04:33 02/01",
-    "Yahoo thị trường",
-    "You’re About to Pull Out Your W-2s. $1,000 in H&R Block Five Years Ago Has More Than Doubled"
    ],
    [
     "04:01 02/01",
