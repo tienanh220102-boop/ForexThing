@@ -140,7 +140,7 @@
  ],
  "outbox": [],
  "error": null,
- "updated_at": 1798857936.5347445,
+ "updated_at": 1798858851.3830378,
  "stats": {
   "n": 1,
   "wins": 0,
@@ -1462,7 +1462,7 @@
  },
  "last_day": 20819,
  "news": {
-  "at": 1798857936.5347445,
+  "at": 1798858851.3830378,
   "trending_yahoo": [
    "BTC-USD",
    "CL=F",
